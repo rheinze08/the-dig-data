@@ -1,9 +1,9 @@
 {
-  "asOf": "2026-11-28",
-  "collectedAt": "2026-11-28T18:40:33.363Z",
+  "asOf": "2026-11-29",
+  "collectedAt": "2026-11-29T19:01:42.845Z",
   "window": {
-    "start": "2026-11-28",
-    "end": "2026-12-11",
+    "start": "2026-11-29",
+    "end": "2026-12-12",
     "timeZone": "America/Chicago"
   },
   "area": {
@@ -14,19 +14,19 @@
   "coverage": {
     "EstateSales.net": {
       "status": "reached",
-      "detail": "Read the public sale sitemap. Checked 147/147 local candidate details.",
+      "detail": "Read the public sale sitemap. Checked 142/142 local candidate details.",
       "candidates": 89,
       "included": 57
     },
     "EstateSales.org": {
       "status": "reached",
-      "detail": "Read 36 Dallas–Fort Worth directory cards over 2 pages. Checked 18/18 in-person local candidate details.",
-      "candidates": 16,
-      "included": 11
+      "detail": "Read 31 Dallas–Fort Worth directory cards over 2 pages. Checked 15/15 in-person local candidate details.",
+      "candidates": 14,
+      "included": 9
     },
     "Craigslist Dallas / Fort Worth": {
       "status": "reached",
-      "detail": "22 directory listings discovered; 2 in-window estate listings before radius filtering",
+      "detail": "13 directory listings discovered; 2 in-window estate listings before radius filtering",
       "candidates": 2,
       "included": 1
     },
@@ -38,84 +38,16 @@
     }
   },
   "counts": {
-    "candidates": 107,
-    "listings": 69,
-    "sales": 60,
-    "duplicates": 9,
+    "candidates": 105,
+    "listings": 67,
+    "sales": 59,
+    "duplicates": 8,
     "outsideRadius": 34,
     "unlocatedListings": 0
   },
   "unlocated": [],
   "geocodingNotes": [],
   "sales": [
-    {
-      "id": "1fc087182c7d9be6",
-      "title": "Bold & Beautiful Estate Sale + 7 sales at 70% off",
-      "company": "Crush Estate Sales",
-      "streetAddress": "1301 Custer #706 (Directly behind the Tee Time Bar)",
-      "city": "Plano",
-      "state": "TX",
-      "zip": "75075",
-      "addressHidden": false,
-      "sessions": [
-        {
-          "date": "2026-11-25",
-          "start": "09:00",
-          "end": "17:00"
-        },
-        {
-          "date": "2026-11-27",
-          "start": "09:00",
-          "end": "17:00"
-        },
-        {
-          "date": "2026-11-28",
-          "start": "09:00",
-          "end": "17:00"
-        }
-      ],
-      "sources": [
-        {
-          "name": "EstateSales.net",
-          "url": "https://www.estatesales.net/TX/Plano/75075/5172522"
-        }
-      ],
-      "categories": [],
-      "contactPhone": "(214) 501-3386",
-      "contactUrl": "https://www.planoestatesales.com/",
-      "photoCount": 300,
-      "photoUrls": [
-        "https://picturescdn.estatesales.net/5172522/1-1/e6b10bbd-3d69-42c2-8408-1be21a79beaf.jpg",
-        "https://picturescdn.estatesales.net/5172522/1-1/4bcc259d-8d93-4eff-990d-7714a3db7037.jpg",
-        "https://picturescdn.estatesales.net/5172522/1-1/a1741d20-f3c5-40cb-9b83-8b89a280a727.jpg",
-        "https://picturescdn.estatesales.net/5172522/1-1/3ec8d95e-59d7-447f-b3f6-f931e555d62a.jpg",
-        "https://picturescdn.estatesales.net/5172522/1-1/5f5b696b-bfc3-4188-8981-4f2173369a8c.jpg",
-        "https://picturescdn.estatesales.net/5172522/1-1/c2854863-f43e-47d6-bfe5-e60a275d3fb8.jpg",
-        "https://picturescdn.estatesales.net/5172522/1-1/96636625-eeee-4742-b7ad-2ebf4366de08.jpg",
-        "https://picturescdn.estatesales.net/5172522/1-1/655c7630-a02b-4d5c-bd98-d429e8421dba.jpg",
-        "https://picturescdn.estatesales.net/5172522/1-1/470eb947-ca32-4396-92ee-bba776786782.jpg",
-        "https://picturescdn.estatesales.net/5172522/1-1/9b2e3f32-482e-49a1-a5bd-33c18e1dfbab.jpg",
-        "https://picturescdn.estatesales.net/5172522/1-1/622bccdc-7c29-431a-be16-30eccd013b47.jpg",
-        "https://picturescdn.estatesales.net/5172522/1-1/c17ab7d0-7b11-4ac0-83af-a37b84b7b178.jpg"
-      ],
-      "digRating": "Deep Dig",
-      "ratingReasons": [
-        "300 photos",
-        "runs 3 days"
-      ],
-      "lat": 33.018423,
-      "lng": -96.735494,
-      "approximate": false,
-      "photoKeywords": [
-        "tufted loveseat",
-        "high-back armchair",
-        "curved sofa",
-        "fringed throw pillows",
-        "gold-tone side table"
-      ],
-      "contentsLine": "A loveseat and high-back armchair have tufted backs. Fringed pillows line a curved sofa.",
-      "photoRead": true
-    },
     {
       "id": "a69a62e3be71bdec",
       "title": "Estate Sale-Everything must go",
@@ -176,7 +108,7 @@
     },
     {
       "id": "cf771fca93be4e7c",
-      "title": "James Major presents 25% Off @ Santa’s Workshop estate sale in Mansfield",
+      "title": "James Major presents 50% Off @ Santa’s Workshop estate sale in Mansfield",
       "company": "James Major Estate Sales",
       "streetAddress": "5869 Myra Dr",
       "city": "Mansfield",
@@ -238,143 +170,6 @@
       "lat": 32.6128521,
       "lng": -97.2170639,
       "approximate": false
-    },
-    {
-      "id": "aeecb0444133422b",
-      "title": "50% OFF + STUFF-A-BAG Preston Hollow: DEMOLITION SALE: Unbeatable Deals by Dayspring",
-      "company": "Dayspring Estate Sales",
-      "streetAddress": "6238 Azalea Lane",
-      "city": "Dallas",
-      "state": "TX",
-      "zip": "75230",
-      "addressHidden": false,
-      "sessions": [
-        {
-          "date": "2026-11-27",
-          "start": "08:30",
-          "end": "17:00"
-        },
-        {
-          "date": "2026-11-28",
-          "start": "08:30",
-          "end": "17:00"
-        }
-      ],
-      "sources": [
-        {
-          "name": "EstateSales.net",
-          "url": "https://www.estatesales.net/TX/Dallas/75230/5160396"
-        }
-      ],
-      "categories": [],
-      "contactPhone": "(469) 744-8786",
-      "contactUrl": "https://dayspringestatesales.com/",
-      "photoCount": 846,
-      "photoUrls": [
-        "https://picturescdn.estatesales.net/5160396/1-1/d5892579-2eae-4387-9732-aaf10d56d9e5.jpg",
-        "https://picturescdn.estatesales.net/5160396/1-1/6ba57bd4-a6d6-4ab3-842a-def11d8b540b.jpg",
-        "https://picturescdn.estatesales.net/5160396/1-1/9aee303a-2b95-4f42-a829-08ef2ee6262d.jpg",
-        "https://picturescdn.estatesales.net/5160396/1-1/e01299d3-4cb7-4a61-beca-40c42b9425b9.jpg",
-        "https://picturescdn.estatesales.net/5160396/1-1/dccc3074-e29a-4530-9f52-035be15f730a.jpg",
-        "https://picturescdn.estatesales.net/5160396/1-1/593f4572-0d4b-46db-9d26-a769a01098cc.jpg",
-        "https://picturescdn.estatesales.net/5160396/1-1/9e99a9f3-0cb3-4ace-b26a-d2c2e922b897.jpg",
-        "https://picturescdn.estatesales.net/5160396/1-1/182e1e7d-92f5-4fdf-b75b-b4d02df8b2d3.jpg",
-        "https://picturescdn.estatesales.net/5160396/1-1/5a3626c0-e3f3-4d7b-ac39-b94268477c74.jpg",
-        "https://picturescdn.estatesales.net/5160396/1-1/ab99a9f9-0ec2-49f2-aa4b-83bbde02516a.jpg",
-        "https://picturescdn.estatesales.net/5160396/1-1/390d5075-cc0c-4905-b995-b9ac32abe4e7.jpg",
-        "https://picturescdn.estatesales.net/5160396/1-1/493f4b4c-7656-4009-89bf-409cc8a36b48.jpg"
-      ],
-      "digRating": "Deep Dig",
-      "ratingReasons": [
-        "846 photos",
-        "tools, furniture and collectibles in the listing"
-      ],
-      "photoKeywords": [
-        "tools",
-        "furniture",
-        "collectibles",
-        "kitchen",
-        "clothing",
-        "books",
-        "art",
-        "electronics",
-        "toys & games",
-        "figurines"
-      ],
-      "contentsLine": "Tools, furniture, collectibles, kitchen and clothing.",
-      "lat": 32.8966549,
-      "lng": -96.7983175,
-      "approximate": false
-    },
-    {
-      "id": "97682ffd2fcdb836",
-      "title": "~Incredible Denton Estate Sale! Collectibles, Silver, Brass, Curio, Antiques, Fashion, Accents..",
-      "company": "DFW Estate Liquidators",
-      "streetAddress": "10500 Cascade Dr",
-      "city": "Denton",
-      "state": "TX",
-      "zip": "76207",
-      "addressHidden": false,
-      "sessions": [
-        {
-          "date": "2026-11-27",
-          "start": "09:00",
-          "end": "16:00"
-        },
-        {
-          "date": "2026-11-28",
-          "start": "09:00",
-          "end": "16:00"
-        }
-      ],
-      "sources": [
-        {
-          "name": "EstateSales.org",
-          "url": "https://estatesales.org/estate-sales/tx/denton/76207/incredible-denton-estate-sale-collectibles-2468441"
-        },
-        {
-          "name": "EstateSales.net",
-          "url": "https://www.estatesales.net/TX/Denton/76207/5122920"
-        }
-      ],
-      "categories": [
-        "collectibles",
-        "clothing"
-      ],
-      "contactPhone": "(682) 239-1746",
-      "contactUrl": "http://www.dfwestateliquidators.com",
-      "photoCount": 145,
-      "photoUrls": [
-        "https://picturescdn.estatesales.net/5122920/1-1/b5468181-7266-41e2-9da7-a19b43cfb578.jpg",
-        "https://picturescdn.estatesales.net/5122920/1-1/ccc49417-695c-4680-b27d-4cf7a86fe667.jpg",
-        "https://picturescdn.estatesales.net/5122920/1-1/be6f770f-3386-4981-8a38-010819cd2968.jpg",
-        "https://picturescdn.estatesales.net/5122920/1-1/b4417e83-34f2-41ed-a807-2da6b699b5c1.jpg",
-        "https://picturescdn.estatesales.net/5122920/1-1/3efa286b-244a-43e0-8cd9-4c37d91abbad.jpg",
-        "https://picturescdn.estatesales.net/5122920/1-1/1b939df2-6c05-42e1-accc-2caf895d69aa.jpg",
-        "https://picturescdn.estatesales.net/5122920/1-1/cd877c77-7ceb-4710-a384-bf0d626bd301.jpg",
-        "https://picturescdn.estatesales.net/5122920/1-1/d1c52caf-3657-40c4-a4f4-a1f1fc70b59e.jpg",
-        "https://picturescdn.estatesales.net/5122920/1-1/c3eca92d-e682-47d7-afd0-8a53eceb48b4.jpg",
-        "https://picturescdn.estatesales.net/5122920/1-1/3c0e70e8-5174-4d84-ba56-98e01c6fb2bb.jpg",
-        "https://picturescdn.estatesales.net/5122920/1-1/8e2cdf5d-34c7-49a0-8bcc-593c6dfe8503.jpg",
-        "https://picturescdn.estatesales.net/5122920/1-1/233bd7d1-bbb9-401e-958f-f808a071e3d6.jpg"
-      ],
-      "digRating": "Deep Dig",
-      "ratingReasons": [
-        "145 photos",
-        "tools, furniture and collectibles in the listing"
-      ],
-      "lat": 33.1437328,
-      "lng": -97.236173,
-      "approximate": false,
-      "photoKeywords": [
-        "giraffe figurines",
-        "upholstered office chair",
-        "sculpted heads",
-        "glass-top side table",
-        "decorative spheres"
-      ],
-      "contentsLine": "Giraffe figurines line a ledge. Other photos show sculpted heads, decorative spheres and a glass-top side table.",
-      "photoRead": true
     },
     {
       "id": "464c5d9f72f14531",
@@ -454,7 +249,7 @@
     },
     {
       "id": "591fcc4c4d6f2872",
-      "title": "25% OFF Overton Park Beauty Has Jewelry, Designer Furnishings, Vintage Clothing, and MUCH MORE",
+      "title": "50% OFF Overton Park Beauty Has Jewelry, Designer Furnishings, Vintage Clothing, and MUCH MORE",
       "company": "Head Of Estates",
       "streetAddress": "4829 Overton Woods Dr.",
       "city": "Fort Worth",
@@ -527,73 +322,8 @@
       "photoRead": true
     },
     {
-      "id": "274ec09330214d26",
-      "title": "25% off Saturday: Fort Worth/Texas History and More!",
-      "company": null,
-      "streetAddress": null,
-      "city": "Fort Worth",
-      "state": "TX",
-      "zip": "76109",
-      "addressHidden": true,
-      "sessions": [
-        {
-          "date": "2026-11-27",
-          "start": "09:00",
-          "end": "16:00"
-        },
-        {
-          "date": "2026-11-28",
-          "start": "09:00",
-          "end": "15:00"
-        }
-      ],
-      "sources": [
-        {
-          "name": "EstateSales.net",
-          "url": "https://www.estatesales.net/TX/Fort-Worth/76109/5153937"
-        }
-      ],
-      "categories": [],
-      "photoCount": 202,
-      "photoUrls": [
-        "https://picturescdn.estatesales.net/5153937/1-1/4b2c6912-cc9b-4baf-b1b9-77a09b586a91.jpg",
-        "https://picturescdn.estatesales.net/5153937/1-1/446fb0cf-0ca1-456f-9780-ee768af380e5.jpg",
-        "https://picturescdn.estatesales.net/5153937/1-1/f0e0619c-3372-4954-aba4-f79d6d3260e7.jpg",
-        "https://picturescdn.estatesales.net/5153937/1-1/17740475-fe8e-488e-b9d7-b0332a42f9e1.jpg",
-        "https://picturescdn.estatesales.net/5153937/1-1/6761c88b-f3ab-4434-95ed-a660ec3219d4.jpg",
-        "https://picturescdn.estatesales.net/5153937/1-1/a8bfb7bb-4b01-47d7-bb93-08832a1585c4.jpg",
-        "https://picturescdn.estatesales.net/5153937/1-1/9f11cd65-94af-495b-815a-b42007ead9c1.jpg",
-        "https://picturescdn.estatesales.net/5153937/1-1/c9bcc6b5-10f6-46c7-a89a-f9cab5bd3aec.jpg",
-        "https://picturescdn.estatesales.net/5153937/1-1/ee032c52-8ed2-40b5-a4c2-96201a51bdaa.jpg",
-        "https://picturescdn.estatesales.net/5153937/1-1/f6478796-5834-4eda-ad37-b8b32c350496.jpg",
-        "https://picturescdn.estatesales.net/5153937/1-1/1c8f9535-3ba9-41f2-819a-7bb786f4851c.jpg",
-        "https://picturescdn.estatesales.net/5153937/1-1/1030a447-608c-486a-a311-0c08f864d0f4.jpg"
-      ],
-      "digRating": "Deep Dig",
-      "ratingReasons": [
-        "202 photos",
-        "furniture, jewelry and collectibles in the listing"
-      ],
-      "photoKeywords": [
-        "furniture",
-        "jewelry",
-        "collectibles",
-        "kitchen",
-        "clothing",
-        "books",
-        "art",
-        "electronics",
-        "toys & games",
-        "antiques"
-      ],
-      "contentsLine": "Furniture, jewelry, collectibles, kitchen and clothing.",
-      "lat": 32.7025269,
-      "lng": -97.3809922,
-      "approximate": true
-    },
-    {
       "id": "d698da6e06e968ec",
-      "title": "25% Off Saturday!! Black Friday Weekend Sale!!!",
+      "title": "50% Off Sunday!! Black Friday Weekend Sale!!!",
       "company": "Decades Estate Liquidators",
       "streetAddress": "406 San Pedro Drive",
       "city": "Grand Prairie",
@@ -658,8 +388,8 @@
       "approximate": false
     },
     {
-      "id": "4a8b36b6b63c940c",
-      "title": "25% Off, Saturday November 28 - Plano Remodeling Spectacular Black Friday Weekend",
+      "id": "655f6adfc63d47ae",
+      "title": "50% Off, Sunday November 29 - Plano Remodeling Spectacular Black Friday Weekend",
       "company": "Treasures Once More, LLC",
       "streetAddress": "3908 Cross Bend Road",
       "city": "Plano",
@@ -686,7 +416,7 @@
       "sources": [
         {
           "name": "EstateSales.org",
-          "url": "https://estatesales.org/estate-sales/tx/plano/75023/plano-remodeling-spectacular-black-friday-2474108"
+          "url": "https://estatesales.org/estate-sales/tx/plano/75023/25-off-saturday-november-28-2474108"
         },
         {
           "name": "EstateSales.net",
@@ -702,14 +432,14 @@
         "https://picturescdn.estatesales.net/5162430/1-1/8440155f-98a2-4c0b-9351-8176e23419e9.jpg",
         "https://picturescdn.estatesales.net/5162430/1-1/36488d75-ee2d-4cfd-b57d-d13ddda62710.jpg",
         "https://picturescdn.estatesales.net/5162430/1-1/cc6db8ed-7741-4c04-b163-f2a4f722aef2.jpg",
-        "https://picturescdn.estatesales.net/5162430/1-1/14b73b51-4a54-4a21-b7c8-9a6fe7d14db7.jpg",
         "https://picturescdn.estatesales.net/5162430/1-1/a1ee816f-87a0-44b8-8a92-ae7faada7bee.jpg",
         "https://picturescdn.estatesales.net/5162430/1-1/2dc4c5e4-1fa7-4e19-a1c2-9d60e0a2132b.jpg",
         "https://picturescdn.estatesales.net/5162430/1-1/c28c87a2-4e6d-480d-a22b-ee559ae402a7.jpg",
         "https://picturescdn.estatesales.net/5162430/1-1/83186a44-ccbd-46f1-a328-040536ea912e.jpg",
         "https://picturescdn.estatesales.net/5162430/1-1/6adb21dc-f2d8-440c-86f3-c288ecc945ff.jpg",
         "https://picturescdn.estatesales.net/5162430/1-1/2e1ea987-3ecd-4cd7-92be-b41cf823f8b9.jpg",
-        "https://picturescdn.estatesales.net/5162430/1-1/a9ac64fd-b258-4d94-8cab-b22950c64814.jpg"
+        "https://picturescdn.estatesales.net/5162430/1-1/a9ac64fd-b258-4d94-8cab-b22950c64814.jpg",
+        "https://picturescdn.estatesales.net/5162430/1-1/d1836d12-a539-4b54-bc8f-29b544100add.jpg"
       ],
       "digRating": "Deep Dig",
       "ratingReasons": [
@@ -729,75 +459,6 @@
       "contentsLine": "Furniture, kitchen, clothing, art and antiques.",
       "lat": 33.0491797,
       "lng": -96.7685031,
-      "approximate": false
-    },
-    {
-      "id": "959f00f7e370f8b8",
-      "title": "50 % + Off Denton Estate Sale Stunning Vtg. Viking Swung Vases, Blenko Glass, Saladmaster &More",
-      "company": "Kitty Wade Estate Sales",
-      "streetAddress": "1315 Mozingo St",
-      "city": "Denton",
-      "state": "TX",
-      "zip": "76209",
-      "addressHidden": false,
-      "sessions": [
-        {
-          "date": "2026-11-27",
-          "start": "09:00",
-          "end": "16:00"
-        },
-        {
-          "date": "2026-11-28",
-          "start": "09:00",
-          "end": "14:00"
-        }
-      ],
-      "sources": [
-        {
-          "name": "EstateSales.net",
-          "url": "https://www.estatesales.net/TX/Denton/76209/5155749"
-        }
-      ],
-      "categories": [
-        "kitchen"
-      ],
-      "contactPhone": "(817) 602-4795",
-      "contactUrl": "https://www.estatesales.net/companies/TX/Boyd/76023/152012",
-      "photoCount": 226,
-      "photoUrls": [
-        "https://picturescdn.estatesales.net/5155749/1-1/e36b2ce2-3b3a-4add-9947-be21c4b913d5.jpg",
-        "https://picturescdn.estatesales.net/5155749/1-1/2daf1ad2-54ba-4305-bcee-cb905979e459.jpg",
-        "https://picturescdn.estatesales.net/5155749/1-1/97fa518e-3868-4361-8b7f-74a1836ab45e.jpg",
-        "https://picturescdn.estatesales.net/5155749/1-1/421aad36-79ca-46d7-a015-b4d3607f9581.jpg",
-        "https://picturescdn.estatesales.net/5155749/1-1/81acd695-fbe5-4c18-9f67-2af371974041.jpg",
-        "https://picturescdn.estatesales.net/5155749/1-1/ae40be82-ee26-4082-b5ed-2d096a901333.jpg",
-        "https://picturescdn.estatesales.net/5155749/1-1/5e34fd10-ebf9-4c99-8dcb-31b0969296ca.jpg",
-        "https://picturescdn.estatesales.net/5155749/1-1/219397b5-6814-4b68-bfbf-19baeaac6e88.jpg",
-        "https://picturescdn.estatesales.net/5155749/1-1/70c61ba5-0a03-4375-8c58-4fcaca6a9426.jpg",
-        "https://picturescdn.estatesales.net/5155749/1-1/f919887b-9e6b-437b-9532-f7dc309a4cb1.jpg",
-        "https://picturescdn.estatesales.net/5155749/1-1/0e0c0c12-75df-415f-837f-84fb4f5b0481.jpg",
-        "https://picturescdn.estatesales.net/5155749/1-1/647b0a49-cd6c-42ae-b8ad-e6e0297aa92d.jpg"
-      ],
-      "digRating": "Deep Dig",
-      "ratingReasons": [
-        "226 photos",
-        "tools, furniture and vinyl & records in the listing"
-      ],
-      "photoKeywords": [
-        "tools",
-        "furniture",
-        "vinyl & records",
-        "jewelry",
-        "collectibles",
-        "kitchen",
-        "clothing",
-        "books",
-        "art",
-        "electronics"
-      ],
-      "contentsLine": "Tools, furniture, vinyl & records, jewelry and collectibles.",
-      "lat": 33.2255791,
-      "lng": -97.1104811,
       "approximate": false
     },
     {
@@ -1025,85 +686,6 @@
       "approximate": false
     },
     {
-      "id": "65eb7bfe63927210",
-      "title": "EXCITING EARLY BIRD PRESALE!! COME FIRST! VINTAGE LINENS, CLOTHING, JEWELRY, PAPER,TOYS,",
-      "company": "Three Sisters",
-      "streetAddress": null,
-      "city": "Fort Worth",
-      "state": "TX",
-      "zip": "76148",
-      "addressHidden": true,
-      "sessions": [
-        {
-          "date": "2026-11-27",
-          "start": "09:00",
-          "end": "20:00"
-        },
-        {
-          "date": "2026-11-28",
-          "start": "09:00",
-          "end": "19:00"
-        },
-        {
-          "date": "2026-11-29",
-          "start": "10:00",
-          "end": "15:00"
-        },
-        {
-          "date": "2026-11-30",
-          "start": "09:00",
-          "end": "19:00"
-        }
-      ],
-      "sources": [
-        {
-          "name": "EstateSales.net",
-          "url": "https://www.estatesales.net/TX/Fort-Worth/76148/5170959"
-        }
-      ],
-      "categories": [
-        "jewelry",
-        "clothing",
-        "toys & games"
-      ],
-      "contactPhone": "6824081921",
-      "contactUrl": "https://www.estatesales.net/companies/TX/North-Richland-Hills/76180/169268",
-      "photoCount": 86,
-      "photoUrls": [
-        "https://picturescdn.estatesales.net/5170959/1-1/289c2ba9-b26d-4300-8bc0-f3fecdf35870.jpg",
-        "https://picturescdn.estatesales.net/5170959/1-1/0c2c0a3f-2cae-4176-91fc-bdde919c566a.jpg",
-        "https://picturescdn.estatesales.net/5170959/1-1/3cb7d6cc-c056-4d84-8607-1f70921e0fd0.jpg",
-        "https://picturescdn.estatesales.net/5170959/1-1/5bd85e58-2892-44e6-b826-1745878bb2f6.jpg",
-        "https://picturescdn.estatesales.net/5170959/1-1/fca394b3-7029-4b7e-976c-5e2f35f5fdca.jpg",
-        "https://picturescdn.estatesales.net/5170959/1-1/a7188d76-511b-4aa6-ac6a-acfc371014a6.jpg",
-        "https://picturescdn.estatesales.net/5170959/1-1/c8928a73-5bd3-456d-a9a4-6567214d6cb0.jpg",
-        "https://picturescdn.estatesales.net/5170959/1-1/82386f3c-b23c-4a52-a775-674f6691c27d.jpg",
-        "https://picturescdn.estatesales.net/5170959/1-1/c4c99937-e5f2-45c9-beeb-adc81dd0d790.jpg",
-        "https://picturescdn.estatesales.net/5170959/1-1/430a6cdf-cdab-48d0-9025-ddc67f6ce14c.jpg",
-        "https://picturescdn.estatesales.net/5170959/1-1/8115feb5-aa1e-4ab9-8bac-fb0301fb06c3.jpg",
-        "https://picturescdn.estatesales.net/5170959/1-1/ce35fb61-9ace-4f60-a34c-e2282f526120.jpg"
-      ],
-      "digRating": "Deep Dig",
-      "ratingReasons": [
-        "86 photos",
-        "jewelry, vehicles and clothing in the listing",
-        "runs 4 days"
-      ],
-      "lat": 32.8689226,
-      "lng": -97.2507183,
-      "approximate": true,
-      "photoKeywords": [
-        "Arkansas Razorbacks cap",
-        "Georgia Bulldogs cap",
-        "Mississippi State cap",
-        "Ole Miss Rebels cap",
-        "BattleTech Counterstrike cards",
-        "Nintendo Game Boy"
-      ],
-      "contentsLine": "Four college team caps, packs of BattleTech Counterstrike game cards and a gray Nintendo Game Boy are pictured.",
-      "photoRead": true
-    },
-    {
       "id": "449678f3d3fa78ef",
       "title": "Farmers Branch Estate Sale by Elaine",
       "company": "Estate Sales By Elaine",
@@ -1263,6 +845,11 @@
           "date": "2026-11-28",
           "start": "09:00",
           "end": "16:00"
+        },
+        {
+          "date": "2026-11-29",
+          "start": "09:00",
+          "end": "16:00"
         }
       ],
       "sources": [
@@ -1290,7 +877,8 @@
       "digRating": "Deep Dig",
       "ratingReasons": [
         "23 photos",
-        "tools, furniture and clothing in the listing"
+        "tools, furniture and clothing in the listing",
+        "runs 3 days"
       ],
       "lat": 32.8322505,
       "lng": -96.8112032,
@@ -1307,8 +895,81 @@
       "photoRead": true
     },
     {
+      "id": "e7d26568e2b5c40e",
+      "title": "50% off Black Friday Warehouse Sale : by Treme",
+      "company": "Treme Realty LLC",
+      "streetAddress": "4601 Hawkins Cemetery Rd",
+      "city": "Arlington",
+      "state": "TX",
+      "zip": "76017",
+      "addressHidden": false,
+      "sessions": [
+        {
+          "date": "2026-11-27",
+          "start": "10:00",
+          "end": "17:00"
+        },
+        {
+          "date": "2026-11-28",
+          "start": "10:00",
+          "end": "17:00"
+        },
+        {
+          "date": "2026-11-29",
+          "start": "10:00",
+          "end": "15:00"
+        }
+      ],
+      "sources": [
+        {
+          "name": "EstateSales.net",
+          "url": "https://www.estatesales.net/TX/Arlington/76017/5158326"
+        }
+      ],
+      "categories": [],
+      "contactPhone": "(469) 878-9179",
+      "contactUrl": "https://www.tremeestatesales.com",
+      "photoCount": 149,
+      "photoUrls": [
+        "https://picturescdn.estatesales.net/5158326/1-1/d618fc80-9a9e-4bed-a06d-6dc44f19560b.jpg",
+        "https://picturescdn.estatesales.net/5158326/1-1/0ebb8780-ba3c-489a-850c-da656a79d2ea.jpg",
+        "https://picturescdn.estatesales.net/5158326/1-1/817520a9-a7ef-4ecf-902c-cc5abbe9d590.jpg",
+        "https://picturescdn.estatesales.net/5158326/1-1/343e044f-f61b-4dc9-9a34-3ff1f819ccba.jpg",
+        "https://picturescdn.estatesales.net/5158326/1-1/0106880c-7812-49b4-be0f-8c1b83e093ef.jpg",
+        "https://picturescdn.estatesales.net/5158326/1-1/ff6678de-e680-4fd1-8245-f0f96fb6a9c0.jpg",
+        "https://picturescdn.estatesales.net/5158326/1-1/0ed60449-cd8b-4471-8b9d-800f9c9afcdf.jpg",
+        "https://picturescdn.estatesales.net/5158326/1-1/fccd307b-ae3b-43e2-bba3-c1265409113a.jpg",
+        "https://picturescdn.estatesales.net/5158326/1-1/3ebb5347-2044-4632-b0f5-f87fff26b766.jpg",
+        "https://picturescdn.estatesales.net/5158326/1-1/83b8e49e-542f-45d6-a2a2-7f575c400524.jpg",
+        "https://picturescdn.estatesales.net/5158326/1-1/3ca8c139-987e-4c6d-bddd-d0a048fe7a78.jpg",
+        "https://picturescdn.estatesales.net/5158326/1-1/492ab990-f127-487a-af81-1a9189436acc.jpg"
+      ],
+      "digRating": "Deep Dig",
+      "ratingReasons": [
+        "149 photos",
+        "tools, furniture and jewelry in the listing",
+        "runs 3 days"
+      ],
+      "photoKeywords": [
+        "tools",
+        "furniture",
+        "jewelry",
+        "collectibles",
+        "vehicles",
+        "kitchen",
+        "clothing",
+        "art",
+        "electronics",
+        "toys & games"
+      ],
+      "contentsLine": "Tools, furniture, jewelry, collectibles and vehicles.",
+      "lat": 32.6725917,
+      "lng": -97.1960532,
+      "approximate": false
+    },
+    {
       "id": "cc0297b3fb99155e",
-      "title": "Annie's Estate Sales ~ 25% off excluding reserve items on Saturday!",
+      "title": "Annie's Estate Sales ~ 50% off excluding reserve items on Sunday!",
       "company": "Annie's Estate Sales",
       "streetAddress": "4223 Oak Springs Drive",
       "city": "Arlington",
@@ -1377,60 +1038,6 @@
       "contentsLine": "Tools, furniture, vinyl & records, jewelry and collectibles.",
       "lat": 32.6815803,
       "lng": -97.1810007,
-      "approximate": false
-    },
-    {
-      "id": "d4475059aff12f8a",
-      "title": "Arlington Estate Sale",
-      "company": "Cowtown Liquidation",
-      "streetAddress": "3019 Woodford Dr",
-      "city": "Arlington",
-      "state": "TX",
-      "zip": "76013",
-      "addressHidden": false,
-      "sessions": [
-        {
-          "date": "2026-11-27",
-          "start": "10:00",
-          "end": "15:00"
-        },
-        {
-          "date": "2026-11-28",
-          "start": "09:00",
-          "end": "16:00"
-        }
-      ],
-      "sources": [
-        {
-          "name": "EstateSales.net",
-          "url": "https://www.estatesales.net/TX/Arlington/76013/5163087"
-        }
-      ],
-      "categories": [],
-      "contactPhone": "(682) 297-9565",
-      "contactUrl": "https://www.cowtownliquidation.com/",
-      "photoCount": 126,
-      "photoUrls": [
-        "https://picturescdn.estatesales.net/5163087/1-1/6fc41b14-069b-4cb9-b9a5-8240ebb079ad.jpg",
-        "https://picturescdn.estatesales.net/5163087/1-1/785f4922-3de0-46d0-8f9a-6d914259546f.jpg",
-        "https://picturescdn.estatesales.net/5163087/1-1/a4068f2e-64b2-48b1-a2a2-9f26d36cbb9d.jpg",
-        "https://picturescdn.estatesales.net/5163087/1-1/d29645cf-0436-4db6-bfc1-69b4ea37f6d8.jpg",
-        "https://picturescdn.estatesales.net/5163087/1-1/2a0891af-984e-4dd9-bfd0-49709bb157b6.jpg",
-        "https://picturescdn.estatesales.net/5163087/1-1/60fb650a-61b3-4b87-bd7d-6c6af69cd344.jpg",
-        "https://picturescdn.estatesales.net/5163087/1-1/718fdf1a-61fe-4049-9f60-a4bbacccf054.jpg",
-        "https://picturescdn.estatesales.net/5163087/1-1/fab61a1d-47f2-4695-ab6d-e802d2ba3d58.jpg",
-        "https://picturescdn.estatesales.net/5163087/1-1/6d93877b-e575-4252-a058-d0cb596d2695.jpg",
-        "https://picturescdn.estatesales.net/5163087/1-1/93af4cfd-e0e9-4c90-a182-37da1a41fc02.jpg",
-        "https://picturescdn.estatesales.net/5163087/1-1/c6363044-ec95-4bb7-8c57-9eac262a9527.jpg",
-        "https://picturescdn.estatesales.net/5163087/1-1/51272c39-98e8-4f74-a870-0e656ab1d8fe.jpg"
-      ],
-      "digRating": "Worth a Look",
-      "ratingReasons": [
-        "126 photos"
-      ],
-      "photoKeywords": [],
-      "lat": 32.7267446,
-      "lng": -97.1591698,
       "approximate": false
     },
     {
@@ -1505,81 +1112,8 @@
       "photoRead": true
     },
     {
-      "id": "e7d26568e2b5c40e",
-      "title": "Black Friday Warehouse Sale : by Treme",
-      "company": "Treme Realty LLC",
-      "streetAddress": "4601 Hawkins Cemetery Rd",
-      "city": "Arlington",
-      "state": "TX",
-      "zip": "76017",
-      "addressHidden": false,
-      "sessions": [
-        {
-          "date": "2026-11-27",
-          "start": "10:00",
-          "end": "17:00"
-        },
-        {
-          "date": "2026-11-28",
-          "start": "10:00",
-          "end": "17:00"
-        },
-        {
-          "date": "2026-11-29",
-          "start": "10:00",
-          "end": "17:00"
-        }
-      ],
-      "sources": [
-        {
-          "name": "EstateSales.net",
-          "url": "https://www.estatesales.net/TX/Arlington/76017/5158326"
-        }
-      ],
-      "categories": [],
-      "contactPhone": "(469) 878-9179",
-      "contactUrl": "https://www.tremeestatesales.com",
-      "photoCount": 149,
-      "photoUrls": [
-        "https://picturescdn.estatesales.net/5158326/1-1/d618fc80-9a9e-4bed-a06d-6dc44f19560b.jpg",
-        "https://picturescdn.estatesales.net/5158326/1-1/0ebb8780-ba3c-489a-850c-da656a79d2ea.jpg",
-        "https://picturescdn.estatesales.net/5158326/1-1/817520a9-a7ef-4ecf-902c-cc5abbe9d590.jpg",
-        "https://picturescdn.estatesales.net/5158326/1-1/343e044f-f61b-4dc9-9a34-3ff1f819ccba.jpg",
-        "https://picturescdn.estatesales.net/5158326/1-1/0106880c-7812-49b4-be0f-8c1b83e093ef.jpg",
-        "https://picturescdn.estatesales.net/5158326/1-1/ff6678de-e680-4fd1-8245-f0f96fb6a9c0.jpg",
-        "https://picturescdn.estatesales.net/5158326/1-1/0ed60449-cd8b-4471-8b9d-800f9c9afcdf.jpg",
-        "https://picturescdn.estatesales.net/5158326/1-1/fccd307b-ae3b-43e2-bba3-c1265409113a.jpg",
-        "https://picturescdn.estatesales.net/5158326/1-1/3ebb5347-2044-4632-b0f5-f87fff26b766.jpg",
-        "https://picturescdn.estatesales.net/5158326/1-1/83b8e49e-542f-45d6-a2a2-7f575c400524.jpg",
-        "https://picturescdn.estatesales.net/5158326/1-1/3ca8c139-987e-4c6d-bddd-d0a048fe7a78.jpg",
-        "https://picturescdn.estatesales.net/5158326/1-1/492ab990-f127-487a-af81-1a9189436acc.jpg"
-      ],
-      "digRating": "Deep Dig",
-      "ratingReasons": [
-        "149 photos",
-        "tools, furniture and jewelry in the listing",
-        "runs 3 days"
-      ],
-      "photoKeywords": [
-        "tools",
-        "furniture",
-        "jewelry",
-        "collectibles",
-        "vehicles",
-        "kitchen",
-        "clothing",
-        "art",
-        "electronics",
-        "toys & games"
-      ],
-      "contentsLine": "Tools, furniture, jewelry, collectibles and vehicles.",
-      "lat": 32.6725917,
-      "lng": -97.1960532,
-      "approximate": false
-    },
-    {
       "id": "f356dd3ddcf8883d",
-      "title": "FABULOUS in PRESTONWOOD w/ANOTHER’S TREASURE ESTATE SALES",
+      "title": "50% OFF SUNDAY in PRESTONWOOD w/ANOTHER’S TREASURE ESTATE SALES",
       "company": "Another's Treasure Estate Sales",
       "streetAddress": "6701 SHOAL CREEK CIR",
       "city": "Plano",
@@ -1713,104 +1247,135 @@
       "photoRead": true
     },
     {
-      "id": "6bdf19a457f6cff3",
-      "title": "70% Off- Everything Must Go",
-      "company": "Texoma Auctions & Estate Sales",
-      "streetAddress": "1808 Tyler Ave",
-      "city": "Euless",
+      "id": "3cddaf7d79e864fa",
+      "title": "75% OFF + STUFF-A-BAG Preston Hollow: DEMOLITION SALE: Unbeatable Deals by Dayspring",
+      "company": "Dayspring Estate Sales",
+      "streetAddress": "6238 Azalea Lane",
+      "city": "Dallas",
       "state": "TX",
-      "zip": "76040",
+      "zip": "75230",
       "addressHidden": false,
       "sessions": [
         {
-          "date": "2026-11-28",
-          "start": "09:00",
-          "end": "14:45"
+          "date": "2026-11-29",
+          "start": "08:30",
+          "end": "16:00"
         }
       ],
       "sources": [
         {
           "name": "EstateSales.net",
-          "url": "https://www.estatesales.net/TX/Euless/76040/5174481"
+          "url": "https://www.estatesales.net/TX/Dallas/75230/5175651"
         }
       ],
       "categories": [],
-      "contactPhone": "(214) 995-9966",
-      "contactUrl": "http://www.texomaestatesales.com",
-      "photoCount": 97,
+      "contactPhone": "(469) 744-8786",
+      "contactUrl": "https://dayspringestatesales.com/",
+      "photoCount": 846,
       "photoUrls": [
-        "https://picturescdn.estatesales.net/5174481/1-1/d24f31f7-b255-474c-9f13-26d162a914a8.jpg",
-        "https://picturescdn.estatesales.net/5174481/1-1/fd03c93e-e04e-4226-82e0-e63cc1dd4b89.jpg",
-        "https://picturescdn.estatesales.net/5174481/1-1/1e0c3eea-4340-4f1c-a1ac-1a435c638255.jpg",
-        "https://picturescdn.estatesales.net/5174481/1-1/9b8e80ca-5e6a-474e-aaaf-3ddc9028057e.jpg",
-        "https://picturescdn.estatesales.net/5174481/1-1/5355d328-dc85-4586-b8ab-79ac9c4a2c9f.jpg",
-        "https://picturescdn.estatesales.net/5174481/1-1/1afbf011-6b4f-4d3c-8cac-6652b40a40cd.jpg",
-        "https://picturescdn.estatesales.net/5174481/1-1/b7060042-972f-4962-891f-d22ed4f58a29.jpg",
-        "https://picturescdn.estatesales.net/5174481/1-1/8b5c3269-09c5-4820-af37-4ab595855e6b.jpg",
-        "https://picturescdn.estatesales.net/5174481/1-1/9070c525-d1da-45a8-811f-df5154ab042c.jpg",
-        "https://picturescdn.estatesales.net/5174481/1-1/cf4e8ddb-fffc-4a51-bad2-624623047b22.jpg",
-        "https://picturescdn.estatesales.net/5174481/1-1/317cc4a5-91d7-41e7-a0de-9afa950a8567.jpg",
-        "https://picturescdn.estatesales.net/5174481/1-1/2431823c-954b-49ff-a186-bffaaacfa790.jpg"
+        "https://picturescdn.estatesales.net/5160396/1-1/d5892579-2eae-4387-9732-aaf10d56d9e5.jpg",
+        "https://picturescdn.estatesales.net/5160396/1-1/6ba57bd4-a6d6-4ab3-842a-def11d8b540b.jpg",
+        "https://picturescdn.estatesales.net/5160396/1-1/9aee303a-2b95-4f42-a829-08ef2ee6262d.jpg",
+        "https://picturescdn.estatesales.net/5160396/1-1/e01299d3-4cb7-4a61-beca-40c42b9425b9.jpg",
+        "https://picturescdn.estatesales.net/5160396/1-1/dccc3074-e29a-4530-9f52-035be15f730a.jpg",
+        "https://picturescdn.estatesales.net/5160396/1-1/593f4572-0d4b-46db-9d26-a769a01098cc.jpg",
+        "https://picturescdn.estatesales.net/5160396/1-1/9e99a9f3-0cb3-4ace-b26a-d2c2e922b897.jpg",
+        "https://picturescdn.estatesales.net/5160396/1-1/182e1e7d-92f5-4fdf-b75b-b4d02df8b2d3.jpg",
+        "https://picturescdn.estatesales.net/5160396/1-1/5a3626c0-e3f3-4d7b-ac39-b94268477c74.jpg",
+        "https://picturescdn.estatesales.net/5160396/1-1/ab99a9f9-0ec2-49f2-aa4b-83bbde02516a.jpg",
+        "https://picturescdn.estatesales.net/5160396/1-1/390d5075-cc0c-4905-b995-b9ac32abe4e7.jpg",
+        "https://picturescdn.estatesales.net/5160396/1-1/493f4b4c-7656-4009-89bf-409cc8a36b48.jpg"
       ],
       "digRating": "Deep Dig",
       "ratingReasons": [
-        "97 photos",
-        "tools, furniture and vinyl & records in the listing"
+        "846 photos",
+        "tools, furniture and collectibles in the listing"
       ],
       "photoKeywords": [
         "tools",
         "furniture",
-        "vinyl & records",
+        "collectibles",
         "kitchen",
         "clothing",
+        "books",
         "art",
-        "electronics"
+        "electronics",
+        "toys & games",
+        "figurines"
       ],
-      "contentsLine": "Tools, furniture, vinyl & records, kitchen and clothing.",
-      "lat": 32.828754,
-      "lng": -97.112078,
+      "contentsLine": "Tools, furniture, collectibles, kitchen and clothing.",
+      "lat": 32.8966549,
+      "lng": -96.7983175,
       "approximate": false
     },
     {
-      "id": "1c978166b8d0ad5a",
-      "title": "Estate Sale - Everything Discounted! Attn resellers!",
-      "company": null,
-      "streetAddress": "1600 Ross Ave",
-      "city": "Carrollton",
+      "id": "710bdbbf5db84ebc",
+      "title": "5 Sales Under One Roof! 50-90% off",
+      "company": "Crush Estate Sales",
+      "streetAddress": "1301 Custer #706 (Directly behind the Tee Time Bar)",
+      "city": "Plano",
       "state": "TX",
-      "zip": "75006",
+      "zip": "75075",
       "addressHidden": false,
       "sessions": [
         {
-          "date": "2026-11-28",
+          "date": "2026-11-29",
           "start": "09:00",
-          "end": "04:00"
+          "end": "17:00"
+        },
+        {
+          "date": "2026-11-30",
+          "start": "09:00",
+          "end": "17:00"
+        },
+        {
+          "date": "2026-12-01",
+          "start": "09:00",
+          "end": "17:00"
+        },
+        {
+          "date": "2026-12-02",
+          "start": "09:00",
+          "end": "17:00"
         }
       ],
       "sources": [
         {
-          "name": "EstateSales.org",
-          "url": "https://estatesales.org/estate-sales/tx/carrollton/75006/estate-sale-everything-discounted-attn-2475713"
+          "name": "EstateSales.net",
+          "url": "https://www.estatesales.net/TX/Plano/75075/5175414"
         }
       ],
       "categories": [],
-      "digRating": "Worth a Look",
+      "contactPhone": "(214) 501-3386",
+      "contactUrl": "https://www.planoestatesales.com/",
+      "photoCount": 410,
+      "photoUrls": [
+        "https://picturescdn.estatesales.net/5175414/1-1/dadfa1e7-133f-4317-8124-c91ecf5b7bce.jpg",
+        "https://picturescdn.estatesales.net/5175414/1-1/650f3ec9-1fa1-47cd-b009-70f04bad41b9.jpg",
+        "https://picturescdn.estatesales.net/5175414/1-1/92a06bd1-9cdc-405c-b740-e311f625c1a5.jpg",
+        "https://picturescdn.estatesales.net/5175414/1-1/3d278fc5-f09e-453d-ad89-95fa7de20abd.jpg",
+        "https://picturescdn.estatesales.net/5175414/1-1/ea397ac4-51e9-4236-9628-8a3610c6f34e.jpg",
+        "https://picturescdn.estatesales.net/5175414/1-1/c4660c11-b891-4f2c-90c7-4a7ebb8b3c07.jpg",
+        "https://picturescdn.estatesales.net/5175414/1-1/e301714d-0fd8-451f-9ba0-3ffb51723c2a.jpg",
+        "https://picturescdn.estatesales.net/5175414/1-1/842b583e-6c5b-4046-be0f-18aa686170db.jpg",
+        "https://picturescdn.estatesales.net/5175414/1-1/e9c045e4-78e4-47f4-94c6-3a197796334c.jpg",
+        "https://picturescdn.estatesales.net/5175414/1-1/d657cd80-0948-4c5d-844d-a5b0cc0ee9e4.jpg",
+        "https://picturescdn.estatesales.net/5175414/1-1/9aed2522-755a-421e-9400-9b10af4a87bf.jpg",
+        "https://picturescdn.estatesales.net/5175414/1-1/949c8764-b6ad-4cc9-bd92-872f4059e780.jpg"
+      ],
+      "digRating": "Deep Dig",
       "ratingReasons": [
-        "furniture, kitchen and books in the listing"
+        "410 photos",
+        "runs 4 days"
       ],
-      "photoKeywords": [
-        "furniture",
-        "kitchen",
-        "books"
-      ],
-      "contentsLine": "Furniture, kitchen and books.",
-      "lat": 32.950664,
-      "lng": -96.900084,
+      "photoKeywords": [],
+      "lat": 33.018423,
+      "lng": -96.735494,
       "approximate": false
     },
     {
       "id": "92d3d35b3ac7db2f",
-      "title": "@9:30AM, $5 FILL A BAG FOR OVER 7K+ NAME BRAND CLOTHING, SHOES & PURSES ONLY! PACKED!",
+      "title": "$5 FILL A BAG ON EVERYTHING FROM 9:30AM-5PM! 6K+ NAME BRAND CLOTHING & MORE! LAST DAY!",
       "company": "Tiffany Nicole's Estate Sales",
       "streetAddress": "4002 Commonwealth Dr",
       "city": "Garland",
@@ -1818,11 +1383,6 @@
       "zip": "75043",
       "addressHidden": false,
       "sessions": [
-        {
-          "date": "2026-11-28",
-          "start": "09:30",
-          "end": "17:00"
-        },
         {
           "date": "2026-11-29",
           "start": "09:30",
@@ -1862,22 +1422,102 @@
       ],
       "photoKeywords": [
         "jewelry",
-        "clothing"
+        "clothing",
+        "silver"
       ],
-      "contentsLine": "Jewelry and clothing.",
+      "contentsLine": "Jewelry, clothing and silver.",
       "lat": 32.8684859,
       "lng": -96.6153066,
       "approximate": false
     },
     {
-      "id": "44781583afdd37a6",
-      "title": "7 Straight Days-Largest Vintage Sale of the Year! 63 Years of Collecting",
-      "company": "Kitty Wade Estate Sales",
+      "id": "65eb7bfe63927210",
+      "title": "EXCITING EARLY BIRD PRESALE!! COME FIRST! VINTAGE LINENS, CLOTHING, JEWELRY, PAPER,TOYS,",
+      "company": "Three Sisters",
       "streetAddress": null,
       "city": "Fort Worth",
       "state": "TX",
-      "zip": "76114",
+      "zip": "76148",
       "addressHidden": true,
+      "sessions": [
+        {
+          "date": "2026-11-29",
+          "start": "10:00",
+          "end": "16:00"
+        },
+        {
+          "date": "2026-11-30",
+          "start": "09:00",
+          "end": "19:00"
+        },
+        {
+          "date": "2026-12-01",
+          "start": "09:00",
+          "end": "19:00"
+        },
+        {
+          "date": "2026-12-02",
+          "start": "09:00",
+          "end": "18:00"
+        }
+      ],
+      "sources": [
+        {
+          "name": "EstateSales.net",
+          "url": "https://www.estatesales.net/TX/Fort-Worth/76148/5170959"
+        }
+      ],
+      "categories": [
+        "jewelry",
+        "clothing",
+        "toys & games"
+      ],
+      "contactPhone": "6824081921",
+      "contactUrl": "https://www.estatesales.net/companies/TX/North-Richland-Hills/76180/169268",
+      "photoCount": 86,
+      "photoUrls": [
+        "https://picturescdn.estatesales.net/5170959/1-1/289c2ba9-b26d-4300-8bc0-f3fecdf35870.jpg",
+        "https://picturescdn.estatesales.net/5170959/1-1/0c2c0a3f-2cae-4176-91fc-bdde919c566a.jpg",
+        "https://picturescdn.estatesales.net/5170959/1-1/3cb7d6cc-c056-4d84-8607-1f70921e0fd0.jpg",
+        "https://picturescdn.estatesales.net/5170959/1-1/5bd85e58-2892-44e6-b826-1745878bb2f6.jpg",
+        "https://picturescdn.estatesales.net/5170959/1-1/fca394b3-7029-4b7e-976c-5e2f35f5fdca.jpg",
+        "https://picturescdn.estatesales.net/5170959/1-1/a7188d76-511b-4aa6-ac6a-acfc371014a6.jpg",
+        "https://picturescdn.estatesales.net/5170959/1-1/c8928a73-5bd3-456d-a9a4-6567214d6cb0.jpg",
+        "https://picturescdn.estatesales.net/5170959/1-1/82386f3c-b23c-4a52-a775-674f6691c27d.jpg",
+        "https://picturescdn.estatesales.net/5170959/1-1/c4c99937-e5f2-45c9-beeb-adc81dd0d790.jpg",
+        "https://picturescdn.estatesales.net/5170959/1-1/430a6cdf-cdab-48d0-9025-ddc67f6ce14c.jpg",
+        "https://picturescdn.estatesales.net/5170959/1-1/8115feb5-aa1e-4ab9-8bac-fb0301fb06c3.jpg",
+        "https://picturescdn.estatesales.net/5170959/1-1/ce35fb61-9ace-4f60-a34c-e2282f526120.jpg"
+      ],
+      "digRating": "Deep Dig",
+      "ratingReasons": [
+        "86 photos",
+        "jewelry, vehicles and clothing in the listing",
+        "runs 4 days"
+      ],
+      "lat": 32.8689226,
+      "lng": -97.2507183,
+      "approximate": true,
+      "photoKeywords": [
+        "Arkansas Razorbacks cap",
+        "Georgia Bulldogs cap",
+        "Mississippi State cap",
+        "Ole Miss Rebels cap",
+        "BattleTech Counterstrike cards",
+        "Nintendo Game Boy"
+      ],
+      "contentsLine": "Four college team caps, packs of BattleTech Counterstrike game cards and a gray Nintendo Game Boy are pictured.",
+      "photoRead": true
+    },
+    {
+      "id": "44781583afdd37a6",
+      "title": "7 Straight Days-Largest Vintage Sale of the Year! 63 Years of Collecting",
+      "company": "Kitty Wade Estate Sales",
+      "streetAddress": "107 Kay Lane",
+      "city": "Fort Worth",
+      "state": "TX",
+      "zip": "76114",
+      "addressHidden": false,
       "sessions": [
         {
           "date": "2026-11-30",
@@ -1909,7 +1549,7 @@
       "categories": [],
       "contactPhone": "(817) 602-4795",
       "contactUrl": "https://www.estatesales.net/companies/TX/Boyd/76023/152012",
-      "photoCount": 654,
+      "photoCount": 666,
       "photoUrls": [
         "https://picturescdn.estatesales.net/5105760/1-1/b3628008-8f0d-4ab0-9ab2-50538e95ce92.jpg",
         "https://picturescdn.estatesales.net/5105760/1-1/44538513-02f1-412d-99fc-4c4a534f424c.jpg",
@@ -1926,7 +1566,7 @@
       ],
       "digRating": "Deep Dig",
       "ratingReasons": [
-        "654 photos",
+        "666 photos",
         "tools, furniture and vinyl & records in the listing",
         "runs 4 days"
       ],
@@ -1943,9 +1583,9 @@
         "art"
       ],
       "contentsLine": "Tools, furniture, vinyl & records, jewelry and collectibles.",
-      "lat": 32.7737534,
-      "lng": -97.4011847,
-      "approximate": true
+      "lat": 32.76139,
+      "lng": -97.415761,
+      "approximate": false
     },
     {
       "id": "5d8a059bd75e7055",
@@ -2019,6 +1659,79 @@
       "photoRead": true
     },
     {
+      "id": "5ac007505c1fb5e5",
+      "title": "A Changing Season presents a Holiday Shopping Extravaganza in Flower Mound",
+      "company": "A Changing Season",
+      "streetAddress": null,
+      "city": "Flower Mound",
+      "state": "TX",
+      "zip": "75028",
+      "addressHidden": true,
+      "sessions": [
+        {
+          "date": "2026-12-03",
+          "start": "09:00",
+          "end": "16:00"
+        },
+        {
+          "date": "2026-12-04",
+          "start": "09:00",
+          "end": "16:00"
+        },
+        {
+          "date": "2026-12-05",
+          "start": "09:00",
+          "end": "16:00"
+        }
+      ],
+      "sources": [
+        {
+          "name": "EstateSales.net",
+          "url": "https://www.estatesales.net/TX/Flower-Mound/75028/5175102"
+        }
+      ],
+      "categories": [],
+      "contactPhone": "(469) 628-7447",
+      "contactUrl": "https://www.estatesales.net/companies/TX/Flower-Mound/75022/165995",
+      "photoCount": 131,
+      "photoUrls": [
+        "https://picturescdn.estatesales.net/5175102/1-1/819117d6-2dce-4dc9-9f9d-e849f30c7678.jpg",
+        "https://picturescdn.estatesales.net/5175102/1-1/75ec8ed5-5f2b-4df9-ae86-4f07812707db.jpg",
+        "https://picturescdn.estatesales.net/5175102/1-1/770b6159-d079-41e7-8416-20271841acb1.jpg",
+        "https://picturescdn.estatesales.net/5175102/1-1/fe9b967a-91ab-45bd-a243-e432fc13e5f1.jpg",
+        "https://picturescdn.estatesales.net/5175102/1-1/d647b764-dd99-4d1d-85b3-522bf1345bc0.jpg",
+        "https://picturescdn.estatesales.net/5175102/1-1/d82b630e-7b43-448c-85c0-90a5227d3825.jpg",
+        "https://picturescdn.estatesales.net/5175102/1-1/7e6a826e-bcd9-4bbe-aec0-79860859ed00.jpg",
+        "https://picturescdn.estatesales.net/5175102/1-1/bf1cdffd-e4d7-43a3-b834-242a5ec2f893.jpg",
+        "https://picturescdn.estatesales.net/5175102/1-1/084bf0f1-5f48-4490-9d2e-7d33a72ea562.jpg",
+        "https://picturescdn.estatesales.net/5175102/1-1/7c4472a8-d1b1-4b98-b9c3-e4aa7c7562b2.jpg",
+        "https://picturescdn.estatesales.net/5175102/1-1/49339f1f-380a-4250-8f5a-e47bf871cfb1.jpg",
+        "https://picturescdn.estatesales.net/5175102/1-1/e07817e8-0cdf-410c-9b4b-0759616b9663.jpg"
+      ],
+      "digRating": "Deep Dig",
+      "ratingReasons": [
+        "131 photos",
+        "tools, furniture and jewelry in the listing",
+        "runs 3 days"
+      ],
+      "photoKeywords": [
+        "tools",
+        "furniture",
+        "jewelry",
+        "collectibles",
+        "vehicles",
+        "kitchen",
+        "clothing",
+        "books",
+        "art",
+        "electronics"
+      ],
+      "contentsLine": "Tools, furniture, jewelry, collectibles and vehicles.",
+      "lat": 33.0366317,
+      "lng": -97.0622847,
+      "approximate": true
+    },
+    {
       "id": "5ac8cc8baacaf4ef",
       "title": "A House Full of Antiques | Retro Betties’ Bedford Estate Sale",
       "company": "Retro Betties",
@@ -2057,7 +1770,7 @@
       "categories": [],
       "contactPhone": "(469) 471-4187",
       "contactUrl": "https://www.retrobettiesestatesales.com",
-      "photoCount": 488,
+      "photoCount": 544,
       "photoUrls": [
         "https://picturescdn.estatesales.net/5168928/1-1/f691aad2-cd47-4f83-a627-975d3fa02db7.jpg",
         "https://picturescdn.estatesales.net/5168928/1-1/ae23cad9-b8ee-4a7e-a651-de687f9ff162.jpg",
@@ -2074,7 +1787,7 @@
       ],
       "digRating": "Deep Dig",
       "ratingReasons": [
-        "488 photos",
+        "544 photos",
         "tools, furniture and collectibles in the listing",
         "runs 3 days"
       ],
@@ -2091,6 +1804,68 @@
       ],
       "contentsLine": "Stained glass panels stand behind a table of rolling pins, baking molds and utensils, next to a domed storage trunk.",
       "photoRead": true
+    },
+    {
+      "id": "a8853dc8253f9a0a",
+      "title": "Exclusive Designer Collectors Archival Wardrobe Estate Sale - Gucci, Versace, D&G, Burberry & More",
+      "company": null,
+      "streetAddress": null,
+      "city": "Frisco",
+      "state": "TX",
+      "zip": "75033",
+      "addressHidden": true,
+      "sessions": [
+        {
+          "date": "2026-12-03",
+          "start": "09:00",
+          "end": "15:00"
+        },
+        {
+          "date": "2026-12-04",
+          "start": "09:00",
+          "end": "15:00"
+        }
+      ],
+      "sources": [
+        {
+          "name": "EstateSales.net",
+          "url": "https://www.estatesales.net/TX/Frisco/75033/5175324"
+        }
+      ],
+      "categories": [
+        "collectibles",
+        "clothing"
+      ],
+      "contactPhone": "9188107284",
+      "photoCount": 50,
+      "photoUrls": [
+        "https://picturescdn.estatesales.net/5175324/1-1/2671a8a9-c4aa-48e7-8787-9c916a5a9962.jpg",
+        "https://picturescdn.estatesales.net/5175324/1-1/9e4e35bc-5161-43b1-99b1-4ec163031397.jpg",
+        "https://picturescdn.estatesales.net/5175324/1-1/f619b0a0-45e2-4468-b9bf-428e702fdeb2.jpg",
+        "https://picturescdn.estatesales.net/5175324/1-1/815b8cb8-f845-486e-8ebc-3c711e4805a9.jpg",
+        "https://picturescdn.estatesales.net/5175324/1-1/79037a59-5604-451f-84ee-2ae2b5ee529d.jpg",
+        "https://picturescdn.estatesales.net/5175324/1-1/ff01aa6c-f1ab-4c02-b38f-f363ee63f471.jpg",
+        "https://picturescdn.estatesales.net/5175324/1-1/5e150638-4c72-44d7-8831-8cd2a9f499f8.jpg",
+        "https://picturescdn.estatesales.net/5175324/1-1/b0fbcfe2-22d7-47de-adb0-fbca024433e4.jpg",
+        "https://picturescdn.estatesales.net/5175324/1-1/8bdd1335-ccf5-430a-beea-a36ae2145c85.jpg",
+        "https://picturescdn.estatesales.net/5175324/1-1/a9e858c0-6196-4e84-b2fa-afc378f37738.jpg",
+        "https://picturescdn.estatesales.net/5175324/1-1/0ff5a4b6-7891-4f05-ab4d-60070d92e88d.jpg",
+        "https://picturescdn.estatesales.net/5175324/1-1/ab045262-72af-44ac-bf99-0491a39b0a8a.jpg"
+      ],
+      "digRating": "Deep Dig",
+      "ratingReasons": [
+        "50 photos",
+        "collectibles, clothing and art in the listing"
+      ],
+      "photoKeywords": [
+        "collectibles",
+        "clothing",
+        "art"
+      ],
+      "contentsLine": "Collectibles, clothing and art.",
+      "lat": 33.182216,
+      "lng": -96.842947,
+      "approximate": true
     },
     {
       "id": "cb01b6f3c33ce976",
@@ -2133,7 +1908,7 @@
       ],
       "contactPhone": "(214) 799-6544",
       "contactUrl": "https://www.treasuretroveess.com",
-      "photoCount": 232,
+      "photoCount": 233,
       "photoUrls": [
         "https://picturescdn.estatesales.net/5168769/1-1/0eb65207-9bb9-4fad-b330-def1a772cecd.jpg",
         "https://picturescdn.estatesales.net/5168769/1-1/8f9eeeb2-a445-4c83-ac2e-84850bb8624c.jpg",
@@ -2150,7 +1925,7 @@
       ],
       "digRating": "Deep Dig",
       "ratingReasons": [
-        "232 photos",
+        "233 photos",
         "tools, furniture and vinyl & records in the listing",
         "runs 3 days"
       ],
@@ -2425,7 +2200,7 @@
       "categories": [],
       "contactPhone": "(817) 891-1269",
       "contactUrl": "https://www.estatesales.net/companies/TX/Hurst/76054/129584",
-      "photoCount": 84,
+      "photoCount": 144,
       "photoUrls": [
         "https://picturescdn.estatesales.net/5135757/1-1/c9ba0ec3-e503-448d-8403-4a8d9bc266c1.jpg",
         "https://picturescdn.estatesales.net/5135757/1-1/7e82efc3-5e51-4aa8-93b9-db63f3681530.jpg",
@@ -2442,7 +2217,7 @@
       ],
       "digRating": "Deep Dig",
       "ratingReasons": [
-        "84 photos",
+        "144 photos",
         "furniture, kitchen and clothing in the listing",
         "runs 4 days"
       ],
@@ -2569,7 +2344,7 @@
       "categories": [],
       "contactPhone": "8177138002",
       "contactUrl": "https://www.estatesales.net/companies/TX/North-Richland-Hills/76182/172718",
-      "photoCount": 34,
+      "photoCount": 49,
       "photoUrls": [
         "https://picturescdn.estatesales.net/5174811/1-1/3dcec920-8fd0-4ab8-9bfd-ae0b19696d1f.jpg",
         "https://picturescdn.estatesales.net/5174811/1-1/fbb108d2-bbaf-46ba-b4ea-328027496c2c.jpg",
@@ -2586,7 +2361,7 @@
       ],
       "digRating": "Deep Dig",
       "ratingReasons": [
-        "34 photos",
+        "49 photos",
         "furniture and clothing in the listing",
         "runs 3 days"
       ],
@@ -2639,7 +2414,7 @@
       "categories": [],
       "contactPhone": "(817) 729-6849",
       "contactUrl": "http://www.cottageclassicsestatesales.com",
-      "photoCount": 384,
+      "photoCount": 383,
       "photoUrls": [
         "https://picturescdn.estatesales.net/5167950/1-1/2fbb8bbf-1e7f-43f5-a926-9e3caed3fb8a.jpg",
         "https://picturescdn.estatesales.net/5167950/1-1/23274207-702b-4693-a426-e6435718ee04.jpg",
@@ -2656,7 +2431,7 @@
       ],
       "digRating": "Deep Dig",
       "ratingReasons": [
-        "384 photos",
+        "383 photos",
         "tools, furniture and jewelry in the listing",
         "runs 3 days"
       ],
@@ -2795,6 +2570,148 @@
       "photoKeywords": [],
       "lat": 32.8918835,
       "lng": -96.864441,
+      "approximate": true
+    },
+    {
+      "id": "f48cca8a7434719f",
+      "title": "Dressed to impress, in Grand Prairie",
+      "company": "Sweet Suzanne Design",
+      "streetAddress": null,
+      "city": "Grand Prairie",
+      "state": "TX",
+      "zip": "75050",
+      "addressHidden": true,
+      "sessions": [
+        {
+          "date": "2026-12-03",
+          "start": "10:00",
+          "end": "16:00"
+        },
+        {
+          "date": "2026-12-04",
+          "start": "10:00",
+          "end": "16:00"
+        },
+        {
+          "date": "2026-12-05",
+          "start": "10:00",
+          "end": "16:00"
+        },
+        {
+          "date": "2026-12-06",
+          "start": "10:00",
+          "end": "14:00"
+        }
+      ],
+      "sources": [
+        {
+          "name": "EstateSales.net",
+          "url": "https://www.estatesales.net/TX/Grand-Prairie/75050/5175369"
+        }
+      ],
+      "categories": [],
+      "contactPhone": "(682) 666-8524",
+      "contactUrl": "https://www.estatesales.net/companies/TX/Arlington/76013/174095",
+      "photoCount": 179,
+      "photoUrls": [
+        "https://picturescdn.estatesales.net/5175369/1-1/4b6ec5ca-3535-47c0-b87f-1ce45321a1a1.jpg",
+        "https://picturescdn.estatesales.net/5175369/1-1/f4657590-7c40-409b-8200-8e7cea0d1100.jpg",
+        "https://picturescdn.estatesales.net/5175369/1-1/c5bd1076-6262-4c04-a42e-87cb081520c7.jpg",
+        "https://picturescdn.estatesales.net/5175369/1-1/e98dbf09-f5ea-4af7-b561-d794c100c35e.jpg",
+        "https://picturescdn.estatesales.net/5175369/1-1/2b545859-b328-4758-99e6-5b3d99771351.jpg",
+        "https://picturescdn.estatesales.net/5175369/1-1/29f56c18-093b-4429-949f-84f6ced42caa.jpg",
+        "https://picturescdn.estatesales.net/5175369/1-1/63bc20ec-c7b4-475c-8c45-ff138a08ae6a.jpg",
+        "https://picturescdn.estatesales.net/5175369/1-1/ec63f360-405f-441c-b07b-192d4d03d2fb.jpg",
+        "https://picturescdn.estatesales.net/5175369/1-1/bb2caa38-6646-475b-a017-b2ca917f9dec.jpg",
+        "https://picturescdn.estatesales.net/5175369/1-1/371efd54-4e17-42da-a718-0fbaeb4d2962.jpg",
+        "https://picturescdn.estatesales.net/5175369/1-1/ec9a13fa-a5d8-49aa-9472-5239fd0549ab.jpg",
+        "https://picturescdn.estatesales.net/5175369/1-1/5b7787e9-7b45-444e-a18b-d2f787feda0a.jpg"
+      ],
+      "digRating": "Deep Dig",
+      "ratingReasons": [
+        "179 photos",
+        "tools, jewelry and vehicles in the listing",
+        "runs 4 days"
+      ],
+      "photoKeywords": [
+        "tools",
+        "jewelry",
+        "vehicles",
+        "clothing",
+        "electronics"
+      ],
+      "contentsLine": "Tools, jewelry, vehicles, clothing and electronics.",
+      "lat": 32.7679972,
+      "lng": -97.0261637,
+      "approximate": true
+    },
+    {
+      "id": "3ac0b93c2fa4b654",
+      "title": "M & C Eclectic sale",
+      "company": null,
+      "streetAddress": null,
+      "city": "Plano",
+      "state": "TX",
+      "zip": "75074",
+      "addressHidden": true,
+      "sessions": [
+        {
+          "date": "2026-12-03",
+          "start": "10:00",
+          "end": "16:00"
+        },
+        {
+          "date": "2026-12-04",
+          "start": "10:00",
+          "end": "16:00"
+        },
+        {
+          "date": "2026-12-05",
+          "start": "10:00",
+          "end": "16:00"
+        },
+        {
+          "date": "2026-12-06",
+          "start": "11:00",
+          "end": "15:00"
+        }
+      ],
+      "sources": [
+        {
+          "name": "EstateSales.net",
+          "url": "https://www.estatesales.net/TX/Plano/75074/5175225"
+        }
+      ],
+      "categories": [],
+      "photoCount": 190,
+      "photoUrls": [
+        "https://picturescdn.estatesales.net/5175225/1-1/8185e00f-37af-4214-aedc-a6e27604a68f.jpg",
+        "https://picturescdn.estatesales.net/5175225/1-1/139bdd5a-7e7a-4087-8606-9fb64da2a9ec.jpg",
+        "https://picturescdn.estatesales.net/5175225/1-1/0ae07371-1076-4dea-ba04-ce8545302185.jpg",
+        "https://picturescdn.estatesales.net/5175225/1-1/fdc506c5-96d5-4590-8657-688c1d9ef4cc.jpg",
+        "https://picturescdn.estatesales.net/5175225/1-1/995330aa-4ffb-47bc-87d0-68cf69d5fa49.jpg",
+        "https://picturescdn.estatesales.net/5175225/1-1/56a0f072-9689-4508-ab93-709a7f292e6d.jpg",
+        "https://picturescdn.estatesales.net/5175225/1-1/7fda341f-4d14-4e15-a808-d432876be180.jpg",
+        "https://picturescdn.estatesales.net/5175225/1-1/fc4ab4ca-9502-4816-8446-a63d3af79060.jpg",
+        "https://picturescdn.estatesales.net/5175225/1-1/03ff7ea4-6aef-4a26-b0ee-7b44a6d6cd3b.jpg",
+        "https://picturescdn.estatesales.net/5175225/1-1/a3056705-bdba-4228-9dd2-7a1d65f6d2df.jpg",
+        "https://picturescdn.estatesales.net/5175225/1-1/79d4bbc3-984d-40be-95a8-54af1b4869e3.jpg",
+        "https://picturescdn.estatesales.net/5175225/1-1/836bc186-9438-4cdc-8778-ca8d8aff68e5.jpg"
+      ],
+      "digRating": "Deep Dig",
+      "ratingReasons": [
+        "190 photos",
+        "furniture and clothing in the listing",
+        "runs 4 days"
+      ],
+      "photoKeywords": [
+        "furniture",
+        "clothing",
+        "lamps"
+      ],
+      "contentsLine": "Furniture, clothing and lamps.",
+      "lat": 33.0254575,
+      "lng": -96.6869833,
       "approximate": true
     },
     {
@@ -3421,6 +3338,71 @@
       "contentsLine": "Furniture, kitchen, clothing, books and art.",
       "lat": 33.001202,
       "lng": -96.8473692,
+      "approximate": true
+    },
+    {
+      "id": "d650812b5988e1b7",
+      "title": "Grapevine 2day Estate sale",
+      "company": null,
+      "streetAddress": null,
+      "city": "Grapevine",
+      "state": "TX",
+      "zip": "76051",
+      "addressHidden": true,
+      "sessions": [
+        {
+          "date": "2026-12-05",
+          "start": "10:00",
+          "end": "17:00"
+        },
+        {
+          "date": "2026-12-06",
+          "start": "10:00",
+          "end": "17:00"
+        }
+      ],
+      "sources": [
+        {
+          "name": "EstateSales.net",
+          "url": "https://www.estatesales.net/TX/Grapevine/76051/5175189"
+        }
+      ],
+      "categories": [],
+      "photoCount": 25,
+      "photoUrls": [
+        "https://picturescdn.estatesales.net/5175189/1-1/a0db9711-e54a-472a-bc0a-b6dc54e903d7.jpg",
+        "https://picturescdn.estatesales.net/5175189/1-1/739e7c84-78a0-4aec-81e1-f1f9db8c2f3c.jpg",
+        "https://picturescdn.estatesales.net/5175189/1-1/351c4772-7533-42fb-a31a-ba031716e08c.jpg",
+        "https://picturescdn.estatesales.net/5175189/1-1/bc67c36c-f49c-40ff-803d-5a4659c67862.jpg",
+        "https://picturescdn.estatesales.net/5175189/1-1/e4847e95-0f71-4cd8-a830-26915a8ee18c.jpg",
+        "https://picturescdn.estatesales.net/5175189/1-1/276e9265-6727-4f2d-b6cd-9c0a418f7234.jpg",
+        "https://picturescdn.estatesales.net/5175189/1-1/f73af956-979a-4cba-a759-66a58f5a97ca.jpg",
+        "https://picturescdn.estatesales.net/5175189/1-1/a4cf693a-50ef-4d14-b65c-9a704518f672.jpg",
+        "https://picturescdn.estatesales.net/5175189/1-1/ee984700-f7ea-4adb-af85-7c8edf67139b.jpg",
+        "https://picturescdn.estatesales.net/5175189/1-1/1fbb945b-5407-44af-803d-82f33d9a910e.jpg",
+        "https://picturescdn.estatesales.net/5175189/1-1/ad988d6f-87a9-4b07-b1b6-e378409f6dbd.jpg",
+        "https://picturescdn.estatesales.net/5175189/1-1/24764d3a-3ac0-4e60-ab93-d66d3305c56a.jpg"
+      ],
+      "digRating": "Deep Dig",
+      "ratingReasons": [
+        "25 photos",
+        "tools, furniture and collectibles in the listing"
+      ],
+      "photoKeywords": [
+        "tools",
+        "furniture",
+        "collectibles",
+        "kitchen",
+        "books",
+        "art",
+        "antiques",
+        "mid-century",
+        "mirrors",
+        "patio furniture"
+      ],
+      "contentsLine": "Tools, furniture, collectibles, kitchen and books.",
+      "lat": 32.9352441,
+      "lng": -97.0869079,
       "approximate": true
     },
     {

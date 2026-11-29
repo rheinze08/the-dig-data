@@ -1,9 +1,9 @@
 {
-  "asOf": "2026-11-28",
-  "collectedAt": "2026-11-28T18:47:21.773Z",
+  "asOf": "2026-11-29",
+  "collectedAt": "2026-11-29T19:07:49.248Z",
   "window": {
-    "start": "2026-11-28",
-    "end": "2026-12-11",
+    "start": "2026-11-29",
+    "end": "2026-12-12",
     "timeZone": "America/Denver"
   },
   "area": {
@@ -15,20 +15,20 @@
     "EstateSales.net": {
       "status": "reached",
       "detail": "Read the public sale sitemap. Checked 39/39 local candidate details.",
-      "candidates": 14,
+      "candidates": 15,
       "included": 14
     },
     "EstateSales.org": {
       "status": "reached",
-      "detail": "Read 15 Denver directory cards over 1 pages. Checked 7/7 in-person local candidate details.",
-      "candidates": 7,
-      "included": 7
+      "detail": "Read 16 Denver directory cards over 1 pages. Checked 6/6 in-person local candidate details.",
+      "candidates": 6,
+      "included": 5
     },
     "Craigslist Denver": {
       "status": "reached",
-      "detail": "15 directory listings discovered; 6 in-window estate listings before radius filtering",
-      "candidates": 6,
-      "included": 6
+      "detail": "13 directory listings discovered; 2 in-window estate listings before radius filtering",
+      "candidates": 2,
+      "included": 2
     },
     "GSALR.com": {
       "status": "blocked",
@@ -38,213 +38,16 @@
     }
   },
   "counts": {
-    "candidates": 27,
-    "listings": 27,
-    "sales": 21,
-    "duplicates": 6,
-    "outsideRadius": 0,
+    "candidates": 23,
+    "listings": 21,
+    "sales": 17,
+    "duplicates": 4,
+    "outsideRadius": 1,
     "unlocatedListings": 0
   },
   "unlocated": [],
   "geocodingNotes": [],
   "sales": [
-    {
-      "id": "97c9696a9704a971",
-      "title": "Garage / Estate sale. Lots to see",
-      "company": null,
-      "streetAddress": null,
-      "city": "Denver",
-      "state": "CO",
-      "zip": null,
-      "addressHidden": true,
-      "sessions": [
-        {
-          "date": "2026-11-27",
-          "start": "09:00",
-          "end": null
-        },
-        {
-          "date": "2026-11-28",
-          "start": "09:00",
-          "end": null
-        }
-      ],
-      "sources": [
-        {
-          "name": "Craigslist Denver",
-          "url": "https://www.craigslist.org/view/d/denver-garage-estate-sale-lots-to-see/a21sxMkQ23fwVhD2VpcQrR"
-        }
-      ],
-      "categories": [],
-      "photoCount": 18,
-      "photoUrls": [
-        "https://images.craigslist.org/01010_jufooeihgEM_0t20CI_600x450.jpg",
-        "https://images.craigslist.org/00G0G_7EGTMphTTYV_0oM0x2_600x450.jpg",
-        "https://images.craigslist.org/00O0O_geyvmyKdhQq_0CI0t2_600x450.jpg",
-        "https://images.craigslist.org/00505_4UvSyWImGlY_0CI0t2_600x450.jpg",
-        "https://images.craigslist.org/01515_1BLKpTG6SyY_0CI0t2_600x450.jpg",
-        "https://images.craigslist.org/00q0q_axu9gNVfWHu_0t20CI_600x450.jpg",
-        "https://images.craigslist.org/00v0v_2ocEu843R32_0t20CI_600x450.jpg",
-        "https://images.craigslist.org/00f0f_74WDnY5mydE_0t20CI_600x450.jpg",
-        "https://images.craigslist.org/00B0B_5irI5KO2kI5_0t20CI_600x450.jpg",
-        "https://images.craigslist.org/00Z0Z_Rz8TsPcenP_0t20CI_600x450.jpg",
-        "https://images.craigslist.org/00V0V_lpPbL1EOK8G_0t20CI_600x450.jpg",
-        "https://images.craigslist.org/00q0q_2kKtYc9V8e0_0t20CI_600x450.jpg"
-      ],
-      "digRating": "Deep Dig",
-      "ratingReasons": [
-        "18 photos",
-        "furniture, collectibles and kitchen in the listing"
-      ],
-      "lat": 39.7392364,
-      "lng": -104.984862,
-      "approximate": true,
-      "photoKeywords": [
-        "lighthouse figurines",
-        "glass display cabinet",
-        "stuffed animals",
-        "coffee mugs",
-        "glass jars"
-      ],
-      "contentsLine": "Miniature lighthouses fill a tabletop, plush animals line a cubby shelf, and mugs sit above a window.",
-      "photoRead": true
-    },
-    {
-      "id": "92ac2fa3123ba738",
-      "title": "Robinson Estate Sale",
-      "company": null,
-      "streetAddress": "12795 Home Farm Dr",
-      "city": "Westminster",
-      "state": "CO",
-      "zip": "80234",
-      "addressHidden": false,
-      "sessions": [
-        {
-          "date": "2026-11-27",
-          "start": "09:00",
-          "end": "15:00"
-        },
-        {
-          "date": "2026-11-28",
-          "start": "09:00",
-          "end": "15:00"
-        }
-      ],
-      "sources": [
-        {
-          "name": "EstateSales.net",
-          "url": "https://www.estatesales.net/CO/Denver/80234/5171205"
-        }
-      ],
-      "categories": [],
-      "contactPhone": "7202723641",
-      "photoCount": 30,
-      "photoUrls": [
-        "https://picturescdn.estatesales.net/5171205/1-1/cedb9ee5-9f2d-4648-a836-82329f64c6d7.jpg",
-        "https://picturescdn.estatesales.net/5171205/1-1/1af76037-25a3-4a85-af68-049eb0d6b634.jpg",
-        "https://picturescdn.estatesales.net/5171205/1-1/fe6d6faa-ea2e-4110-b24a-21c96dd175fe.jpg",
-        "https://picturescdn.estatesales.net/5171205/1-1/3e8120a4-e1d9-4286-9b58-08a3590eaec7.jpg",
-        "https://picturescdn.estatesales.net/5171205/1-1/3081b2fe-9cb0-4bac-bd94-0876845d9716.jpg",
-        "https://picturescdn.estatesales.net/5171205/1-1/74063416-efd7-4ea1-9c4c-e0436d31f0b2.jpg",
-        "https://picturescdn.estatesales.net/5171205/1-1/de7e805c-ac94-4611-8c01-03a902596019.jpg",
-        "https://picturescdn.estatesales.net/5171205/1-1/f737fea7-4b53-4144-94d3-3db53c2a59c7.jpg",
-        "https://picturescdn.estatesales.net/5171205/1-1/b0121ae4-8519-4749-9a4a-118df114c285.jpg",
-        "https://picturescdn.estatesales.net/5171205/1-1/9276d14d-b5d1-4d3a-b4fd-1f914f5b9a71.jpg",
-        "https://picturescdn.estatesales.net/5171205/1-1/440c3892-b19e-48df-9fbe-5261ea1bf5c6.jpg",
-        "https://picturescdn.estatesales.net/5171205/1-1/c0eb379d-5c16-4680-861e-a9461710ce16.jpg"
-      ],
-      "digRating": "Deep Dig",
-      "ratingReasons": [
-        "30 photos",
-        "tools, furniture and jewelry in the listing"
-      ],
-      "lat": 39.926771,
-      "lng": -105.002336,
-      "approximate": false,
-      "photoKeywords": [
-        "Mercedes-Benz car",
-        "Sierra pickup truck",
-        "glass-top dining table",
-        "toy trucks",
-        "stuffed animals",
-        "high heels",
-        "dolls",
-        "rock specimens"
-      ],
-      "contentsLine": "A white Sierra pickup and a dark Mercedes-Benz sit outside. Indoors are toy trucks, stuffed animals and rock specimens.",
-      "photoRead": true
-    },
-    {
-      "id": "38c8b43af5d4e191",
-      "title": "Workbench to Wardrobe Thanksgiving Estate Sale",
-      "company": "Front Porch Estate Sales",
-      "streetAddress": "362 S 14th Ave",
-      "city": "Brighton",
-      "state": "CO",
-      "zip": "80601",
-      "addressHidden": false,
-      "sessions": [
-        {
-          "date": "2026-11-27",
-          "start": "09:00",
-          "end": "15:00"
-        },
-        {
-          "date": "2026-11-28",
-          "start": "09:00",
-          "end": "14:00"
-        }
-      ],
-      "sources": [
-        {
-          "name": "EstateSales.org",
-          "url": "https://estatesales.org/estate-sales/co/brighton/80601/from-work-bench-to-wardrobe-2475219"
-        },
-        {
-          "name": "Craigslist Denver",
-          "url": "https://www.craigslist.org/view/d/brighton-black-friday-estate-sale-fun/qv7kSh9zmMkTrah6c2xbpf"
-        },
-        {
-          "name": "EstateSales.net",
-          "url": "https://www.estatesales.net/CO/Brighton/80601/5163693"
-        }
-      ],
-      "categories": [
-        "tools"
-      ],
-      "contactPhone": "(720) 440-3571",
-      "contactUrl": "http://Www.Frontporchestatesales.com",
-      "photoCount": 197,
-      "photoUrls": [
-        "https://picturescdn.estatesales.net/5163693/1-1/448cc2a1-d3c5-4ba2-9d1e-62731f8d9980.jpg",
-        "https://picturescdn.estatesales.net/5163693/1-1/f2bd5553-0ae6-491b-aec6-d1fb0e235995.jpg",
-        "https://picturescdn.estatesales.net/5163693/1-1/06b00137-fd9d-406e-8278-a6c2cb859b4f.jpg",
-        "https://picturescdn.estatesales.net/5163693/1-1/ceb4850f-1808-4d4e-b64c-840d805979c1.jpg",
-        "https://picturescdn.estatesales.net/5163693/1-1/4e99d2d8-18f2-4599-af7a-12baa92f3e86.jpg",
-        "https://picturescdn.estatesales.net/5163693/1-1/e6020c52-d967-476c-8af8-5ae3b51f4018.jpg",
-        "https://picturescdn.estatesales.net/5163693/1-1/f15ab1a5-1ac6-4905-849d-9ba5ed3e7b32.jpg",
-        "https://picturescdn.estatesales.net/5163693/1-1/dd2fd0ba-7fa1-45e6-ad6f-0fea0b9f4fb1.jpg",
-        "https://picturescdn.estatesales.net/5163693/1-1/4fca6f8f-f4ff-4886-86dc-82ca63eb17ff.jpg",
-        "https://picturescdn.estatesales.net/5163693/1-1/0586b7de-4f5f-4c13-a3c8-387b8e9c4b78.jpg",
-        "https://picturescdn.estatesales.net/5163693/1-1/39681870-3b1a-476f-b6ac-f688834d294c.jpg",
-        "https://picturescdn.estatesales.net/5163693/1-1/e55dd0e6-7834-4789-b9fc-9e6e4cb7a474.jpg"
-      ],
-      "digRating": "Deep Dig",
-      "ratingReasons": [
-        "197 photos",
-        "tools, furniture and jewelry in the listing"
-      ],
-      "lat": 39.9804928,
-      "lng": -104.8039086,
-      "approximate": false,
-      "photoKeywords": [
-        "Coors",
-        "round serving tray",
-        "beer advertising"
-      ],
-      "contentsLine": "A round red serving tray has white Coors lettering and a lion emblem.",
-      "photoRead": true
-    },
     {
       "id": "aaf826e5fb400b27",
       "title": "SOUTHMOOR PARK - HUGE BLACK FRIDAY SALE",
@@ -505,101 +308,8 @@
       "photoRead": true
     },
     {
-      "id": "2aae870591f363ce",
-      "title": "Vintage Art & Artifacts & Art Books Estate Sale",
-      "company": null,
-      "streetAddress": "3211 Walnut Street near 32nd Street",
-      "city": "Boulder",
-      "state": "CO",
-      "zip": null,
-      "addressHidden": false,
-      "sessions": [
-        {
-          "date": "2026-11-28",
-          "start": "1;00 PM",
-          "end": null
-        }
-      ],
-      "sources": [
-        {
-          "name": "Craigslist Denver",
-          "url": "https://www.craigslist.org/view/d/boulder-vintage-art-artifacts-art-books/99TMQYb7x39DQyRR6Mh79E"
-        }
-      ],
-      "categories": [
-        "books",
-        "art"
-      ],
-      "photoCount": 15,
-      "photoUrls": [
-        "https://images.craigslist.org/00z0z_2xnK7lbF82t_0j10f4_600x450.jpg",
-        "https://images.craigslist.org/00o0o_faObGcfbjRD_0jI0d9_600x450.jpg",
-        "https://images.craigslist.org/00q0q_jyd1NJOHQQ7_0jI0fC_600x450.jpg",
-        "https://images.craigslist.org/00E0E_cMCBRQK9Zr2_0ak07K_600x450.jpg",
-        "https://images.craigslist.org/00b0b_2c9QV3d3tMp_0jm0jm_600x450.jpg",
-        "https://images.craigslist.org/01616_119WvR28eZW_0jI0dn_600x450.jpg",
-        "https://images.craigslist.org/00808_alZXll3Dt7K_0mc0t2_600x450.jpg",
-        "https://images.craigslist.org/00K0K_4hp8MJ7Xjrv_0jI0d9_600x450.jpg",
-        "https://images.craigslist.org/01010_hTRtR8MBX2k_0vC0t2_600x450.jpg",
-        "https://images.craigslist.org/00l0l_ctwbvZFHkML_0lM0t2_600x450.jpg",
-        "https://images.craigslist.org/00E0E_2ACCCYMEV2F_0lM0t2_600x450.jpg",
-        "https://images.craigslist.org/01616_lL5bXV8AkL_0jI0eN_600x450.jpg"
-      ],
-      "digRating": "Deep Dig",
-      "ratingReasons": [
-        "15 photos",
-        "jewelry, collectibles and books in the listing"
-      ],
-      "photoKeywords": [
-        "jewelry",
-        "collectibles",
-        "books",
-        "art"
-      ],
-      "contentsLine": "Jewelry, collectibles, books and art.",
-      "lat": 40.0149856,
-      "lng": -105.270545,
-      "approximate": true
-    },
-    {
-      "id": "83dfa1107bb6d4f9",
-      "title": "Christmas Estate Last Day Saturday Fill a Bag we add it up then Great Discount",
-      "company": null,
-      "streetAddress": "6167 S Dover St",
-      "city": "Littleton",
-      "state": "CO",
-      "zip": "80123",
-      "addressHidden": false,
-      "sessions": [
-        {
-          "date": "2026-11-28",
-          "start": "10:00",
-          "end": "02:00"
-        }
-      ],
-      "sources": [
-        {
-          "name": "EstateSales.org",
-          "url": "https://estatesales.org/estate-sales/co/littleton/80123/christmas-estate-last-day-saturday-2475626"
-        }
-      ],
-      "categories": [],
-      "digRating": "Slim Pickings",
-      "ratingReasons": [
-        "no photo count from the source",
-        "few details in the listing"
-      ],
-      "photoKeywords": [
-        "christmas decor"
-      ],
-      "contentsLine": "Christmas decor.",
-      "lat": 39.6153639,
-      "lng": -105.0776216,
-      "approximate": true
-    },
-    {
-      "id": "dcf428626e992c21",
-      "title": "Estate Sale today til 3",
+      "id": "cf66069fc68b5304",
+      "title": "Huge estate sale til 2",
       "company": null,
       "streetAddress": null,
       "city": "Broomfield",
@@ -608,83 +318,36 @@
       "addressHidden": true,
       "sessions": [
         {
-          "date": "2026-11-28",
-          "start": "9 (AM/PM unspecified)",
+          "date": "2026-11-29",
+          "start": "10 (AM/PM unspecified)",
           "end": null
         }
       ],
       "sources": [
         {
           "name": "Craigslist Denver",
-          "url": "https://www.craigslist.org/view/d/broomfield-estate-sale-today-til/xtTqSxaGeJcztY1tpoeKf5"
+          "url": "https://www.craigslist.org/view/d/broomfield-huge-estate-sale-til/oS2rh4hn2vxNPsWY3ftqLF"
         }
       ],
       "categories": [],
-      "photoCount": 24,
+      "photoCount": 23,
       "photoUrls": [
-        "https://images.craigslist.org/00P0P_kpkjCYSfAPD_0CI0t2_600x450.jpg",
-        "https://images.craigslist.org/01616_1ZrhT0BE0po_0CI0t2_600x450.jpg",
-        "https://images.craigslist.org/00505_is1ceeNXR0i_0CI0t2_600x450.jpg",
-        "https://images.craigslist.org/00U0U_cX81HJQWPES_0t20CI_600x450.jpg",
-        "https://images.craigslist.org/00p0p_xaKqJLhLfQ_0t20CI_600x450.jpg",
-        "https://images.craigslist.org/00n0n_fq9kcBSgeBN_0t20CI_600x450.jpg",
-        "https://images.craigslist.org/00s0s_1wIE7IvQDDl_0t20CI_600x450.jpg",
-        "https://images.craigslist.org/01616_dsx9PLqNlRp_0CI0t2_600x450.jpg",
-        "https://images.craigslist.org/00l0l_dpIYcdQ9xId_0t20CI_600x450.jpg",
+        "https://images.craigslist.org/00s0s_gnLJQdosNDU_0CI0t2_600x450.jpg",
+        "https://images.craigslist.org/00w0w_fYSSjQBWbdG_0CI0t2_600x450.jpg",
+        "https://images.craigslist.org/00b0b_8XWpUXGOFft_0CI0t2_600x450.jpg",
+        "https://images.craigslist.org/00404_dt9aDNWI3LX_0CI0t2_600x450.jpg",
+        "https://images.craigslist.org/01717_iPxFTserkuk_0CI0t2_600x450.jpg",
+        "https://images.craigslist.org/00q0q_kUaDtOOrP4M_0CI0t2_600x450.jpg",
+        "https://images.craigslist.org/00101_gZp9Q7CH9N7_0CI0t2_600x450.jpg",
+        "https://images.craigslist.org/00T0T_dyKPf5dfa4Y_0t20CI_600x450.jpg",
         "https://images.craigslist.org/00i0i_blt4cbwQ648_0t20CI_600x450.jpg",
-        "https://images.craigslist.org/00d0d_6khgbWinjJb_0t20CI_600x450.jpg",
-        "https://images.craigslist.org/00I0I_3PRqqwrFScX_0t20CI_600x450.jpg"
+        "https://images.craigslist.org/00V0V_hqerGgAyloa_0t20CI_600x450.jpg",
+        "https://images.craigslist.org/00c0c_knaWo0i8dxB_0t20CI_600x450.jpg",
+        "https://images.craigslist.org/00X0X_4GouocS2hk0_0t20CI_600x450.jpg"
       ],
       "digRating": "Worth a Look",
       "ratingReasons": [
-        "24 photos"
-      ],
-      "photoKeywords": [],
-      "lat": 39.9403995,
-      "lng": -105.05208,
-      "approximate": true
-    },
-    {
-      "id": "6a615bc00645118a",
-      "title": "Affordable Estate sale",
-      "company": null,
-      "streetAddress": null,
-      "city": "Broomfield",
-      "state": "CO",
-      "zip": null,
-      "addressHidden": true,
-      "sessions": [
-        {
-          "date": "2026-11-28",
-          "start": "9:30 (AM/PM unspecified)",
-          "end": null
-        }
-      ],
-      "sources": [
-        {
-          "name": "Craigslist Denver",
-          "url": "https://www.craigslist.org/view/d/broomfield-affordable-estate-sale/swvj37sTapicyvVNAZknje"
-        }
-      ],
-      "categories": [],
-      "photoCount": 24,
-      "photoUrls": [
-        "https://images.craigslist.org/00Y0Y_b55WgKr25cy_0t20CI_600x450.jpg",
-        "https://images.craigslist.org/00y0y_7W0S8jseNCB_0t20CI_600x450.jpg",
-        "https://images.craigslist.org/00F0F_4QsjYVqydLF_0CI0t2_600x450.jpg",
-        "https://images.craigslist.org/00I0I_al3cjKtCdOV_0t20CI_600x450.jpg",
-        "https://images.craigslist.org/00404_jVjIN5cHBgs_0t20CI_600x450.jpg",
-        "https://images.craigslist.org/00707_chWkNMVRmng_0t20CI_600x450.jpg",
-        "https://images.craigslist.org/00F0F_fXfCvo1MxDm_0t20CI_600x450.jpg",
-        "https://images.craigslist.org/00A0A_hHOVGnVfLlv_0t20CI_600x450.jpg",
-        "https://images.craigslist.org/01212_1FufZFwxbwu_0t20CI_600x450.jpg",
-        "https://images.craigslist.org/00S0S_kpAb06oduZO_0t20CI_600x450.jpg",
-        "https://images.craigslist.org/00606_hzSDxxgn9nB_0t20CI_600x450.jpg",
-        "https://images.craigslist.org/00f0f_9vd25eUtSO0_0t20CI_600x450.jpg"
-      ],
-      "digRating": "Worth a Look",
-      "ratingReasons": [
-        "24 photos"
+        "23 photos"
       ],
       "photoKeywords": [],
       "lat": 39.9403995,
@@ -918,7 +581,73 @@
       "photoRead": true
     },
     {
-      "id": "bc2f7d8294bb8ad2",
+      "id": "c584d46ccd77dbcb",
+      "title": "Rewords of life in the sky",
+      "company": "Estates By Dave",
+      "streetAddress": null,
+      "city": "Littleton",
+      "state": "CO",
+      "zip": "80123",
+      "addressHidden": true,
+      "sessions": [
+        {
+          "date": "2026-12-03",
+          "start": "09:00",
+          "end": "16:00"
+        },
+        {
+          "date": "2026-12-04",
+          "start": "09:00",
+          "end": "16:00"
+        },
+        {
+          "date": "2026-12-05",
+          "start": "09:00",
+          "end": "16:00"
+        }
+      ],
+      "sources": [
+        {
+          "name": "EstateSales.net",
+          "url": "https://www.estatesales.net/CO/Littleton/80123/5175474"
+        }
+      ],
+      "categories": [],
+      "contactPhone": "(720) 473-0694",
+      "contactUrl": "https://estatesbydave.com/",
+      "photoCount": 178,
+      "photoUrls": [
+        "https://picturescdn.estatesales.net/5175474/1-1/233a7a2d-fef9-4cee-8939-4a27bed85c21.jpg",
+        "https://picturescdn.estatesales.net/5175474/1-1/b51325ee-29cc-4226-8134-860179baef28.jpg",
+        "https://picturescdn.estatesales.net/5175474/1-1/83e7fe52-d983-4675-86b2-b8db60aaebe3.jpg",
+        "https://picturescdn.estatesales.net/5175474/1-1/b38ccbe0-8fc3-4ce4-b5ac-790b467d1edf.jpg",
+        "https://picturescdn.estatesales.net/5175474/1-1/3d210308-3989-43de-b374-6c0a791cf97f.jpg",
+        "https://picturescdn.estatesales.net/5175474/1-1/2079abd7-816b-4f2e-8de4-23b6fd05c9c3.jpg",
+        "https://picturescdn.estatesales.net/5175474/1-1/96554a99-768e-4b39-aaa6-ada3caa9a58a.jpg",
+        "https://picturescdn.estatesales.net/5175474/1-1/fb5979a3-b040-41d7-9efb-2e99f7cc1553.jpg",
+        "https://picturescdn.estatesales.net/5175474/1-1/55d657cc-af63-4a73-acb3-bbc6fa974288.jpg",
+        "https://picturescdn.estatesales.net/5175474/1-1/ed6e3f88-a9b9-4459-93ba-d0d297077132.jpg",
+        "https://picturescdn.estatesales.net/5175474/1-1/d66fe635-339f-4557-9396-6fa60db651e7.jpg",
+        "https://picturescdn.estatesales.net/5175474/1-1/89d504ae-427d-4521-8cab-7c929996e8c3.jpg"
+      ],
+      "digRating": "Deep Dig",
+      "ratingReasons": [
+        "178 photos",
+        "furniture and clothing in the listing",
+        "runs 3 days"
+      ],
+      "photoKeywords": [
+        "furniture",
+        "clothing",
+        "mid-century"
+      ],
+      "contentsLine": "Furniture, clothing and mid-century.",
+      "lat": 39.6153639,
+      "lng": -105.0776216,
+      "approximate": true
+    },
+    {
+      "id": "7b1e955c2ab3bc25",
       "title": "Fishing Rods, Reels, Fly Tying and more in Lakewood!",
       "company": "Ck & Done",
       "streetAddress": null,
@@ -946,7 +675,7 @@
       "sources": [
         {
           "name": "EstateSales.org",
-          "url": "https://estatesales.org/estate-sales/co/lakewood/80214/fishing-rods-reels-fly-tying-2475097"
+          "url": "https://estatesales.org/estate-sales/co/denver/80214/fishing-rods-reels-fly-tying-2475097"
         },
         {
           "name": "EstateSales.net",
@@ -956,39 +685,43 @@
       "categories": [],
       "contactPhone": "(303) 898-5119",
       "contactUrl": "https://www.ckdone.com/",
-      "photoCount": 61,
+      "photoCount": 178,
       "photoUrls": [
-        "https://picturescdn.estatesales.net/5169882/1-1/02bf02bf-70d2-4f54-bc46-0cb26ee536b0.jpg",
-        "https://picturescdn.estatesales.net/5169882/1-1/55fde602-eb10-4877-90fb-e4d17a0e8c3f.jpg",
-        "https://picturescdn.estatesales.net/5169882/1-1/8f283a98-72cf-453f-9900-efc4c6dc77ed.jpg",
-        "https://picturescdn.estatesales.net/5169882/1-1/e727c729-faed-4a0f-88fe-dfc2da84577f.jpg",
-        "https://picturescdn.estatesales.net/5169882/1-1/835fc795-b41f-47dd-a321-7138e153701a.jpg",
-        "https://picturescdn.estatesales.net/5169882/1-1/f7dc957b-22a7-46cd-8edf-e7933e8c7825.jpg",
-        "https://picturescdn.estatesales.net/5169882/1-1/cc154b1b-4144-4a6e-a3d1-80797111659f.jpg",
-        "https://picturescdn.estatesales.net/5169882/1-1/bdb226f8-ce51-4236-aa07-e987c2b4815f.jpg",
-        "https://picturescdn.estatesales.net/5169882/1-1/7675e2c9-e637-4fa7-befb-82536c98bbfc.jpg",
-        "https://picturescdn.estatesales.net/5169882/1-1/3b6d2e71-8ca7-48be-abdd-a523d112cf4a.jpg",
-        "https://picturescdn.estatesales.net/5169882/1-1/1ed29343-2818-4aa6-8237-ae83658e74fd.jpg",
-        "https://picturescdn.estatesales.net/5169882/1-1/7ae99393-d7db-442b-86ff-5f0c77e0a31f.jpg"
+        "https://picturescdn.estatesales.net/5169882/1-1/0d08ebc8-962f-4e5e-b5b4-5efa219c1035.jpg",
+        "https://picturescdn.estatesales.net/5169882/1-1/1fd955ee-4b9a-497f-9c8c-2d6d2f2198f7.jpg",
+        "https://picturescdn.estatesales.net/5169882/1-1/14f2e0f7-b639-4157-8beb-80c1c03a3067.jpg",
+        "https://picturescdn.estatesales.net/5169882/1-1/44e684cf-de18-45b0-ab59-3016ddaab48a.jpg",
+        "https://picturescdn.estatesales.net/5169882/1-1/4fecee02-537e-46dd-a003-a22a37e796d9.jpg",
+        "https://picturescdn.estatesales.net/5169882/1-1/6c5b2034-9fca-4ae3-84b5-80e77fca93ad.jpg",
+        "https://picturescdn.estatesales.net/5169882/1-1/70729d84-4003-460d-942c-a1843d7e120c.jpg",
+        "https://picturescdn.estatesales.net/5169882/1-1/0ab5beb0-2b12-4fd2-958c-9cf726bb042a.jpg",
+        "https://picturescdn.estatesales.net/5169882/1-1/a5eb1b2f-4f29-4163-8798-bb8b88bdc23e.jpg",
+        "https://picturescdn.estatesales.net/5169882/1-1/220a77ae-59be-4278-be73-880deee4f320.jpg",
+        "https://picturescdn.estatesales.net/5169882/1-1/7f9e3300-c603-49c3-aa02-49245f32fedc.jpg",
+        "https://picturescdn.estatesales.net/5169882/1-1/5c9d11aa-b7a5-44bf-9142-3fccc3b2d868.jpg"
       ],
       "digRating": "Deep Dig",
       "ratingReasons": [
-        "61 photos",
+        "178 photos",
+        "tools, furniture and jewelry in the listing",
         "runs 3 days"
       ],
+      "photoKeywords": [
+        "tools",
+        "furniture",
+        "jewelry",
+        "collectibles",
+        "vehicles",
+        "kitchen",
+        "clothing",
+        "books",
+        "art",
+        "electronics"
+      ],
+      "contentsLine": "Tools, furniture, jewelry, collectibles and vehicles.",
       "lat": 39.7460319,
       "lng": -105.0636428,
-      "approximate": true,
-      "photoKeywords": [
-        "fly tying feathers",
-        "dubbing",
-        "fly fishing hooks",
-        "multi-drawer cabinet",
-        "desk lamp",
-        "framed fish print"
-      ],
-      "contentsLine": "Packets of fly tying feathers, dubbing and hooks fill a divided box and labeled cabinet drawers.",
-      "photoRead": true
+      "approximate": true
     },
     {
       "id": "694eebe876a02465",
@@ -1229,18 +962,20 @@
       "categories": [],
       "contactPhone": "(303) 321-2884",
       "contactUrl": "https://www.clearpathestatesales.com/",
-      "photoCount": 6,
+      "photoCount": 8,
       "photoUrls": [
         "https://picturescdn.estatesales.net/5174253/1-1/0da76175-297b-4211-b7ee-361ea238a4d2.jpg",
         "https://picturescdn.estatesales.net/5174253/1-1/b5c8df40-3db5-422c-86a1-ab52cc02a323.jpg",
         "https://picturescdn.estatesales.net/5174253/1-1/4692af42-9440-448b-b4d2-67d8f3ce4079.jpg",
         "https://picturescdn.estatesales.net/5174253/1-1/16aa4ee4-1bf9-44b5-bb6f-7403f6349464.jpg",
         "https://picturescdn.estatesales.net/5174253/1-1/26fdb790-1bba-4072-bf80-38f18f66f6f1.jpg",
-        "https://picturescdn.estatesales.net/5174253/1-1/f7f59c87-9d75-416f-96e9-9dd1ad2771e0.jpg"
+        "https://picturescdn.estatesales.net/5174253/1-1/f7f59c87-9d75-416f-96e9-9dd1ad2771e0.jpg",
+        "https://picturescdn.estatesales.net/5174253/1-1/a9a35592-70d6-4667-a2c6-dde5915525e6.jpg",
+        "https://picturescdn.estatesales.net/5174253/1-1/16f35212-7ce2-4f32-a3b0-4bdb20ce61b1.jpg"
       ],
       "digRating": "Deep Dig",
       "ratingReasons": [
-        "6 photos",
+        "8 photos",
         "tools, furniture and jewelry in the listing"
       ],
       "photoKeywords": [
@@ -1321,6 +1056,56 @@
       "contentsLine": "Furniture, collectibles, kitchen, clothing and art.",
       "lat": 39.5904609,
       "lng": -104.721906,
+      "approximate": true
+    },
+    {
+      "id": "891eafbf4012c7dd",
+      "title": "AMERICAN ESTATE SALES @ WYNDHAM PARK",
+      "company": "American Estate Sales",
+      "streetAddress": null,
+      "city": "Arvada",
+      "state": "CO",
+      "zip": "80004",
+      "addressHidden": true,
+      "sessions": [
+        {
+          "date": "2026-12-11",
+          "start": "10:00",
+          "end": "15:00"
+        },
+        {
+          "date": "2026-12-12",
+          "start": "10:00",
+          "end": "14:00"
+        },
+        {
+          "date": "2026-12-13",
+          "start": "10:00",
+          "end": "13:00"
+        }
+      ],
+      "sources": [
+        {
+          "name": "EstateSales.net",
+          "url": "https://www.estatesales.net/CO/Arvada/80004/5175744"
+        }
+      ],
+      "categories": [],
+      "contactPhone": "(720) 837-4553",
+      "contactUrl": "http://americanestatesalesllc.com/",
+      "photoCount": 1,
+      "photoUrls": [
+        "https://picturescdn.estatesales.net/5175744/1-1/aa935036-4f9a-416d-8b2c-d5d23c736209.jpg"
+      ],
+      "digRating": "Slim Pickings",
+      "ratingReasons": [
+        "runs 3 days",
+        "only 1 photo",
+        "few details in the listing"
+      ],
+      "photoKeywords": [],
+      "lat": 39.8116585,
+      "lng": -105.1087251,
       "approximate": true
     },
     {
