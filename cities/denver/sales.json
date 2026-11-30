@@ -1,9 +1,9 @@
 {
-  "asOf": "2026-11-29",
-  "collectedAt": "2026-11-29T19:07:49.248Z",
+  "asOf": "2026-11-30",
+  "collectedAt": "2026-11-30T14:36:29.664Z",
   "window": {
-    "start": "2026-11-29",
-    "end": "2026-12-12",
+    "start": "2026-11-30",
+    "end": "2026-12-13",
     "timeZone": "America/Denver"
   },
   "area": {
@@ -20,15 +20,15 @@
     },
     "EstateSales.org": {
       "status": "reached",
-      "detail": "Read 16 Denver directory cards over 1 pages. Checked 6/6 in-person local candidate details.",
-      "candidates": 6,
-      "included": 5
+      "detail": "Read 12 Denver directory cards over 1 pages. Checked 4/4 in-person local candidate details.",
+      "candidates": 4,
+      "included": 3
     },
     "Craigslist Denver": {
       "status": "reached",
-      "detail": "13 directory listings discovered; 2 in-window estate listings before radius filtering",
-      "candidates": 2,
-      "included": 2
+      "detail": "6 directory listings discovered; 0 in-window estate listings before radius filtering",
+      "candidates": 0,
+      "included": 0
     },
     "GSALR.com": {
       "status": "blocked",
@@ -38,322 +38,16 @@
     }
   },
   "counts": {
-    "candidates": 23,
-    "listings": 21,
-    "sales": 17,
-    "duplicates": 4,
+    "candidates": 19,
+    "listings": 17,
+    "sales": 14,
+    "duplicates": 3,
     "outsideRadius": 1,
     "unlocatedListings": 0
   },
   "unlocated": [],
   "geocodingNotes": [],
   "sales": [
-    {
-      "id": "aaf826e5fb400b27",
-      "title": "SOUTHMOOR PARK - HUGE BLACK FRIDAY SALE",
-      "company": "Transition Services",
-      "streetAddress": "4054 S. Poplar Way",
-      "city": "Denver",
-      "state": "CO",
-      "zip": "80237",
-      "addressHidden": false,
-      "sessions": [
-        {
-          "date": "2026-11-27",
-          "start": "09:15",
-          "end": "14:00"
-        },
-        {
-          "date": "2026-11-28",
-          "start": "09:15",
-          "end": "14:00"
-        },
-        {
-          "date": "2026-11-29",
-          "start": "09:15",
-          "end": "14:00"
-        }
-      ],
-      "sources": [
-        {
-          "name": "EstateSales.net",
-          "url": "https://www.estatesales.net/CO/Denver/80237/5172078"
-        }
-      ],
-      "categories": [],
-      "contactPhone": "(303) 520-4432",
-      "contactUrl": "http://www.powerestatesale.com",
-      "photoCount": 125,
-      "photoUrls": [
-        "https://picturescdn.estatesales.net/5172078/1-1/84d34c17-bb8f-405a-ac44-83de7ab2017b.jpg",
-        "https://picturescdn.estatesales.net/5172078/1-1/4ed18ddd-a2e8-4959-987c-0f9d1472dbbe.jpg",
-        "https://picturescdn.estatesales.net/5172078/1-1/887bb52e-616a-43da-a156-014489e29b62.jpg",
-        "https://picturescdn.estatesales.net/5172078/1-1/230c3247-53dd-4ff8-9178-3c88018d1c2a.jpg",
-        "https://picturescdn.estatesales.net/5172078/2-1/4aa92ab5-c30e-4c5e-a006-ea07a654a25d.jpg",
-        "https://picturescdn.estatesales.net/5172078/1-1/b28e5f85-ae78-43ac-b1df-841bb5a630fe.jpg",
-        "https://picturescdn.estatesales.net/5172078/1-1/fec12c8f-ae14-4b7f-8239-dc14767de6de.jpg",
-        "https://picturescdn.estatesales.net/5172078/1-1/6f49f090-2fcc-4c04-bc4a-ed965fd08ba6.jpg",
-        "https://picturescdn.estatesales.net/5172078/1-1/cde2d6f4-3cd3-44b0-8165-fc423991453c.jpg",
-        "https://picturescdn.estatesales.net/5172078/1-1/208d23cf-4f6e-4a1d-aa33-edcc78c0959e.jpg",
-        "https://picturescdn.estatesales.net/5172078/1-1/19b1e67f-867c-4516-8021-53d0db226ffa.jpg",
-        "https://picturescdn.estatesales.net/5172078/1-1/cea400c0-f63c-4b89-a59b-78143f06f5b2.jpg"
-      ],
-      "digRating": "Deep Dig",
-      "ratingReasons": [
-        "125 photos",
-        "furniture, jewelry and collectibles in the listing",
-        "runs 3 days"
-      ],
-      "lat": 39.6429852,
-      "lng": -104.90464,
-      "approximate": false,
-      "photoKeywords": [
-        "beaded necklaces",
-        "bangle bracelets",
-        "earrings",
-        "wristwatches",
-        "burgundy sofa",
-        "armchair",
-        "ottoman",
-        "glass coffee table"
-      ],
-      "contentsLine": "Beaded necklaces hang above trays of bangles. A burgundy sofa and matching armchair face a glass coffee table.",
-      "photoRead": true
-    },
-    {
-      "id": "78dc9eaabd02d56a",
-      "title": "ESTATE SALE Nov 27-29 – Antiques, Art Glass, Jewelry & More – Lakewood",
-      "company": null,
-      "streetAddress": "1565 Wadsworth Blvd",
-      "city": "Lakewood",
-      "state": "CO",
-      "zip": null,
-      "addressHidden": false,
-      "sessions": [
-        {
-          "date": "2026-11-27",
-          "start": "10:00",
-          "end": null
-        },
-        {
-          "date": "2026-11-28",
-          "start": "10:00",
-          "end": null
-        },
-        {
-          "date": "2026-11-29",
-          "start": "10:00",
-          "end": null
-        }
-      ],
-      "sources": [
-        {
-          "name": "Craigslist Denver",
-          "url": "https://www.craigslist.org/view/d/denver-estate-sale-nov-antiques-art/nAqmzFsBHuTRhqmPyjHcAE"
-        }
-      ],
-      "categories": [
-        "jewelry"
-      ],
-      "photoCount": 4,
-      "photoUrls": [
-        "https://images.craigslist.org/00101_jmd8SIbumds_0fF0fF_600x450.jpg",
-        "https://images.craigslist.org/00D0D_9uUeQlssryH_0iq0iq_600x450.jpg",
-        "https://images.craigslist.org/00D0D_7fdzG9nFORq_0if0oD_600x450.jpg",
-        "https://images.craigslist.org/00000_693fOb0XIdw_0lQ0dK_600x450.jpg"
-      ],
-      "digRating": "Deep Dig",
-      "ratingReasons": [
-        "furniture, jewelry and collectibles in the listing",
-        "runs 3 days"
-      ],
-      "lat": 39.7417411,
-      "lng": -105.0814424,
-      "approximate": false,
-      "photoKeywords": [
-        "amber floral vase",
-        "green handled jug",
-        "blue pitcher",
-        "checkered bowl"
-      ],
-      "contentsLine": "An amber floral vase, two handled jugs in green and blue, and a bowl with multicolored squares are pictured.",
-      "photoRead": true
-    },
-    {
-      "id": "c4a96f34ec02f0eb",
-      "title": "Connie's Antiques & Treasures-In Store Shopping of Vintage, Antiques and Collectibles",
-      "company": "Connie's Antiques & Treasures",
-      "streetAddress": "6080 W 92nd Ave",
-      "city": "Westminster",
-      "state": "CO",
-      "zip": "80031",
-      "addressHidden": false,
-      "sessions": [
-        {
-          "date": "2026-11-27",
-          "start": "11:00",
-          "end": "17:00"
-        },
-        {
-          "date": "2026-11-28",
-          "start": "11:00",
-          "end": "17:00"
-        },
-        {
-          "date": "2026-11-29",
-          "start": "11:00",
-          "end": "17:00"
-        }
-      ],
-      "sources": [
-        {
-          "name": "EstateSales.org",
-          "url": "https://estatesales.org/estate-sales/co/westminster/80031/connies-antiques-treasuresin-store-shopping-2475493"
-        }
-      ],
-      "categories": [
-        "collectibles"
-      ],
-      "contactPhone": "(303) 514-2183",
-      "contactUrl": "https://estatesales.org/estate-sale-companies/connies-antiques-treasures-11465",
-      "photoCount": 1,
-      "photoUrls": [
-        "https://eso-cdn.tlcdn.workers.dev/s-2475493-q7f2bijoce9piffo.webp"
-      ],
-      "digRating": "Slim Pickings",
-      "ratingReasons": [
-        "runs 3 days",
-        "only 1 photo",
-        "few details in the listing"
-      ],
-      "lat": 39.8632241,
-      "lng": -105.0644682,
-      "approximate": false,
-      "photoKeywords": [
-        "Mickey Mouse Christmas figure",
-        "Minnie Mouse Christmas figure",
-        "Christmas lamppost",
-        "pedestal side tables"
-      ],
-      "contentsLine": "Mickey and Minnie wear red Santa outfits on either side of a red lamppost with a Merry Christmas sign.",
-      "photoRead": true
-    },
-    {
-      "id": "9c6ecef6a9af9c74",
-      "title": "Nostalgic November Discount Sale",
-      "company": "Caring Transitions Of North Aurora",
-      "streetAddress": "2360 Dayton St.",
-      "city": "Aurora",
-      "state": "CO",
-      "zip": "80010",
-      "addressHidden": false,
-      "sessions": [
-        {
-          "date": "2026-11-28",
-          "start": "09:00",
-          "end": "16:00"
-        },
-        {
-          "date": "2026-11-29",
-          "start": "10:00",
-          "end": "15:00"
-        }
-      ],
-      "sources": [
-        {
-          "name": "EstateSales.org",
-          "url": "https://estatesales.org/estate-sales/co/aurora/80010/nostalgic-november-toys-and-estate-2475355"
-        },
-        {
-          "name": "EstateSales.net",
-          "url": "https://www.estatesales.net/CO/Aurora/80010/5171802"
-        }
-      ],
-      "categories": [],
-      "contactPhone": "(720) 642-1416",
-      "contactUrl": "https://CaringTransitionsOfNorthAuroraCO.com",
-      "photoCount": 100,
-      "photoUrls": [
-        "https://picturescdn.estatesales.net/5171802/1-1/6bb8d695-6fb1-4bdb-b137-a79dc7ea38da.jpg",
-        "https://picturescdn.estatesales.net/5171802/1-1/fe252837-1a87-4720-9bf8-6207f70d2747.jpg",
-        "https://picturescdn.estatesales.net/5171802/1-1/0dad58c0-659e-4b26-bd4d-3ed64e23f919.jpg",
-        "https://picturescdn.estatesales.net/5171802/1-1/5a6db0ff-9d2b-4642-8d70-ea7b8ed91d7b.jpg",
-        "https://picturescdn.estatesales.net/5171802/1-1/b35f42b4-cfaf-48f6-a650-6f2697e825c3.jpg",
-        "https://picturescdn.estatesales.net/5171802/1-1/85042104-5b54-4ad1-ab98-8e27388a5a66.jpg",
-        "https://picturescdn.estatesales.net/5171802/1-1/055080ad-0215-4146-b293-fe22967e5f0d.jpg",
-        "https://picturescdn.estatesales.net/5171802/1-1/e7b1b526-0af3-49a3-8203-80e1c2078295.jpg",
-        "https://picturescdn.estatesales.net/5171802/1-1/b73a77f6-acac-4e83-8cef-f3625c3a6f6d.jpg",
-        "https://picturescdn.estatesales.net/5171802/1-1/c99267f7-dd7f-4a52-b78c-9dbd57aa3fbd.jpg",
-        "https://picturescdn.estatesales.net/5171802/1-1/6ba61477-b587-48c5-956e-07aece88a041.jpg",
-        "https://picturescdn.estatesales.net/5171802/1-1/fa40f356-3a69-4602-b367-dbf3fd0f3408.jpg"
-      ],
-      "digRating": "Deep Dig",
-      "ratingReasons": [
-        "100 photos",
-        "tools, furniture and books in the listing"
-      ],
-      "lat": 39.7521388,
-      "lng": -104.8749812,
-      "approximate": false,
-      "photoKeywords": [
-        "Heroscape game sets",
-        "miniature terrain",
-        "Lord of the Rings figurines",
-        "four-drawer chests",
-        "jeans",
-        "puffer jackets",
-        "snowman wall hanging"
-      ],
-      "contentsLine": "Boxed Heroscape sets and miniature terrain share a table. Other photos show four-drawer chests, jeans and jackets.",
-      "photoRead": true
-    },
-    {
-      "id": "cf66069fc68b5304",
-      "title": "Huge estate sale til 2",
-      "company": null,
-      "streetAddress": null,
-      "city": "Broomfield",
-      "state": "CO",
-      "zip": null,
-      "addressHidden": true,
-      "sessions": [
-        {
-          "date": "2026-11-29",
-          "start": "10 (AM/PM unspecified)",
-          "end": null
-        }
-      ],
-      "sources": [
-        {
-          "name": "Craigslist Denver",
-          "url": "https://www.craigslist.org/view/d/broomfield-huge-estate-sale-til/oS2rh4hn2vxNPsWY3ftqLF"
-        }
-      ],
-      "categories": [],
-      "photoCount": 23,
-      "photoUrls": [
-        "https://images.craigslist.org/00s0s_gnLJQdosNDU_0CI0t2_600x450.jpg",
-        "https://images.craigslist.org/00w0w_fYSSjQBWbdG_0CI0t2_600x450.jpg",
-        "https://images.craigslist.org/00b0b_8XWpUXGOFft_0CI0t2_600x450.jpg",
-        "https://images.craigslist.org/00404_dt9aDNWI3LX_0CI0t2_600x450.jpg",
-        "https://images.craigslist.org/01717_iPxFTserkuk_0CI0t2_600x450.jpg",
-        "https://images.craigslist.org/00q0q_kUaDtOOrP4M_0CI0t2_600x450.jpg",
-        "https://images.craigslist.org/00101_gZp9Q7CH9N7_0CI0t2_600x450.jpg",
-        "https://images.craigslist.org/00T0T_dyKPf5dfa4Y_0t20CI_600x450.jpg",
-        "https://images.craigslist.org/00i0i_blt4cbwQ648_0t20CI_600x450.jpg",
-        "https://images.craigslist.org/00V0V_hqerGgAyloa_0t20CI_600x450.jpg",
-        "https://images.craigslist.org/00c0c_knaWo0i8dxB_0t20CI_600x450.jpg",
-        "https://images.craigslist.org/00X0X_4GouocS2hk0_0t20CI_600x450.jpg"
-      ],
-      "digRating": "Worth a Look",
-      "ratingReasons": [
-        "23 photos"
-      ],
-      "photoKeywords": [],
-      "lat": 39.9403995,
-      "lng": -105.05208,
-      "approximate": true
-    },
     {
       "id": "86186f34d2f94748",
       "title": "Denver Hybrid Estate Sale | Antique & Mid-Century Furniture, Stoneware & More",
@@ -636,15 +330,20 @@
         "furniture and clothing in the listing",
         "runs 3 days"
       ],
-      "photoKeywords": [
-        "furniture",
-        "clothing",
-        "mid-century"
-      ],
-      "contentsLine": "Furniture, clothing and mid-century.",
       "lat": 39.6153639,
       "lng": -105.0776216,
-      "approximate": true
+      "approximate": true,
+      "photoKeywords": [
+        "red serving cart",
+        "ice bucket",
+        "tufted armchairs",
+        "floral wall art",
+        "teddy bear print",
+        "dresser with mirror",
+        "floral pitcher"
+      ],
+      "contentsLine": "A red three-tier serving cart holds an ice bucket. A blue-flowered pitcher sits on a dresser with a mirror.",
+      "photoRead": true
     },
     {
       "id": "7b1e955c2ab3bc25",
@@ -706,22 +405,19 @@
         "tools, furniture and jewelry in the listing",
         "runs 3 days"
       ],
-      "photoKeywords": [
-        "tools",
-        "furniture",
-        "jewelry",
-        "collectibles",
-        "vehicles",
-        "kitchen",
-        "clothing",
-        "books",
-        "art",
-        "electronics"
-      ],
-      "contentsLine": "Tools, furniture, jewelry, collectibles and vehicles.",
       "lat": 39.7460319,
       "lng": -105.0636428,
-      "approximate": true
+      "approximate": true,
+      "photoKeywords": [
+        "fishing rods",
+        "fly reels",
+        "fishing flies",
+        "fly boxes",
+        "rod tubes",
+        "fishing line spools"
+      ],
+      "contentsLine": "Fishing rods and tubes lean beside shelves of fly reels, line spools and open boxes of colorful fishing flies.",
+      "photoRead": true
     },
     {
       "id": "694eebe876a02465",
@@ -795,6 +491,68 @@
       "photoRead": true
     },
     {
+      "id": "b7e4da51b7e21c4b",
+      "title": "A Superb Centennial Estate sale! Lots of mens clothes, camping gear, tools and brand new items!",
+      "company": "ABC Estate Services & Hoarder Specialists",
+      "streetAddress": null,
+      "city": "Centennial",
+      "state": "CO",
+      "zip": "80122",
+      "addressHidden": true,
+      "sessions": [
+        {
+          "date": "2026-12-04",
+          "start": "09:30",
+          "end": "15:00"
+        },
+        {
+          "date": "2026-12-05",
+          "start": "09:30",
+          "end": "15:00"
+        }
+      ],
+      "sources": [
+        {
+          "name": "EstateSales.net",
+          "url": "https://www.estatesales.net/CO/Littleton/80122/5175804"
+        }
+      ],
+      "categories": [
+        "tools",
+        "clothing"
+      ],
+      "contactPhone": "(720) 275-3926",
+      "contactUrl": "https://www.abcestateservices.com",
+      "photoCount": 322,
+      "photoUrls": [
+        "https://picturescdn.estatesales.net/5175804/1-1/6fcb5134-89c9-470e-9797-4f493d5621d9.jpg",
+        "https://picturescdn.estatesales.net/5175804/1-1/b9fc4bab-2683-46fd-b6ae-4aa837ca294d.jpg",
+        "https://picturescdn.estatesales.net/5175804/1-1/bc408cc0-2cff-464a-9562-a3409cf58913.jpg",
+        "https://picturescdn.estatesales.net/5175804/1-1/5263dd4d-7572-4d1d-8bb1-e99f92f58324.jpg",
+        "https://picturescdn.estatesales.net/5175804/1-1/2671fd64-896e-4c48-b162-bdd196cf6ed3.jpg",
+        "https://picturescdn.estatesales.net/5175804/1-1/8ef0ff48-eb74-4772-8fa3-e2bc39138e51.jpg",
+        "https://picturescdn.estatesales.net/5175804/1-1/521ff798-4492-4695-81c8-cd44cb5d5d5c.jpg",
+        "https://picturescdn.estatesales.net/5175804/1-1/20033482-e8e1-4295-acb7-b70f15654f76.jpg",
+        "https://picturescdn.estatesales.net/5175804/1-1/13db7bee-e199-4480-8fb5-063db3d93dad.jpg",
+        "https://picturescdn.estatesales.net/5175804/1-1/3c99d6e3-3bdf-47a0-a76f-fe925b62638e.jpg",
+        "https://picturescdn.estatesales.net/5175804/1-1/881462a5-ed7b-440a-93eb-32b9e9b55aad.jpg",
+        "https://picturescdn.estatesales.net/5175804/1-1/8c028241-54c5-49f9-b30d-7089393c394c.jpg"
+      ],
+      "digRating": "Deep Dig",
+      "ratingReasons": [
+        "322 photos",
+        "tools and clothing in the listing"
+      ],
+      "photoKeywords": [
+        "tools",
+        "clothing"
+      ],
+      "contentsLine": "Tools and clothing.",
+      "lat": 39.5836488,
+      "lng": -104.9651044,
+      "approximate": true
+    },
+    {
       "id": "a89e96b3ca5398f1",
       "title": "Estate Sale | Quality Furniture, Cherry Dining Set, Executive Desk, Kitchen Items, Outdoor Patio,etc",
       "company": "Centennial Estate Sales",
@@ -832,7 +590,7 @@
       ],
       "contactPhone": "(720) 507-7587",
       "contactUrl": "https://centennialestatesales.com",
-      "photoCount": 139,
+      "photoCount": 166,
       "photoUrls": [
         "https://picturescdn.estatesales.net/5173212/1-1/09f8fe17-74e9-4ad4-8f57-c130536d806c.jpg",
         "https://picturescdn.estatesales.net/5173212/1-1/4ccf5e75-302e-4edf-8455-70d1562b3a69.jpg",
@@ -849,7 +607,7 @@
       ],
       "digRating": "Deep Dig",
       "ratingReasons": [
-        "139 photos",
+        "166 photos",
         "tools, furniture and kitchen in the listing",
         "runs 3 days"
       ],
@@ -931,6 +689,68 @@
       ],
       "contentsLine": "Colored stemware fills a shelf. A floral tureen, glass bowls and candelabra sit beneath a framed picture of poppies.",
       "photoRead": true
+    },
+    {
+      "id": "315b8b5ccb2f5053",
+      "title": "Deals On The Hill, Come On For Real! 50% all day Boulder Dash",
+      "company": "Front Porch Estate Sales",
+      "streetAddress": null,
+      "city": "Boulder",
+      "state": "CO",
+      "zip": "80301",
+      "addressHidden": true,
+      "sessions": [
+        {
+          "date": "2026-12-05",
+          "start": "09:00",
+          "end": "15:00"
+        }
+      ],
+      "sources": [
+        {
+          "name": "EstateSales.net",
+          "url": "https://www.estatesales.net/CO/Boulder/80301/5175924"
+        }
+      ],
+      "categories": [],
+      "contactPhone": "(720) 440-3571",
+      "contactUrl": "http://Www.Frontporchestatesales.com",
+      "photoCount": 200,
+      "photoUrls": [
+        "https://picturescdn.estatesales.net/5175924/1-1/cb063db3-bb65-4fe9-8eca-8348dacbf0d5.jpg",
+        "https://picturescdn.estatesales.net/5175924/1-1/c1867050-8431-4428-8850-587d703117ac.jpg",
+        "https://picturescdn.estatesales.net/5175924/1-1/7887d4ec-151f-4256-9498-cba2fc185207.jpg",
+        "https://picturescdn.estatesales.net/5175924/1-1/172cc666-9f7f-4bac-a483-64275501c3f4.jpg",
+        "https://picturescdn.estatesales.net/5175924/1-1/21e21d86-8073-4968-a043-9b739b8e6d44.jpg",
+        "https://picturescdn.estatesales.net/5175924/1-1/2cacd924-443c-43d1-b13a-c1025a04bb33.jpg",
+        "https://picturescdn.estatesales.net/5175924/1-1/df779387-1766-4aeb-bf88-3f52f86b235b.jpg",
+        "https://picturescdn.estatesales.net/5175924/1-1/4ddcf23f-6c40-4af1-aec6-fbed1aadb245.jpg",
+        "https://picturescdn.estatesales.net/5175924/1-1/0be29224-94e8-4462-a847-dbe421da9681.jpg",
+        "https://picturescdn.estatesales.net/5175924/1-1/0d830133-7dbf-450c-a026-1b6b1dfc7c59.jpg",
+        "https://picturescdn.estatesales.net/5175924/1-1/8a5fc3bf-eeb8-4b5d-b670-391f3dedc451.jpg",
+        "https://picturescdn.estatesales.net/5175924/1-1/8c07d35d-b50e-42a7-899f-2d90741ac63f.jpg"
+      ],
+      "digRating": "Deep Dig",
+      "ratingReasons": [
+        "200 photos",
+        "tools, furniture and collectibles in the listing"
+      ],
+      "photoKeywords": [
+        "tools",
+        "furniture",
+        "collectibles",
+        "kitchen",
+        "clothing",
+        "books",
+        "art",
+        "electronics",
+        "toys & games",
+        "lamps"
+      ],
+      "contentsLine": "Tools, furniture, collectibles, kitchen and clothing.",
+      "lat": 40.0474398,
+      "lng": -105.2174744,
+      "approximate": true
     },
     {
       "id": "efb7ef716f2d19f0",
