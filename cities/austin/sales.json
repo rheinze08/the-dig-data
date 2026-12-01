@@ -1,6 +1,6 @@
 {
   "asOf": "2026-11-30",
-  "collectedAt": "2026-11-30T14:31:32.985Z",
+  "collectedAt": "2026-12-01T04:35:50.193Z",
   "window": {
     "start": "2026-11-30",
     "end": "2026-12-13",
@@ -14,35 +14,35 @@
   "coverage": {
     "EstateSales.net": {
       "status": "reached",
-      "detail": "Read the public sale sitemap. Checked 42/42 local candidate details.",
-      "candidates": 25,
-      "included": 17
+      "detail": "Read the public sale sitemap. Checked 43/43 local candidate details.",
+      "candidates": 27,
+      "included": 18
     },
     "EstateSales.org": {
       "status": "reached",
-      "detail": "Read 9 Austin directory cards over 1 pages. Checked 3/3 in-person local candidate details.",
-      "candidates": 3,
-      "included": 1
+      "detail": "Read 9 Austin directory cards over 1 pages. Checked 5/5 in-person local candidate details.",
+      "candidates": 5,
+      "included": 3
     },
     "Craigslist Austin": {
       "status": "reached",
-      "detail": "5 directory listings discovered; 0 in-window estate listings before radius filtering",
-      "candidates": 0,
-      "included": 0
+      "detail": "6 directory listings discovered; 1 in-window estate listings before radius filtering",
+      "candidates": 1,
+      "included": 1
     },
     "GSALR.com": {
-      "status": "blocked",
-      "detail": "https://gsalr.com/garage-sales-austin-tx.html — HTTP 403 Forbidden",
+      "status": "partial",
+      "detail": "https://gsalr.com/garage-sales-austin-tx.html — directory readable, estate listing details unverified",
       "candidates": 0,
       "included": 0
     }
   },
   "counts": {
-    "candidates": 28,
-    "listings": 18,
-    "sales": 17,
-    "duplicates": 1,
-    "outsideRadius": 8,
+    "candidates": 33,
+    "listings": 22,
+    "sales": 19,
+    "duplicates": 3,
+    "outsideRadius": 9,
     "unlocatedListings": 0
   },
   "unlocated": [],
@@ -50,7 +50,7 @@
   "sales": [
     {
       "id": "8ba529eb10b5fd3c",
-      "title": "Phase 1: THE PARTY BARN - *PLEASE READ ALL INFO*",
+      "title": "*PHOTOS ADDED* Phase 1: THE PARTY BARN - *PLEASE READ ALL INFO*",
       "company": "Remember When Estate Sales",
       "streetAddress": null,
       "city": "Austin",
@@ -83,7 +83,7 @@
       "categories": [],
       "contactPhone": "(512) 983-6142",
       "contactUrl": "http://www.rememberwhentx.com",
-      "photoCount": 46,
+      "photoCount": 682,
       "photoUrls": [
         "https://picturescdn.estatesales.net/5175384/1-1/45d7d427-bc2d-4782-84ad-45b4674a6a32.jpg",
         "https://picturescdn.estatesales.net/5175384/1-1/0fdd4c9f-71e5-437d-a87f-04039f38e4ff.jpg",
@@ -100,7 +100,8 @@
       ],
       "digRating": "Deep Dig",
       "ratingReasons": [
-        "46 photos",
+        "682 photos",
+        "collectibles, vehicles and kitchen in the listing",
         "runs 3 days"
       ],
       "lat": 30.3786162,
@@ -151,7 +152,7 @@
       "categories": [],
       "contactPhone": "(512) 474-2485",
       "contactUrl": "http://www.austinestatesales.net/",
-      "photoCount": 258,
+      "photoCount": 285,
       "photoUrls": [
         "https://picturescdn.estatesales.net/5151762/1-1/3818fdae-e3a8-40f1-b9d5-eece1cf7cbf5.jpg",
         "https://picturescdn.estatesales.net/5151762/1-1/fb38f4e5-ec05-4fea-8534-8cf35aad4f24.jpg",
@@ -168,7 +169,7 @@
       ],
       "digRating": "Deep Dig",
       "ratingReasons": [
-        "258 photos",
+        "285 photos",
         "tools, furniture and jewelry in the listing",
         "runs 3 days"
       ],
@@ -190,14 +191,171 @@
       "approximate": true
     },
     {
-      "id": "6e56464a1374b4d5",
-      "title": "CHANTAL'S PROMOTES A WONDERFUL NORTH AUSTIN ESTATE SALE ( PRE SALE AVAILABLE ON LARGE ITEMS )",
-      "company": "Chantal's",
+      "id": "18374224368e993d",
+      "title": "HUGE ESTATE SALE! Fri-Sun • 8-4pm",
+      "company": null,
+      "streetAddress": "3316 Vintage Dr",
+      "city": "Round Rock",
+      "state": "TX",
+      "zip": "78664",
+      "addressHidden": false,
+      "sessions": [
+        {
+          "date": "2026-12-04",
+          "start": "08:00",
+          "end": "04:00"
+        },
+        {
+          "date": "2026-12-04",
+          "start": "08:00",
+          "end": "04:00"
+        },
+        {
+          "date": "2026-12-04",
+          "start": "08:00",
+          "end": "04:00"
+        },
+        {
+          "date": "2026-12-05",
+          "start": "08:00",
+          "end": null
+        },
+        {
+          "date": "2026-12-06",
+          "start": "08:00",
+          "end": null
+        }
+      ],
+      "sources": [
+        {
+          "name": "EstateSales.org",
+          "url": "https://estatesales.org/estate-sales/tx/round-rock/78664/huge-estate-sale-frisun-84pm-2476086"
+        },
+        {
+          "name": "Craigslist Austin",
+          "url": "https://www.craigslist.org/view/d/round-rock-huge-estate-sale-fri-sun-4pm/ryW5GEY7R6LtA8AHkx89a9"
+        }
+      ],
+      "categories": [],
+      "photoCount": 21,
+      "photoUrls": [
+        "https://images.craigslist.org/00P0P_7UleZmPybl_0CI0hl_600x450.jpg",
+        "https://images.craigslist.org/00S0S_64rBK8Q2AqL_0qF0t2_600x450.jpg",
+        "https://images.craigslist.org/00i0i_5FGYhh1CCLp_0CI0nT_600x450.jpg",
+        "https://images.craigslist.org/00e0e_eBjr58DkTEj_0CI0mI_600x450.jpg",
+        "https://images.craigslist.org/00d0d_7QOAwh7lI9B_0CI0lK_600x450.jpg",
+        "https://images.craigslist.org/00M0M_5ejUlkkYlMy_0CI0t2_600x450.jpg",
+        "https://images.craigslist.org/00h0h_7dUVsw2jhDD_0CI0t2_600x450.jpg",
+        "https://images.craigslist.org/00m0m_4UvP4QpSGSK_0CI0t2_600x450.jpg",
+        "https://images.craigslist.org/00q0q_2YDhKQxy2Nx_0CI0t2_600x450.jpg",
+        "https://images.craigslist.org/00K0K_dU8NUJnS9es_0CI0mt_600x450.jpg",
+        "https://images.craigslist.org/00n0n_gnCZLzEMAEL_0CI0t2_600x450.jpg",
+        "https://images.craigslist.org/00k0k_lf8k50L51GT_0CI0jM_600x450.jpg"
+      ],
+      "digRating": "Deep Dig",
+      "ratingReasons": [
+        "21 photos",
+        "tools, furniture and jewelry in the listing",
+        "runs 3 days"
+      ],
+      "photoKeywords": [
+        "tools",
+        "furniture",
+        "jewelry",
+        "collectibles",
+        "kitchen",
+        "clothing",
+        "books",
+        "art",
+        "electronics",
+        "china"
+      ],
+      "contentsLine": "Tools, furniture, jewelry, collectibles and kitchen.",
+      "lat": 30.5201914,
+      "lng": -97.6127648,
+      "approximate": false
+    },
+    {
+      "id": "a168c9fd54128f51",
+      "title": "Vintage Drive Estate Sale",
+      "company": "Bluebonnets & Lace Estate Sales",
       "streetAddress": null,
+      "city": "Round Rock",
+      "state": "TX",
+      "zip": "78664",
+      "addressHidden": true,
+      "sessions": [
+        {
+          "date": "2026-12-04",
+          "start": "08:00",
+          "end": "16:00"
+        },
+        {
+          "date": "2026-12-05",
+          "start": "08:00",
+          "end": "16:00"
+        },
+        {
+          "date": "2026-12-06",
+          "start": "08:00",
+          "end": "16:00"
+        }
+      ],
+      "sources": [
+        {
+          "name": "EstateSales.net",
+          "url": "https://www.estatesales.net/TX/Round-Rock/78664/5177085"
+        }
+      ],
+      "categories": [],
+      "contactPhone": "(512) 508-3489",
+      "photoCount": 36,
+      "photoUrls": [
+        "https://picturescdn.estatesales.net/5177085/1-1/c390b6f3-5ec0-4940-9c5a-ba2ef1a2a167.jpg",
+        "https://picturescdn.estatesales.net/5177085/1-1/6918441a-ed48-473c-89c4-47e6f2d16834.jpg",
+        "https://picturescdn.estatesales.net/5177085/1-1/782a94b6-9f3d-4bd9-85e3-833f9617ee40.jpg",
+        "https://picturescdn.estatesales.net/5177085/1-1/e7e10d83-dc0c-4656-b9d8-ea0fbdd32080.jpg",
+        "https://picturescdn.estatesales.net/5177085/1-1/c1da883d-3dc7-4e12-8924-20236c1e7391.jpg",
+        "https://picturescdn.estatesales.net/5177085/1-1/33dd2db9-954d-4ebe-b37c-6aada0371ce4.jpg",
+        "https://picturescdn.estatesales.net/5177085/1-1/5b01ecd9-616d-4f31-afdd-44402326b459.jpg",
+        "https://picturescdn.estatesales.net/5177085/1-1/451fbbfb-8997-4cb2-81a7-c0e33b40e612.jpg",
+        "https://picturescdn.estatesales.net/5177085/1-1/2fe2125b-a5ba-40d3-ade5-556e77e7ebe9.jpg",
+        "https://picturescdn.estatesales.net/5177085/1-1/fde1ce14-4ecf-4e54-b8eb-dd3a4fe4e99b.jpg",
+        "https://picturescdn.estatesales.net/5177085/1-1/59c7b621-ec58-4dd2-a271-ff0134c3dc5a.jpg",
+        "https://picturescdn.estatesales.net/5177085/1-1/17b9a1f1-08b0-44f5-885b-59cc1ba21970.jpg"
+      ],
+      "digRating": "Deep Dig",
+      "ratingReasons": [
+        "36 photos",
+        "tools, furniture and jewelry in the listing",
+        "runs 3 days"
+      ],
+      "photoKeywords": [
+        "tools",
+        "furniture",
+        "jewelry",
+        "collectibles",
+        "kitchen",
+        "clothing",
+        "books",
+        "art",
+        "electronics",
+        "china"
+      ],
+      "contentsLine": "Tools, furniture, jewelry, collectibles and kitchen.",
+      "lat": 30.4868565,
+      "lng": -97.6497712,
+      "approximate": true
+    },
+    {
+      "id": "97f7aff16b73926b",
+      "title": "CHANTAL'S PROMOTES A WONDERFUL NORTH AUSTIN ESTATE SALE ( PRE SALE AVAILABLE ON LARGE ITEMS )",
+      "company": "Chantal's Estate Sales",
+      "streetAddress": "11714 Santa Cruz Dr",
       "city": "Austin",
       "state": "TX",
       "zip": "78759",
-      "addressHidden": true,
+      "addressHidden": false,
       "sessions": [
         {
           "date": "2026-12-04",
@@ -217,27 +375,31 @@
       ],
       "sources": [
         {
+          "name": "EstateSales.org",
+          "url": "https://estatesales.org/estate-sales/tx/austin/78759/chantals-promotes-a-wonderful-north-2476036"
+        },
+        {
           "name": "EstateSales.net",
           "url": "https://www.estatesales.net/TX/Austin/78759/5174955"
         }
       ],
       "categories": [],
       "contactPhone": "(512) 844-5550",
-      "contactUrl": "https://chantalsestatesales.com/",
+      "contactUrl": "https://estatesales.org/estate-sale-companies/chantals-estate-sales-22357",
       "photoCount": 102,
       "photoUrls": [
-        "https://picturescdn.estatesales.net/5174955/1-1/4762f851-72fb-4b95-929c-013aa66173ca.jpg",
-        "https://picturescdn.estatesales.net/5174955/1-1/de59bcc6-aec6-4340-900f-863a144098da.jpg",
-        "https://picturescdn.estatesales.net/5174955/1-1/120d7864-f607-43a2-a1fa-99dd747ddf3d.jpg",
-        "https://picturescdn.estatesales.net/5174955/1-1/139f0ea7-ad94-49b2-8800-f14f12aa6b34.jpg",
-        "https://picturescdn.estatesales.net/5174955/1-1/f7ca7ded-31b2-4dad-8ebd-92ac537558f5.jpg",
-        "https://picturescdn.estatesales.net/5174955/1-1/19af5b42-87f5-4a65-980d-659329ce4030.jpg",
-        "https://picturescdn.estatesales.net/5174955/1-1/adc0c56c-653d-4342-8fee-5e99f2ac9648.jpg",
-        "https://picturescdn.estatesales.net/5174955/1-1/a4111cbe-de30-4663-a0c0-73edf47e8bf2.jpg",
-        "https://picturescdn.estatesales.net/5174955/1-1/ea0c68e5-abef-4324-b7d6-84a714a27061.jpg",
-        "https://picturescdn.estatesales.net/5174955/1-1/e425c0af-bab7-4b70-98ac-f3ca629f7e54.jpg",
-        "https://picturescdn.estatesales.net/5174955/1-1/dc1547a9-8770-4155-bb87-b82653c19fcf.jpg",
-        "https://picturescdn.estatesales.net/5174955/1-1/c1159618-d272-4066-814d-15ef270102e2.jpg"
+        "https://eso-cdn.tlcdn.workers.dev/s-2476036-w3bxs5wuz7seed7m.jpg",
+        "https://eso-cdn.tlcdn.workers.dev/s-2476036-jxuwru8pzlkbai2f.jpg",
+        "https://eso-cdn.tlcdn.workers.dev/s-2476036-yrqpbxvwmtz2ld3e.jpg",
+        "https://eso-cdn.tlcdn.workers.dev/s-2476036-c5sulvoa5ef3hadc.jpg",
+        "https://eso-cdn.tlcdn.workers.dev/s-2476036-vehs2ippjyg2bp7o.jpg",
+        "https://eso-cdn.tlcdn.workers.dev/s-2476036-2btnajj3u64ju8uv.jpg",
+        "https://eso-cdn.tlcdn.workers.dev/s-2476036-uulm91nhpi625qaj.jpg",
+        "https://eso-cdn.tlcdn.workers.dev/s-2476036-r7x1unqpdwdiflwy.jpg",
+        "https://eso-cdn.tlcdn.workers.dev/s-2476036-i5hxpt9oorjpbu0e.jpg",
+        "https://eso-cdn.tlcdn.workers.dev/s-2476036-io6pcfbh9pib7ic8.jpg",
+        "https://eso-cdn.tlcdn.workers.dev/s-2476036-2fnnjd5kzyt409qa.jpg",
+        "https://eso-cdn.tlcdn.workers.dev/s-2476036-xhbs0l4x3m1f79jt.jpg"
       ],
       "digRating": "Deep Dig",
       "ratingReasons": [
@@ -428,7 +590,7 @@
       "categories": [],
       "contactPhone": "(833) 989-8999",
       "contactUrl": "https://myestatetoliquidate.com/",
-      "photoCount": 286,
+      "photoCount": 294,
       "photoUrls": [
         "https://picturescdn.estatesales.net/5174739/1-1/10ccda37-0877-416d-9b0b-fe11457310d6.jpg",
         "https://picturescdn.estatesales.net/5174739/1-1/c881313e-6bda-41d1-855c-f6a18c286562.jpg",
@@ -445,7 +607,7 @@
       ],
       "digRating": "Deep Dig",
       "ratingReasons": [
-        "286 photos",
+        "294 photos",
         "collectibles and vehicles in the listing",
         "runs 3 days"
       ],
@@ -489,7 +651,7 @@
       "categories": [],
       "contactPhone": "(512) 971-5484",
       "contactUrl": "https://www.thephoenixphinds.com/",
-      "photoCount": 156,
+      "photoCount": 202,
       "photoUrls": [
         "https://picturescdn.estatesales.net/5168523/1-1/dd99d141-4a40-4f5a-a36b-2201c120f041.jpg",
         "https://picturescdn.estatesales.net/5168523/1-1/a1b700a4-667a-486e-8576-6dc03d6c5b40.jpg",
@@ -506,7 +668,7 @@
       ],
       "digRating": "Deep Dig",
       "ratingReasons": [
-        "156 photos",
+        "202 photos",
         "furniture, collectibles and kitchen in the listing"
       ],
       "lat": 30.3786162,
@@ -807,7 +969,7 @@
       "categories": [],
       "contactPhone": "(512) 786-1926",
       "contactUrl": "http://www.unityestateservices.com",
-      "photoCount": 130,
+      "photoCount": 173,
       "photoUrls": [
         "https://picturescdn.estatesales.net/5172288/1-1/f19af3cc-188b-44f9-8d34-8311b1f7d40b.jpg",
         "https://picturescdn.estatesales.net/5172288/1-1/1345798e-ddea-4c4e-bb62-fcdd1050331f.jpg",
@@ -824,18 +986,22 @@
       ],
       "digRating": "Deep Dig",
       "ratingReasons": [
-        "130 photos",
-        "tools, furniture and art in the listing",
+        "173 photos",
+        "tools, furniture and collectibles in the listing",
         "runs 4 days"
       ],
       "photoKeywords": [
         "tools",
         "furniture",
+        "collectibles",
         "art",
+        "electronics",
         "china",
-        "mid-century"
+        "crystal",
+        "mid-century",
+        "christmas decor"
       ],
-      "contentsLine": "Tools, furniture, art, china and mid-century.",
+      "contentsLine": "Tools, furniture, collectibles, art and electronics.",
       "lat": 30.3813323,
       "lng": -97.7080251,
       "approximate": true
@@ -954,7 +1120,7 @@
       ],
       "contactPhone": "(814) 441-5701",
       "contactUrl": "https://nostalgiaamericana.net/",
-      "photoCount": 226,
+      "photoCount": 235,
       "photoUrls": [
         "https://picturescdn.estatesales.net/5172906/2-1/f56d6892-07c2-4a34-a131-488460e67099.jpg",
         "https://picturescdn.estatesales.net/5172906/1-1/8f8b8e3c-7dc0-4cbc-bb70-8f403427a910.jpg",
@@ -971,7 +1137,7 @@
       ],
       "digRating": "Deep Dig",
       "ratingReasons": [
-        "226 photos",
+        "235 photos",
         "furniture, vinyl & records and jewelry in the listing",
         "runs 4 days"
       ],

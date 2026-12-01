@@ -1,6 +1,6 @@
 {
   "asOf": "2026-11-30",
-  "collectedAt": "2026-11-30T14:28:04.162Z",
+  "collectedAt": "2026-12-01T04:32:07.383Z",
   "window": {
     "start": "2026-11-30",
     "end": "2026-12-13",
@@ -14,20 +14,20 @@
   "coverage": {
     "EstateSales.net": {
       "status": "reached",
-      "detail": "Read the public sale sitemap. Checked 51/51 local candidate details.",
-      "candidates": 31,
-      "included": 22
+      "detail": "Read the public sale sitemap. Checked 55/55 local candidate details.",
+      "candidates": 34,
+      "included": 24
     },
     "EstateSales.org": {
       "status": "reached",
-      "detail": "Read 22 Houston directory cards over 2 pages. Checked 1/1 in-person local candidate details.",
-      "candidates": 1,
+      "detail": "Read 25 Houston directory cards over 2 pages. Checked 2/2 in-person local candidate details.",
+      "candidates": 2,
       "included": 1
     },
     "EstateSale.com": {
-      "status": "partial",
-      "detail": "26 directory listings discovered; 3 in-window estate listings before radius filtering; https://www.estatesale.com/sales/view/912310.html — Incapsula challenge in HTTP 200 response",
-      "candidates": 3,
+      "status": "blocked",
+      "detail": "https://www.estatesale.com/cities/view/1363/Estate-Sales-Friendswood-TX.html — Incapsula challenge in HTTP 200 response",
+      "candidates": 0,
       "included": 0
     },
     "Craigslist Houston": {
@@ -37,18 +37,18 @@
       "included": 0
     },
     "GSALR.com": {
-      "status": "blocked",
-      "detail": "https://gsalr.com/garage-sales-friendswood-tx.html — HTTP 403 Forbidden",
+      "status": "partial",
+      "detail": "https://gsalr.com/garage-sales-friendswood-tx.html — directory readable, estate listing details unverified",
       "candidates": 0,
       "included": 0
     }
   },
   "counts": {
-    "candidates": 35,
-    "listings": 23,
-    "sales": 23,
+    "candidates": 36,
+    "listings": 25,
+    "sales": 25,
     "duplicates": 0,
-    "outsideRadius": 12,
+    "outsideRadius": 10,
     "unlocatedListings": 0
   },
   "unlocated": [],
@@ -96,7 +96,7 @@
       ],
       "contactPhone": "(832) 567-2189",
       "contactUrl": "http://www.virtueestatesales.com",
-      "photoCount": 792,
+      "photoCount": 752,
       "photoUrls": [
         "https://picturescdn.estatesales.net/5148087/1-1/5c964968-19f8-4638-afff-d2a4627efee6.jpg",
         "https://picturescdn.estatesales.net/5148087/1-1/d4aee3a0-63bf-4871-8ed6-6764e59f5668.jpg",
@@ -113,7 +113,7 @@
       ],
       "digRating": "Deep Dig",
       "ratingReasons": [
-        "792 photos",
+        "752 photos",
         "furniture, jewelry and collectibles in the listing",
         "runs 4 days"
       ],
@@ -132,6 +132,80 @@
       "contentsLine": "Furniture, jewelry, collectibles, clothing and books.",
       "lat": 29.5991448,
       "lng": -95.1188624,
+      "approximate": true
+    },
+    {
+      "id": "9792e0d0f8a81635",
+      "title": "Westbury Mid Century Modern + Mexican Folk Art Collector's Estate Sale",
+      "company": "Blue Moon Antiques",
+      "streetAddress": null,
+      "city": "Houston",
+      "state": "TX",
+      "zip": "77096",
+      "addressHidden": true,
+      "sessions": [
+        {
+          "date": "2026-12-02",
+          "start": "09:00",
+          "end": "17:00"
+        },
+        {
+          "date": "2026-12-03",
+          "start": "09:00",
+          "end": "17:00"
+        },
+        {
+          "date": "2026-12-04",
+          "start": "09:00",
+          "end": "17:00"
+        },
+        {
+          "date": "2026-12-05",
+          "start": "09:00",
+          "end": "17:00"
+        }
+      ],
+      "sources": [
+        {
+          "name": "EstateSales.net",
+          "url": "https://www.estatesales.net/TX/Houston/77096/5177838"
+        }
+      ],
+      "categories": [
+        "collectibles",
+        "art"
+      ],
+      "contactPhone": "(832) 286-7882",
+      "contactUrl": "https://www.facebook.com/bluemoonantiqueshoustontx/",
+      "photoCount": 166,
+      "photoUrls": [
+        "https://picturescdn.estatesales.net/5177838/1-1/5a95b847-ac9a-40ac-9dc6-689711e85d76.jpg",
+        "https://picturescdn.estatesales.net/5177838/1-1/6b8ada87-61c4-4249-ba0c-b81bd347c4c0.jpg",
+        "https://picturescdn.estatesales.net/5177838/1-1/b04fc7dc-89d5-4948-9a06-139eae965103.jpg",
+        "https://picturescdn.estatesales.net/5177838/1-1/5b65b1eb-9046-42ab-afb3-088247c2679d.jpg",
+        "https://picturescdn.estatesales.net/5177838/1-1/2a438117-da6b-4758-8c16-9f4faca1d8a2.jpg",
+        "https://picturescdn.estatesales.net/5177838/1-1/3c3a240e-c011-40f2-8207-3ba98b3adc34.jpg",
+        "https://picturescdn.estatesales.net/5177838/1-1/ee1f89de-1ab5-4b17-908a-a5d9e9adb9f2.jpg",
+        "https://picturescdn.estatesales.net/5177838/1-1/15a9f989-b0a5-46df-8d63-7035d2267efc.jpg",
+        "https://picturescdn.estatesales.net/5177838/1-1/5d0d26ca-5121-4638-9011-cc0b174fd642.jpg",
+        "https://picturescdn.estatesales.net/5177838/1-1/e890aa96-fa8b-4265-81dc-ef989f6f78dc.jpg",
+        "https://picturescdn.estatesales.net/5177838/1-1/8f9f81b4-f373-45c3-8794-cdeecf2dcb74.jpg",
+        "https://picturescdn.estatesales.net/5177838/1-1/73673267-dc0c-4928-acaf-6d60ab296a16.jpg"
+      ],
+      "digRating": "Deep Dig",
+      "ratingReasons": [
+        "166 photos",
+        "collectibles and art in the listing",
+        "runs 4 days"
+      ],
+      "photoKeywords": [
+        "collectibles",
+        "art",
+        "mid-century"
+      ],
+      "contentsLine": "Collectibles, art and mid-century.",
+      "lat": 29.6774503,
+      "lng": -95.4754387,
       "approximate": true
     },
     {
@@ -210,7 +284,7 @@
     },
     {
       "id": "f7d3e397b7b6e11e",
-      "title": "West University Eclectic Military Vintage Full Closets Jewelry Xmas cameras",
+      "title": "PRE Sale Tues by appt - see below Eclectic Military Vintage Full Closets Jewelry Xmas cameras",
       "company": "By Ronnalynn",
       "streetAddress": null,
       "city": "Houston",
@@ -246,7 +320,7 @@
       ],
       "contactPhone": "(832) 474-1508",
       "contactUrl": "https://www.estatesales.net/companies/TX/Houston/77005/141533",
-      "photoCount": 239,
+      "photoCount": 252,
       "photoUrls": [
         "https://picturescdn.estatesales.net/5175168/1-1/b3600afa-3a3a-438c-9179-ea41cca14fb2.jpg",
         "https://picturescdn.estatesales.net/5175168/1-1/f065bba1-32b6-422a-bd73-afc597073ebe.jpg",
@@ -263,7 +337,7 @@
       ],
       "digRating": "Deep Dig",
       "ratingReasons": [
-        "239 photos",
+        "252 photos",
         "tools, furniture and jewelry in the listing",
         "runs 3 days"
       ],
@@ -313,24 +387,24 @@
       "categories": [],
       "contactPhone": "(281) 628-4755",
       "contactUrl": "http://www.tendertransitions.com",
-      "photoCount": 175,
+      "photoCount": 237,
       "photoUrls": [
         "https://picturescdn.estatesales.net/5137254/1-1/3c22696d-4132-4d03-b51b-c7a34e3ca99c.jpg",
-        "https://picturescdn.estatesales.net/5137254/1-1/15c755e8-a7bc-47ee-842e-5ff4d6a7d7e9.jpg",
         "https://picturescdn.estatesales.net/5137254/1-1/73e28974-8073-4177-8637-1a8a4ada375f.jpg",
         "https://picturescdn.estatesales.net/5137254/1-1/147589b6-7e32-4633-b4a9-c0605b4833a3.jpg",
         "https://picturescdn.estatesales.net/5137254/1-1/7e6c3ba3-7975-4671-a529-1c85dba2839b.jpg",
-        "https://picturescdn.estatesales.net/5137254/1-1/dd6002ab-760e-4ce5-8f1e-6ed12c7fc5a3.jpg",
         "https://picturescdn.estatesales.net/5137254/1-1/02dd530b-cd10-4a54-b8ba-d2595e22bb06.jpg",
+        "https://picturescdn.estatesales.net/5137254/1-1/f2866887-7775-45fc-9471-38b11da8a117.jpg",
         "https://picturescdn.estatesales.net/5137254/1-1/f5b1352b-761b-44e9-8ce7-961de1ae8f7d.jpg",
         "https://picturescdn.estatesales.net/5137254/1-1/201a5b2c-e6b4-4b3d-a066-0ca5fdc77dc9.jpg",
         "https://picturescdn.estatesales.net/5137254/1-1/5f041115-2efe-430c-9b3b-9a003c0f946c.jpg",
-        "https://picturescdn.estatesales.net/5137254/1-1/403fd396-f0b9-426d-a6b5-65cbce077005.jpg",
-        "https://picturescdn.estatesales.net/5137254/1-1/2043f2b9-879b-497d-a148-9b3a534cdb36.jpg"
+        "https://picturescdn.estatesales.net/5137254/1-1/f6ba2c2f-6eb1-4ffd-87ee-78c6019dea36.jpg",
+        "https://picturescdn.estatesales.net/5137254/1-1/8cafc7b7-9d7d-45ce-93c0-71b6ff5a3248.jpg",
+        "https://picturescdn.estatesales.net/5137254/1-1/a1455579-c53c-4c7b-86bd-797d19cb6776.jpg"
       ],
       "digRating": "Deep Dig",
       "ratingReasons": [
-        "175 photos",
+        "237 photos",
         "furniture, collectibles and kitchen in the listing"
       ],
       "lat": 29.7540053,
@@ -720,7 +794,7 @@
       "categories": [],
       "contactPhone": "8322676961",
       "contactUrl": "https://www.estatesales.net/companies/TX/Kemah/77565/135479",
-      "photoCount": 105,
+      "photoCount": 142,
       "photoUrls": [
         "https://picturescdn.estatesales.net/5156784/1-1/280f9191-825c-4203-aed2-836a9d02c9a7.jpg",
         "https://picturescdn.estatesales.net/5156784/1-1/f6780d0e-705f-487c-8e9c-77d0d9edbbdf.jpg",
@@ -729,15 +803,15 @@
         "https://picturescdn.estatesales.net/5156784/1-1/48a268cb-4b11-41a8-a151-4378d69de53c.jpg",
         "https://picturescdn.estatesales.net/5156784/1-1/9f6b6ce8-8d5e-4070-839b-402a009a9b61.jpg",
         "https://picturescdn.estatesales.net/5156784/1-1/edc778a2-247f-42af-9418-b17eb93b411e.jpg",
-        "https://picturescdn.estatesales.net/5156784/1-1/3bb58ff4-9759-4abf-b4a1-f73436e07b2e.jpg",
         "https://picturescdn.estatesales.net/5156784/1-1/e7340ce0-8bbf-4621-8856-d07e0dfea0b2.jpg",
-        "https://picturescdn.estatesales.net/5156784/1-1/2229ec9e-6d15-47ec-9fbe-5a6b28af5d20.jpg",
         "https://picturescdn.estatesales.net/5156784/1-1/3d4adb30-7fd5-49ee-b662-6407089bab2a.jpg",
-        "https://picturescdn.estatesales.net/5156784/1-1/8532fb7e-ddde-46d1-a12e-b77b8ac2a6a7.jpg"
+        "https://picturescdn.estatesales.net/5156784/1-1/8532fb7e-ddde-46d1-a12e-b77b8ac2a6a7.jpg",
+        "https://picturescdn.estatesales.net/5156784/1-1/4eec51c0-f7e2-4753-a591-2c8055fb3e20.jpg",
+        "https://picturescdn.estatesales.net/5156784/1-1/5fd712f3-e381-4e06-9dc6-567c60c638e9.jpg"
       ],
       "digRating": "Deep Dig",
       "ratingReasons": [
-        "105 photos",
+        "142 photos",
         "runs 3 days"
       ],
       "lat": 29.7899305,
@@ -791,7 +865,7 @@
       "categories": [],
       "contactPhone": "8322676961",
       "contactUrl": "https://www.estatesales.net/companies/TX/Kemah/77565/135479",
-      "photoCount": 51,
+      "photoCount": 110,
       "photoUrls": [
         "https://picturescdn.estatesales.net/5138661/1-1/e436e06a-7e8c-4581-a170-0e487adb80e2.jpg",
         "https://picturescdn.estatesales.net/5138661/1-1/e369ac1f-0ddd-418f-959c-1962ec061a5c.jpg",
@@ -808,7 +882,7 @@
       ],
       "digRating": "Deep Dig",
       "ratingReasons": [
-        "51 photos",
+        "110 photos",
         "tools, furniture and collectibles in the listing",
         "runs 3 days"
       ],
@@ -826,7 +900,7 @@
     },
     {
       "id": "c71e17f6d8db71af",
-      "title": "on the Bay",
+      "title": "On The Bay",
       "company": null,
       "streetAddress": null,
       "city": "Seabrook",
@@ -853,7 +927,7 @@
       ],
       "categories": [],
       "contactPhone": "2818044003",
-      "photoCount": 26,
+      "photoCount": 34,
       "photoUrls": [
         "https://picturescdn.estatesales.net/5176530/1-1/69241f06-262a-4784-b450-a299f2ff6e6c.jpg",
         "https://picturescdn.estatesales.net/5176530/1-1/588537d3-c184-4020-9a91-016685fc7378.jpg",
@@ -870,7 +944,7 @@
       ],
       "digRating": "Deep Dig",
       "ratingReasons": [
-        "26 photos",
+        "34 photos",
         "furniture, kitchen and clothing in the listing"
       ],
       "photoKeywords": [
@@ -1026,7 +1100,7 @@
         }
       ],
       "categories": [],
-      "photoCount": 17,
+      "photoCount": 25,
       "photoUrls": [
         "https://picturescdn.estatesales.net/5168355/1-1/d261732d-3500-461f-add1-4fa8fbcc405c.jpg",
         "https://picturescdn.estatesales.net/5168355/1-1/5428a0b3-2fbe-421b-b0a0-4f329564a201.jpg",
@@ -1043,7 +1117,7 @@
       ],
       "digRating": "Deep Dig",
       "ratingReasons": [
-        "17 photos",
+        "25 photos",
         "tools, furniture and jewelry in the listing",
         "runs 3 days"
       ],
@@ -1183,6 +1257,55 @@
       "contentsLine": "Tools, furniture, vehicles, kitchen and clothing.",
       "lat": 29.5605101,
       "lng": -95.2650553,
+      "approximate": true
+    },
+    {
+      "id": "eb859a0fa5cb6fb4",
+      "title": "BLOWOUT! 50%-75% Off!",
+      "company": "Family Tree Estate Sales",
+      "streetAddress": null,
+      "city": "Santa Fe",
+      "state": "TX",
+      "zip": "77517",
+      "addressHidden": true,
+      "sessions": [
+        {
+          "date": "2026-12-05",
+          "start": "10:00",
+          "end": "15:00"
+        }
+      ],
+      "sources": [
+        {
+          "name": "EstateSales.net",
+          "url": "https://www.estatesales.net/TX/Santa-Fe/77517/5177259"
+        }
+      ],
+      "categories": [],
+      "contactPhone": "8322676961",
+      "contactUrl": "https://www.estatesales.net/companies/TX/Kemah/77565/135479",
+      "photoCount": 61,
+      "photoUrls": [
+        "https://picturescdn.estatesales.net/5177259/1-1/837c516f-3451-47a0-99fc-536d153b9869.jpg",
+        "https://picturescdn.estatesales.net/5177259/1-1/9a7a35f4-a7f2-4897-aea3-b40ca3a6473e.jpg",
+        "https://picturescdn.estatesales.net/5177259/1-1/107801a7-05b2-48bf-9de3-d45af6885da5.jpg",
+        "https://picturescdn.estatesales.net/5177259/1-1/f13c3289-be2d-403c-a92f-08acfd0fc296.jpg",
+        "https://picturescdn.estatesales.net/5177259/1-1/b02bebc6-be24-4c9f-a862-0275843a7c0b.jpg",
+        "https://picturescdn.estatesales.net/5177259/1-1/e31b0072-b9f4-451f-b335-5a858087e887.jpg",
+        "https://picturescdn.estatesales.net/5177259/1-1/88bfa6aa-097d-4c5d-8816-35a53b2ff82d.jpg",
+        "https://picturescdn.estatesales.net/5177259/1-1/81f88011-3363-4c71-9d07-b0907156a1af.jpg",
+        "https://picturescdn.estatesales.net/5177259/1-1/fc032e15-9028-40fe-91a2-e7cd09422350.jpg",
+        "https://picturescdn.estatesales.net/5177259/1-1/73a289d1-7b65-4742-82bc-4edbe811c71b.jpg",
+        "https://picturescdn.estatesales.net/5177259/1-1/f4884a82-39d7-47f5-924f-6e9c6b46376e.jpg",
+        "https://picturescdn.estatesales.net/5177259/1-1/1de09fae-86a4-4790-8983-063cb4cab398.jpg"
+      ],
+      "digRating": "Worth a Look",
+      "ratingReasons": [
+        "61 photos"
+      ],
+      "photoKeywords": [],
+      "lat": 29.3856773,
+      "lng": -95.1281039,
       "approximate": true
     },
     {
