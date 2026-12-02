@@ -1,9 +1,9 @@
 {
-  "asOf": "2026-12-01",
-  "collectedAt": "2026-12-01T14:31:58.525Z",
+  "asOf": "2026-12-02",
+  "collectedAt": "2026-12-02T08:35:08.346Z",
   "window": {
-    "start": "2026-12-01",
-    "end": "2026-12-14",
+    "start": "2026-12-02",
+    "end": "2026-12-15",
     "timeZone": "America/Chicago"
   },
   "area": {
@@ -14,9 +14,9 @@
   "coverage": {
     "EstateSales.net": {
       "status": "reached",
-      "detail": "Read the public sale sitemap. Checked 40/40 local candidate details.",
-      "candidates": 32,
-      "included": 26
+      "detail": "Read the public sale sitemap. Checked 49/49 local candidate details.",
+      "candidates": 36,
+      "included": 30
     },
     "EstateSales.org": {
       "status": "reached",
@@ -38,10 +38,10 @@
     }
   },
   "counts": {
-    "candidates": 43,
-    "listings": 37,
-    "sales": 26,
-    "duplicates": 11,
+    "candidates": 47,
+    "listings": 41,
+    "sales": 31,
+    "duplicates": 10,
     "outsideRadius": 6,
     "unlocatedListings": 0
   },
@@ -49,14 +49,66 @@
   "geocodingNotes": [],
   "sales": [
     {
+      "id": "d002c4ee5b8780a8",
+      "title": "“Holiday Pickin’ Party!”",
+      "company": "Country mouse City mouse Estate Sales",
+      "streetAddress": "808 Upper Station Camp Creek Road",
+      "city": "Cottontown",
+      "state": "TN",
+      "zip": "37048",
+      "addressHidden": false,
+      "sessions": [
+        {
+          "date": "2026-12-02",
+          "start": "10:00",
+          "end": "14:00"
+        }
+      ],
+      "sources": [
+        {
+          "name": "EstateSales.net",
+          "url": "https://www.estatesales.net/TN/Cottontown/37048/5170653"
+        }
+      ],
+      "categories": [],
+      "contactPhone": "(615) 268-5921",
+      "contactUrl": "http://www.countrymousecitymouseestatesales.com",
+      "photoCount": 61,
+      "photoUrls": [
+        "https://picturescdn.estatesales.net/5170653/1-1/af09b916-40a7-44a1-8b5c-8143d89c20ce.jpg",
+        "https://picturescdn.estatesales.net/5170653/1-1/21a8ef81-1790-4390-abbc-f472634b9694.jpg",
+        "https://picturescdn.estatesales.net/5170653/1-1/ec486a53-3f28-4514-843b-3cf43905e746.jpg",
+        "https://picturescdn.estatesales.net/5170653/1-1/54ae7380-a0a9-4e6b-a467-f4ec242c0c2f.jpg",
+        "https://picturescdn.estatesales.net/5170653/1-1/ccfc5f23-042a-41c2-abe7-c54aa6c67404.jpg",
+        "https://picturescdn.estatesales.net/5170653/1-1/4a55cb61-c481-405e-b16a-44338f5a0af8.jpg",
+        "https://picturescdn.estatesales.net/5170653/1-1/81d8f11d-787e-4368-8b9d-c33373e4835e.jpg",
+        "https://picturescdn.estatesales.net/5170653/1-1/815e3e36-9554-457d-b5ec-d470af2377e4.jpg",
+        "https://picturescdn.estatesales.net/5170653/1-1/e8cc065c-3d70-43f4-bcf7-6f40c013dd51.jpg",
+        "https://picturescdn.estatesales.net/5170653/1-1/b81577b9-4676-437e-ae96-efc67578275a.jpg",
+        "https://picturescdn.estatesales.net/5170653/1-1/d0436cf3-a292-44ac-9e7e-de8190fd1884.jpg",
+        "https://picturescdn.estatesales.net/5170653/1-1/afd473e9-4840-4929-9ff8-f23795737ee0.jpg"
+      ],
+      "digRating": "Worth a Look",
+      "ratingReasons": [
+        "61 photos"
+      ],
+      "photoKeywords": [
+        "clothing"
+      ],
+      "contentsLine": "Clothing.",
+      "lat": 36.4143095,
+      "lng": -86.570966,
+      "approximate": false
+    },
+    {
       "id": "03403af350b1af68",
       "title": "December in Donelson (please read description)",
       "company": "Rooms And Boards Estate Sales",
-      "streetAddress": null,
+      "streetAddress": "124 Cumberland Trace",
       "city": "Nashville",
       "state": "TN",
       "zip": "37214",
-      "addressHidden": true,
+      "addressHidden": false,
       "sessions": [
         {
           "date": "2026-12-02",
@@ -117,19 +169,19 @@
         "rugs"
       ],
       "contentsLine": "Furniture, vehicles, kitchen, clothing and china.",
-      "lat": 36.130938,
-      "lng": -86.6754191,
-      "approximate": true
+      "lat": 36.192456,
+      "lng": -86.671378,
+      "approximate": false
     },
     {
       "id": "e3aab00466583a3a",
       "title": "“Lakefront Living” Old Hickory Estate Sale!",
-      "company": "Marigold Estate Sales - TN",
-      "streetAddress": null,
-      "city": "Old Hickory",
+      "company": "Marigold Estate Sales",
+      "streetAddress": "829 Hunters Hill Trce",
+      "city": "Nashville",
       "state": "TN",
       "zip": "37138",
-      "addressHidden": true,
+      "addressHidden": false,
       "sessions": [
         {
           "date": "2026-12-03",
@@ -158,26 +210,26 @@
         }
       ],
       "categories": [],
-      "contactPhone": "6152199371",
-      "contactUrl": "http://www.marigoldestatesalestn.net",
-      "photoCount": 897,
+      "contactPhone": "(615) 219-9371",
+      "contactUrl": "https://estatesales.org/estate-sale-companies/marigold-estate-sales-24767",
+      "photoCount": 948,
       "photoUrls": [
-        "https://picturescdn.estatesales.net/5156940/1-1/8f99aa74-659b-42d9-8a7e-62a30e0eaefe.jpg",
-        "https://picturescdn.estatesales.net/5156940/1-1/bc35419e-e446-46f8-b74b-ed4f60ce3fde.jpg",
-        "https://picturescdn.estatesales.net/5156940/1-1/7edf3e2c-9819-4277-b1fe-ee2609cf72bb.jpg",
-        "https://picturescdn.estatesales.net/5156940/1-1/7fc80455-2d52-4416-a1e0-68967ed104d7.jpg",
-        "https://picturescdn.estatesales.net/5156940/1-1/2687d3b2-7037-4b11-8e00-0618d42cb25d.jpg",
-        "https://picturescdn.estatesales.net/5156940/1-1/7906beb3-3523-4fb6-ba43-41db9c9d6623.jpg",
-        "https://picturescdn.estatesales.net/5156940/1-1/6d0b8ee2-7779-4e74-8121-71b8e88f340b.jpg",
-        "https://picturescdn.estatesales.net/5156940/1-1/23fc545c-fed3-4373-831e-3218a237c700.jpg",
-        "https://picturescdn.estatesales.net/5156940/1-1/9bd5af32-07b0-4c05-b47b-ab8c333775c0.jpg",
-        "https://picturescdn.estatesales.net/5156940/1-1/afe903d1-7983-4120-83df-f3d325df1dbc.jpg",
-        "https://picturescdn.estatesales.net/5156940/1-1/ce57a560-8071-433a-9760-6b350ed7c4e9.jpg",
-        "https://picturescdn.estatesales.net/5156940/1-1/15c7ddf8-7866-4386-911d-ca64d7e7243d.jpg"
+        "https://eso-cdn.tlcdn.workers.dev/s-2475939-jozwppei7t9hdnl4.jpg",
+        "https://eso-cdn.tlcdn.workers.dev/s-2475939-7ghmpw6n27z4uork.jpg",
+        "https://eso-cdn.tlcdn.workers.dev/s-2475939-hspy6t5mfuzutgnx.jpg",
+        "https://eso-cdn.tlcdn.workers.dev/s-2475939-olkukq2uv0v2m6hx.jpg",
+        "https://eso-cdn.tlcdn.workers.dev/s-2475939-uxohwgi3otagyefi.jpg",
+        "https://eso-cdn.tlcdn.workers.dev/s-2475939-l99mt3hvep3yd6gf.jpg",
+        "https://eso-cdn.tlcdn.workers.dev/s-2475939-e6ahbkg7mytnbpaq.jpg",
+        "https://eso-cdn.tlcdn.workers.dev/s-2475939-8nn2tofhc7w24je4.jpg",
+        "https://eso-cdn.tlcdn.workers.dev/s-2475939-9pghtybwke1nzd9w.jpg",
+        "https://eso-cdn.tlcdn.workers.dev/s-2475939-6yl5qkjjfy6rdcvz.jpg",
+        "https://eso-cdn.tlcdn.workers.dev/s-2475939-hwt3ei55d0e6t42h.jpg",
+        "https://eso-cdn.tlcdn.workers.dev/s-2475939-prubcm4ohikdv27f.jpg"
       ],
       "digRating": "Deep Dig",
       "ratingReasons": [
-        "897 photos",
+        "948 photos",
         "tools, furniture and vinyl & records in the listing",
         "runs 3 days"
       ],
@@ -186,12 +238,14 @@
         "furniture",
         "vinyl & records",
         "collectibles",
+        "vehicles",
         "kitchen",
         "books",
+        "electronics",
         "toys & games",
         "pianos"
       ],
-      "contentsLine": "Tools, furniture, vinyl & records, collectibles and kitchen.",
+      "contentsLine": "Tools, furniture, vinyl & records, collectibles and vehicles.",
       "lat": 36.2275854,
       "lng": -86.6201971,
       "approximate": true
@@ -237,7 +291,7 @@
       ],
       "contactPhone": "(615) 300-7615",
       "contactUrl": "https://estatesales.org/estate-sale-companies/collectors-estate-sales-24083",
-      "photoCount": 169,
+      "photoCount": 184,
       "photoUrls": [
         "https://eso-cdn.tlcdn.workers.dev/s-2475966-xrvgfi3s0yzsqfv8.webp",
         "https://picturescdn.estatesales.net/5176125/1-1/6b33e032-ef3c-4f4f-b709-9969ba5c7691.jpg",
@@ -254,7 +308,7 @@
       ],
       "digRating": "Deep Dig",
       "ratingReasons": [
-        "169 photos",
+        "184 photos",
         "furniture, collectibles and clothing in the listing",
         "runs 3 days"
       ],
@@ -271,6 +325,65 @@
       "contentsLine": "Furniture, collectibles, clothing, books and art.",
       "lat": 35.9796806,
       "lng": -86.8992191,
+      "approximate": true
+    },
+    {
+      "id": "9a47e76ce35b0bb6",
+      "title": "Getting out of the junk business sale",
+      "company": null,
+      "streetAddress": null,
+      "city": "Mount Juliet",
+      "state": "TN",
+      "zip": "37122",
+      "addressHidden": true,
+      "sessions": [
+        {
+          "date": "2026-12-03",
+          "start": "09:00",
+          "end": "16:00"
+        },
+        {
+          "date": "2026-12-04",
+          "start": "09:00",
+          "end": "16:00"
+        },
+        {
+          "date": "2026-12-05",
+          "start": "09:00",
+          "end": "16:00"
+        }
+      ],
+      "sources": [
+        {
+          "name": "EstateSales.net",
+          "url": "https://www.estatesales.net/TN/Mount-Juliet/37122/5177304"
+        }
+      ],
+      "categories": [],
+      "contactPhone": "6154266549",
+      "photoCount": 44,
+      "photoUrls": [
+        "https://picturescdn.estatesales.net/5177304/1-1/1c0cbc53-2bf9-44c7-b951-e6f20218f96c.jpg",
+        "https://picturescdn.estatesales.net/5177304/1-1/b4109c87-b977-4534-a8d9-7273fd16b368.jpg",
+        "https://picturescdn.estatesales.net/5177304/1-1/b589b401-691f-4095-b62e-ceb8baf31478.jpg",
+        "https://picturescdn.estatesales.net/5177304/1-1/fc240835-7fe0-4a77-9409-3699c3a6f655.jpg",
+        "https://picturescdn.estatesales.net/5177304/1-1/ff8c609a-98e2-4da4-af61-38be95baca29.jpg",
+        "https://picturescdn.estatesales.net/5177304/1-1/88028dd1-e258-4c76-a8b5-d3c11a83c952.jpg",
+        "https://picturescdn.estatesales.net/5177304/1-1/ea4c238d-038b-4d80-a6f7-3c3bec4b0f17.jpg",
+        "https://picturescdn.estatesales.net/5177304/1-1/a9321b94-c520-455f-8237-22103020425e.jpg",
+        "https://picturescdn.estatesales.net/5177304/1-1/69a7eb0c-e606-4f28-bd8c-81eacf356204.jpg",
+        "https://picturescdn.estatesales.net/5177304/1-1/d066d411-97ca-4a14-9527-b8e29ab82b4a.jpg",
+        "https://picturescdn.estatesales.net/5177304/1-1/4f0274c1-1ab9-4228-b90b-5aefa6106b9b.jpg",
+        "https://picturescdn.estatesales.net/5177304/1-1/9b98ff1f-6691-43a0-9207-93800ef9e7e7.jpg"
+      ],
+      "digRating": "Deep Dig",
+      "ratingReasons": [
+        "44 photos",
+        "runs 3 days"
+      ],
+      "photoKeywords": [],
+      "lat": 36.1843077,
+      "lng": -86.4967726,
       "approximate": true
     },
     {
@@ -355,6 +468,56 @@
       ],
       "contentsLine": "Dolls and gnome figurines fill a table and dresser. A grandfather clock stands beside a red and green toy train.",
       "photoRead": true
+    },
+    {
+      "id": "c2cede56a5496a82",
+      "title": "Packed Estate Sale in the home of a Retired Antique Dealer and Sunglasses dealer!!",
+      "company": "New Life Estate Sales",
+      "streetAddress": null,
+      "city": "Fairview",
+      "state": "TN",
+      "zip": "37062",
+      "addressHidden": true,
+      "sessions": [
+        {
+          "date": "2026-12-03",
+          "start": "10:00",
+          "end": "16:00"
+        },
+        {
+          "date": "2026-12-04",
+          "start": "10:00",
+          "end": "16:00"
+        },
+        {
+          "date": "2026-12-05",
+          "start": "10:00",
+          "end": "16:00"
+        }
+      ],
+      "sources": [
+        {
+          "name": "EstateSales.net",
+          "url": "https://www.estatesales.net/TN/Fairview/37062/5179320"
+        }
+      ],
+      "categories": [],
+      "contactPhone": "(615) 739-4496",
+      "contactUrl": "https://newlifeestatesales.com/",
+      "photoCount": 0,
+      "digRating": "Slim Pickings",
+      "ratingReasons": [
+        "runs 3 days",
+        "no photos in the listing",
+        "few details in the listing"
+      ],
+      "photoKeywords": [
+        "antiques"
+      ],
+      "contentsLine": "Antiques.",
+      "lat": 35.9785908,
+      "lng": -87.1288528,
+      "approximate": true
     },
     {
       "id": "fa0dff904baa0be1",
@@ -458,7 +621,7 @@
         }
       ],
       "categories": [],
-      "photoCount": 40,
+      "photoCount": 44,
       "photoUrls": [
         "https://picturescdn.estatesales.net/5157318/1-1/edf92468-52f7-41cd-8949-258d0744b49a.jpg",
         "https://picturescdn.estatesales.net/5157318/1-1/e6f2cd5d-d291-47de-97e9-c55adf8db6f6.jpg",
@@ -475,7 +638,7 @@
       ],
       "digRating": "Deep Dig",
       "ratingReasons": [
-        "40 photos",
+        "44 photos",
         "furniture, vinyl & records and collectibles in the listing",
         "runs 3 days"
       ],
@@ -526,7 +689,7 @@
       ],
       "contactPhone": "(615) 505-1543",
       "contactUrl": "https://www.estatesales.net/companies/TN/Lebanon/37090/172721",
-      "photoCount": 141,
+      "photoCount": 148,
       "photoUrls": [
         "https://picturescdn.estatesales.net/5173326/1-1/ea885d5a-a1a3-4af5-8c5c-c802ea01c254.jpg",
         "https://picturescdn.estatesales.net/5173326/1-1/31c4033c-d52e-4ee6-b81f-fd09e33b3221.jpg",
@@ -537,13 +700,13 @@
         "https://picturescdn.estatesales.net/5173326/1-1/e50b0a51-5ee2-4b78-8175-ad56fbf0cc74.jpg",
         "https://picturescdn.estatesales.net/5173326/1-1/ad47be7a-bb8f-4a2f-b134-97ca9d2366d3.jpg",
         "https://picturescdn.estatesales.net/5173326/1-1/701fff76-98e7-4327-bd7b-839f3593daf2.jpg",
-        "https://picturescdn.estatesales.net/5173326/1-1/bb1f1dd2-0f5e-4c13-8d04-fd011ea2acfe.jpg",
-        "https://picturescdn.estatesales.net/5173326/1-1/f62043bf-c7df-4864-a232-02e62f6a9c92.jpg",
-        "https://picturescdn.estatesales.net/5173326/1-1/88a4801d-ab4c-4a25-8212-9ce35f3a8e87.jpg"
+        "https://picturescdn.estatesales.net/5173326/1-1/1935e6f6-b7f5-4690-b0d9-cb781143d343.jpg",
+        "https://picturescdn.estatesales.net/5173326/1-1/f1f52c8b-0f5d-479a-b951-164c2c71d21b.jpg",
+        "https://picturescdn.estatesales.net/5173326/1-1/65df66f8-b080-45ea-8d96-d00001c462fd.jpg"
       ],
       "digRating": "Deep Dig",
       "ratingReasons": [
-        "141 photos",
+        "148 photos",
         "furniture, jewelry and vehicles in the listing"
       ],
       "lat": 36.1166075,
@@ -634,7 +797,7 @@
     },
     {
       "id": "182d42bd2a5071b8",
-      "title": "Franklin Moving Sale",
+      "title": "BIG 2 Day Franklin Sale",
       "company": "Busy Bee Moving Sales",
       "streetAddress": null,
       "city": "Franklin",
@@ -662,24 +825,24 @@
       "categories": [],
       "contactPhone": "5127882533",
       "contactUrl": "http://www.busybeemovingsales.com",
-      "photoCount": 39,
+      "photoCount": 576,
       "photoUrls": [
         "https://picturescdn.estatesales.net/5142282/1-1/ee08436a-c3f7-4d04-a7e3-06b58792466d.jpg",
-        "https://picturescdn.estatesales.net/5142282/1-1/d5b16d34-43bf-4afe-bc2d-51cc37d6bcab.jpg",
-        "https://picturescdn.estatesales.net/5142282/1-1/0e53ae00-3927-42bc-94d0-09f06fd60b70.jpg",
-        "https://picturescdn.estatesales.net/5142282/1-1/77c9f072-fb29-4b11-a025-5d86217cc07d.jpg",
-        "https://picturescdn.estatesales.net/5142282/1-1/dd5bb485-f14b-4e45-9a39-8f0796d12474.jpg",
-        "https://picturescdn.estatesales.net/5142282/1-1/41e89aca-22ce-43cf-9da4-7d2ee5086298.jpg",
-        "https://picturescdn.estatesales.net/5142282/1-1/fa6ae05d-1907-4c52-adc4-571b032194c7.jpg",
-        "https://picturescdn.estatesales.net/5142282/1-1/29f2f42f-75c6-4029-b5a7-ccfb59ab99cc.jpg",
-        "https://picturescdn.estatesales.net/5142282/1-1/1a38f614-d81f-45a0-8338-425e789ebc02.jpg",
-        "https://picturescdn.estatesales.net/5142282/1-1/fb657764-4420-4a27-acd0-a4764d72bd36.jpg",
-        "https://picturescdn.estatesales.net/5142282/1-1/c2740e86-0f18-40b4-bffa-561059469d35.jpg",
-        "https://picturescdn.estatesales.net/5142282/1-1/9cbfa840-62d1-4a16-b131-f4e4d76fe0d0.jpg"
+        "https://picturescdn.estatesales.net/5142282/1-1/f7cc5fa4-6d7d-48e4-a99d-2c0883d7e7b7.jpg",
+        "https://picturescdn.estatesales.net/5142282/1-1/87ae1676-4660-4877-b9cc-10322666ee35.jpg",
+        "https://picturescdn.estatesales.net/5142282/1-1/704caf5c-1ab8-4f5b-adbd-fc3c8ec82d5a.jpg",
+        "https://picturescdn.estatesales.net/5142282/1-1/2184676d-5be5-4200-9ff7-aefe4a61a56e.jpg",
+        "https://picturescdn.estatesales.net/5142282/1-1/4233a0f2-6f0c-4589-960e-dd034582ed29.jpg",
+        "https://picturescdn.estatesales.net/5142282/1-1/c72bcdef-68e5-4a5a-969b-1a1816e7071a.jpg",
+        "https://picturescdn.estatesales.net/5142282/1-1/c48819d7-aa30-4862-9979-d8f2f32381bc.jpg",
+        "https://picturescdn.estatesales.net/5142282/1-1/dc5caf15-c49c-4ba0-ba11-ce28403b8693.jpg",
+        "https://picturescdn.estatesales.net/5142282/1-1/7f9f0ba8-248b-4bd0-9e9e-c17f4a35eab1.jpg",
+        "https://picturescdn.estatesales.net/5142282/1-1/a3cd2378-6477-4f85-9bcb-ea653afed9d9.jpg",
+        "https://picturescdn.estatesales.net/5142282/1-1/ecdcc0d3-d50b-4865-b961-5398a51d5c19.jpg"
       ],
       "digRating": "Worth a Look",
       "ratingReasons": [
-        "39 photos"
+        "576 photos"
       ],
       "lat": 35.9062737,
       "lng": -86.8682941,
@@ -763,6 +926,77 @@
       "photoRead": true
     },
     {
+      "id": "ccfa900fcc680eaf",
+      "title": "A True Antique Lover’s Delight! | Donelson Area Estate Sale | Dec 4th – 6th",
+      "company": "Blvd Estate Sales",
+      "streetAddress": null,
+      "city": "Nashville",
+      "state": "TN",
+      "zip": "37214",
+      "addressHidden": true,
+      "sessions": [
+        {
+          "date": "2026-12-04",
+          "start": "10:00",
+          "end": "14:00"
+        },
+        {
+          "date": "2026-12-05",
+          "start": "10:00",
+          "end": "14:00"
+        },
+        {
+          "date": "2026-12-06",
+          "start": "10:00",
+          "end": "14:00"
+        }
+      ],
+      "sources": [
+        {
+          "name": "EstateSales.net",
+          "url": "https://www.estatesales.net/TN/Nashville/37214/5178912"
+        }
+      ],
+      "categories": [],
+      "contactUrl": "https://www.blvdestatesales.com",
+      "photoCount": 64,
+      "photoUrls": [
+        "https://picturescdn.estatesales.net/5178912/1-1/e530ff4b-6f76-4ece-90c1-a7c5d31bf75d.jpg",
+        "https://picturescdn.estatesales.net/5178912/1-1/30a0aa39-ecdf-41a4-9d13-ebf0da57e719.jpg",
+        "https://picturescdn.estatesales.net/5178912/1-1/322f3d3a-1be4-4d86-b9e9-c3ea13ac9cce.jpg",
+        "https://picturescdn.estatesales.net/5178912/1-1/3df35c86-f856-4c1e-8937-5277de51c19f.jpg",
+        "https://picturescdn.estatesales.net/5178912/1-1/096b9edc-eaa1-4c93-8fb3-9607115b5b3c.jpg",
+        "https://picturescdn.estatesales.net/5178912/1-1/a6d88aa0-9839-4c95-b1b2-54adc27ce653.jpg",
+        "https://picturescdn.estatesales.net/5178912/1-1/bca22913-ea6d-4947-a733-1bb35f78d6f3.jpg",
+        "https://picturescdn.estatesales.net/5178912/1-1/afa42e66-2f0b-4d24-b0bc-217cb61613aa.jpg",
+        "https://picturescdn.estatesales.net/5178912/1-1/40545518-d0ff-450d-84e9-409e022c39ee.jpg",
+        "https://picturescdn.estatesales.net/5178912/1-1/894ee0cf-83e2-4bf1-b251-59d2cf9ebd8b.jpg",
+        "https://picturescdn.estatesales.net/5178912/1-1/d7094dbb-b9b7-4910-a2d4-9c3430563947.jpg",
+        "https://picturescdn.estatesales.net/5178912/1-1/af650adf-d2dc-489f-b766-a15d42fdd354.jpg"
+      ],
+      "digRating": "Deep Dig",
+      "ratingReasons": [
+        "64 photos",
+        "furniture, collectibles and kitchen in the listing",
+        "runs 3 days"
+      ],
+      "photoKeywords": [
+        "furniture",
+        "collectibles",
+        "kitchen",
+        "clothing",
+        "crystal",
+        "antiques",
+        "lamps",
+        "mirrors",
+        "silver"
+      ],
+      "contentsLine": "Furniture, collectibles, kitchen, clothing and crystal.",
+      "lat": 36.130938,
+      "lng": -86.6754191,
+      "approximate": true
+    },
+    {
       "id": "732437c812514505",
       "title": "Vintage Treasures",
       "company": "A Daisy A Day Estate Sales",
@@ -792,7 +1026,7 @@
       "categories": [],
       "contactPhone": "6156336780",
       "contactUrl": "http://www.adaisyadayvintage.com",
-      "photoCount": 150,
+      "photoCount": 168,
       "photoUrls": [
         "https://picturescdn.estatesales.net/5171322/1-1/c4b55f4a-0b10-4ee9-bad5-4259be02809b.jpg",
         "https://picturescdn.estatesales.net/5171322/1-1/a6d594e2-2f27-45c6-af4d-0c6df2c963f5.jpg",
@@ -809,7 +1043,7 @@
       ],
       "digRating": "Worth a Look",
       "ratingReasons": [
-        "150 photos"
+        "168 photos"
       ],
       "lat": 36.3845475,
       "lng": -86.4611459,
@@ -858,7 +1092,7 @@
       "categories": [],
       "contactPhone": "(615) 202-8401",
       "contactUrl": "https://estatesalesbysheila.com/",
-      "photoCount": 398,
+      "photoCount": 414,
       "photoUrls": [
         "https://picturescdn.estatesales.net/5154174/1-1/2b1ee25f-8717-4399-9af8-5eed88bb2e23.jpg",
         "https://picturescdn.estatesales.net/5154174/1-1/76902596-ea50-47f1-9ba7-08f6f55e9ef0.jpg",
@@ -875,7 +1109,7 @@
       ],
       "digRating": "Deep Dig",
       "ratingReasons": [
-        "398 photos",
+        "414 photos",
         "tools, furniture and art in the listing"
       ],
       "lat": 35.997952,
@@ -925,7 +1159,7 @@
       "categories": [],
       "contactPhone": "(615) 202-8401",
       "contactUrl": "https://estatesalesbysheila.com/",
-      "photoCount": 134,
+      "photoCount": 202,
       "photoUrls": [
         "https://picturescdn.estatesales.net/5142798/1-1/c29712ba-34a6-4290-8d8a-11b232ffa04d.jpg",
         "https://picturescdn.estatesales.net/5142798/1-1/a91ebf99-b816-4e67-a7f3-458d45809cd8.jpg",
@@ -942,7 +1176,7 @@
       ],
       "digRating": "Deep Dig",
       "ratingReasons": [
-        "134 photos",
+        "202 photos",
         "furniture, collectibles and kitchen in the listing"
       ],
       "lat": 36.1442382,
@@ -990,12 +1224,24 @@
       "categories": [],
       "contactPhone": "(615) 202-8401",
       "contactUrl": "https://estatesalesbysheila.com/",
-      "photoCount": 1,
+      "photoCount": 264,
       "photoUrls": [
-        "https://eso-cdn.tlcdn.workers.dev/s-2471422-9heoktknx2irnahy.webp"
+        "https://picturescdn.estatesales.net/5142771/1-1/1748dede-6aa5-4086-8bbc-31fd22ba4bb7.jpg",
+        "https://picturescdn.estatesales.net/5142771/1-1/156b0adb-8a0a-4137-9f68-0aaaeba90c04.jpg",
+        "https://picturescdn.estatesales.net/5142771/1-1/e5739908-e4c1-4a91-b684-31642f64e6de.jpg",
+        "https://picturescdn.estatesales.net/5142771/1-1/f7b1d9c8-5194-4c53-934a-2276401294d8.jpg",
+        "https://picturescdn.estatesales.net/5142771/1-1/7fd17cf4-ecd0-44bf-9d5d-a372a832e50a.jpg",
+        "https://picturescdn.estatesales.net/5142771/1-1/e1b0a482-f0df-426f-9039-03243ca112bc.jpg",
+        "https://picturescdn.estatesales.net/5142771/1-1/8d27b083-6902-48ad-b3e8-681108c4c021.jpg",
+        "https://picturescdn.estatesales.net/5142771/1-1/e4a23939-226c-4533-a289-5b8cfdaf88c9.jpg",
+        "https://picturescdn.estatesales.net/5142771/1-1/addf1da9-51eb-421b-8ec5-bfe3c8e5792d.jpg",
+        "https://picturescdn.estatesales.net/5142771/1-1/13bdf46f-4d11-4355-b8ae-21441e29c453.jpg",
+        "https://picturescdn.estatesales.net/5142771/1-1/55b61a59-153c-41be-af7e-d057644fef27.jpg",
+        "https://picturescdn.estatesales.net/5142771/1-1/1a440118-475c-4719-8f41-907e1da2811d.jpg"
       ],
-      "digRating": "Worth a Look",
+      "digRating": "Deep Dig",
       "ratingReasons": [
+        "264 photos",
         "furniture, kitchen and books in the listing"
       ],
       "lat": 36.1166075,
@@ -1012,7 +1258,7 @@
     {
       "id": "8142ed7cca66908e",
       "title": "WONDERFUL WESTHAVEN ESTATE SALE!!!",
-      "company": "Estate Sales By Sheila",
+      "company": "ESTATE SALES BY SHEILA",
       "streetAddress": null,
       "city": "Franklin",
       "state": "TN",
@@ -1034,15 +1280,11 @@
         {
           "name": "EstateSales.org",
           "url": "https://estatesales.org/estate-sales/tn/franklin/37064/wonderful-westhaven-estate-sale-2474196"
-        },
-        {
-          "name": "EstateSales.net",
-          "url": "https://www.estatesales.net/TN/Franklin/37064/5077470"
         }
       ],
       "categories": [],
       "contactPhone": "(615) 202-8401",
-      "contactUrl": "https://estatesalesbysheila.com/",
+      "contactUrl": "https://estatesales.org/estate-sale-companies/estate-sales-by-sheila-8929",
       "photoCount": 1,
       "photoUrls": [
         "https://eso-cdn.tlcdn.workers.dev/s-2474196-ol9o6u3kvti7e76f.webp"
@@ -1102,7 +1344,7 @@
       ],
       "contactPhone": "(404) 259-2618",
       "contactUrl": "https://www.estatesales.net/companies/TN/Nashville/37209/173489",
-      "photoCount": 529,
+      "photoCount": 562,
       "photoUrls": [
         "https://picturescdn.estatesales.net/5174367/1-1/cbde03f3-2567-412c-856b-5c64d54deba3.jpg",
         "https://picturescdn.estatesales.net/5174367/1-1/1a10f65d-61ae-4597-93a1-345c2f1f0e10.jpg",
@@ -1119,7 +1361,7 @@
       ],
       "digRating": "Deep Dig",
       "ratingReasons": [
-        "529 photos",
+        "562 photos",
         "tools, furniture and collectibles in the listing",
         "runs 3 days"
       ],
@@ -1138,6 +1380,78 @@
       "contentsLine": "Tools, furniture, collectibles, vehicles and kitchen.",
       "lat": 36.0663164,
       "lng": -86.9456557,
+      "approximate": true
+    },
+    {
+      "id": "94572a97665f58fa",
+      "title": "“Holiday Wrap Up!”",
+      "company": "Country mouse City mouse Estate Sales",
+      "streetAddress": null,
+      "city": "Mount Juliet",
+      "state": "TN",
+      "zip": "37122",
+      "addressHidden": true,
+      "sessions": [
+        {
+          "date": "2026-12-09",
+          "start": "10:00",
+          "end": "14:00"
+        },
+        {
+          "date": "2026-12-10",
+          "start": "10:00",
+          "end": "14:00"
+        },
+        {
+          "date": "2026-12-11",
+          "start": "10:00",
+          "end": "14:00"
+        },
+        {
+          "date": "2026-12-12",
+          "start": "10:00",
+          "end": "14:00"
+        }
+      ],
+      "sources": [
+        {
+          "name": "EstateSales.net",
+          "url": "https://www.estatesales.net/TN/Mount-Juliet/37122/5177682"
+        }
+      ],
+      "categories": [],
+      "contactPhone": "(615) 268-5921",
+      "contactUrl": "http://www.countrymousecitymouseestatesales.com",
+      "photoCount": 185,
+      "photoUrls": [
+        "https://picturescdn.estatesales.net/5177682/1-1/59b35bac-39ab-4a90-813b-e512084f5dc5.jpg",
+        "https://picturescdn.estatesales.net/5177682/1-1/43208658-c489-4603-853b-a00cb168641e.jpg",
+        "https://picturescdn.estatesales.net/5177682/1-1/fbd1ea14-741b-4d50-8d32-452a5e4e25d8.jpg",
+        "https://picturescdn.estatesales.net/5177682/1-1/dd1c5491-2d10-4182-a156-6d5f5a05ef07.jpg",
+        "https://picturescdn.estatesales.net/5177682/1-1/4d66db57-4caa-4a56-9bae-07af839d73f8.jpg",
+        "https://picturescdn.estatesales.net/5177682/1-1/b0d073aa-677e-4084-a7a5-c995e4089f31.jpg",
+        "https://picturescdn.estatesales.net/5177682/1-1/b428ea99-8eb0-46ae-9f92-1702369c4b9b.jpg",
+        "https://picturescdn.estatesales.net/5177682/1-1/fe88685b-52e2-4e35-9a83-ae3e630fdd60.jpg",
+        "https://picturescdn.estatesales.net/5177682/1-1/2456abbe-1e45-44fb-b8c4-0018365b6202.jpg",
+        "https://picturescdn.estatesales.net/5177682/1-1/ca8c94a3-3442-4da4-8fab-83fafcff99e0.jpg",
+        "https://picturescdn.estatesales.net/5177682/1-1/04d4eae6-d867-4687-9109-41599be96c30.jpg",
+        "https://picturescdn.estatesales.net/5177682/1-1/4e4ee0ed-2070-4fcd-aa67-bd4b0a8574d9.jpg"
+      ],
+      "digRating": "Deep Dig",
+      "ratingReasons": [
+        "185 photos",
+        "furniture, clothing and toys & games in the listing",
+        "runs 4 days"
+      ],
+      "photoKeywords": [
+        "furniture",
+        "clothing",
+        "toys & games",
+        "china"
+      ],
+      "contentsLine": "Furniture, clothing, toys & games and china.",
+      "lat": 36.1843077,
+      "lng": -86.4967726,
       "approximate": true
     },
     {
@@ -1299,12 +1613,12 @@
       "categories": [],
       "contactPhone": "(615) 569-4734",
       "contactUrl": "http://www.busybeemovingsales.com",
-      "photoCount": 247,
+      "photoCount": 480,
       "photoUrls": [
         "https://picturescdn.estatesales.net/5167590/1-1/2e75b9d0-18f2-41d6-8186-3451b6b303a6.jpg",
         "https://picturescdn.estatesales.net/5167590/1-1/8798cc4d-bfec-4f24-93c2-137e7a2d9a7e.jpg",
-        "https://picturescdn.estatesales.net/5167590/1-1/d339f9ad-83a1-4567-ba59-e398d3cf417e.jpg",
         "https://picturescdn.estatesales.net/5167590/1-1/738f2531-7f5a-438f-beee-a4b904950034.jpg",
+        "https://picturescdn.estatesales.net/5167590/1-1/09d8c9e1-3822-4f10-8f22-2f357fd59917.jpg",
         "https://picturescdn.estatesales.net/5167590/1-1/c0d13862-ce1d-4c2a-9937-0f2c84db4755.jpg",
         "https://picturescdn.estatesales.net/5167590/1-1/d9a74c60-b00f-4c49-a628-0401897816be.jpg",
         "https://picturescdn.estatesales.net/5167590/1-1/3ee8ed0b-23a6-41be-901e-f5bfb1540cdd.jpg",
@@ -1316,7 +1630,7 @@
       ],
       "digRating": "Deep Dig",
       "ratingReasons": [
-        "247 photos",
+        "480 photos",
         "tools, furniture and collectibles in the listing",
         "runs 3 days"
       ],
@@ -1732,23 +2046,24 @@
       "categories": [],
       "contactPhone": "(615) 202-8401",
       "contactUrl": "https://estatesalesbysheila.com/",
-      "photoCount": 10,
+      "photoCount": 316,
       "photoUrls": [
-        "https://picturescdn.estatesales.net/5154195/1-1/ea7dbdf0-17dd-4c9c-ac60-c640b4fb71b7.jpg",
-        "https://picturescdn.estatesales.net/5154195/4-1/e47b4111-4a9f-4b1a-8fbf-fd7b943dc031.jpg",
-        "https://picturescdn.estatesales.net/5154195/1-1/2ca2feaa-93db-4233-9f7c-fd08f5ed44b9.jpg",
-        "https://picturescdn.estatesales.net/5154195/1-1/a4dd27fe-5f3b-44d5-9ddc-800802354c6c.jpg",
-        "https://picturescdn.estatesales.net/5154195/1-1/f17fd129-1395-46c3-87b3-416428d9d55a.jpg",
-        "https://picturescdn.estatesales.net/5154195/1-1/cfcf479d-f450-4e63-a173-894bc0ae66ec.jpg",
-        "https://picturescdn.estatesales.net/5154195/1-1/c4fca35d-5848-45e7-bc1a-010299cdd709.jpg",
-        "https://picturescdn.estatesales.net/5154195/1-1/d57627c0-1871-4516-9026-e0f5ac24508d.jpg",
-        "https://picturescdn.estatesales.net/5154195/1-1/e3767947-8d43-4eb4-b9d2-259f31b9bad3.jpg",
-        "https://picturescdn.estatesales.net/5154195/1-1/a1e7f447-a429-4b90-ac67-6bb7358e2def.jpg",
-        "https://eso-cdn.tlcdn.workers.dev/s-2472918-z5yjguirupy87jyj.webp"
+        "https://picturescdn.estatesales.net/5154195/1-1/074c3d3d-53eb-45c6-bbae-9d85b3d753cc.jpg",
+        "https://picturescdn.estatesales.net/5154195/1-1/55f7ccdf-7c23-4b18-9d26-fc1715180293.jpg",
+        "https://picturescdn.estatesales.net/5154195/1-1/46c2576e-d857-4a95-94da-fdc18cb0ba82.jpg",
+        "https://picturescdn.estatesales.net/5154195/1-1/5661203f-e85a-4f4d-a2d5-09d7c018b2dd.jpg",
+        "https://picturescdn.estatesales.net/5154195/1-1/2c4f6e16-1a55-4ded-b0fc-bfe6ce9aa74e.jpg",
+        "https://picturescdn.estatesales.net/5154195/1-1/90675cf7-e6a4-4999-8d3b-8a783c2c950d.jpg",
+        "https://picturescdn.estatesales.net/5154195/1-1/9c2d88b3-0ada-440e-9089-9f0572f2cdc9.jpg",
+        "https://picturescdn.estatesales.net/5154195/1-1/5591bcb9-5135-452c-b053-ebacf62f4f98.jpg",
+        "https://picturescdn.estatesales.net/5154195/1-1/f548493f-a4db-4c95-9c4d-4ec0cfbde024.jpg",
+        "https://picturescdn.estatesales.net/5154195/1-1/112f1111-de45-4fe4-b2b3-76a05753c5d4.jpg",
+        "https://picturescdn.estatesales.net/5154195/1-1/726175a4-00ea-4e7e-a21d-0877a4ac2fec.jpg",
+        "https://picturescdn.estatesales.net/5154195/1-1/481e4706-31c3-4d68-86d0-2619c5f5fe27.jpg"
       ],
       "digRating": "Deep Dig",
       "ratingReasons": [
-        "10 photos",
+        "316 photos",
         "tools, furniture and art in the listing"
       ],
       "lat": 36.1166075,

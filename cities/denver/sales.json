@@ -1,9 +1,9 @@
 {
-  "asOf": "2026-12-01",
-  "collectedAt": "2026-12-01T14:31:11.819Z",
+  "asOf": "2026-12-02",
+  "collectedAt": "2026-12-02T08:34:07.989Z",
   "window": {
-    "start": "2026-12-01",
-    "end": "2026-12-14",
+    "start": "2026-12-02",
+    "end": "2026-12-15",
     "timeZone": "America/Denver"
   },
   "area": {
@@ -14,9 +14,9 @@
   "coverage": {
     "EstateSales.net": {
       "status": "reached",
-      "detail": "Read the public sale sitemap. Checked 41/41 local candidate details.",
-      "candidates": 18,
-      "included": 17
+      "detail": "Read the public sale sitemap. Checked 44/44 local candidate details.",
+      "candidates": 23,
+      "included": 22
     },
     "EstateSales.org": {
       "status": "reached",
@@ -26,9 +26,9 @@
     },
     "Craigslist Denver": {
       "status": "reached",
-      "detail": "6 directory listings discovered; 0 in-window estate listings before radius filtering",
-      "candidates": 0,
-      "included": 0
+      "detail": "7 directory listings discovered; 2 in-window estate listings before radius filtering",
+      "candidates": 2,
+      "included": 2
     },
     "GSALR.com": {
       "status": "partial",
@@ -38,9 +38,9 @@
     }
   },
   "counts": {
-    "candidates": 23,
-    "listings": 21,
-    "sales": 18,
+    "candidates": 30,
+    "listings": 28,
+    "sales": 25,
     "duplicates": 3,
     "outsideRadius": 1,
     "unlocatedListings": 0
@@ -89,7 +89,7 @@
       ],
       "contactPhone": "(303) 250-0000",
       "contactUrl": "http://www.grasons.com",
-      "photoCount": 39,
+      "photoCount": 349,
       "photoUrls": [
         "https://picturescdn.estatesales.net/5174046/1-1/8f7ebf41-9366-4532-a4fa-b3d5cc4d0232.jpg",
         "https://picturescdn.estatesales.net/5174046/1-1/3cc738c2-6629-47a0-a127-840532a999a3.jpg",
@@ -106,23 +106,23 @@
       ],
       "digRating": "Deep Dig",
       "ratingReasons": [
-        "39 photos",
-        "furniture, jewelry and collectibles in the listing",
+        "349 photos",
+        "tools, furniture and jewelry in the listing",
         "runs 3 days"
       ],
       "photoKeywords": [
+        "tools",
         "furniture",
         "jewelry",
         "collectibles",
         "kitchen",
         "clothing",
+        "books",
         "art",
         "toys & games",
-        "antiques",
-        "mid-century",
-        "lamps"
+        "figurines"
       ],
-      "contentsLine": "Furniture, jewelry, collectibles, kitchen and clothing.",
+      "contentsLine": "Tools, furniture, jewelry, collectibles and kitchen.",
       "lat": 39.6955662,
       "lng": -104.9136381,
       "approximate": true
@@ -201,6 +201,74 @@
       ],
       "contentsLine": "Green and yellow model tractors line shelves below John Deere signs. The artwork includes red and black abstracts.",
       "photoRead": true
+    },
+    {
+      "id": "f01c82e07afae073",
+      "title": "Huge Estate Sale in Centennial - Star Wars, Comics, Music + MORE!",
+      "company": null,
+      "streetAddress": null,
+      "city": "Centennial",
+      "state": "CO",
+      "zip": null,
+      "addressHidden": true,
+      "sessions": [
+        {
+          "date": "2026-12-03",
+          "start": "09:00",
+          "end": null
+        },
+        {
+          "date": "2026-12-04",
+          "start": "09:00",
+          "end": null
+        },
+        {
+          "date": "2026-12-05",
+          "start": "09:00",
+          "end": null
+        }
+      ],
+      "sources": [
+        {
+          "name": "Craigslist Denver",
+          "url": "https://www.craigslist.org/view/d/aurora-huge-estate-sale-in-centennial/omUj2WKc3vkh1PB5UsYA79"
+        }
+      ],
+      "categories": [
+        "collectibles"
+      ],
+      "photoCount": 17,
+      "photoUrls": [
+        "https://images.craigslist.org/00d0d_gsCPGgcyqVA_176176_600x450.jpg",
+        "https://images.craigslist.org/00Q0Q_e4CEOb3OED9_176176_600x450.jpg",
+        "https://images.craigslist.org/00j0j_ksNttus4sJZ_176176_600x450.jpg",
+        "https://images.craigslist.org/00707_bi56vznN1lu_176176_600x450.jpg",
+        "https://images.craigslist.org/00u0u_fpTIlRYs9xu_176176_600x450.jpg",
+        "https://images.craigslist.org/01515_4RkZEdjuTy4_176176_600x450.jpg",
+        "https://images.craigslist.org/01616_2AXi1OKjSNJ_176176_600x450.jpg",
+        "https://images.craigslist.org/00q0q_jDHPGu27fJv_176176_600x450.jpg",
+        "https://images.craigslist.org/00303_ioK5SrHqngp_176176_600x450.jpg",
+        "https://images.craigslist.org/00F0F_d6X5Ir75fkn_176176_600x450.jpg",
+        "https://images.craigslist.org/00P0P_3ZPk6OO6Vav_176176_600x450.jpg",
+        "https://images.craigslist.org/00e0e_6LwJ0f74lyU_176176_600x450.jpg"
+      ],
+      "digRating": "Deep Dig",
+      "ratingReasons": [
+        "17 photos",
+        "collectibles, clothing and toys & games in the listing",
+        "runs 3 days"
+      ],
+      "photoKeywords": [
+        "collectibles",
+        "clothing",
+        "toys & games",
+        "comics",
+        "christmas decor"
+      ],
+      "contentsLine": "Collectibles, clothing, toys & games, comics and christmas decor.",
+      "lat": 39.579155,
+      "lng": -104.8769227,
+      "approximate": true
     },
     {
       "id": "31a639e11a262688",
@@ -309,7 +377,7 @@
       "categories": [],
       "contactPhone": "(720) 473-0694",
       "contactUrl": "https://estatesbydave.com/",
-      "photoCount": 245,
+      "photoCount": 364,
       "photoUrls": [
         "https://picturescdn.estatesales.net/5175474/1-1/459ff4c8-f874-41eb-9eda-32521309050a.jpg",
         "https://picturescdn.estatesales.net/5175474/1-1/233a7a2d-fef9-4cee-8939-4a27bed85c21.jpg",
@@ -318,15 +386,15 @@
         "https://picturescdn.estatesales.net/5175474/1-1/861eaf67-b6cf-4f7c-8528-f4e7f5edfa1e.jpg",
         "https://picturescdn.estatesales.net/5175474/1-1/0a3a8071-250b-48ff-af64-0dc440b3eb22.jpg",
         "https://picturescdn.estatesales.net/5175474/1-1/06667bdf-0038-4de5-955e-b7fa8878a62c.jpg",
+        "https://picturescdn.estatesales.net/5175474/1-1/0e2a81f0-4a7b-48a2-a394-7a1d812db392.jpg",
+        "https://picturescdn.estatesales.net/5175474/1-1/15fdd149-8d7a-4109-a692-420bc5e34e6a.jpg",
+        "https://picturescdn.estatesales.net/5175474/1-1/c9356494-7a21-4bac-a363-4565bbe4a77c.jpg",
         "https://picturescdn.estatesales.net/5175474/1-1/fb5979a3-b040-41d7-9efb-2e99f7cc1553.jpg",
-        "https://picturescdn.estatesales.net/5175474/1-1/55d657cc-af63-4a73-acb3-bbc6fa974288.jpg",
-        "https://picturescdn.estatesales.net/5175474/1-1/ed6e3f88-a9b9-4459-93ba-d0d297077132.jpg",
-        "https://picturescdn.estatesales.net/5175474/1-1/70653087-68f3-418e-ab6b-bcfa5bbde15b.jpg",
-        "https://picturescdn.estatesales.net/5175474/1-1/d3cd9d84-48ee-4b50-9c0a-169954d3a324.jpg"
+        "https://picturescdn.estatesales.net/5175474/1-1/55d657cc-af63-4a73-acb3-bbc6fa974288.jpg"
       ],
       "digRating": "Deep Dig",
       "ratingReasons": [
-        "245 photos",
+        "364 photos",
         "furniture and clothing in the listing",
         "runs 3 days"
       ],
@@ -491,6 +559,149 @@
       "photoRead": true
     },
     {
+      "id": "b4b6e28ba0f26185",
+      "title": "Fantastic Sale for Extending Christmas and Hanukkah Gift $s",
+      "company": "Premier Estate Liquidators, LLC",
+      "streetAddress": null,
+      "city": "Littleton",
+      "state": "CO",
+      "zip": "80128",
+      "addressHidden": true,
+      "sessions": [
+        {
+          "date": "2026-12-03",
+          "start": "11:00",
+          "end": "15:00"
+        },
+        {
+          "date": "2026-12-04",
+          "start": "09:00",
+          "end": "15:00"
+        },
+        {
+          "date": "2026-12-05",
+          "start": "09:00",
+          "end": "14:00"
+        }
+      ],
+      "sources": [
+        {
+          "name": "EstateSales.net",
+          "url": "https://www.estatesales.net/CO/Littleton/80128/5179137"
+        }
+      ],
+      "categories": [],
+      "contactUrl": "http://www.MetroDenverEstateEvents.com",
+      "photoCount": 163,
+      "photoUrls": [
+        "https://picturescdn.estatesales.net/5179137/1-1/87d34c04-5690-455b-bb08-81db8d46af22.jpg",
+        "https://picturescdn.estatesales.net/5179137/1-1/5af19097-b15f-4833-a9b7-1486f1cec318.jpg",
+        "https://picturescdn.estatesales.net/5179137/1-1/22ec4112-8ac3-42c6-8dac-8e68a232c5eb.jpg",
+        "https://picturescdn.estatesales.net/5179137/1-1/c9caa6e5-952e-45b8-b412-bea3c1933fc2.jpg",
+        "https://picturescdn.estatesales.net/5179137/1-1/a0b14326-e28e-40b8-8c1f-4a922860e94b.jpg",
+        "https://picturescdn.estatesales.net/5179137/1-1/9cecbaa7-7861-4475-bf7a-6ebeef704640.jpg",
+        "https://picturescdn.estatesales.net/5179137/1-1/25ae8f03-457e-4f23-a0d6-a1de6a9f301e.jpg",
+        "https://picturescdn.estatesales.net/5179137/1-1/0aff379c-1852-469e-abfd-2c2e198e8af5.jpg",
+        "https://picturescdn.estatesales.net/5179137/1-1/cfb1a9e1-3eff-46c2-bf69-ffc3f6880d04.jpg",
+        "https://picturescdn.estatesales.net/5179137/1-1/d8e7c8cc-847b-4a7e-be6f-7803544ab754.jpg",
+        "https://picturescdn.estatesales.net/5179137/1-1/2bb53271-5c11-41ee-b8a7-60c5fee389c3.jpg",
+        "https://picturescdn.estatesales.net/5179137/1-1/36aacc8d-6935-41c6-ba48-106982149463.jpg"
+      ],
+      "digRating": "Deep Dig",
+      "ratingReasons": [
+        "163 photos",
+        "tools, furniture and vinyl & records in the listing",
+        "runs 3 days"
+      ],
+      "photoKeywords": [
+        "tools",
+        "furniture",
+        "vinyl & records",
+        "kitchen",
+        "clothing",
+        "books",
+        "art",
+        "electronics",
+        "china",
+        "lamps"
+      ],
+      "contentsLine": "Tools, furniture, vinyl & records, kitchen and clothing.",
+      "lat": 39.5837636,
+      "lng": -105.0547858,
+      "approximate": true
+    },
+    {
+      "id": "c2bf89e4e4733e5f",
+      "title": "Fantastic Sale for Stretching Gift $s",
+      "company": null,
+      "streetAddress": null,
+      "city": "Littleton",
+      "state": "CO",
+      "zip": null,
+      "addressHidden": true,
+      "sessions": [
+        {
+          "date": "2026-12-03",
+          "start": "11:00 (AM/PM unspecified)",
+          "end": null
+        },
+        {
+          "date": "2026-12-04",
+          "start": "11:00 (AM/PM unspecified)",
+          "end": null
+        },
+        {
+          "date": "2026-12-05",
+          "start": "11:00 (AM/PM unspecified)",
+          "end": null
+        }
+      ],
+      "sources": [
+        {
+          "name": "Craigslist Denver",
+          "url": "https://www.craigslist.org/view/d/littleton-fantastic-sale-for-stretching/a3jD8vobbfYDypG7rPtURs"
+        }
+      ],
+      "categories": [],
+      "photoCount": 23,
+      "photoUrls": [
+        "https://images.craigslist.org/00k0k_8g4D5fGPXrn_0oQ0t2_600x450.jpg",
+        "https://images.craigslist.org/00S0S_eMiApA1q2Pq_0sG0t2_600x450.jpg",
+        "https://images.craigslist.org/00X0X_ieNw8nrUmyh_0nN0t2_600x450.jpg",
+        "https://images.craigslist.org/00X0X_judOt7OSeNC_0CI0q2_600x450.jpg",
+        "https://images.craigslist.org/00S0S_2B3JY6rcWGY_0lM0t2_600x450.jpg",
+        "https://images.craigslist.org/00b0b_bBfFCJEToKD_0lM0t2_600x450.jpg",
+        "https://images.craigslist.org/00303_6mOAGDwX6aV_0lM0t2_600x450.jpg",
+        "https://images.craigslist.org/00Q0Q_je3rcMSD6TI_0lM0t2_600x450.jpg",
+        "https://images.craigslist.org/00G0G_4wYDgkgBXLb_0880cU_600x450.jpg",
+        "https://images.craigslist.org/00c0c_abyJ9AWr6hU_0cU09G_600x450.jpg",
+        "https://images.craigslist.org/00w0w_ckVN3CZwrQJ_0ak07K_600x450.jpg",
+        "https://images.craigslist.org/00N0N_lSDDjwfKWvl_0ak07K_600x450.jpg"
+      ],
+      "digRating": "Deep Dig",
+      "ratingReasons": [
+        "23 photos",
+        "tools, furniture and vinyl & records in the listing",
+        "runs 3 days"
+      ],
+      "photoKeywords": [
+        "tools",
+        "furniture",
+        "vinyl & records",
+        "kitchen",
+        "clothing",
+        "books",
+        "art",
+        "electronics",
+        "china",
+        "lamps"
+      ],
+      "contentsLine": "Tools, furniture, vinyl & records, kitchen and clothing.",
+      "lat": 39.613321,
+      "lng": -105.016649,
+      "approximate": true
+    },
+    {
       "id": "b7e4da51b7e21c4b",
       "title": "A Superb Centennial Estate sale! Lots of mens clothes, camping gear, tools and brand new items!",
       "company": "ABC Estate Services & Hoarder Specialists",
@@ -523,7 +734,7 @@
       ],
       "contactPhone": "(720) 275-3926",
       "contactUrl": "https://www.abcestateservices.com",
-      "photoCount": 591,
+      "photoCount": 690,
       "photoUrls": [
         "https://picturescdn.estatesales.net/5175804/1-1/6fcb5134-89c9-470e-9797-4f493d5621d9.jpg",
         "https://picturescdn.estatesales.net/5175804/1-1/b9fc4bab-2683-46fd-b6ae-4aa837ca294d.jpg",
@@ -540,7 +751,7 @@
       ],
       "digRating": "Deep Dig",
       "ratingReasons": [
-        "591 photos",
+        "690 photos",
         "tools and clothing in the listing"
       ],
       "photoKeywords": [
@@ -742,6 +953,134 @@
       "photoRead": true
     },
     {
+      "id": "487d9a3dc801904b",
+      "title": "Great gifts, and the things you didn’t know you needed <3",
+      "company": "Old Soul Estates",
+      "streetAddress": null,
+      "city": "Erie",
+      "state": "CO",
+      "zip": "80516",
+      "addressHidden": true,
+      "sessions": [
+        {
+          "date": "2026-12-04",
+          "start": "10:00",
+          "end": "14:00"
+        },
+        {
+          "date": "2026-12-05",
+          "start": "10:00",
+          "end": "14:00"
+        }
+      ],
+      "sources": [
+        {
+          "name": "EstateSales.net",
+          "url": "https://www.estatesales.net/CO/Erie/80516/5179242"
+        }
+      ],
+      "categories": [],
+      "contactPhone": "(720) 442-5413",
+      "photoCount": 31,
+      "photoUrls": [
+        "https://picturescdn.estatesales.net/5179242/1-1/92046e64-bb51-4169-a7f0-5017a60a0e34.jpg",
+        "https://picturescdn.estatesales.net/5179242/1-1/ce78b9c8-3f70-4722-8c40-45b73db31e2f.jpg",
+        "https://picturescdn.estatesales.net/5179242/1-1/924fe4b4-cca7-4e28-b913-8d78f7850159.jpg",
+        "https://picturescdn.estatesales.net/5179242/1-1/4b72142d-1455-40c3-a601-fc1800b5e7d2.jpg",
+        "https://picturescdn.estatesales.net/5179242/1-1/ceb43ee4-424c-49ea-aab8-c1a5cb4c28c8.jpg",
+        "https://picturescdn.estatesales.net/5179242/1-1/3f20ae40-9bf7-4a83-9e07-7a0ea87f5965.jpg",
+        "https://picturescdn.estatesales.net/5179242/1-1/c37ecba3-adc4-4f3c-bfc4-d1180d110d9d.jpg",
+        "https://picturescdn.estatesales.net/5179242/1-1/12588b42-4cad-48a8-9954-d57fc36866b6.jpg",
+        "https://picturescdn.estatesales.net/5179242/1-1/49aa6463-5cfe-4baf-83f3-bbd6a1da57e8.jpg",
+        "https://picturescdn.estatesales.net/5179242/1-1/9094c561-6632-441f-8ff1-1b3a68a901c4.jpg",
+        "https://picturescdn.estatesales.net/5179242/1-1/d876f84b-20e1-4562-b225-c01c85e17c2b.jpg",
+        "https://picturescdn.estatesales.net/5179242/1-1/14ee661d-e25a-4cee-8917-47862d83a1f9.jpg"
+      ],
+      "digRating": "Deep Dig",
+      "ratingReasons": [
+        "31 photos",
+        "furniture, kitchen and clothing in the listing"
+      ],
+      "photoKeywords": [
+        "furniture",
+        "kitchen",
+        "clothing",
+        "books",
+        "art",
+        "mid-century"
+      ],
+      "contentsLine": "Furniture, kitchen, clothing, books and art.",
+      "lat": 40.0423849,
+      "lng": -105.0416509,
+      "approximate": true
+    },
+    {
+      "id": "5fd1c3f51a9d683c",
+      "title": "Something for everyone on Ensenada",
+      "company": "Sunrise Estate Services",
+      "streetAddress": null,
+      "city": "Aurora",
+      "state": "CO",
+      "zip": "80013",
+      "addressHidden": true,
+      "sessions": [
+        {
+          "date": "2026-12-04",
+          "start": "10:00",
+          "end": "16:00"
+        },
+        {
+          "date": "2026-12-05",
+          "start": "10:00",
+          "end": "16:00"
+        }
+      ],
+      "sources": [
+        {
+          "name": "EstateSales.net",
+          "url": "https://www.estatesales.net/CO/Aurora/80013/5178267"
+        }
+      ],
+      "categories": [],
+      "contactPhone": "(720) 882-1273",
+      "photoCount": 51,
+      "photoUrls": [
+        "https://picturescdn.estatesales.net/5178267/1-1/edc6e84d-ce8f-4ea8-ab2d-7a0bd019242d.jpg",
+        "https://picturescdn.estatesales.net/5178267/1-1/1c8804d5-c22b-4fdc-99b0-d190d8f7b8c9.jpg",
+        "https://picturescdn.estatesales.net/5178267/1-1/2f90d641-ef0e-4cc1-807b-7bc9a592e820.jpg",
+        "https://picturescdn.estatesales.net/5178267/1-1/b15b6bd6-eb0a-40b1-b759-816740bb7b83.jpg",
+        "https://picturescdn.estatesales.net/5178267/1-1/e1319a50-3529-4aff-a94d-710e727eb58a.jpg",
+        "https://picturescdn.estatesales.net/5178267/1-1/6107de38-d80e-463b-9fbc-d9abda739457.jpg",
+        "https://picturescdn.estatesales.net/5178267/1-1/f30d952f-c773-4dc5-ad3a-15c7e6364910.jpg",
+        "https://picturescdn.estatesales.net/5178267/1-1/07fb1099-887c-4f98-b3c5-30f674de22aa.jpg",
+        "https://picturescdn.estatesales.net/5178267/1-1/5f85eca7-0f26-4fa1-a0db-c984bd3e31b1.jpg",
+        "https://picturescdn.estatesales.net/5178267/1-1/7180d16e-3ca9-40c8-a9b7-74dda74e97a9.jpg",
+        "https://picturescdn.estatesales.net/5178267/1-1/623a9cb7-27dd-40b7-ae13-7e851d757928.jpg",
+        "https://picturescdn.estatesales.net/5178267/1-1/c80ac589-dcc5-4b61-b3e7-81a7b3c6d241.jpg"
+      ],
+      "digRating": "Deep Dig",
+      "ratingReasons": [
+        "51 photos",
+        "furniture, vinyl & records and jewelry in the listing"
+      ],
+      "photoKeywords": [
+        "furniture",
+        "vinyl & records",
+        "jewelry",
+        "kitchen",
+        "clothing",
+        "books",
+        "china",
+        "mid-century",
+        "lamps",
+        "silver"
+      ],
+      "contentsLine": "Furniture, vinyl & records, jewelry, kitchen and clothing.",
+      "lat": 39.6578777,
+      "lng": -104.7772973,
+      "approximate": true
+    },
+    {
       "id": "e6cc14516545a007",
       "title": "Sweet on Stanford",
       "company": "Silversun Estate Sales",
@@ -771,12 +1110,12 @@
       "categories": [],
       "contactPhone": "(303) 910-9095",
       "contactUrl": "http://www.silversunsales.com",
-      "photoCount": 52,
+      "photoCount": 68,
       "photoUrls": [
         "https://picturescdn.estatesales.net/5166141/1-1/f6e2041a-77a8-4f02-a887-ab89c545bfb1.jpg",
         "https://picturescdn.estatesales.net/5166141/1-1/72d52611-2075-4265-8172-63f37198b4f3.jpg",
         "https://picturescdn.estatesales.net/5166141/1-1/69ba5b1d-fe28-43ff-b38b-8dc6ae7e9700.jpg",
-        "https://picturescdn.estatesales.net/5166141/1-1/0cff4964-57da-4553-bb99-d2a4921a835d.jpg",
+        "https://picturescdn.estatesales.net/5166141/1-1/419048a8-7290-429e-821e-ee2fc59631fc.jpg",
         "https://picturescdn.estatesales.net/5166141/1-1/a5844ae2-26ca-4e93-8d38-3cc63a091c4c.jpg",
         "https://picturescdn.estatesales.net/5166141/1-1/d558bd45-8668-4da2-a5b7-2f783b429306.jpg",
         "https://picturescdn.estatesales.net/5166141/1-1/1513a4fd-6e08-4767-852c-46add984406e.jpg",
@@ -786,9 +1125,10 @@
         "https://picturescdn.estatesales.net/5166141/1-1/c465b372-a1d7-47ee-9ba5-070e11c3edfa.jpg",
         "https://picturescdn.estatesales.net/5166141/1-1/4d1f8dfa-9d6a-4579-a9b8-89b413221ae6.jpg"
       ],
-      "digRating": "Worth a Look",
+      "digRating": "Deep Dig",
       "ratingReasons": [
-        "52 photos"
+        "68 photos",
+        "collectibles, art and electronics in the listing"
       ],
       "lat": 39.6579999,
       "lng": -105.0413717,
@@ -898,31 +1238,36 @@
       "categories": [],
       "contactPhone": "(303) 321-2884",
       "contactUrl": "https://www.clearpathestatesales.com/",
-      "photoCount": 8,
+      "photoCount": 64,
       "photoUrls": [
         "https://picturescdn.estatesales.net/5174253/1-1/0da76175-297b-4211-b7ee-361ea238a4d2.jpg",
+        "https://picturescdn.estatesales.net/5174253/1-1/76f85f2b-81fe-43b6-8f0f-5e3dedacc350.jpg",
+        "https://picturescdn.estatesales.net/5174253/1-1/977699bd-6e67-4110-94ff-128332604de0.jpg",
+        "https://picturescdn.estatesales.net/5174253/1-1/237cecf3-c906-46ac-9954-2a106f0b3361.jpg",
+        "https://picturescdn.estatesales.net/5174253/1-1/d57494d9-9696-4f78-aee1-4870be2a9624.jpg",
+        "https://picturescdn.estatesales.net/5174253/1-1/1bede1b0-aec6-4aeb-8fbd-41b7988a3feb.jpg",
+        "https://picturescdn.estatesales.net/5174253/1-1/c0f90fca-2fb6-4a9e-851e-e89123a99fed.jpg",
+        "https://picturescdn.estatesales.net/5174253/1-1/53674f9f-b2c4-4957-bc8f-e43ddc1bec71.jpg",
+        "https://picturescdn.estatesales.net/5174253/1-1/053dec63-6d4d-424d-93d1-04bdbbe5cdff.jpg",
         "https://picturescdn.estatesales.net/5174253/1-1/b5c8df40-3db5-422c-86a1-ab52cc02a323.jpg",
         "https://picturescdn.estatesales.net/5174253/1-1/4692af42-9440-448b-b4d2-67d8f3ce4079.jpg",
-        "https://picturescdn.estatesales.net/5174253/1-1/16aa4ee4-1bf9-44b5-bb6f-7403f6349464.jpg",
-        "https://picturescdn.estatesales.net/5174253/1-1/26fdb790-1bba-4072-bf80-38f18f66f6f1.jpg",
-        "https://picturescdn.estatesales.net/5174253/1-1/f7f59c87-9d75-416f-96e9-9dd1ad2771e0.jpg",
-        "https://picturescdn.estatesales.net/5174253/1-1/a9a35592-70d6-4667-a2c6-dde5915525e6.jpg",
-        "https://picturescdn.estatesales.net/5174253/1-1/16f35212-7ce2-4f32-a3b0-4bdb20ce61b1.jpg"
+        "https://picturescdn.estatesales.net/5174253/1-1/16aa4ee4-1bf9-44b5-bb6f-7403f6349464.jpg"
       ],
       "digRating": "Deep Dig",
       "ratingReasons": [
-        "8 photos",
-        "tools, furniture and jewelry in the listing"
+        "64 photos",
+        "furniture, jewelry and collectibles in the listing"
       ],
       "photoKeywords": [
-        "tools",
         "furniture",
         "jewelry",
         "collectibles",
         "art",
+        "toys & games",
+        "dolls",
         "christmas decor"
       ],
-      "contentsLine": "Tools, furniture, jewelry, collectibles and art.",
+      "contentsLine": "Furniture, jewelry, collectibles, art and toys & games.",
       "lat": 39.6707747,
       "lng": -104.9285199,
       "approximate": true
@@ -1052,6 +1397,78 @@
       "contentsLine": "Jewelry, kitchen, electronics and christmas decor.",
       "lat": 40.0474398,
       "lng": -105.2174744,
+      "approximate": true
+    },
+    {
+      "id": "8d76474c61d6223b",
+      "title": "Clean Contemporary Estate in Sloan’s Lake",
+      "company": "Meadowlark Estate Services",
+      "streetAddress": null,
+      "city": "Denver",
+      "state": "CO",
+      "zip": "80212",
+      "addressHidden": true,
+      "sessions": [
+        {
+          "date": "2026-12-10",
+          "start": "10:00",
+          "end": "15:00"
+        },
+        {
+          "date": "2026-12-11",
+          "start": "10:00",
+          "end": "15:00"
+        },
+        {
+          "date": "2026-12-12",
+          "start": "10:00",
+          "end": "15:00"
+        }
+      ],
+      "sources": [
+        {
+          "name": "EstateSales.net",
+          "url": "https://www.estatesales.net/CO/Denver/80212/5179287"
+        }
+      ],
+      "categories": [],
+      "contactUrl": "https://www.meadowlarkestateservices.net/",
+      "photoCount": 208,
+      "photoUrls": [
+        "https://picturescdn.estatesales.net/5179287/1-1/8d5ff8ed-0900-4c13-bc14-0a1743601247.jpg",
+        "https://picturescdn.estatesales.net/5179287/1-1/1ec3490d-756c-4c86-9b6e-bd30338c48cb.jpg",
+        "https://picturescdn.estatesales.net/5179287/1-1/74361d06-d281-4580-9a92-e5cc004c7fa4.jpg",
+        "https://picturescdn.estatesales.net/5179287/1-1/d309589e-7856-47eb-9891-eb8279dba4e7.jpg",
+        "https://picturescdn.estatesales.net/5179287/1-1/e7b9a811-6f5e-4a73-b252-151f59ec4321.jpg",
+        "https://picturescdn.estatesales.net/5179287/1-1/3ee73b65-b14a-4ce7-9e02-ed8d9150879c.jpg",
+        "https://picturescdn.estatesales.net/5179287/1-1/22f43d6a-fd41-45d2-b19e-e303bfbedf4a.jpg",
+        "https://picturescdn.estatesales.net/5179287/1-1/9bcb7f85-14f5-486e-bff6-946c4001b695.jpg",
+        "https://picturescdn.estatesales.net/5179287/1-1/57671536-af75-4bc8-a57a-c62cd328143c.jpg",
+        "https://picturescdn.estatesales.net/5179287/1-1/a87d2cdd-0db1-43ba-a727-f3e00645579c.jpg",
+        "https://picturescdn.estatesales.net/5179287/1-1/6d706e98-0fe7-496c-9a61-e672cee00aab.jpg",
+        "https://picturescdn.estatesales.net/5179287/1-1/120d5162-9643-483e-a169-fc2dc53f55a7.jpg"
+      ],
+      "digRating": "Deep Dig",
+      "ratingReasons": [
+        "208 photos",
+        "tools, furniture and kitchen in the listing",
+        "runs 3 days"
+      ],
+      "photoKeywords": [
+        "tools",
+        "furniture",
+        "kitchen",
+        "clothing",
+        "art",
+        "electronics",
+        "mid-century",
+        "rugs",
+        "lamps",
+        "christmas decor"
+      ],
+      "contentsLine": "Tools, furniture, kitchen, clothing and art.",
+      "lat": 39.7702461,
+      "lng": -105.0454782,
       "approximate": true
     },
     {
@@ -1235,6 +1652,76 @@
       "contentsLine": "Tools, furniture, vinyl & records, jewelry and collectibles.",
       "lat": 39.904145,
       "lng": -104.9720807,
+      "approximate": true
+    },
+    {
+      "id": "030e332e8fe91cd3",
+      "title": "HUGE AURORA Estate Sale! FURNITURE, TOOLS,HOME FURNISHINGS,HOUSEHOLD ITEMS,ART,JEWELRY MORE",
+      "company": null,
+      "streetAddress": null,
+      "city": "Aurora",
+      "state": "CO",
+      "zip": "80018",
+      "addressHidden": true,
+      "sessions": [
+        {
+          "date": "2026-12-12",
+          "start": "09:00",
+          "end": "16:00"
+        },
+        {
+          "date": "2026-12-13",
+          "start": "09:00",
+          "end": "15:00"
+        }
+      ],
+      "sources": [
+        {
+          "name": "EstateSales.net",
+          "url": "https://www.estatesales.net/CO/Aurora/80018/5041998"
+        }
+      ],
+      "categories": [
+        "tools",
+        "furniture",
+        "jewelry",
+        "art"
+      ],
+      "photoCount": 45,
+      "photoUrls": [
+        "https://picturescdn.estatesales.net/5041998/1-1/af8d392d-e7ff-460c-b013-76c56055e49d.jpg",
+        "https://picturescdn.estatesales.net/5041998/1-1/ae47db1b-e243-408f-8b3e-cfb52ec8c72f.jpg",
+        "https://picturescdn.estatesales.net/5041998/1-1/892313d2-9db2-42c8-8f19-8516ea947fa7.jpg",
+        "https://picturescdn.estatesales.net/5041998/1-1/ab823c5a-c99a-43ff-b523-9e336e2c6c84.jpg",
+        "https://picturescdn.estatesales.net/5041998/1-1/2b437624-b283-47a7-85de-93804b7f8c67.jpg",
+        "https://picturescdn.estatesales.net/5041998/1-1/b711633a-2f12-471f-aeb6-4d65c635ae72.jpg",
+        "https://picturescdn.estatesales.net/5041998/1-1/ed02f4bc-fd9a-448c-854a-a5c7bf51d49a.jpg",
+        "https://picturescdn.estatesales.net/5041998/1-1/11443980-4c16-45cb-9ac1-933766bd5738.jpg",
+        "https://picturescdn.estatesales.net/5041998/1-1/4a8ccc45-ab14-435b-ada0-84e9e508d5d9.jpg",
+        "https://picturescdn.estatesales.net/5041998/1-1/02f68c43-6993-48cf-a8f8-48790b32699b.jpg",
+        "https://picturescdn.estatesales.net/5041998/1-1/68906600-7246-4edc-9a1c-0e47a938ddfa.jpg",
+        "https://picturescdn.estatesales.net/5041998/1-1/5a34973d-fb9d-4c43-8b00-dd284cf00e92.jpg"
+      ],
+      "digRating": "Deep Dig",
+      "ratingReasons": [
+        "45 photos",
+        "tools, furniture and jewelry in the listing"
+      ],
+      "photoKeywords": [
+        "tools",
+        "furniture",
+        "jewelry",
+        "collectibles",
+        "vehicles",
+        "kitchen",
+        "clothing",
+        "art",
+        "electronics",
+        "toys & games"
+      ],
+      "contentsLine": "Tools, furniture, jewelry, collectibles and vehicles.",
+      "lat": 39.6962822,
+      "lng": -104.7002893,
       "approximate": true
     }
   ]

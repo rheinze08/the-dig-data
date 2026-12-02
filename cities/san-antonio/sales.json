@@ -1,9 +1,9 @@
 {
-  "asOf": "2026-12-01",
-  "collectedAt": "2026-12-01T14:26:55.038Z",
+  "asOf": "2026-12-02",
+  "collectedAt": "2026-12-02T08:29:06.010Z",
   "window": {
-    "start": "2026-12-01",
-    "end": "2026-12-14",
+    "start": "2026-12-02",
+    "end": "2026-12-15",
     "timeZone": "America/Chicago"
   },
   "area": {
@@ -14,21 +14,21 @@
   "coverage": {
     "EstateSales.net": {
       "status": "reached",
-      "detail": "Read the public sale sitemap. Checked 64/64 local candidate details.",
-      "candidates": 44,
-      "included": 33
+      "detail": "Read the public sale sitemap. Checked 67/67 local candidate details.",
+      "candidates": 47,
+      "included": 34
     },
     "EstateSales.org": {
       "status": "reached",
-      "detail": "Read 8 San Antonio directory cards over 1 pages. Checked 4/4 in-person local candidate details.",
+      "detail": "Read 7 San Antonio directory cards over 1 pages. Checked 4/4 in-person local candidate details.",
       "candidates": 4,
       "included": 2
     },
     "Craigslist San Antonio": {
       "status": "reached",
-      "detail": "13 directory listings discovered; 0 in-window estate listings before radius filtering",
-      "candidates": 0,
-      "included": 0
+      "detail": "20 directory listings discovered; 2 in-window estate listings before radius filtering",
+      "candidates": 2,
+      "included": 2
     },
     "GSALR.com": {
       "status": "partial",
@@ -38,11 +38,11 @@
     }
   },
   "counts": {
-    "candidates": 48,
-    "listings": 35,
-    "sales": 34,
+    "candidates": 53,
+    "listings": 38,
+    "sales": 37,
     "duplicates": 1,
-    "outsideRadius": 11,
+    "outsideRadius": 13,
     "unlocatedListings": 0
   },
   "unlocated": [],
@@ -114,14 +114,69 @@
       "approximate": false
     },
     {
-      "id": "d9c778587e9434a2",
-      "title": "What Happens in Bangkok …. Ends up in Texas!!",
-      "company": "Legacy Sky Estate Sales, LLC",
+      "id": "d7c727b5f1535576",
+      "title": "6028-30 S Flores sale Tues - Friday",
+      "company": null,
       "streetAddress": null,
       "city": "San Antonio",
       "state": "TX",
-      "zip": "78232",
+      "zip": null,
       "addressHidden": true,
+      "sessions": [
+        {
+          "date": "2026-12-01",
+          "start": "10:00",
+          "end": null
+        },
+        {
+          "date": "2026-12-02",
+          "start": "10:00",
+          "end": null
+        }
+      ],
+      "sources": [
+        {
+          "name": "Craigslist San Antonio",
+          "url": "https://www.craigslist.org/view/d/san-antonio-flores-sale-tues-friday/tkWqWGNw1kofkfk7xoHddH"
+        }
+      ],
+      "categories": [],
+      "photoCount": 8,
+      "photoUrls": [
+        "https://images.craigslist.org/00N0N_f7s7kmxnJ67_0CI0t2_600x450.jpg",
+        "https://images.craigslist.org/00T0T_Ocz4kx8FqA_0CI0t2_600x450.jpg",
+        "https://images.craigslist.org/00c0c_3zx4xtOq7qx_0CI0t2_600x450.jpg",
+        "https://images.craigslist.org/00h0h_27qIEApd9ZV_0CI0t2_600x450.jpg",
+        "https://images.craigslist.org/00T0T_a9CRFCXdNfk_0CI0t2_600x450.jpg",
+        "https://images.craigslist.org/01212_iUwslR8LuZA_0CI0t2_600x450.jpg",
+        "https://images.craigslist.org/00v0v_1hrIXchAyux_0CI0t2_600x450.jpg",
+        "https://images.craigslist.org/01313_3THYEMbo2A0_0CI0t2_600x450.jpg"
+      ],
+      "digRating": "Worth a Look",
+      "ratingReasons": [
+        "8 photos",
+        "tools, collectibles and vehicles in the listing"
+      ],
+      "photoKeywords": [
+        "tools",
+        "collectibles",
+        "vehicles",
+        "antiques"
+      ],
+      "contentsLine": "Tools, collectibles, vehicles and antiques.",
+      "lat": 29.4246002,
+      "lng": -98.4951405,
+      "approximate": true
+    },
+    {
+      "id": "d9c778587e9434a2",
+      "title": "What Happens in Bangkok …. Ends up in Texas!!",
+      "company": "Legacy Sky Estate Sales, LLC",
+      "streetAddress": "1922 Shadow Park St",
+      "city": "San Antonio",
+      "state": "TX",
+      "zip": "78232",
+      "addressHidden": false,
       "sessions": [
         {
           "date": "2026-12-02",
@@ -169,8 +224,84 @@
         "runs 3 days"
       ],
       "photoKeywords": [],
-      "lat": 29.590754,
-      "lng": -98.4737638,
+      "lat": 29.5679689,
+      "lng": -98.4542147,
+      "approximate": false
+    },
+    {
+      "id": "eb83b5226bfb1b38",
+      "title": "Artfully Collected Sale| Antiques, David Marsh Furniture, Talavera, Vinyl Records, and so much more!",
+      "company": "Payton Kane Estates",
+      "streetAddress": null,
+      "city": "San Antonio",
+      "state": "TX",
+      "zip": "78212",
+      "addressHidden": true,
+      "sessions": [
+        {
+          "date": "2026-12-03",
+          "start": "09:00",
+          "end": "16:00"
+        },
+        {
+          "date": "2026-12-04",
+          "start": "09:00",
+          "end": "16:00"
+        },
+        {
+          "date": "2026-12-05",
+          "start": "09:00",
+          "end": "16:00"
+        }
+      ],
+      "sources": [
+        {
+          "name": "EstateSales.net",
+          "url": "https://www.estatesales.net/TX/San-Antonio/78212/5178387"
+        }
+      ],
+      "categories": [
+        "furniture",
+        "vinyl & records"
+      ],
+      "contactPhone": "(806) 205-0326",
+      "contactUrl": "http://www.paytonkaneestates.com",
+      "photoCount": 43,
+      "photoUrls": [
+        "https://picturescdn.estatesales.net/5178387/1-1/9fe669d4-dead-4fec-9139-bdcd4c7bd26a.jpg",
+        "https://picturescdn.estatesales.net/5178387/1-1/c2bd67f9-4197-4717-b039-728f54e4e527.jpg",
+        "https://picturescdn.estatesales.net/5178387/1-1/6f341341-2f66-4c3d-b2d9-a59afaa5f52f.jpg",
+        "https://picturescdn.estatesales.net/5178387/1-1/8f5bc13e-6e85-4e31-972c-8e9577e88b34.jpg",
+        "https://picturescdn.estatesales.net/5178387/1-1/6163c824-ac10-46fe-a943-7744a0bdbc24.jpg",
+        "https://picturescdn.estatesales.net/5178387/1-1/7c24b06a-9b6f-4bb8-969b-d1eeb60c89a8.jpg",
+        "https://picturescdn.estatesales.net/5178387/1-1/fc548d6b-d492-4ed4-b813-8cb2d5dc9a25.jpg",
+        "https://picturescdn.estatesales.net/5178387/1-1/d9bcc6dd-f843-4451-ae71-75b34321ee18.jpg",
+        "https://picturescdn.estatesales.net/5178387/1-1/58e0ca71-ef8e-408e-ad62-ccf363fd2e5b.jpg",
+        "https://picturescdn.estatesales.net/5178387/1-1/207e5761-015e-4df5-a4a0-c8f34b1c1829.jpg",
+        "https://picturescdn.estatesales.net/5178387/1-1/cdddccd4-6c4f-4192-a878-96fde0317783.jpg",
+        "https://picturescdn.estatesales.net/5178387/1-1/d317bed5-e807-48eb-8910-65fb59f51a19.jpg"
+      ],
+      "digRating": "Deep Dig",
+      "ratingReasons": [
+        "43 photos",
+        "furniture, vinyl & records and collectibles in the listing",
+        "runs 3 days"
+      ],
+      "photoKeywords": [
+        "furniture",
+        "vinyl & records",
+        "collectibles",
+        "vehicles",
+        "art",
+        "china",
+        "antiques",
+        "rugs",
+        "mirrors",
+        "christmas decor"
+      ],
+      "contentsLine": "Furniture, vinyl & records, collectibles, vehicles and art.",
+      "lat": 29.461887,
+      "lng": -98.4941623,
       "approximate": true
     },
     {
@@ -288,7 +419,7 @@
       "categories": [],
       "contactPhone": "(210) 838-4654",
       "contactUrl": "https://www.estatesales.net/companies/TX/San-Antonio/78208/135248",
-      "photoCount": 209,
+      "photoCount": 257,
       "photoUrls": [
         "https://picturescdn.estatesales.net/5167146/1-1/62e576fc-c549-4690-aa6e-907b7d5d3dd6.jpg",
         "https://picturescdn.estatesales.net/5167146/1-1/ebb06c29-d973-47c6-ae5e-f5bca1142d2e.jpg",
@@ -305,7 +436,7 @@
       ],
       "digRating": "Deep Dig",
       "ratingReasons": [
-        "209 photos",
+        "257 photos",
         "furniture, jewelry and kitchen in the listing",
         "runs 3 days"
       ],
@@ -642,7 +773,7 @@
       "categories": [],
       "contactPhone": "(210) 363-6603",
       "contactUrl": "https://www.estatesales.net/companies/TX/San-Antonio/78248/50918",
-      "photoCount": 339,
+      "photoCount": 364,
       "photoUrls": [
         "https://picturescdn.estatesales.net/5166486/1-1/e0bab3fc-09ae-48d7-8d1b-b7c396b82267.jpg",
         "https://picturescdn.estatesales.net/5166486/1-1/27a02467-0397-4fb9-8adc-eac14686d991.jpg",
@@ -659,7 +790,7 @@
       ],
       "digRating": "Deep Dig",
       "ratingReasons": [
-        "339 photos",
+        "364 photos",
         "tools, furniture and vinyl & records in the listing",
         "runs 3 days"
       ],
@@ -781,24 +912,24 @@
       "categories": [],
       "contactPhone": "(210) 559-7706",
       "contactUrl": "http://crystalsestatesales.com",
-      "photoCount": 132,
+      "photoCount": 144,
       "photoUrls": [
         "https://picturescdn.estatesales.net/5155791/1-1/fc1c22bd-b37f-4879-a6b8-0df4e6529c04.jpg",
         "https://picturescdn.estatesales.net/5155791/1-1/0d3e382d-253e-4f58-af01-a767fb3cd0d6.jpg",
         "https://picturescdn.estatesales.net/5155791/1-1/92cc6a96-68d3-4d26-bad8-38b4641718d0.jpg",
-        "https://picturescdn.estatesales.net/5155791/1-1/3ba3c048-4dbd-4020-b268-c1119dbbaac3.jpg",
-        "https://picturescdn.estatesales.net/5155791/1-1/32817141-d021-4b43-8bdf-bfff65b4dc14.jpg",
-        "https://picturescdn.estatesales.net/5155791/1-1/7c40c28a-9434-4253-a007-2d5c96f39cd5.jpg",
-        "https://picturescdn.estatesales.net/5155791/1-1/d4c7bd1b-6aff-4fa8-b3e6-8b7a93f2283f.jpg",
-        "https://picturescdn.estatesales.net/5155791/1-1/c3f41294-87e8-47dd-83c1-6fb724a96e4a.jpg",
-        "https://picturescdn.estatesales.net/5155791/1-1/4354e752-2e0d-4264-a387-a4b42c8c0809.jpg",
+        "https://picturescdn.estatesales.net/5155791/1-1/0072fe36-b60c-4eea-9d19-108a6b976c7d.jpg",
         "https://picturescdn.estatesales.net/5155791/1-1/dbff3aab-72c5-4fa6-8850-985f6a093bb2.jpg",
-        "https://picturescdn.estatesales.net/5155791/1-1/39eb4671-3efb-4edd-b3c9-916bdb79e3c2.jpg",
-        "https://picturescdn.estatesales.net/5155791/1-1/5fdd794a-655e-49d3-9da3-5bc87c62c707.jpg"
+        "https://picturescdn.estatesales.net/5155791/1-1/4e72d156-e869-4abf-9dfb-fabec7ab9844.jpg",
+        "https://picturescdn.estatesales.net/5155791/1-1/04fbc5a2-5f65-4013-8e9a-d87086720c13.jpg",
+        "https://picturescdn.estatesales.net/5155791/1-1/a08cd16e-cc80-428e-b121-1c33acac117e.jpg",
+        "https://picturescdn.estatesales.net/5155791/1-1/32817141-d021-4b43-8bdf-bfff65b4dc14.jpg",
+        "https://picturescdn.estatesales.net/5155791/1-1/3ba3c048-4dbd-4020-b268-c1119dbbaac3.jpg",
+        "https://picturescdn.estatesales.net/5155791/1-1/7c40c28a-9434-4253-a007-2d5c96f39cd5.jpg",
+        "https://picturescdn.estatesales.net/5155791/1-1/45721440-0179-4121-ac86-c1e759659eb3.jpg"
       ],
       "digRating": "Deep Dig",
       "ratingReasons": [
-        "132 photos",
+        "144 photos",
         "runs 3 days"
       ],
       "photoKeywords": [],
@@ -1055,7 +1186,7 @@
       ],
       "contactPhone": "(210) 489-0264",
       "contactUrl": "http://www.aesestatesale.com",
-      "photoCount": 141,
+      "photoCount": 145,
       "photoUrls": [
         "https://picturescdn.estatesales.net/5176317/1-1/169b61ff-2d7a-49ef-abfe-89e350e78ed1.jpg",
         "https://picturescdn.estatesales.net/5176317/1-1/7c321d29-fce8-4841-9e32-89a78328580f.jpg",
@@ -1072,7 +1203,7 @@
       ],
       "digRating": "Deep Dig",
       "ratingReasons": [
-        "141 photos",
+        "145 photos",
         "furniture, jewelry and collectibles in the listing",
         "runs 3 days"
       ],
@@ -1212,8 +1343,8 @@
         "https://picturescdn.estatesales.net/5163432/1-1/c0afa7c9-72f9-4daf-8f33-dd4c703d0f35.jpg",
         "https://picturescdn.estatesales.net/5163432/1-1/11cc2eed-6468-4d1f-9931-b0d7962ad443.jpg",
         "https://picturescdn.estatesales.net/5163432/1-1/5053bb85-0e60-49c1-baa4-5ecc852e99b6.jpg",
-        "https://picturescdn.estatesales.net/5163432/1-1/53ef4325-67d1-47a9-9b43-825ae61fa7af.jpg",
-        "https://picturescdn.estatesales.net/5163432/1-1/1c00bec6-c28d-4b9e-ab4b-3b172b336304.jpg"
+        "https://picturescdn.estatesales.net/5163432/1-1/2f4fbe85-4bc6-4fc4-b173-17d9e27e1d7a.jpg",
+        "https://picturescdn.estatesales.net/5163432/1-1/922a56ae-3c04-4acb-ac6d-0a3dc0e433c2.jpg"
       ],
       "digRating": "Deep Dig",
       "ratingReasons": [
@@ -1268,7 +1399,7 @@
       "categories": [],
       "contactPhone": "(210) 313-2722",
       "contactUrl": "https://estatesalesbyemilee.com",
-      "photoCount": 458,
+      "photoCount": 460,
       "photoUrls": [
         "https://picturescdn.estatesales.net/5073984/1-1/31b1e13e-4720-4e91-af5c-d6f071b08b14.jpg",
         "https://picturescdn.estatesales.net/5073984/1-1/447cbf23-b8c2-42a5-a3f1-e5e426a421c4.jpg",
@@ -1285,7 +1416,7 @@
       ],
       "digRating": "Deep Dig",
       "ratingReasons": [
-        "458 photos",
+        "460 photos",
         "furniture, jewelry and kitchen in the listing",
         "runs 3 days"
       ],
@@ -1301,6 +1432,74 @@
       ],
       "contentsLine": "Photos show six spindle-back chairs with an oval dining table and Lincoln cents in individual square holders.",
       "photoRead": true
+    },
+    {
+      "id": "fce1b41b027f399c",
+      "title": "HUGE Vintage Estate Sale",
+      "company": null,
+      "streetAddress": "10736 Reyes Canyons",
+      "city": "Helotes",
+      "state": "TX",
+      "zip": null,
+      "addressHidden": false,
+      "sessions": [
+        {
+          "date": "2026-12-04",
+          "start": "10:00",
+          "end": null
+        },
+        {
+          "date": "2026-12-05",
+          "start": "10:00",
+          "end": null
+        },
+        {
+          "date": "2026-12-06",
+          "start": "10:00",
+          "end": null
+        }
+      ],
+      "sources": [
+        {
+          "name": "Craigslist San Antonio",
+          "url": "https://www.craigslist.org/view/d/san-antonio-huge-vintage-estate-sale/5Qxat5WwxtEwwaLLBcCf2Z"
+        }
+      ],
+      "categories": [],
+      "photoCount": 24,
+      "photoUrls": [
+        "https://images.craigslist.org/00u0u_3R3MlLKxVBx_0lM0t2_600x450.jpg",
+        "https://images.craigslist.org/00k0k_cGolcTZnD7s_0CI0t2_600x450.jpg",
+        "https://images.craigslist.org/00t0t_3Yl8W4KVS2c_0lM0t2_600x450.jpg",
+        "https://images.craigslist.org/00K0K_1QKYlNBJke5_0lM0t2_600x450.jpg",
+        "https://images.craigslist.org/01616_4Ns5c1AuaWd_0lM0t2_600x450.jpg",
+        "https://images.craigslist.org/00B0B_g3QAKMavhDx_0lM0t2_600x450.jpg",
+        "https://images.craigslist.org/00M0M_b5o1l6nmycB_0lM0t2_600x450.jpg",
+        "https://images.craigslist.org/00606_94FtmVqxpbm_0lM0t2_600x450.jpg",
+        "https://images.craigslist.org/00f0f_dsv3oS91TFX_0lM0t2_600x450.jpg",
+        "https://images.craigslist.org/00p0p_ugVIDneaA5_0lM0t2_600x450.jpg",
+        "https://images.craigslist.org/00D0D_3i6wrv69rDG_0gl0t2_600x450.jpg",
+        "https://images.craigslist.org/00u0u_k2fzTybhBY6_0gl0t2_600x450.jpg"
+      ],
+      "digRating": "Deep Dig",
+      "ratingReasons": [
+        "24 photos",
+        "tools, furniture and clothing in the listing",
+        "runs 3 days"
+      ],
+      "photoKeywords": [
+        "tools",
+        "furniture",
+        "clothing",
+        "books",
+        "electronics",
+        "antiques",
+        "lamps"
+      ],
+      "contentsLine": "Tools, furniture, clothing, books and electronics.",
+      "lat": 29.5923046,
+      "lng": -98.7038061,
+      "approximate": false
     },
     {
       "id": "bc75abc7788b01f3",
@@ -1402,7 +1601,7 @@
       ],
       "categories": [],
       "contactPhone": "(330) 550-9800",
-      "photoCount": 108,
+      "photoCount": 110,
       "photoUrls": [
         "https://picturescdn.estatesales.net/5177358/1-1/a798606a-f8c4-487e-94ab-a35c78f11eec.jpg",
         "https://picturescdn.estatesales.net/5177358/1-1/94c6dcc9-0ecf-44d2-9f1c-ecd92bf90dd7.jpg",
@@ -1419,7 +1618,7 @@
       ],
       "digRating": "Deep Dig",
       "ratingReasons": [
-        "108 photos",
+        "110 photos",
         "furniture, jewelry and collectibles in the listing",
         "runs 3 days"
       ],
@@ -1469,11 +1668,24 @@
       "categories": [],
       "contactPhone": "(210) 464-1764",
       "contactUrl": "http://www.abetterestatesale.com/",
-      "photoCount": 0,
-      "digRating": "Slim Pickings",
+      "photoCount": 189,
+      "photoUrls": [
+        "https://picturescdn.estatesales.net/5138055/1-1/35879996-359b-495a-928d-fb4ecd9dbfad.jpg",
+        "https://picturescdn.estatesales.net/5138055/1-1/dcc7440f-c0a7-43dc-a5ec-62c50bed8534.jpg",
+        "https://picturescdn.estatesales.net/5138055/1-1/d41c68e7-f5b6-43c2-a29a-d0c6b74bb9b0.jpg",
+        "https://picturescdn.estatesales.net/5138055/1-1/c892887b-3074-4f69-8f15-21f5af848a5c.jpg",
+        "https://picturescdn.estatesales.net/5138055/1-1/c216eccc-a4b9-4ac9-a0ad-3e7d8b85a72e.jpg",
+        "https://picturescdn.estatesales.net/5138055/1-1/a79e8e82-18bd-4734-bfe6-ed92d5e962f8.jpg",
+        "https://picturescdn.estatesales.net/5138055/1-1/07b5ad2f-ef4b-4096-89ee-d4e4d1b10831.jpg",
+        "https://picturescdn.estatesales.net/5138055/1-1/4b5dae21-5073-4965-8fc1-5710de193896.jpg",
+        "https://picturescdn.estatesales.net/5138055/1-1/d7aa84c6-74e5-4269-9dfd-76f9c7339d09.jpg",
+        "https://picturescdn.estatesales.net/5138055/1-1/2b49a9b5-e82b-4261-aeb6-be34ea6739ff.jpg",
+        "https://picturescdn.estatesales.net/5138055/1-1/eca54910-7020-48df-a7e1-c32eba916ddb.jpg",
+        "https://picturescdn.estatesales.net/5138055/1-1/514bcf5c-716e-4950-8a1b-ef0e0e64ced7.jpg"
+      ],
+      "digRating": "Worth a Look",
       "ratingReasons": [
-        "no photos in the listing",
-        "few details in the listing"
+        "189 photos"
       ],
       "photoKeywords": [],
       "lat": 29.5487239,
@@ -1704,9 +1916,10 @@
       "categories": [],
       "contactPhone": "(210) 838-4654",
       "contactUrl": "https://www.estatesales.net/companies/TX/San-Antonio/78208/135248",
-      "photoCount": 70,
+      "photoCount": 125,
       "photoUrls": [
         "https://picturescdn.estatesales.net/5170932/1-1/aa37fa6b-9eab-4e1f-a117-24b50ed2540c.jpg",
+        "https://picturescdn.estatesales.net/5170932/1-1/6d6d91a3-22bd-4347-ada0-e974abaca487.jpg",
         "https://picturescdn.estatesales.net/5170932/1-1/b1b070a5-a448-4a97-84df-b73ee8590625.jpg",
         "https://picturescdn.estatesales.net/5170932/1-1/e0543736-8777-43ec-b9d1-2f54c07fcdad.jpg",
         "https://picturescdn.estatesales.net/5170932/1-1/a6fb5633-eb3f-4f31-8417-688efc0628a8.jpg",
@@ -1716,12 +1929,11 @@
         "https://picturescdn.estatesales.net/5170932/1-1/e6c87ae6-b57f-4009-bd4f-b954e359defe.jpg",
         "https://picturescdn.estatesales.net/5170932/1-1/d4bacdfc-2f7f-4474-97df-96d98be7905c.jpg",
         "https://picturescdn.estatesales.net/5170932/1-1/b6acae68-4c8f-4f14-8d02-2e4c9b964eaa.jpg",
-        "https://picturescdn.estatesales.net/5170932/1-1/bbd1c0e7-0d8f-411d-9e55-4025466ae1a1.jpg",
-        "https://picturescdn.estatesales.net/5170932/1-1/9e90157d-1616-4e16-a092-ffeec60b2d79.jpg"
+        "https://picturescdn.estatesales.net/5170932/1-1/bbd1c0e7-0d8f-411d-9e55-4025466ae1a1.jpg"
       ],
       "digRating": "Deep Dig",
       "ratingReasons": [
-        "70 photos",
+        "125 photos",
         "tools, furniture and vinyl & records in the listing"
       ],
       "lat": 29.5391544,
@@ -2158,12 +2370,22 @@
       "digRating": "Deep Dig",
       "ratingReasons": [
         "86 photos",
+        "tools, furniture and vinyl & records in the listing",
         "runs 3 days"
       ],
       "photoKeywords": [
-        "furniture"
+        "tools",
+        "furniture",
+        "vinyl & records",
+        "jewelry",
+        "kitchen",
+        "clothing",
+        "art",
+        "electronics",
+        "toys & games",
+        "china"
       ],
-      "contentsLine": "Furniture.",
+      "contentsLine": "Tools, furniture, vinyl & records, jewelry and kitchen.",
       "lat": 29.6551952,
       "lng": -98.3811908,
       "approximate": true
