@@ -1,6 +1,6 @@
 {
   "asOf": "2026-12-02",
-  "collectedAt": "2026-12-02T08:34:07.989Z",
+  "collectedAt": "2026-12-03T04:44:32.308Z",
   "window": {
     "start": "2026-12-02",
     "end": "2026-12-15",
@@ -14,21 +14,21 @@
   "coverage": {
     "EstateSales.net": {
       "status": "reached",
-      "detail": "Read the public sale sitemap. Checked 44/44 local candidate details.",
-      "candidates": 23,
-      "included": 22
+      "detail": "Read the public sale sitemap. Checked 45/45 local candidate details.",
+      "candidates": 26,
+      "included": 25
     },
     "EstateSales.org": {
       "status": "reached",
-      "detail": "Read 14 Denver directory cards over 1 pages. Checked 5/5 in-person local candidate details.",
-      "candidates": 5,
-      "included": 4
+      "detail": "Read 14 Denver directory cards over 1 pages. Checked 6/6 in-person local candidate details.",
+      "candidates": 6,
+      "included": 5
     },
     "Craigslist Denver": {
       "status": "reached",
-      "detail": "7 directory listings discovered; 2 in-window estate listings before radius filtering",
-      "candidates": 2,
-      "included": 2
+      "detail": "12 directory listings discovered; 5 in-window estate listings before radius filtering",
+      "candidates": 5,
+      "included": 3
     },
     "GSALR.com": {
       "status": "partial",
@@ -38,11 +38,11 @@
     }
   },
   "counts": {
-    "candidates": 30,
-    "listings": 28,
-    "sales": 25,
-    "duplicates": 3,
-    "outsideRadius": 1,
+    "candidates": 37,
+    "listings": 33,
+    "sales": 29,
+    "duplicates": 4,
+    "outsideRadius": 2,
     "unlocatedListings": 0
   },
   "unlocated": [],
@@ -89,7 +89,7 @@
       ],
       "contactPhone": "(303) 250-0000",
       "contactUrl": "http://www.grasons.com",
-      "photoCount": 349,
+      "photoCount": 511,
       "photoUrls": [
         "https://picturescdn.estatesales.net/5174046/1-1/8f7ebf41-9366-4532-a4fa-b3d5cc4d0232.jpg",
         "https://picturescdn.estatesales.net/5174046/1-1/3cc738c2-6629-47a0-a127-840532a999a3.jpg",
@@ -106,7 +106,7 @@
       ],
       "digRating": "Deep Dig",
       "ratingReasons": [
-        "349 photos",
+        "511 photos",
         "tools, furniture and jewelry in the listing",
         "runs 3 days"
       ],
@@ -125,6 +125,70 @@
       "contentsLine": "Tools, furniture, jewelry, collectibles and kitchen.",
       "lat": 39.6955662,
       "lng": -104.9136381,
+      "approximate": true
+    },
+    {
+      "id": "e189648f3cab3842",
+      "title": "Estate Sale- Everything Must Go!",
+      "company": null,
+      "streetAddress": "2732 W 37th Ave near 37th/Clay St",
+      "city": "Denver",
+      "state": "CO",
+      "zip": null,
+      "addressHidden": false,
+      "sessions": [
+        {
+          "date": "2026-12-03",
+          "start": "09:00",
+          "end": "12PM 4PM"
+        },
+        {
+          "date": "2026-12-04",
+          "start": "09:00",
+          "end": "12PM 4PM"
+        },
+        {
+          "date": "2026-12-05",
+          "start": "09:00",
+          "end": "12PM 4PM"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Craigslist Denver",
+          "url": "https://www.craigslist.org/view/d/denver-estate-sale-everything-must-go/vnnqp7YVyY4gLb231sFb25"
+        }
+      ],
+      "categories": [],
+      "photoCount": 24,
+      "photoUrls": [
+        "https://images.craigslist.org/00c0c_59qcwfQINt8_0CI0t2_600x450.jpg",
+        "https://images.craigslist.org/00Z0Z_4mbrqPIx4DG_0CI0t2_600x450.jpg",
+        "https://images.craigslist.org/01515_G2yI3Cauw3_0t20CI_600x450.jpg",
+        "https://images.craigslist.org/00R0R_kk1Bwq6yUsD_0t20CI_600x450.jpg",
+        "https://images.craigslist.org/01010_kzqKUHTSChl_0CI0t2_600x450.jpg",
+        "https://images.craigslist.org/01515_hqduufLtHR_0CI0t2_600x450.jpg",
+        "https://images.craigslist.org/00p0p_iu1ava1nGEp_0t20CI_600x450.jpg",
+        "https://images.craigslist.org/00f0f_iZX1A0uJVYC_0t20CI_600x450.jpg",
+        "https://images.craigslist.org/00Y0Y_7arMdKTsgGZ_0t20CI_600x450.jpg",
+        "https://images.craigslist.org/00o0o_8trxJwFw6X7_0t20CI_600x450.jpg",
+        "https://images.craigslist.org/00U0U_51QruAktBZh_0t20CI_600x450.jpg",
+        "https://images.craigslist.org/00q0q_dU32i3dYxl7_0CI0t2_600x450.jpg"
+      ],
+      "digRating": "Deep Dig",
+      "ratingReasons": [
+        "24 photos",
+        "furniture and clothing in the listing",
+        "runs 3 days"
+      ],
+      "photoKeywords": [
+        "furniture",
+        "clothing",
+        "antiques"
+      ],
+      "contentsLine": "Furniture, clothing and antiques.",
+      "lat": 39.7392364,
+      "lng": -104.984862,
       "approximate": true
     },
     {
@@ -258,17 +322,20 @@
         "collectibles, clothing and toys & games in the listing",
         "runs 3 days"
       ],
-      "photoKeywords": [
-        "collectibles",
-        "clothing",
-        "toys & games",
-        "comics",
-        "christmas decor"
-      ],
-      "contentsLine": "Collectibles, clothing, toys & games, comics and christmas decor.",
       "lat": 39.579155,
       "lng": -104.8769227,
-      "approximate": true
+      "approximate": true,
+      "photoKeywords": [
+        "Star Wars action figures",
+        "JSA comics",
+        "Captain America comics",
+        "Aquaman comics",
+        "electric guitar",
+        "acoustic guitar",
+        "bass guitar"
+      ],
+      "contentsLine": "Packaged Star Wars figures and boxes of comics are shown alongside an acoustic guitar, an electric guitar and a bass.",
+      "photoRead": true
     },
     {
       "id": "31a639e11a262688",
@@ -344,13 +411,13 @@
     },
     {
       "id": "c584d46ccd77dbcb",
-      "title": "Rewards of life in the sky",
+      "title": "Rewards of life in the sky... please see directions",
       "company": "Estates By Dave",
-      "streetAddress": null,
+      "streetAddress": "5029 w Maplewood Pl.",
       "city": "Littleton",
       "state": "CO",
       "zip": "80123",
-      "addressHidden": true,
+      "addressHidden": false,
       "sessions": [
         {
           "date": "2026-12-03",
@@ -379,7 +446,7 @@
       "contactUrl": "https://estatesbydave.com/",
       "photoCount": 364,
       "photoUrls": [
-        "https://picturescdn.estatesales.net/5175474/1-1/459ff4c8-f874-41eb-9eda-32521309050a.jpg",
+        "https://picturescdn.estatesales.net/5175474/1-1/2c7865f5-ceb3-4689-b536-c367986355c5.jpg",
         "https://picturescdn.estatesales.net/5175474/1-1/233a7a2d-fef9-4cee-8939-4a27bed85c21.jpg",
         "https://picturescdn.estatesales.net/5175474/1-1/c69e6604-a671-4d54-b29f-e6b980a5158c.jpg",
         "https://picturescdn.estatesales.net/5175474/1-1/83e7fe52-d983-4675-86b2-b8db60aaebe3.jpg",
@@ -398,9 +465,9 @@
         "furniture and clothing in the listing",
         "runs 3 days"
       ],
-      "lat": 39.6153639,
-      "lng": -105.0776216,
-      "approximate": true,
+      "lat": 39.604781,
+      "lng": -105.0515014,
+      "approximate": false,
       "photoKeywords": [
         "red serving cart",
         "ice bucket",
@@ -411,6 +478,76 @@
         "floral pitcher"
       ],
       "contentsLine": "A red three-tier serving cart holds an ice bucket. A blue-flowered pitcher sits on a dresser with a mirror.",
+      "photoRead": true
+    },
+    {
+      "id": "b4b6e28ba0f26185",
+      "title": "Fantastic Sale - Extend Gift $s",
+      "company": "Premier Estate Liquidators, LLC",
+      "streetAddress": "8042 S Jay",
+      "city": "Littleton",
+      "state": "CO",
+      "zip": "80128",
+      "addressHidden": false,
+      "sessions": [
+        {
+          "date": "2026-12-03",
+          "start": "10:00",
+          "end": "15:00"
+        },
+        {
+          "date": "2026-12-04",
+          "start": "09:00",
+          "end": "15:00"
+        },
+        {
+          "date": "2026-12-05",
+          "start": "09:00",
+          "end": "14:00"
+        }
+      ],
+      "sources": [
+        {
+          "name": "EstateSales.net",
+          "url": "https://www.estatesales.net/CO/Littleton/80128/5179137"
+        }
+      ],
+      "categories": [],
+      "contactUrl": "http://www.MetroDenverEstateEvents.com",
+      "photoCount": 169,
+      "photoUrls": [
+        "https://picturescdn.estatesales.net/5179137/1-1/87d34c04-5690-455b-bb08-81db8d46af22.jpg",
+        "https://picturescdn.estatesales.net/5179137/1-1/5af19097-b15f-4833-a9b7-1486f1cec318.jpg",
+        "https://picturescdn.estatesales.net/5179137/1-1/22ec4112-8ac3-42c6-8dac-8e68a232c5eb.jpg",
+        "https://picturescdn.estatesales.net/5179137/1-1/c9caa6e5-952e-45b8-b412-bea3c1933fc2.jpg",
+        "https://picturescdn.estatesales.net/5179137/1-1/a0b14326-e28e-40b8-8c1f-4a922860e94b.jpg",
+        "https://picturescdn.estatesales.net/5179137/1-1/9cecbaa7-7861-4475-bf7a-6ebeef704640.jpg",
+        "https://picturescdn.estatesales.net/5179137/1-1/25ae8f03-457e-4f23-a0d6-a1de6a9f301e.jpg",
+        "https://picturescdn.estatesales.net/5179137/1-1/0aff379c-1852-469e-abfd-2c2e198e8af5.jpg",
+        "https://picturescdn.estatesales.net/5179137/1-1/cfb1a9e1-3eff-46c2-bf69-ffc3f6880d04.jpg",
+        "https://picturescdn.estatesales.net/5179137/1-1/d8e7c8cc-847b-4a7e-be6f-7803544ab754.jpg",
+        "https://picturescdn.estatesales.net/5179137/1-1/2bb53271-5c11-41ee-b8a7-60c5fee389c3.jpg",
+        "https://picturescdn.estatesales.net/5179137/1-1/36aacc8d-6935-41c6-ba48-106982149463.jpg"
+      ],
+      "digRating": "Deep Dig",
+      "ratingReasons": [
+        "169 photos",
+        "tools, furniture and vinyl & records in the listing",
+        "runs 3 days"
+      ],
+      "lat": 39.571124,
+      "lng": -105.065794,
+      "approximate": false,
+      "photoKeywords": [
+        "Minolta camera",
+        "rolltop desk",
+        "swivel desk chair",
+        "globe",
+        "sideboard",
+        "owl vase",
+        "framed still life"
+      ],
+      "contentsLine": "A globe sits on a rolltop desk with a swivel chair. Other photos show a sideboard, an owl vase and a Minolta camera.",
       "photoRead": true
     },
     {
@@ -559,78 +696,6 @@
       "photoRead": true
     },
     {
-      "id": "b4b6e28ba0f26185",
-      "title": "Fantastic Sale for Extending Christmas and Hanukkah Gift $s",
-      "company": "Premier Estate Liquidators, LLC",
-      "streetAddress": null,
-      "city": "Littleton",
-      "state": "CO",
-      "zip": "80128",
-      "addressHidden": true,
-      "sessions": [
-        {
-          "date": "2026-12-03",
-          "start": "11:00",
-          "end": "15:00"
-        },
-        {
-          "date": "2026-12-04",
-          "start": "09:00",
-          "end": "15:00"
-        },
-        {
-          "date": "2026-12-05",
-          "start": "09:00",
-          "end": "14:00"
-        }
-      ],
-      "sources": [
-        {
-          "name": "EstateSales.net",
-          "url": "https://www.estatesales.net/CO/Littleton/80128/5179137"
-        }
-      ],
-      "categories": [],
-      "contactUrl": "http://www.MetroDenverEstateEvents.com",
-      "photoCount": 163,
-      "photoUrls": [
-        "https://picturescdn.estatesales.net/5179137/1-1/87d34c04-5690-455b-bb08-81db8d46af22.jpg",
-        "https://picturescdn.estatesales.net/5179137/1-1/5af19097-b15f-4833-a9b7-1486f1cec318.jpg",
-        "https://picturescdn.estatesales.net/5179137/1-1/22ec4112-8ac3-42c6-8dac-8e68a232c5eb.jpg",
-        "https://picturescdn.estatesales.net/5179137/1-1/c9caa6e5-952e-45b8-b412-bea3c1933fc2.jpg",
-        "https://picturescdn.estatesales.net/5179137/1-1/a0b14326-e28e-40b8-8c1f-4a922860e94b.jpg",
-        "https://picturescdn.estatesales.net/5179137/1-1/9cecbaa7-7861-4475-bf7a-6ebeef704640.jpg",
-        "https://picturescdn.estatesales.net/5179137/1-1/25ae8f03-457e-4f23-a0d6-a1de6a9f301e.jpg",
-        "https://picturescdn.estatesales.net/5179137/1-1/0aff379c-1852-469e-abfd-2c2e198e8af5.jpg",
-        "https://picturescdn.estatesales.net/5179137/1-1/cfb1a9e1-3eff-46c2-bf69-ffc3f6880d04.jpg",
-        "https://picturescdn.estatesales.net/5179137/1-1/d8e7c8cc-847b-4a7e-be6f-7803544ab754.jpg",
-        "https://picturescdn.estatesales.net/5179137/1-1/2bb53271-5c11-41ee-b8a7-60c5fee389c3.jpg",
-        "https://picturescdn.estatesales.net/5179137/1-1/36aacc8d-6935-41c6-ba48-106982149463.jpg"
-      ],
-      "digRating": "Deep Dig",
-      "ratingReasons": [
-        "163 photos",
-        "tools, furniture and vinyl & records in the listing",
-        "runs 3 days"
-      ],
-      "photoKeywords": [
-        "tools",
-        "furniture",
-        "vinyl & records",
-        "kitchen",
-        "clothing",
-        "books",
-        "art",
-        "electronics",
-        "china",
-        "lamps"
-      ],
-      "contentsLine": "Tools, furniture, vinyl & records, kitchen and clothing.",
-      "lat": 39.5837636,
-      "lng": -105.0547858,
-      "approximate": true
-    },
-    {
       "id": "c2bf89e4e4733e5f",
       "title": "Fantastic Sale for Stretching Gift $s",
       "company": null,
@@ -684,22 +749,83 @@
         "tools, furniture and vinyl & records in the listing",
         "runs 3 days"
       ],
+      "lat": 39.613321,
+      "lng": -105.016649,
+      "approximate": true,
+      "photoKeywords": [
+        "Beatles records",
+        "Survivor records",
+        "Colorado Rockies mugs",
+        "decorative plates",
+        "rolltop desk",
+        "globe"
+      ],
+      "contentsLine": "Beatles and Survivor record sleeves are shown, along with Rockies mugs, a floral plate and a rolltop desk.",
+      "photoRead": true
+    },
+    {
+      "id": "c091559074a3ca1f",
+      "title": "Elegance Personified House Full o treasures",
+      "company": null,
+      "streetAddress": "22066 E Chestnut Pl",
+      "city": "Aurora",
+      "state": "CO",
+      "zip": "80016",
+      "addressHidden": false,
+      "sessions": [
+        {
+          "date": "2026-12-04",
+          "start": "09:00",
+          "end": "15:00"
+        },
+        {
+          "date": "2026-12-05",
+          "start": "09:00",
+          "end": "15:00"
+        }
+      ],
+      "sources": [
+        {
+          "name": "EstateSales.net",
+          "url": "https://www.estatesales.net/CO/Aurora/80016/5180274"
+        }
+      ],
+      "categories": [],
+      "photoCount": 49,
+      "photoUrls": [
+        "https://picturescdn.estatesales.net/5180274/1-1/a83d826f-5b9e-4806-ba56-332f513e396f.jpg",
+        "https://picturescdn.estatesales.net/5180274/1-1/97925ed7-04c0-4795-b390-197940186db0.jpg",
+        "https://picturescdn.estatesales.net/5180274/1-1/7a3bd58b-3520-4620-9cb3-f641be52eef8.jpg",
+        "https://picturescdn.estatesales.net/5180274/1-1/fb063e66-13d9-4062-b26a-9a921c927555.jpg",
+        "https://picturescdn.estatesales.net/5180274/1-1/94451d9d-8fb9-48d1-9322-957905a0f703.jpg",
+        "https://picturescdn.estatesales.net/5180274/1-1/a664d180-9555-4324-9982-e26ed1f6dece.jpg",
+        "https://picturescdn.estatesales.net/5180274/1-1/46d23f5f-fb70-4ae6-b2a1-fcc37966988d.jpg",
+        "https://picturescdn.estatesales.net/5180274/1-1/e56772de-a4a2-4711-b109-471d7cafd935.jpg",
+        "https://picturescdn.estatesales.net/5180274/1-1/70977871-7d2d-433a-af3b-3d76d1820c49.jpg",
+        "https://picturescdn.estatesales.net/5180274/1-1/79589565-2895-4dc1-bbe1-83cc8847c57c.jpg",
+        "https://picturescdn.estatesales.net/5180274/1-1/7a9e583e-590d-4102-8b4f-62423315a72e.jpg",
+        "https://picturescdn.estatesales.net/5180274/1-1/a5d3e05c-6bd5-49bd-8c5c-770737ed5ce8.jpg"
+      ],
+      "digRating": "Deep Dig",
+      "ratingReasons": [
+        "49 photos",
+        "tools, furniture and collectibles in the listing"
+      ],
       "photoKeywords": [
         "tools",
         "furniture",
-        "vinyl & records",
+        "collectibles",
         "kitchen",
-        "clothing",
-        "books",
         "art",
         "electronics",
-        "china",
+        "crystal",
+        "rugs",
         "lamps"
       ],
-      "contentsLine": "Tools, furniture, vinyl & records, kitchen and clothing.",
-      "lat": 39.613321,
-      "lng": -105.016649,
-      "approximate": true
+      "contentsLine": "Tools, furniture, collectibles, kitchen and art.",
+      "lat": 39.568836,
+      "lng": -104.7318285,
+      "approximate": false
     },
     {
       "id": "b7e4da51b7e21c4b",
@@ -880,79 +1006,6 @@
       "photoRead": true
     },
     {
-      "id": "a89e96b3ca5398f1",
-      "title": "Estate Sale | Quality Furniture, Cherry Dining Set, Executive Desk, Kitchen Items, Outdoor Patio,etc",
-      "company": "Centennial Estate Sales",
-      "streetAddress": null,
-      "city": "Centennial",
-      "state": "CO",
-      "zip": "80112",
-      "addressHidden": true,
-      "sessions": [
-        {
-          "date": "2026-12-04",
-          "start": "10:00",
-          "end": "14:00"
-        },
-        {
-          "date": "2026-12-05",
-          "start": "10:00",
-          "end": "14:00"
-        },
-        {
-          "date": "2026-12-06",
-          "start": "10:00",
-          "end": "14:00"
-        }
-      ],
-      "sources": [
-        {
-          "name": "EstateSales.net",
-          "url": "https://www.estatesales.net/CO/Englewood/80112/5173212"
-        }
-      ],
-      "categories": [
-        "furniture",
-        "kitchen"
-      ],
-      "contactPhone": "(720) 507-7587",
-      "contactUrl": "https://centennialestatesales.com",
-      "photoCount": 166,
-      "photoUrls": [
-        "https://picturescdn.estatesales.net/5173212/1-1/09f8fe17-74e9-4ad4-8f57-c130536d806c.jpg",
-        "https://picturescdn.estatesales.net/5173212/1-1/4ccf5e75-302e-4edf-8455-70d1562b3a69.jpg",
-        "https://picturescdn.estatesales.net/5173212/1-1/bd899059-116f-4b27-a99e-2685399261e1.jpg",
-        "https://picturescdn.estatesales.net/5173212/1-1/f6f14da2-d3f4-48f0-a706-1a1139ab3028.jpg",
-        "https://picturescdn.estatesales.net/5173212/1-1/5726e8ca-4b62-4a6c-aee0-40b852ac031a.jpg",
-        "https://picturescdn.estatesales.net/5173212/1-1/3346b760-0867-46d6-a515-0874750cc4d1.jpg",
-        "https://picturescdn.estatesales.net/5173212/1-1/4e116216-5f8c-4de2-8a52-88fa48ae1f20.jpg",
-        "https://picturescdn.estatesales.net/5173212/1-1/f1321e96-1ab2-4020-949e-a964f2fd9ead.jpg",
-        "https://picturescdn.estatesales.net/5173212/1-1/649168a7-7baf-4037-8bbb-964d9d67f329.jpg",
-        "https://picturescdn.estatesales.net/5173212/1-1/ab8a9b33-247b-412d-b9dd-31c02284b2f7.jpg",
-        "https://picturescdn.estatesales.net/5173212/1-1/59d6734f-aaad-4015-aced-f2cef3a89969.jpg",
-        "https://picturescdn.estatesales.net/5173212/1-1/d14fb0ee-ed9d-4259-b595-bc28285f2653.jpg"
-      ],
-      "digRating": "Deep Dig",
-      "ratingReasons": [
-        "166 photos",
-        "tools, furniture and kitchen in the listing",
-        "runs 3 days"
-      ],
-      "lat": 39.5791842,
-      "lng": -104.888804,
-      "approximate": true,
-      "photoKeywords": [
-        "tufted sofa",
-        "matching armchairs",
-        "round coffee table",
-        "display cabinet",
-        "striped throw pillows",
-        "floor lamp"
-      ],
-      "contentsLine": "A pale green tufted sofa and two matching armchairs surround a round coffee table with a floral border.",
-      "photoRead": true
-    },
-    {
       "id": "487d9a3dc801904b",
       "title": "Great gifts, and the things you didn’t know you needed <3",
       "company": "Old Soul Estates",
@@ -1001,18 +1054,20 @@
         "31 photos",
         "furniture, kitchen and clothing in the listing"
       ],
-      "photoKeywords": [
-        "furniture",
-        "kitchen",
-        "clothing",
-        "books",
-        "art",
-        "mid-century"
-      ],
-      "contentsLine": "Furniture, kitchen, clothing, books and art.",
       "lat": 40.0423849,
       "lng": -105.0416509,
-      "approximate": true
+      "approximate": true,
+      "photoKeywords": [
+        "mineral specimens",
+        "seashells",
+        "glass-front display cabinet",
+        "ladder shelf",
+        "stereo speakers",
+        "framed artwork",
+        "chest of drawers"
+      ],
+      "contentsLine": "Minerals and shells fill a glass-front cabinet and a ladder shelf. Stereo speakers are stacked on a chest of drawers.",
+      "photoRead": true
     },
     {
       "id": "5fd1c3f51a9d683c",
@@ -1043,7 +1098,7 @@
       ],
       "categories": [],
       "contactPhone": "(720) 882-1273",
-      "photoCount": 51,
+      "photoCount": 57,
       "photoUrls": [
         "https://picturescdn.estatesales.net/5178267/1-1/edc6e84d-ce8f-4ea8-ab2d-7a0bd019242d.jpg",
         "https://picturescdn.estatesales.net/5178267/1-1/1c8804d5-c22b-4fdc-99b0-d190d8f7b8c9.jpg",
@@ -1060,25 +1115,24 @@
       ],
       "digRating": "Deep Dig",
       "ratingReasons": [
-        "51 photos",
+        "57 photos",
         "furniture, vinyl & records and jewelry in the listing"
       ],
-      "photoKeywords": [
-        "furniture",
-        "vinyl & records",
-        "jewelry",
-        "kitchen",
-        "clothing",
-        "books",
-        "china",
-        "mid-century",
-        "lamps",
-        "silver"
-      ],
-      "contentsLine": "Furniture, vinyl & records, jewelry, kitchen and clothing.",
       "lat": 39.6578777,
       "lng": -104.7772973,
-      "approximate": true
+      "approximate": true,
+      "photoKeywords": [
+        "baseball caps",
+        "yellow mixing bowls",
+        "bird mugs",
+        "stemware",
+        "dinner plates",
+        "teacups",
+        "elephant figurines",
+        "blue bottle"
+      ],
+      "contentsLine": "Baseball caps line the mantel and sofa. Tables hold yellow bowls, bird mugs, stemware and stacks of plates.",
+      "photoRead": true
     },
     {
       "id": "e6cc14516545a007",
@@ -1145,6 +1199,83 @@
       ],
       "contentsLine": "Colored stemware fills a shelf. A floral tureen, glass bowls and candelabra sit beneath a framed picture of poppies.",
       "photoRead": true
+    },
+    {
+      "id": "2cf09befc1b4a481",
+      "title": "All mile high estates",
+      "company": "All Mile High Estates LLC",
+      "streetAddress": null,
+      "city": "Lakewood",
+      "state": "CO",
+      "zip": "80228",
+      "addressHidden": true,
+      "sessions": [
+        {
+          "date": "2026-12-04",
+          "start": "11:00",
+          "end": "16:00"
+        },
+        {
+          "date": "2026-12-05",
+          "start": "11:00",
+          "end": "16:00"
+        },
+        {
+          "date": "2026-12-06",
+          "start": "10:00",
+          "end": "15:00"
+        }
+      ],
+      "sources": [
+        {
+          "name": "EstateSales.org",
+          "url": "https://estatesales.org/estate-sales/co/lakewood-/80228/all-mile-high-estates-2476551"
+        },
+        {
+          "name": "EstateSales.net",
+          "url": "https://www.estatesales.net/CO/Denver/80228/5180601"
+        }
+      ],
+      "categories": [],
+      "contactPhone": "(720) 703-4661",
+      "contactUrl": "https://allmilehighestatesllc.godaddysites.com/",
+      "photoCount": 211,
+      "photoUrls": [
+        "https://picturescdn.estatesales.net/5180601/1-1/ce1677d3-8c8a-4959-b6f3-c5b3f0a795eb.jpg",
+        "https://picturescdn.estatesales.net/5180601/1-1/2d91c49e-f50f-4968-a1a4-4e7a60880c71.jpg",
+        "https://picturescdn.estatesales.net/5180601/1-1/92cff4da-1921-4209-bb83-aa04b6835f66.jpg",
+        "https://picturescdn.estatesales.net/5180601/1-1/0c287e33-5d40-47dd-9f1e-0fb1c1a51579.jpg",
+        "https://picturescdn.estatesales.net/5180601/1-1/0c080cf2-c428-4e60-9fa7-ebbf3c12216f.jpg",
+        "https://picturescdn.estatesales.net/5180601/1-1/32485dd1-0254-497c-bd75-58d659d0605b.jpg",
+        "https://picturescdn.estatesales.net/5180601/1-1/17c288a2-da8d-4a3d-8b5c-a2185fe7a7bf.jpg",
+        "https://picturescdn.estatesales.net/5180601/1-1/8dc0c757-301f-4f90-9488-f95aadfb4160.jpg",
+        "https://picturescdn.estatesales.net/5180601/1-1/a44a43a2-e0a7-43b6-a851-64e9ffb18eb6.jpg",
+        "https://picturescdn.estatesales.net/5180601/1-1/0117c485-0130-46d6-acaa-a662e6db2a1d.jpg",
+        "https://picturescdn.estatesales.net/5180601/1-1/e5d24f23-7d27-4ba7-b18b-5e1843b78283.jpg",
+        "https://picturescdn.estatesales.net/5180601/1-1/ac690a41-b5ee-462b-a519-33f13c37e938.jpg"
+      ],
+      "digRating": "Deep Dig",
+      "ratingReasons": [
+        "211 photos",
+        "tools, furniture and vinyl & records in the listing",
+        "runs 3 days"
+      ],
+      "photoKeywords": [
+        "tools",
+        "furniture",
+        "vinyl & records",
+        "jewelry",
+        "collectibles",
+        "vehicles",
+        "kitchen",
+        "clothing",
+        "art",
+        "electronics"
+      ],
+      "contentsLine": "Tools, furniture, vinyl & records, jewelry and collectibles.",
+      "lat": 39.7032209,
+      "lng": -105.1407228,
+      "approximate": true
     },
     {
       "id": "315b8b5ccb2f5053",
@@ -1238,10 +1369,10 @@
       "categories": [],
       "contactPhone": "(303) 321-2884",
       "contactUrl": "https://www.clearpathestatesales.com/",
-      "photoCount": 64,
+      "photoCount": 69,
       "photoUrls": [
         "https://picturescdn.estatesales.net/5174253/1-1/0da76175-297b-4211-b7ee-361ea238a4d2.jpg",
-        "https://picturescdn.estatesales.net/5174253/1-1/76f85f2b-81fe-43b6-8f0f-5e3dedacc350.jpg",
+        "https://picturescdn.estatesales.net/5174253/1-1/48ef18d8-0b35-4d67-91b3-2e06fc8ad5e0.jpg",
         "https://picturescdn.estatesales.net/5174253/1-1/977699bd-6e67-4110-94ff-128332604de0.jpg",
         "https://picturescdn.estatesales.net/5174253/1-1/237cecf3-c906-46ac-9954-2a106f0b3361.jpg",
         "https://picturescdn.estatesales.net/5174253/1-1/d57494d9-9696-4f78-aee1-4870be2a9624.jpg",
@@ -1250,12 +1381,12 @@
         "https://picturescdn.estatesales.net/5174253/1-1/53674f9f-b2c4-4957-bc8f-e43ddc1bec71.jpg",
         "https://picturescdn.estatesales.net/5174253/1-1/053dec63-6d4d-424d-93d1-04bdbbe5cdff.jpg",
         "https://picturescdn.estatesales.net/5174253/1-1/b5c8df40-3db5-422c-86a1-ab52cc02a323.jpg",
-        "https://picturescdn.estatesales.net/5174253/1-1/4692af42-9440-448b-b4d2-67d8f3ce4079.jpg",
-        "https://picturescdn.estatesales.net/5174253/1-1/16aa4ee4-1bf9-44b5-bb6f-7403f6349464.jpg"
+        "https://picturescdn.estatesales.net/5174253/1-1/16aa4ee4-1bf9-44b5-bb6f-7403f6349464.jpg",
+        "https://picturescdn.estatesales.net/5174253/1-1/26fdb790-1bba-4072-bf80-38f18f66f6f1.jpg"
       ],
       "digRating": "Deep Dig",
       "ratingReasons": [
-        "64 photos",
+        "69 photos",
         "furniture, jewelry and collectibles in the listing"
       ],
       "photoKeywords": [
@@ -1270,6 +1401,71 @@
       "contentsLine": "Furniture, jewelry, collectibles, art and toys & games.",
       "lat": 39.6707747,
       "lng": -104.9285199,
+      "approximate": true
+    },
+    {
+      "id": "0c20587b188ee387",
+      "title": "New stock, Nostalgic Showroom Sale Saturday and Sunday",
+      "company": "Caring Transitions Of North Aurora",
+      "streetAddress": null,
+      "city": "Aurora",
+      "state": "CO",
+      "zip": "80010",
+      "addressHidden": true,
+      "sessions": [
+        {
+          "date": "2026-12-05",
+          "start": "09:00",
+          "end": "16:00"
+        },
+        {
+          "date": "2026-12-06",
+          "start": "10:00",
+          "end": "15:00"
+        }
+      ],
+      "sources": [
+        {
+          "name": "EstateSales.net",
+          "url": "https://www.estatesales.net/CO/Aurora/80010/5180421"
+        }
+      ],
+      "categories": [],
+      "contactUrl": "https://CaringTransitionsOfNorthAuroraCO.com",
+      "photoCount": 59,
+      "photoUrls": [
+        "https://picturescdn.estatesales.net/5180421/1-1/c6bfa51b-9ff8-42ad-b240-95a0d89d2ff3.jpg",
+        "https://picturescdn.estatesales.net/5180421/1-1/93acbfb0-6268-439d-a0c8-df29e6e5e089.jpg",
+        "https://picturescdn.estatesales.net/5180421/1-1/1859a3bc-e4cc-42b2-9ea2-e11c84177cda.jpg",
+        "https://picturescdn.estatesales.net/5180421/1-1/7eb4e498-2834-4bbb-87b7-7725b653b374.jpg",
+        "https://picturescdn.estatesales.net/5180421/1-1/a2b9da45-af39-4325-90ba-b0a346a94e4a.jpg",
+        "https://picturescdn.estatesales.net/5180421/1-1/9c43c966-73b0-4b83-bb6c-4d93678344c5.jpg",
+        "https://picturescdn.estatesales.net/5180421/1-1/920d76ea-1c89-49c5-9f1e-33a9a7ef8dae.jpg",
+        "https://picturescdn.estatesales.net/5180421/1-1/3a61738c-f2ea-4490-a036-22c67f05c00c.jpg",
+        "https://picturescdn.estatesales.net/5180421/1-1/fe0f86fb-77a9-4994-9d2b-e0d8a39501d9.jpg",
+        "https://picturescdn.estatesales.net/5180421/1-1/ad2bdf06-4cc7-49fb-8074-1f2200644423.jpg",
+        "https://picturescdn.estatesales.net/5180421/1-1/215d9821-3698-4856-a87c-55057d27439c.jpg",
+        "https://picturescdn.estatesales.net/5180421/1-1/e523c389-b67f-4280-addc-4b3aa3db935f.jpg"
+      ],
+      "digRating": "Deep Dig",
+      "ratingReasons": [
+        "59 photos",
+        "tools, furniture and vinyl & records in the listing"
+      ],
+      "photoKeywords": [
+        "tools",
+        "furniture",
+        "vinyl & records",
+        "collectibles",
+        "vehicles",
+        "books",
+        "art",
+        "toys & games",
+        "christmas decor"
+      ],
+      "contentsLine": "Tools, furniture, vinyl & records, collectibles and vehicles.",
+      "lat": 39.7393612,
+      "lng": -104.8648676,
       "approximate": true
     },
     {
@@ -1388,16 +1584,20 @@
         "22 photos",
         "jewelry, kitchen and electronics in the listing"
       ],
-      "photoKeywords": [
-        "jewelry",
-        "kitchen",
-        "electronics",
-        "christmas decor"
-      ],
-      "contentsLine": "Jewelry, kitchen, electronics and christmas decor.",
       "lat": 40.0474398,
       "lng": -105.2174744,
-      "approximate": true
+      "approximate": true,
+      "photoKeywords": [
+        "stemware",
+        "divided serving dish",
+        "flatware chest",
+        "tea kettle",
+        "microwave",
+        "garden bench",
+        "horse figurine"
+      ],
+      "contentsLine": "A case holds flatware. A kettle sits beside rows of stemware, and a white garden bench has a floral back.",
+      "photoRead": true
     },
     {
       "id": "8d76474c61d6223b",
@@ -1454,22 +1654,20 @@
         "tools, furniture and kitchen in the listing",
         "runs 3 days"
       ],
-      "photoKeywords": [
-        "tools",
-        "furniture",
-        "kitchen",
-        "clothing",
-        "art",
-        "electronics",
-        "mid-century",
-        "rugs",
-        "lamps",
-        "christmas decor"
-      ],
-      "contentsLine": "Tools, furniture, kitchen, clothing and art.",
       "lat": 39.7702461,
       "lng": -105.0454782,
-      "approximate": true
+      "approximate": true,
+      "photoKeywords": [
+        "brown sofa",
+        "loveseat",
+        "glass-top coffee table",
+        "patterned armchair",
+        "throw pillows",
+        "area rug",
+        "display cabinet"
+      ],
+      "contentsLine": "A glass-top coffee table stands on a patterned rug in front of a brown sofa. A loveseat has green pillows.",
+      "photoRead": true
     },
     {
       "id": "8028246df06dacad",
@@ -1587,6 +1785,79 @@
       "lat": 39.8116585,
       "lng": -105.1087251,
       "approximate": true
+    },
+    {
+      "id": "a89e96b3ca5398f1",
+      "title": "Estate Sale | Quality Furniture, Cherry Dining Set, Executive Desk, Kitchen Items, Outdoor Patio,etc",
+      "company": "Centennial Estate Sales",
+      "streetAddress": null,
+      "city": "Centennial",
+      "state": "CO",
+      "zip": "80112",
+      "addressHidden": true,
+      "sessions": [
+        {
+          "date": "2026-12-11",
+          "start": "10:00",
+          "end": "14:00"
+        },
+        {
+          "date": "2026-12-12",
+          "start": "10:00",
+          "end": "14:00"
+        },
+        {
+          "date": "2026-12-13",
+          "start": "10:00",
+          "end": "14:00"
+        }
+      ],
+      "sources": [
+        {
+          "name": "EstateSales.net",
+          "url": "https://www.estatesales.net/CO/Englewood/80112/5173212"
+        }
+      ],
+      "categories": [
+        "furniture",
+        "kitchen"
+      ],
+      "contactPhone": "(720) 507-7587",
+      "contactUrl": "https://centennialestatesales.com",
+      "photoCount": 166,
+      "photoUrls": [
+        "https://picturescdn.estatesales.net/5173212/1-1/09f8fe17-74e9-4ad4-8f57-c130536d806c.jpg",
+        "https://picturescdn.estatesales.net/5173212/1-1/4ccf5e75-302e-4edf-8455-70d1562b3a69.jpg",
+        "https://picturescdn.estatesales.net/5173212/1-1/bd899059-116f-4b27-a99e-2685399261e1.jpg",
+        "https://picturescdn.estatesales.net/5173212/1-1/f6f14da2-d3f4-48f0-a706-1a1139ab3028.jpg",
+        "https://picturescdn.estatesales.net/5173212/1-1/5726e8ca-4b62-4a6c-aee0-40b852ac031a.jpg",
+        "https://picturescdn.estatesales.net/5173212/1-1/3346b760-0867-46d6-a515-0874750cc4d1.jpg",
+        "https://picturescdn.estatesales.net/5173212/1-1/4e116216-5f8c-4de2-8a52-88fa48ae1f20.jpg",
+        "https://picturescdn.estatesales.net/5173212/1-1/f1321e96-1ab2-4020-949e-a964f2fd9ead.jpg",
+        "https://picturescdn.estatesales.net/5173212/1-1/649168a7-7baf-4037-8bbb-964d9d67f329.jpg",
+        "https://picturescdn.estatesales.net/5173212/1-1/ab8a9b33-247b-412d-b9dd-31c02284b2f7.jpg",
+        "https://picturescdn.estatesales.net/5173212/1-1/59d6734f-aaad-4015-aced-f2cef3a89969.jpg",
+        "https://picturescdn.estatesales.net/5173212/1-1/d14fb0ee-ed9d-4259-b595-bc28285f2653.jpg"
+      ],
+      "digRating": "Deep Dig",
+      "ratingReasons": [
+        "166 photos",
+        "tools, furniture and kitchen in the listing",
+        "runs 3 days"
+      ],
+      "lat": 39.5791842,
+      "lng": -104.888804,
+      "approximate": true,
+      "photoKeywords": [
+        "tufted sofa",
+        "matching armchairs",
+        "round coffee table",
+        "display cabinet",
+        "striped throw pillows",
+        "floor lamp"
+      ],
+      "contentsLine": "A pale green tufted sofa and two matching armchairs surround a round coffee table with a floral border.",
+      "photoRead": true
     },
     {
       "id": "e24bb02171bfce74",
@@ -1707,22 +1978,20 @@
         "45 photos",
         "tools, furniture and jewelry in the listing"
       ],
-      "photoKeywords": [
-        "tools",
-        "furniture",
-        "jewelry",
-        "collectibles",
-        "vehicles",
-        "kitchen",
-        "clothing",
-        "art",
-        "electronics",
-        "toys & games"
-      ],
-      "contentsLine": "Tools, furniture, jewelry, collectibles and vehicles.",
       "lat": 39.6962822,
       "lng": -104.7002893,
-      "approximate": true
+      "approximate": true,
+      "photoKeywords": [
+        "beaded necklaces",
+        "cuff bracelets",
+        "compact cameras",
+        "Xbox 360 games",
+        "spirit level",
+        "chandelier",
+        "ceiling fan"
+      ],
+      "contentsLine": "Tables hold beaded necklaces, compact cameras and Xbox 360 games. A chandelier and ceiling fan sit on the floor.",
+      "photoRead": true
     }
   ]
 }

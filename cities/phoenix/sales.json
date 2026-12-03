@@ -1,6 +1,6 @@
 {
   "asOf": "2026-12-02",
-  "collectedAt": "2026-12-02T08:30:51.714Z",
+  "collectedAt": "2026-12-03T04:40:52.032Z",
   "window": {
     "start": "2026-12-02",
     "end": "2026-12-15",
@@ -14,21 +14,21 @@
   "coverage": {
     "EstateSales.net": {
       "status": "reached",
-      "detail": "Read the public sale sitemap. Checked 86/86 local candidate details.",
-      "candidates": 53,
-      "included": 50
+      "detail": "Read the public sale sitemap. Checked 94/94 local candidate details.",
+      "candidates": 60,
+      "included": 57
     },
     "EstateSales.org": {
       "status": "reached",
-      "detail": "Read 30 Phoenix directory cards over 2 pages. Checked 11/11 in-person local candidate details.",
-      "candidates": 10,
-      "included": 10
+      "detail": "Read 34 Phoenix directory cards over 2 pages. Checked 16/16 in-person local candidate details.",
+      "candidates": 14,
+      "included": 14
     },
     "Craigslist Phoenix": {
       "status": "reached",
-      "detail": "39 directory listings discovered; 9 in-window estate listings before radius filtering",
-      "candidates": 9,
-      "included": 8
+      "detail": "46 directory listings discovered; 10 in-window estate listings before radius filtering",
+      "candidates": 10,
+      "included": 9
     },
     "GSALR.com": {
       "status": "partial",
@@ -38,86 +38,16 @@
     }
   },
   "counts": {
-    "candidates": 72,
-    "listings": 68,
-    "sales": 61,
-    "duplicates": 7,
+    "candidates": 84,
+    "listings": 80,
+    "sales": 71,
+    "duplicates": 9,
     "outsideRadius": 4,
     "unlocatedListings": 0
   },
   "unlocated": [],
   "geocodingNotes": [],
   "sales": [
-    {
-      "id": "1f94b1d8d59d26b3",
-      "title": "Smart Choice Estate Sales",
-      "company": "Smart Choice Estate Sales",
-      "streetAddress": "14523 W. White Rock Dr.",
-      "city": "Sun City West",
-      "state": "AZ",
-      "zip": "85375",
-      "addressHidden": false,
-      "sessions": [
-        {
-          "date": "2026-12-01",
-          "start": "07:00",
-          "end": "13:00"
-        },
-        {
-          "date": "2026-12-02",
-          "start": "07:00",
-          "end": "13:00"
-        },
-        {
-          "date": "2026-12-03",
-          "start": "07:00",
-          "end": "13:00"
-        },
-        {
-          "date": "2026-12-04",
-          "start": "07:00",
-          "end": "11:00"
-        }
-      ],
-      "sources": [
-        {
-          "name": "EstateSales.net",
-          "url": "https://www.estatesales.net/AZ/Sun-City-West/85375/5164986"
-        }
-      ],
-      "categories": [],
-      "contactPhone": "(623) 888-0134",
-      "contactUrl": "https://www.estatesales.net/companies/AZ/Peoria/85382/35432",
-      "photoCount": 181,
-      "photoUrls": [
-        "https://picturescdn.estatesales.net/5164986/1-1/429d9224-dd30-4fcc-bab7-dc6ceb0fc24b.jpg",
-        "https://picturescdn.estatesales.net/5164986/1-1/fbe8c853-c1e5-4bd0-b58e-77b9245da23a.jpg",
-        "https://picturescdn.estatesales.net/5164986/1-1/aff7e277-5cf3-46ef-a0dd-1797069624a0.jpg",
-        "https://picturescdn.estatesales.net/5164986/1-1/55ba3c65-98dc-47b5-b21a-43254c439da2.jpg",
-        "https://picturescdn.estatesales.net/5164986/1-1/b1f215a5-2688-4763-9964-984689def4d0.jpg",
-        "https://picturescdn.estatesales.net/5164986/1-1/708fc285-8223-4aec-b591-df3b830afbea.jpg",
-        "https://picturescdn.estatesales.net/5164986/1-1/f82f1d11-b902-4264-b17f-23ca26d50d8c.jpg",
-        "https://picturescdn.estatesales.net/5164986/1-1/a80e99d2-11d8-4176-be28-c63f315c1da9.jpg",
-        "https://picturescdn.estatesales.net/5164986/1-1/6e02e22d-f404-4bb4-9874-60c827e2be14.jpg",
-        "https://picturescdn.estatesales.net/5164986/1-1/8a0967bc-436c-4dec-90bf-a7dbcc224897.jpg",
-        "https://picturescdn.estatesales.net/5164986/1-1/24b91a71-96d3-4870-b71b-151286adea31.jpg",
-        "https://picturescdn.estatesales.net/5164986/1-1/1ec77dbf-569b-4915-94e4-a1f51a2fbd29.jpg"
-      ],
-      "digRating": "Deep Dig",
-      "ratingReasons": [
-        "181 photos",
-        "art and electronics in the listing",
-        "runs 4 days"
-      ],
-      "photoKeywords": [
-        "art",
-        "electronics"
-      ],
-      "contentsLine": "Art and electronics.",
-      "lat": 33.664644,
-      "lng": -112.3738702,
-      "approximate": false
-    },
     {
       "id": "726aa4aeb209b08e",
       "title": "With Loving Care Estate Liquidators",
@@ -301,6 +231,76 @@
       "approximate": true
     },
     {
+      "id": "1f94b1d8d59d26b3",
+      "title": "25 % OFF Smart Choice Estate Sales",
+      "company": "Smart Choice Estate Sales",
+      "streetAddress": "14523 W. White Rock Dr.",
+      "city": "Sun City West",
+      "state": "AZ",
+      "zip": "85375",
+      "addressHidden": false,
+      "sessions": [
+        {
+          "date": "2026-12-02",
+          "start": "07:00",
+          "end": "13:00"
+        },
+        {
+          "date": "2026-12-03",
+          "start": "07:00",
+          "end": "13:00"
+        },
+        {
+          "date": "2026-12-04",
+          "start": "07:00",
+          "end": "13:00"
+        },
+        {
+          "date": "2026-12-05",
+          "start": "07:00",
+          "end": "10:30"
+        }
+      ],
+      "sources": [
+        {
+          "name": "EstateSales.net",
+          "url": "https://www.estatesales.net/AZ/Sun-City-West/85375/5164986"
+        }
+      ],
+      "categories": [],
+      "contactPhone": "(623) 888-0134",
+      "contactUrl": "https://www.estatesales.net/companies/AZ/Peoria/85382/35432",
+      "photoCount": 181,
+      "photoUrls": [
+        "https://picturescdn.estatesales.net/5164986/1-1/429d9224-dd30-4fcc-bab7-dc6ceb0fc24b.jpg",
+        "https://picturescdn.estatesales.net/5164986/1-1/fbe8c853-c1e5-4bd0-b58e-77b9245da23a.jpg",
+        "https://picturescdn.estatesales.net/5164986/1-1/aff7e277-5cf3-46ef-a0dd-1797069624a0.jpg",
+        "https://picturescdn.estatesales.net/5164986/1-1/55ba3c65-98dc-47b5-b21a-43254c439da2.jpg",
+        "https://picturescdn.estatesales.net/5164986/1-1/b1f215a5-2688-4763-9964-984689def4d0.jpg",
+        "https://picturescdn.estatesales.net/5164986/1-1/708fc285-8223-4aec-b591-df3b830afbea.jpg",
+        "https://picturescdn.estatesales.net/5164986/1-1/f82f1d11-b902-4264-b17f-23ca26d50d8c.jpg",
+        "https://picturescdn.estatesales.net/5164986/1-1/a80e99d2-11d8-4176-be28-c63f315c1da9.jpg",
+        "https://picturescdn.estatesales.net/5164986/1-1/6e02e22d-f404-4bb4-9874-60c827e2be14.jpg",
+        "https://picturescdn.estatesales.net/5164986/1-1/8a0967bc-436c-4dec-90bf-a7dbcc224897.jpg",
+        "https://picturescdn.estatesales.net/5164986/1-1/24b91a71-96d3-4870-b71b-151286adea31.jpg",
+        "https://picturescdn.estatesales.net/5164986/1-1/1ec77dbf-569b-4915-94e4-a1f51a2fbd29.jpg"
+      ],
+      "digRating": "Deep Dig",
+      "ratingReasons": [
+        "181 photos",
+        "art and electronics in the listing",
+        "runs 4 days"
+      ],
+      "photoKeywords": [
+        "art",
+        "electronics"
+      ],
+      "contentsLine": "Art and electronics.",
+      "lat": 33.664644,
+      "lng": -112.3738702,
+      "approximate": false
+    },
+    {
       "id": "79cdff919b2fd542",
       "title": "Estate sale",
       "company": "Starlite Estate",
@@ -360,21 +360,18 @@
         "tools, furniture and jewelry in the listing",
         "runs 3 days"
       ],
-      "photoKeywords": [
-        "tools",
-        "furniture",
-        "jewelry",
-        "vehicles",
-        "kitchen",
-        "clothing",
-        "electronics",
-        "toys & games",
-        "patio furniture"
-      ],
-      "contentsLine": "Tools, furniture, jewelry, vehicles and kitchen.",
       "lat": 33.5210486,
       "lng": -112.0827081,
-      "approximate": false
+      "approximate": false,
+      "photoKeywords": [
+        "turquoise car",
+        "round headlights",
+        "tail fins",
+        "short-sleeved white shirt",
+        "round crib"
+      ],
+      "contentsLine": "A turquoise vehicle has wide tail fins and paired round headlights. Other photos show a white shirt and a round crib.",
+      "photoRead": true
     },
     {
       "id": "9a7fb1730ef04cf1",
@@ -430,21 +427,19 @@
         "tools, furniture and jewelry in the listing",
         "runs 3 days"
       ],
-      "photoKeywords": [
-        "tools",
-        "furniture",
-        "jewelry",
-        "vehicles",
-        "kitchen",
-        "clothing",
-        "electronics",
-        "toys & games",
-        "patio furniture"
-      ],
-      "contentsLine": "Tools, furniture, jewelry, vehicles and kitchen.",
       "lat": 33.4484367,
       "lng": -112.074141,
-      "approximate": true
+      "approximate": true,
+      "photoKeywords": [
+        "turquoise car",
+        "bunk beds",
+        "round crib",
+        "daybed",
+        "storage drawers",
+        "white collared shirt"
+      ],
+      "contentsLine": "The photos show a turquoise car, a round crib, bunk beds with ladders, and a daybed beside a stack of storage drawers.",
+      "photoRead": true
     },
     {
       "id": "a68c1fd4bc8e8f33",
@@ -525,11 +520,11 @@
       "id": "c20b2b46c8ae7cb9",
       "title": "AtoZ Estate Sales - Peoria Estate Sale",
       "company": "A to Z Estate Sales",
-      "streetAddress": null,
+      "streetAddress": "14654 N 87th Dr",
       "city": "Peoria",
       "state": "AZ",
       "zip": "85381",
-      "addressHidden": true,
+      "addressHidden": false,
       "sessions": [
         {
           "date": "2026-12-03",
@@ -556,7 +551,7 @@
       "categories": [],
       "contactPhone": "(623) 398-7376",
       "contactUrl": "http://fromatozestatesales.com",
-      "photoCount": 205,
+      "photoCount": 215,
       "photoUrls": [
         "https://picturescdn.estatesales.net/5177922/1-1/5f4a7e90-b059-403b-8543-70ecc1943f8a.jpg",
         "https://picturescdn.estatesales.net/5177922/1-1/4e53fea9-9b8a-4cb1-9780-47e12eba7893.jpg",
@@ -573,13 +568,13 @@
       ],
       "digRating": "Deep Dig",
       "ratingReasons": [
-        "205 photos",
+        "215 photos",
         "furniture, collectibles and kitchen in the listing",
         "runs 3 days"
       ],
-      "lat": 33.6080731,
-      "lng": -112.2330741,
-      "approximate": true,
+      "lat": 33.618728,
+      "lng": -112.2465409,
+      "approximate": false,
       "photoKeywords": [
         "white bed frame",
         "three-drawer nightstand",
@@ -594,11 +589,11 @@
       "id": "ba06ceee8145efe1",
       "title": "AtoZ Estate Sales - Sun City Estate Sale No1 (SCC)",
       "company": "A to Z Estate Sales",
-      "streetAddress": null,
+      "streetAddress": "15637 N Cameo Dr",
       "city": "Sun City",
       "state": "AZ",
       "zip": "85351",
-      "addressHidden": true,
+      "addressHidden": false,
       "sessions": [
         {
           "date": "2026-12-03",
@@ -620,7 +615,7 @@
       "categories": [],
       "contactPhone": "(623) 398-7376",
       "contactUrl": "http://fromatozestatesales.com",
-      "photoCount": 157,
+      "photoCount": 185,
       "photoUrls": [
         "https://picturescdn.estatesales.net/5177907/1-1/9552e04c-0b98-46cc-bd9d-eea869952c0e.jpg",
         "https://picturescdn.estatesales.net/5177907/1-1/0c97d4de-2954-45d8-8aa5-fc4575bc008d.jpg",
@@ -637,12 +632,12 @@
       ],
       "digRating": "Deep Dig",
       "ratingReasons": [
-        "157 photos",
+        "185 photos",
         "furniture, collectibles and kitchen in the listing"
       ],
-      "lat": 33.6054313,
-      "lng": -112.2815411,
-      "approximate": true,
+      "lat": 33.6259246,
+      "lng": -112.2629268,
+      "approximate": false,
       "photoKeywords": [
         "media cabinet",
         "figurines",
@@ -658,11 +653,11 @@
       "id": "ed3271de159b0ab5",
       "title": "AtoZ Estate Sales - Sun City Estate Sale No2 (SCB)",
       "company": "A to Z Estate Sales",
-      "streetAddress": null,
+      "streetAddress": "14024 N Bolivar Dr",
       "city": "Sun City",
       "state": "AZ",
       "zip": "85351",
-      "addressHidden": true,
+      "addressHidden": false,
       "sessions": [
         {
           "date": "2026-12-03",
@@ -723,19 +718,19 @@
         "dolls"
       ],
       "contentsLine": "Furniture, collectibles, vehicles, kitchen and art.",
-      "lat": 33.6054313,
-      "lng": -112.2815411,
-      "approximate": true
+      "lat": 33.6116855,
+      "lng": -112.2623126,
+      "approximate": false
     },
     {
       "id": "7b3e47ac502b0e48",
       "title": "Estate Sale benefiting St Vincent de Paul",
       "company": null,
-      "streetAddress": null,
+      "streetAddress": "19213 N Concho Circle",
       "city": "Sun City",
       "state": "AZ",
       "zip": "85373",
-      "addressHidden": true,
+      "addressHidden": false,
       "sessions": [
         {
           "date": "2026-12-03",
@@ -781,9 +776,9 @@
         "furniture, jewelry and collectibles in the listing",
         "runs 3 days"
       ],
-      "lat": 33.6617412,
-      "lng": -112.2899359,
-      "approximate": true,
+      "lat": 33.658591,
+      "lng": -112.2754383,
+      "approximate": false,
       "photoKeywords": [
         "Singer treadle sewing machine",
         "drop-leaf tea cart",
@@ -861,11 +856,11 @@
       "id": "766c4b7cecb70a30",
       "title": "Amazing Finds Estate Sales",
       "company": "Amazing Finds Estate Sales",
-      "streetAddress": null,
+      "streetAddress": "3212 W Lisbon Ln",
       "city": "Phoenix",
       "state": "AZ",
       "zip": "85053",
-      "addressHidden": true,
+      "addressHidden": false,
       "sessions": [
         {
           "date": "2026-12-03",
@@ -912,20 +907,28 @@
         "317 photos",
         "runs 3 days"
       ],
-      "photoKeywords": [],
-      "lat": 33.6298781,
-      "lng": -112.1317311,
-      "approximate": true
+      "lat": 33.6198405,
+      "lng": -112.128175,
+      "approximate": false,
+      "photoKeywords": [
+        "jar candles",
+        "bear figurines",
+        "framed pictures",
+        "table lamps",
+        "fabric wall hanging"
+      ],
+      "contentsLine": "Jar candles and bear figurines crowd a table beneath framed pictures. A round fabric wall hanging leans nearby.",
+      "photoRead": true
     },
     {
       "id": "7fe409bfb6db09fe",
       "title": "Discover Treasures in Avondale",
       "company": "Windsor Estate Services",
-      "streetAddress": null,
+      "streetAddress": "11019 West Alvarado Road",
       "city": "Avondale",
       "state": "AZ",
       "zip": "85392",
-      "addressHidden": true,
+      "addressHidden": false,
       "sessions": [
         {
           "date": "2026-12-03",
@@ -973,16 +976,20 @@
         "furniture, kitchen and clothing in the listing",
         "runs 3 days"
       ],
+      "lat": 33.4708485,
+      "lng": -112.2984148,
+      "approximate": false,
       "photoKeywords": [
-        "furniture",
-        "kitchen",
-        "clothing",
-        "christmas decor"
+        "canopy bed",
+        "paneled bed frame",
+        "dresser with mirror",
+        "chest of drawers",
+        "armoire",
+        "bed tray",
+        "nightstands"
       ],
-      "contentsLine": "Furniture, kitchen, clothing and christmas decor.",
-      "lat": 33.4790188,
-      "lng": -112.3094776,
-      "approximate": true
+      "contentsLine": "A paneled bed holds a breakfast tray. A canopy bed, dresser with mirror, tall chest and two-door armoire are also shown.",
+      "photoRead": true
     },
     {
       "id": "07d8876245b379f0",
@@ -1097,11 +1104,11 @@
       "id": "289a8a90e43e8ad6",
       "title": "Husband and wife Estate sales",
       "company": "Husband And Wife Estate Sales",
-      "streetAddress": null,
+      "streetAddress": "352 N Roger Way",
       "city": "Chandler",
       "state": "AZ",
       "zip": "85225",
-      "addressHidden": true,
+      "addressHidden": false,
       "sessions": [
         {
           "date": "2026-12-03",
@@ -1142,9 +1149,9 @@
         "50 photos",
         "tools, furniture and vinyl & records in the listing"
       ],
-      "lat": 33.3133102,
-      "lng": -111.8281449,
-      "approximate": true,
+      "lat": 33.3088801,
+      "lng": -111.7966449,
+      "approximate": false,
       "photoKeywords": [
         "fishing rods",
         "fishing reels",
@@ -1231,11 +1238,11 @@
       "id": "6678ce1fca7fcb99",
       "title": "Sun City Estate Sale",
       "company": null,
-      "streetAddress": null,
+      "streetAddress": "11013 W Wikieup Ln",
       "city": "Sun City",
       "state": "AZ",
       "zip": "85373",
-      "addressHidden": true,
+      "addressHidden": false,
       "sessions": [
         {
           "date": "2026-12-03",
@@ -1261,7 +1268,7 @@
       ],
       "categories": [],
       "contactPhone": "8018241158",
-      "photoCount": 45,
+      "photoCount": 50,
       "photoUrls": [
         "https://picturescdn.estatesales.net/5176296/1-1/c4ccdc72-dc13-4b8c-808f-21c9bb603546.jpg",
         "https://picturescdn.estatesales.net/5176296/1-1/b6bad78a-5d28-4ab6-aa93-45d5395e8736.jpg",
@@ -1271,14 +1278,14 @@
         "https://picturescdn.estatesales.net/5176296/1-1/afae3593-7dbd-4788-9938-c0fa95ad9f88.jpg",
         "https://picturescdn.estatesales.net/5176296/1-1/39a69096-6e9b-416a-a035-878c76fe1752.jpg",
         "https://picturescdn.estatesales.net/5176296/1-1/0fe21c92-c2d5-4043-a6c0-771c58989136.jpg",
-        "https://picturescdn.estatesales.net/5176296/1-1/48acdef7-90b6-452c-9f10-3093de7d6922.jpg",
-        "https://picturescdn.estatesales.net/5176296/1-1/be009a65-105d-41f6-b6f6-e7336c0f3330.jpg",
         "https://picturescdn.estatesales.net/5176296/1-1/4b0c2f2c-c1c4-4ea0-a01d-b8c2dffaf270.jpg",
-        "https://picturescdn.estatesales.net/5176296/1-1/2300a69e-30fd-44d9-beb1-ad7afdb4726d.jpg"
+        "https://picturescdn.estatesales.net/5176296/1-1/2300a69e-30fd-44d9-beb1-ad7afdb4726d.jpg",
+        "https://picturescdn.estatesales.net/5176296/1-1/524d4c3d-3e95-4c51-befc-32b0d7027c00.jpg",
+        "https://picturescdn.estatesales.net/5176296/1-1/3cf233f6-45cc-43dc-abf3-2f145ba220be.jpg"
       ],
       "digRating": "Deep Dig",
       "ratingReasons": [
-        "45 photos",
+        "50 photos",
         "tools, furniture and kitchen in the listing",
         "runs 3 days"
       ],
@@ -1293,19 +1300,19 @@
         "lamps"
       ],
       "contentsLine": "Tools, furniture, kitchen, clothing and art.",
-      "lat": 33.6617412,
-      "lng": -112.2899359,
-      "approximate": true
+      "lat": 33.660847,
+      "lng": -112.296183,
+      "approximate": false
     },
     {
-      "id": "0ec6f8f3e8c8e0a5",
+      "id": "c8d00d48679fcaa7",
       "title": "WONDERFUL AND FULL HOME WITH A 2008 PRISTINE HONDA ACCORD EXL COUPE IN PHX. THIS WEEKEND!",
       "company": "Trinity Sales Of Az",
-      "streetAddress": null,
+      "streetAddress": "4301 E. Yawepe St.",
       "city": "Phoenix",
       "state": "AZ",
       "zip": "85044",
-      "addressHidden": true,
+      "addressHidden": false,
       "sessions": [
         {
           "date": "2026-12-03",
@@ -1324,6 +1331,10 @@
         }
       ],
       "sources": [
+        {
+          "name": "EstateSales.org",
+          "url": "https://estatesales.org/estate-sales/az/phoenix/85044/wonderful-and-full-home-with-2476136"
+        },
         {
           "name": "EstateSales.net",
           "url": "https://www.estatesales.net/AZ/Phoenix/85044/5177676"
@@ -1353,65 +1364,20 @@
         "tools, furniture and collectibles in the listing",
         "runs 3 days"
       ],
-      "lat": 33.3274773,
-      "lng": -111.9880969,
-      "approximate": true,
       "photoKeywords": [
-        "Honda Accord",
-        "four-door sedan",
-        "sunburst wall sculpture"
+        "tools",
+        "furniture",
+        "collectibles",
+        "kitchen",
+        "clothing",
+        "figurines",
+        "china",
+        "patio furniture"
       ],
-      "contentsLine": "A dark blue Honda Accord has four doors. A sunburst wall sculpture has flowers in its center.",
-      "photoRead": true
-    },
-    {
-      "id": "c8d00d48679fcaa7",
-      "title": "WONDERFUL AND FULL HOME WITH A 2008 PRISTINE HONDA ACCORD EXL COUPE IN PHX. THIS WEEKEND!",
-      "company": "Trinity AZ Estate Sales LLC",
-      "streetAddress": null,
-      "city": "Phoenix",
-      "state": "AZ",
-      "zip": "85044",
-      "addressHidden": true,
-      "sessions": [
-        {
-          "date": "2026-12-03",
-          "start": "08:00",
-          "end": "11:30"
-        },
-        {
-          "date": "2026-12-04",
-          "start": "08:00",
-          "end": "11:30"
-        },
-        {
-          "date": "2026-12-05",
-          "start": "08:00",
-          "end": "11:30"
-        }
-      ],
-      "sources": [
-        {
-          "name": "EstateSales.org",
-          "url": "https://estatesales.org/estate-sales/az/phoenix/85044/wonderful-and-full-home-with-2476136"
-        }
-      ],
-      "categories": [],
-      "contactUrl": "https://estatesales.org/estate-sale-companies/cameo-estate-sales-7083",
-      "photoCount": 1,
-      "photoUrls": [
-        "https://eso-cdn.tlcdn.workers.dev/s-2476136-p04wf9ji3exuxpzi.webp"
-      ],
-      "digRating": "Slim Pickings",
-      "ratingReasons": [
-        "runs 3 days",
-        "only 1 photo",
-        "few details in the listing"
-      ],
-      "photoKeywords": [],
-      "lat": 33.3274773,
-      "lng": -111.9880969,
-      "approximate": true
+      "contentsLine": "Tools, furniture, collectibles, kitchen and clothing.",
+      "lat": 33.3434855,
+      "lng": -111.9906787,
+      "approximate": false
     },
     {
       "id": "9d83ced8155c2239",
@@ -1539,11 +1505,11 @@
       "id": "ccc4bf63d600014f",
       "title": "Antique Collectors’ Estate Sale — This House Is Stuffed Full of Antiques!",
       "company": "The Digs",
-      "streetAddress": null,
+      "streetAddress": "10735 W. Canterbury Dr.",
       "city": "Sun City",
       "state": "AZ",
       "zip": "85351",
-      "addressHidden": true,
+      "addressHidden": false,
       "sessions": [
         {
           "date": "2026-12-03",
@@ -1598,9 +1564,9 @@
         "furniture, jewelry and collectibles in the listing",
         "runs 4 days"
       ],
-      "lat": 33.6054313,
-      "lng": -112.2815411,
-      "approximate": true,
+      "lat": 33.590318,
+      "lng": -112.2915691,
+      "approximate": false,
       "photoKeywords": [
         "teacups and saucers",
         "teapots",
@@ -1716,7 +1682,7 @@
       "categories": [],
       "contactPhone": "(480) 444-8947",
       "contactUrl": "https://www.griffinestatesales.com/",
-      "photoCount": 81,
+      "photoCount": 175,
       "photoUrls": [
         "https://picturescdn.estatesales.net/5178570/1-1/54176e96-d0f7-414b-810e-3dc8c83eade0.jpg",
         "https://picturescdn.estatesales.net/5178570/1-1/3f6c8e68-5fbe-47ec-93c8-1e3efe64f532.jpg",
@@ -1733,30 +1699,27 @@
       ],
       "digRating": "Deep Dig",
       "ratingReasons": [
-        "81 photos",
+        "175 photos",
         "furniture, jewelry and collectibles in the listing"
       ],
-      "photoKeywords": [
-        "furniture",
-        "jewelry",
-        "collectibles",
-        "clothing",
-        "books",
-        "art",
-        "crystal",
-        "rugs",
-        "lamps",
-        "christmas decor"
-      ],
-      "contentsLine": "Furniture, jewelry, collectibles, clothing and books.",
       "lat": 33.5530221,
       "lng": -111.9622767,
-      "approximate": true
+      "approximate": true,
+      "photoKeywords": [
+        "horse and rider sculptures",
+        "cactus sculpture",
+        "sofas",
+        "coffee table",
+        "area rug",
+        "books"
+      ],
+      "contentsLine": "Two horse-and-rider sculptures flank a cactus sculpture. Sofas and a coffee table sit on a patterned rug.",
+      "photoRead": true
     },
     {
       "id": "e0317008a4a1da91",
-      "title": "Scottsdale Tresures 1000's of items",
-      "company": "Fresh Start Estate Sales LLC",
+      "title": "Scottsdale Estate Sale Antique Collection 1000’s of items",
+      "company": "Fresh Start Estate Sales",
       "streetAddress": "4901 E Andora Dr",
       "city": "Scottsdale",
       "state": "AZ",
@@ -1796,21 +1759,21 @@
       ],
       "categories": [],
       "contactPhone": "(480) 486-0606",
-      "contactUrl": "https://estatesales.org/estate-sale-companies/fresh-start-estate-sales-llc-21003",
+      "contactUrl": "http://www.freshstartestatesale.com",
       "photoCount": 409,
       "photoUrls": [
-        "https://eso-cdn.tlcdn.workers.dev/s-2474866-6l3sfk8o1r57dp72.jpg",
-        "https://eso-cdn.tlcdn.workers.dev/s-2474866-1mceeqar1huzjo3l.jpg",
-        "https://eso-cdn.tlcdn.workers.dev/s-2474866-iwbdx1477yxm8xri.jpg",
-        "https://eso-cdn.tlcdn.workers.dev/s-2474866-4j6y543k12ltjmrm.jpg",
-        "https://eso-cdn.tlcdn.workers.dev/s-2474866-wungpf3uslaz385j.jpg",
-        "https://eso-cdn.tlcdn.workers.dev/s-2474866-7s0pl4n3xlklkh6n.jpg",
-        "https://eso-cdn.tlcdn.workers.dev/s-2474866-mrt1p41pchoetka4.jpg",
-        "https://eso-cdn.tlcdn.workers.dev/s-2474866-su40tgzcy8ow69h1.jpg",
-        "https://eso-cdn.tlcdn.workers.dev/s-2474866-detqs5n1jxpg01y4.jpg",
-        "https://eso-cdn.tlcdn.workers.dev/s-2474866-hqov0f41hci6i9f1.jpg",
-        "https://eso-cdn.tlcdn.workers.dev/s-2474866-uyde991orfqhrvf5.jpg",
-        "https://eso-cdn.tlcdn.workers.dev/s-2474866-s6g376uf0a595w4a.jpg"
+        "https://picturescdn.estatesales.net/5128152/1-1/0e760e85-a79a-4a1e-a1b3-6a9696f77e06.jpg",
+        "https://picturescdn.estatesales.net/5128152/1-1/5b7e029f-c122-4d70-93a4-e358b82b9158.jpg",
+        "https://picturescdn.estatesales.net/5128152/1-1/eeae0403-fb5b-4321-a58b-d8201a5609d9.jpg",
+        "https://picturescdn.estatesales.net/5128152/1-1/e51722f3-e93f-4c66-a494-7c0f0a3fce73.jpg",
+        "https://picturescdn.estatesales.net/5128152/1-1/8b6ed61d-b55d-429e-987c-0bcf280cb2dc.jpg",
+        "https://picturescdn.estatesales.net/5128152/1-1/1a0aab67-35f8-4a3e-86dd-2c0c9ee183eb.jpg",
+        "https://picturescdn.estatesales.net/5128152/1-1/d65b6246-ca49-495f-a5ff-21c429f8303c.jpg",
+        "https://picturescdn.estatesales.net/5128152/1-1/f763367e-7b76-43aa-a59f-c3f069a1af2d.jpg",
+        "https://picturescdn.estatesales.net/5128152/1-1/e32ebcb1-3077-4332-9cb5-6c4dbac2ebd5.jpg",
+        "https://picturescdn.estatesales.net/5128152/1-1/bb050d69-307e-4136-ad45-ce1a068c72de.jpg",
+        "https://picturescdn.estatesales.net/5128152/1-1/479625ae-084b-47fb-ba47-4b5393eef9d4.jpg",
+        "https://picturescdn.estatesales.net/5128152/1-1/360af211-0b20-40a8-81db-c9d07a5521d6.jpg"
       ],
       "digRating": "Deep Dig",
       "ratingReasons": [
@@ -1827,8 +1790,8 @@
         "books",
         "art",
         "electronics",
-        "rugs",
-        "lamps"
+        "antiques",
+        "rugs"
       ],
       "contentsLine": "Furniture, vinyl & records, jewelry, kitchen and clothing.",
       "lat": 33.60709,
@@ -1839,16 +1802,16 @@
       "id": "1d6252b163b6c34f",
       "title": "AZ JeM Group",
       "company": null,
-      "streetAddress": null,
+      "streetAddress": "13801 N 64th Street",
       "city": "Scottsdale",
       "state": "AZ",
       "zip": "85254",
-      "addressHidden": true,
+      "addressHidden": false,
       "sessions": [
         {
           "date": "2026-12-03",
-          "start": "10:30",
-          "end": "15:30"
+          "start": "11:00",
+          "end": "16:00"
         },
         {
           "date": "2026-12-04",
@@ -1884,21 +1847,89 @@
         "50 photos",
         "tools, furniture and vinyl & records in the listing"
       ],
+      "lat": 33.6116406,
+      "lng": -111.9428609,
+      "approximate": false,
+      "photoKeywords": [
+        "Wizard of Oz drinking glasses",
+        "Disney character tumblers",
+        "snack plates",
+        "teacups",
+        "serving trays",
+        "cabinet sewing machine"
+      ],
+      "contentsLine": "Wizard of Oz glasses stand on a shelf. Boxed cups and snack plates and a sewing machine in a cabinet are also pictured.",
+      "photoRead": true
+    },
+    {
+      "id": "e53a34f6238b0274",
+      "title": "sale by Cyndi 14440 N Sun Valley Drive, Sun City",
+      "company": null,
+      "streetAddress": null,
+      "city": "Sun City",
+      "state": "AZ",
+      "zip": null,
+      "addressHidden": true,
+      "sessions": [
+        {
+          "date": "2026-12-03",
+          "start": "8 (AM/PM unspecified)",
+          "end": "12 (AM/PM unspecified)"
+        },
+        {
+          "date": "2026-12-04",
+          "start": "8 (AM/PM unspecified)",
+          "end": "12 (AM/PM unspecified)"
+        },
+        {
+          "date": "2026-12-05",
+          "start": "8 (AM/PM unspecified)",
+          "end": "12 (AM/PM unspecified)"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Craigslist Phoenix",
+          "url": "https://www.craigslist.org/view/d/sun-city-west-sale-by-cyndi-sun-valley/7J3RB8tbXSwEKk3sdHWsj9"
+        }
+      ],
+      "categories": [],
+      "photoCount": 24,
+      "photoUrls": [
+        "https://images.craigslist.org/00k0k_MYs9h8GsoW_0t20CI_600x450.jpg",
+        "https://images.craigslist.org/00909_gNMlCAu5qso_0t20CI_600x450.jpg",
+        "https://images.craigslist.org/00q0q_bp9TJzG8wYy_0t20CI_600x450.jpg",
+        "https://images.craigslist.org/00P0P_fL2F547QCWD_0t20CI_600x450.jpg",
+        "https://images.craigslist.org/00S0S_jlxllModdGc_0t20CI_600x450.jpg",
+        "https://images.craigslist.org/00X0X_hsgeOe8Ws6f_0t20CI_600x450.jpg",
+        "https://images.craigslist.org/00202_jCXLN1dUFOv_0t20CI_600x450.jpg",
+        "https://images.craigslist.org/00M0M_cJrVeM8OY3k_0CI0t2_600x450.jpg",
+        "https://images.craigslist.org/00E0E_l6z7Zd4bNSF_0t20CI_600x450.jpg",
+        "https://images.craigslist.org/00x0x_cqHmNEdUEOg_0t20CI_600x450.jpg",
+        "https://images.craigslist.org/00x0x_8tCXW9sb07s_0t20CI_600x450.jpg",
+        "https://images.craigslist.org/00h0h_lcyqzAMb4jz_0CI0t2_600x450.jpg"
+      ],
+      "digRating": "Deep Dig",
+      "ratingReasons": [
+        "24 photos",
+        "tools, furniture and vinyl & records in the listing",
+        "runs 3 days"
+      ],
       "photoKeywords": [
         "tools",
         "furniture",
         "vinyl & records",
-        "jewelry",
         "collectibles",
-        "vehicles",
+        "kitchen",
         "clothing",
         "books",
         "art",
+        "electronics",
         "toys & games"
       ],
-      "contentsLine": "Tools, furniture, vinyl & records, jewelry and collectibles.",
-      "lat": 33.6190495,
-      "lng": -111.9551044,
+      "contentsLine": "Tools, furniture, vinyl & records, collectibles and kitchen.",
+      "lat": 33.6290111,
+      "lng": -112.281933,
       "approximate": true
     },
     {
@@ -1951,16 +1982,20 @@
         "57 photos",
         "furniture and kitchen in the listing"
       ],
-      "photoKeywords": [
-        "furniture",
-        "kitchen",
-        "lamps",
-        "patio furniture"
-      ],
-      "contentsLine": "Furniture, kitchen, lamps and patio furniture.",
       "lat": 33.4034691,
       "lng": -112.4193443,
-      "approximate": true
+      "approximate": true,
+      "photoKeywords": [
+        "LG television",
+        "soundbar",
+        "media console",
+        "blue sofa",
+        "striped armchairs",
+        "coffee table",
+        "open bookcase"
+      ],
+      "contentsLine": "A blue sofa and striped armchairs face an LG television and soundbar, with a pale coffee table between them.",
+      "photoRead": true
     },
     {
       "id": "cb431916e2edadf9",
@@ -2063,7 +2098,7 @@
       ],
       "contactPhone": "(480) 215-9409",
       "contactUrl": "http://www.radiantestatesales.com",
-      "photoCount": 1827,
+      "photoCount": 1832,
       "photoUrls": [
         "https://picturescdn.estatesales.net/5163063/1-1/c9442e52-eef4-4ef8-8ea4-b19143644e53.jpg",
         "https://picturescdn.estatesales.net/5163063/1-1/d5c177c4-5adb-4296-84a4-5479f69e2b52.jpg",
@@ -2080,7 +2115,7 @@
       ],
       "digRating": "Deep Dig",
       "ratingReasons": [
-        "1827 photos",
+        "1832 photos",
         "furniture, vinyl & records and jewelry in the listing",
         "runs 3 days"
       ],
@@ -2103,12 +2138,12 @@
     {
       "id": "9081b1e6adb2b110",
       "title": "Fun in the Sun City!",
-      "company": "Az Elegant Estates LLC",
-      "streetAddress": null,
+      "company": "AZ Elegant Estates LLC",
+      "streetAddress": "13248 W Pomegranate Dr",
       "city": "Sun City West",
       "state": "AZ",
       "zip": "85375",
-      "addressHidden": true,
+      "addressHidden": false,
       "sessions": [
         {
           "date": "2026-12-04",
@@ -2133,9 +2168,10 @@
       ],
       "categories": [],
       "contactPhone": "(602) 810-6332",
-      "contactUrl": "https://azelegantestates.com/",
+      "contactUrl": "https://estatesales.org/estate-sale-companies/az-elegant-estates-llc-25611",
       "photoCount": 92,
       "photoUrls": [
+        "https://eso-cdn.tlcdn.workers.dev/s-2472805-p9lacer5adsj85d8.webp",
         "https://picturescdn.estatesales.net/5153232/1-1/35c54735-c985-4e0a-95d2-c9c955987cb7.jpg",
         "https://picturescdn.estatesales.net/5153232/1-1/26509082-6093-4055-898e-8f376c5bec5a.jpg",
         "https://picturescdn.estatesales.net/5153232/1-1/fa3aaa56-f2d7-48f3-add9-70b6cbef3349.jpg",
@@ -2146,16 +2182,16 @@
         "https://picturescdn.estatesales.net/5153232/1-1/390e0933-840a-4d5d-a7e2-f6a5c3b81f8e.jpg",
         "https://picturescdn.estatesales.net/5153232/1-1/ae061d13-1814-4ce8-8381-6241c42812d2.jpg",
         "https://picturescdn.estatesales.net/5153232/1-1/52a0841f-5d2c-47f3-a1c5-34250dec4b13.jpg",
-        "https://picturescdn.estatesales.net/5153232/1-1/17fd5fff-4103-4246-b50e-35453321ff3a.jpg",
-        "https://picturescdn.estatesales.net/5153232/1-1/32d1fbbf-ca56-4c21-80a6-b6c5e09eaf55.jpg"
+        "https://picturescdn.estatesales.net/5153232/1-1/17fd5fff-4103-4246-b50e-35453321ff3a.jpg"
       ],
-      "digRating": "Worth a Look",
+      "digRating": "Deep Dig",
       "ratingReasons": [
-        "92 photos"
+        "92 photos",
+        "furniture, kitchen and clothing in the listing"
       ],
-      "lat": 33.6709975,
-      "lng": -112.3552134,
-      "approximate": true,
+      "lat": 33.6585925,
+      "lng": -112.3417651,
+      "approximate": false,
       "photoKeywords": [
         "potted palms",
         "peacock garden ornaments",
@@ -2201,7 +2237,7 @@
       "categories": [],
       "contactPhone": "4805400098",
       "contactUrl": "https://www.estatesales.net/companies/AZ/Chandler/85248/142496",
-      "photoCount": 147,
+      "photoCount": 194,
       "photoUrls": [
         "https://picturescdn.estatesales.net/5169927/1-1/ea938d78-db14-4f53-a948-87d70654f53e.jpg",
         "https://picturescdn.estatesales.net/5169927/1-1/823e668e-58e8-4a1d-8d7e-81b4ac5ef519.jpg",
@@ -2218,7 +2254,7 @@
       ],
       "digRating": "Deep Dig",
       "ratingReasons": [
-        "147 photos",
+        "194 photos",
         "furniture and collectibles in the listing",
         "runs 3 days"
       ],
@@ -2267,7 +2303,7 @@
         }
       ],
       "categories": [],
-      "photoCount": 45,
+      "photoCount": 49,
       "photoUrls": [
         "https://picturescdn.estatesales.net/5176737/1-1/3a83cb68-0468-4435-8d53-eedf69331d3a.jpg",
         "https://picturescdn.estatesales.net/5176737/1-1/b5316a28-fd7b-4fd6-b90a-bc7ca27afc5b.jpg",
@@ -2279,12 +2315,12 @@
         "https://picturescdn.estatesales.net/5176737/1-1/57a538f5-0008-4378-a6fa-dc6a7a1c011b.jpg",
         "https://picturescdn.estatesales.net/5176737/1-1/08500d76-0632-4232-8e88-e27e3a4ffc11.jpg",
         "https://picturescdn.estatesales.net/5176737/1-1/fbb6f2a8-6f0a-433e-a250-f10d944361f5.jpg",
-        "https://picturescdn.estatesales.net/5176737/1-1/529ac7bc-0f94-4d6e-9e92-bb5450481104.jpg",
-        "https://picturescdn.estatesales.net/5176737/1-1/1bb37fd6-8381-4d0e-afa2-1a4cc88d4a10.jpg"
+        "https://picturescdn.estatesales.net/5176737/1-1/1bb37fd6-8381-4d0e-afa2-1a4cc88d4a10.jpg",
+        "https://picturescdn.estatesales.net/5176737/1-1/dcf22739-caac-438d-8106-3439f0f60631.jpg"
       ],
       "digRating": "Deep Dig",
       "ratingReasons": [
-        "45 photos",
+        "49 photos",
         "tools, furniture and jewelry in the listing",
         "runs 3 days"
       ],
@@ -2358,6 +2394,140 @@
       "contentsLine": "Mid-century.",
       "lat": 33.566012,
       "lng": -111.8833334,
+      "approximate": true
+    },
+    {
+      "id": "a0b882d0e1e8e7bb",
+      "title": "Private Estate Sale- Western, Tools, Household",
+      "company": null,
+      "streetAddress": "15474 N 29th Ave",
+      "city": "Phoenix",
+      "state": "AZ",
+      "zip": "85053",
+      "addressHidden": false,
+      "sessions": [
+        {
+          "date": "2026-12-04",
+          "start": "08:00",
+          "end": "14:00"
+        },
+        {
+          "date": "2026-12-05",
+          "start": "08:00",
+          "end": "14:00"
+        },
+        {
+          "date": "2026-12-06",
+          "start": "08:00",
+          "end": "13:00"
+        }
+      ],
+      "sources": [
+        {
+          "name": "EstateSales.net",
+          "url": "https://www.estatesales.net/AZ/Phoenix/85053/5180547"
+        }
+      ],
+      "categories": [
+        "tools"
+      ],
+      "photoCount": 8,
+      "photoUrls": [
+        "https://picturescdn.estatesales.net/5180547/1-1/0fb5979e-e1cb-4bb2-875b-f75949f7b067.jpg",
+        "https://picturescdn.estatesales.net/5180547/1-1/122a2023-4b23-4e6e-8d1a-48d6699c0203.jpg",
+        "https://picturescdn.estatesales.net/5180547/1-1/1ce6ffdf-cf29-4819-a55d-80d8e5890791.jpg",
+        "https://picturescdn.estatesales.net/5180547/1-1/ff047cf9-7635-4be0-a43b-d818379466db.jpg",
+        "https://picturescdn.estatesales.net/5180547/1-1/76f2ef97-08ed-4c2f-b2c4-3a133840ff89.jpg",
+        "https://picturescdn.estatesales.net/5180547/1-1/2d92b97e-7b48-441d-be00-20155bbe17ad.jpg",
+        "https://picturescdn.estatesales.net/5180547/1-1/babc6d0f-1838-4102-a4fd-4e8c2fdfa508.jpg",
+        "https://picturescdn.estatesales.net/5180547/1-1/90ed4aba-5cff-4afc-9faa-551360936706.jpg"
+      ],
+      "digRating": "Deep Dig",
+      "ratingReasons": [
+        "8 photos",
+        "tools, furniture and electronics in the listing",
+        "runs 3 days"
+      ],
+      "photoKeywords": [
+        "tools",
+        "furniture",
+        "electronics",
+        "toys & games"
+      ],
+      "contentsLine": "Tools, furniture, electronics and toys & games.",
+      "lat": 33.6282811,
+      "lng": -112.1213437,
+      "approximate": false
+    },
+    {
+      "id": "79cdb46023319165",
+      "title": "Sun City Sale Estate Sale by Anchor Point Estates",
+      "company": "Anchor Point Estates",
+      "streetAddress": null,
+      "city": "Sun City",
+      "state": "AZ",
+      "zip": "85351",
+      "addressHidden": true,
+      "sessions": [
+        {
+          "date": "2026-12-04",
+          "start": "08:00",
+          "end": "13:00"
+        },
+        {
+          "date": "2026-12-05",
+          "start": "08:00",
+          "end": "13:00"
+        }
+      ],
+      "sources": [
+        {
+          "name": "EstateSales.org",
+          "url": "https://estatesales.org/estate-sales/az/sun-city/85351/sun-city-sale-estate-sale-2476492"
+        },
+        {
+          "name": "EstateSales.net",
+          "url": "https://www.estatesales.net/AZ/Sun-City/85351/5180220"
+        }
+      ],
+      "categories": [],
+      "contactPhone": "(480) 978-7213",
+      "contactUrl": "https://anchorestates.co/",
+      "photoCount": 293,
+      "photoUrls": [
+        "https://picturescdn.estatesales.net/5180220/1-1/594c1e82-2ca6-41a6-952e-bea761552029.jpg",
+        "https://picturescdn.estatesales.net/5180220/1-1/37406eb1-a387-41f7-89f8-be902ceb839f.jpg",
+        "https://picturescdn.estatesales.net/5180220/1-1/38fefc1b-3c76-404f-9fa8-5d8b3eba4c84.jpg",
+        "https://picturescdn.estatesales.net/5180220/1-1/e3fdbc61-e171-48ab-a2e7-8be9e47ddcb3.jpg",
+        "https://picturescdn.estatesales.net/5180220/1-1/0e2d59a5-7264-4017-922b-4ae262d1a5f4.jpg",
+        "https://picturescdn.estatesales.net/5180220/1-1/56c84332-7453-4af3-b035-1da59e67698d.jpg",
+        "https://picturescdn.estatesales.net/5180220/1-1/8620f296-e391-4e75-b784-166650f9cb97.jpg",
+        "https://picturescdn.estatesales.net/5180220/1-1/70c11c28-8386-42b9-8645-dda828e8d5c3.jpg",
+        "https://picturescdn.estatesales.net/5180220/1-1/f9228bf1-72c7-451f-b504-fb5adcd2678c.jpg",
+        "https://picturescdn.estatesales.net/5180220/1-1/443e74be-61a7-4e79-a83a-113090195a1a.jpg",
+        "https://picturescdn.estatesales.net/5180220/1-1/e4c04079-52a1-40f6-85da-84ca9d71069e.jpg",
+        "https://picturescdn.estatesales.net/5180220/1-1/964f78d2-5bdb-4536-b57f-507418e8dae3.jpg"
+      ],
+      "digRating": "Deep Dig",
+      "ratingReasons": [
+        "293 photos",
+        "tools, furniture and jewelry in the listing"
+      ],
+      "photoKeywords": [
+        "tools",
+        "furniture",
+        "jewelry",
+        "collectibles",
+        "books",
+        "toys & games",
+        "antiques",
+        "coins",
+        "dolls",
+        "patio furniture"
+      ],
+      "contentsLine": "Tools, furniture, jewelry, collectibles and books.",
+      "lat": 33.6054313,
+      "lng": -112.2815411,
       "approximate": true
     },
     {
@@ -2548,12 +2718,22 @@
       "digRating": "Deep Dig",
       "ratingReasons": [
         "269 photos",
+        "tools, furniture and vinyl & records in the listing",
         "runs 3 days"
       ],
       "photoKeywords": [
-        "vehicles"
+        "tools",
+        "furniture",
+        "vinyl & records",
+        "vehicles",
+        "kitchen",
+        "books",
+        "electronics",
+        "china",
+        "antiques",
+        "lamps"
       ],
-      "contentsLine": "Vehicles.",
+      "contentsLine": "Tools, furniture, vinyl & records, vehicles and kitchen.",
       "lat": 33.4313284,
       "lng": -111.7240535,
       "approximate": true
@@ -2609,9 +2789,10 @@
         "https://picturescdn.estatesales.net/5113395/1-1/8f361ef3-b236-4acd-a4e3-9dc84b90daba.jpg",
         "https://picturescdn.estatesales.net/5113395/1-1/3917d245-4025-4fd8-a72c-bd7afc005240.jpg"
       ],
-      "digRating": "Worth a Look",
+      "digRating": "Deep Dig",
       "ratingReasons": [
-        "122 photos"
+        "122 photos",
+        "tools, furniture and vinyl & records in the listing"
       ],
       "lat": 33.5618763,
       "lng": -112.092873,
@@ -2655,7 +2836,7 @@
       "categories": [],
       "contactPhone": "(520) 590-9922",
       "contactUrl": "http://www.infiniteestatesale.com",
-      "photoCount": 58,
+      "photoCount": 104,
       "photoUrls": [
         "https://picturescdn.estatesales.net/5134746/1-1/22f59c9a-0487-4641-85b4-c304371fb866.jpg",
         "https://picturescdn.estatesales.net/5134746/1-1/2ef87692-56fd-4a69-a0ad-b3004bf10f1c.jpg",
@@ -2672,7 +2853,7 @@
       ],
       "digRating": "Deep Dig",
       "ratingReasons": [
-        "58 photos",
+        "104 photos",
         "tools, furniture and kitchen in the listing"
       ],
       "lat": 33.483369,
@@ -2872,13 +3053,17 @@
       "ratingReasons": [
         "108 photos"
       ],
-      "photoKeywords": [
-        "christmas decor"
-      ],
-      "contentsLine": "Christmas decor.",
       "lat": 33.2277467,
       "lng": -111.8663096,
-      "approximate": true
+      "approximate": true,
+      "photoKeywords": [
+        "Snap-on tool chest",
+        "Century rolling tool cabinet",
+        "Sterling tool cabinet",
+        "parts bins"
+      ],
+      "contentsLine": "Red tool cabinets line the wall, with a Snap-on chest on top and Century and Sterling badges on the lower cabinets.",
+      "photoRead": true
     },
     {
       "id": "594e22ad28179bbc",
@@ -2914,7 +3099,7 @@
       ],
       "contactPhone": "(714) 604-6623",
       "contactUrl": "http://www.intouchestatesales.com",
-      "photoCount": 24,
+      "photoCount": 26,
       "photoUrls": [
         "https://picturescdn.estatesales.net/5176428/1-1/c69cd5c1-8f0b-4273-af94-73aa5c05d493.jpg",
         "https://picturescdn.estatesales.net/5176428/1-1/26e0cd28-0342-42d3-bb8c-48b0457b9e68.jpg",
@@ -2931,7 +3116,7 @@
       ],
       "digRating": "Deep Dig",
       "ratingReasons": [
-        "24 photos",
+        "26 photos",
         "tools, furniture and collectibles in the listing"
       ],
       "photoKeywords": [
@@ -2950,6 +3135,90 @@
       "lat": 33.5244116,
       "lng": -111.9000702,
       "approximate": true
+    },
+    {
+      "id": "81d40bf275ed724a",
+      "title": "Estate Sale whole House-Moving",
+      "company": null,
+      "streetAddress": "5323 E Laurel Ln",
+      "city": "Scottsdale",
+      "state": "AZ",
+      "zip": "85254",
+      "addressHidden": false,
+      "sessions": [
+        {
+          "date": "2026-12-05",
+          "start": "09:00",
+          "end": "15:00"
+        },
+        {
+          "date": "2026-12-06",
+          "start": "09:00",
+          "end": "15:00"
+        }
+      ],
+      "sources": [
+        {
+          "name": "EstateSales.org",
+          "url": "https://estatesales.org/estate-sales/az/scottsdale/85254/estate-sale-whole-housemoving-2476511"
+        }
+      ],
+      "categories": [],
+      "photoCount": 1,
+      "photoUrls": [
+        "https://eso-cdn.tlcdn.workers.dev/s-2476511-qlxshab9sotv309a.webp"
+      ],
+      "digRating": "Slim Pickings",
+      "ratingReasons": [
+        "tools and furniture in the listing",
+        "only 1 photo"
+      ],
+      "photoKeywords": [
+        "tools",
+        "furniture",
+        "crystal"
+      ],
+      "contentsLine": "Tools, furniture and crystal.",
+      "lat": 33.5946023,
+      "lng": -111.9662447,
+      "approximate": false
+    },
+    {
+      "id": "9b268ff96e45c4a3",
+      "title": "ONE-DAY ONLY ESTATE SALE BLOWOUT!",
+      "company": null,
+      "streetAddress": "1412 S Revere",
+      "city": "Mesa",
+      "state": "AZ",
+      "zip": "85210",
+      "addressHidden": false,
+      "sessions": [
+        {
+          "date": "2026-12-05",
+          "start": "09:00",
+          "end": "04:00"
+        }
+      ],
+      "sources": [
+        {
+          "name": "EstateSales.org",
+          "url": "https://estatesales.org/estate-sales/az/mesa/85210/oneday-only-estate-sale-blowout-2476459"
+        }
+      ],
+      "categories": [],
+      "digRating": "Worth a Look",
+      "ratingReasons": [
+        "furniture, collectibles and kitchen in the listing"
+      ],
+      "photoKeywords": [
+        "furniture",
+        "collectibles",
+        "kitchen"
+      ],
+      "contentsLine": "Furniture, collectibles and kitchen.",
+      "lat": 33.389207,
+      "lng": -111.8482172,
+      "approximate": false
     },
     {
       "id": "9ccc06d300992ba8",
@@ -3183,7 +3452,7 @@
       "categories": [],
       "contactPhone": "(480) 525-1606",
       "contactUrl": "http://www.makeasmoothmove.com",
-      "photoCount": 80,
+      "photoCount": 120,
       "photoUrls": [
         "https://picturescdn.estatesales.net/5170500/1-1/1625e821-5919-4757-a79f-add1a8b914a4.jpg",
         "https://picturescdn.estatesales.net/5170500/1-1/0e1b453c-9cc2-4d65-80f2-37a18ff1e9ee.jpg",
@@ -3200,7 +3469,7 @@
       ],
       "digRating": "Deep Dig",
       "ratingReasons": [
-        "80 photos",
+        "120 photos",
         "collectibles, clothing and books in the listing",
         "runs 4 days"
       ],
@@ -3214,6 +3483,66 @@
       "contentsLine": "Collectibles, clothing, books, figurines and christmas decor.",
       "lat": 33.5683962,
       "lng": -112.176042,
+      "approximate": true
+    },
+    {
+      "id": "876afba2c704bcf0",
+      "title": "Amazing Finds Estate Sales",
+      "company": "Amazing Finds Estate Sales",
+      "streetAddress": null,
+      "city": "Sun City",
+      "state": "AZ",
+      "zip": "85373",
+      "addressHidden": true,
+      "sessions": [
+        {
+          "date": "2026-12-10",
+          "start": "07:00",
+          "end": "12:00"
+        },
+        {
+          "date": "2026-12-11",
+          "start": "07:00",
+          "end": "12:00"
+        },
+        {
+          "date": "2026-12-12",
+          "start": "07:00",
+          "end": "12:00"
+        }
+      ],
+      "sources": [
+        {
+          "name": "EstateSales.net",
+          "url": "https://www.estatesales.net/AZ/Sun-City/85373/5169489"
+        }
+      ],
+      "categories": [],
+      "contactPhone": "(623) 256-4976",
+      "contactUrl": "https://www.amazingfindsestatesales.com/",
+      "photoCount": 259,
+      "photoUrls": [
+        "https://picturescdn.estatesales.net/5169489/1-1/24f45dd9-e2a2-45de-b589-aaf35bb4ad9c.jpg",
+        "https://picturescdn.estatesales.net/5169489/1-1/8e9604f4-f523-4364-b5b5-8181560556d5.jpg",
+        "https://picturescdn.estatesales.net/5169489/1-1/f0c9cc8b-dcfd-4d7b-bc1c-b6d73a486b2e.jpg",
+        "https://picturescdn.estatesales.net/5169489/1-1/37789b6b-11f1-469f-9512-328d9b1ae38a.jpg",
+        "https://picturescdn.estatesales.net/5169489/1-1/66dd867d-3904-4de7-9ace-b3c6e92139ad.jpg",
+        "https://picturescdn.estatesales.net/5169489/1-1/f0a5d447-dca0-487e-a8fd-c3fb4ef8e87b.jpg",
+        "https://picturescdn.estatesales.net/5169489/1-1/aa68f86a-e6b5-487d-8dbb-708780f52681.jpg",
+        "https://picturescdn.estatesales.net/5169489/1-1/126a6bfa-05b5-44d6-ae92-ebed417767b5.jpg",
+        "https://picturescdn.estatesales.net/5169489/1-1/0f8e861b-36c7-416b-bca2-502f355e95be.jpg",
+        "https://picturescdn.estatesales.net/5169489/1-1/1fa934a3-ad9b-484f-a591-cb3cfd5aba8e.jpg",
+        "https://picturescdn.estatesales.net/5169489/1-1/f6b02194-4442-4b82-aba1-2814ed710a8d.jpg",
+        "https://picturescdn.estatesales.net/5169489/1-1/c45fb4d3-bb84-4dc2-abdf-d773f8b9263f.jpg"
+      ],
+      "digRating": "Deep Dig",
+      "ratingReasons": [
+        "259 photos",
+        "runs 3 days"
+      ],
+      "photoKeywords": [],
+      "lat": 33.6617412,
+      "lng": -112.2899359,
       "approximate": true
     },
     {
@@ -3277,21 +3606,21 @@
         "tools, furniture and jewelry in the listing",
         "runs 4 days"
       ],
-      "photoKeywords": [
-        "tools",
-        "furniture",
-        "jewelry",
-        "collectibles",
-        "art",
-        "figurines",
-        "antiques",
-        "silver",
-        "coins"
-      ],
-      "contentsLine": "Tools, furniture, jewelry, collectibles and art.",
       "lat": 33.6295985,
       "lng": -112.0513352,
-      "approximate": true
+      "approximate": true,
+      "photoKeywords": [
+        "iridescent floral dish",
+        "ruffled bowl",
+        "engraved ewer",
+        "tufted armchair",
+        "round cushion",
+        "table lamp",
+        "stemmed cups",
+        "serving tray"
+      ],
+      "contentsLine": "An iridescent floral dish, a ruffled bowl and an engraved ewer are shown, as well as a green tufted armchair.",
+      "photoRead": true
     },
     {
       "id": "345e1c15b440947b",
@@ -3420,6 +3749,121 @@
       "contentsLine": "Tools, jewelry, collectibles, vehicles and clothing.",
       "lat": 33.6617412,
       "lng": -112.2899359,
+      "approximate": true
+    },
+    {
+      "id": "d86748e64216922f",
+      "title": "Joan and Marty’s Estate Sale",
+      "company": "Joan and Marty's Estate Sales",
+      "streetAddress": null,
+      "city": "Sun City West",
+      "state": "AZ",
+      "zip": "85375",
+      "addressHidden": true,
+      "sessions": [
+        {
+          "date": "2026-12-10",
+          "start": "08:00",
+          "end": "13:00"
+        },
+        {
+          "date": "2026-12-11",
+          "start": "08:00",
+          "end": "13:00"
+        }
+      ],
+      "sources": [
+        {
+          "name": "EstateSales.net",
+          "url": "https://www.estatesales.net/AZ/Sun-City-West/85375/5179785"
+        }
+      ],
+      "categories": [],
+      "contactPhone": "6232622870",
+      "contactUrl": "http://www.morinestates.com",
+      "photoCount": 62,
+      "photoUrls": [
+        "https://picturescdn.estatesales.net/5179785/1-1/077904a1-4ef5-49a7-9f43-5e862ca3d3a1.jpg",
+        "https://picturescdn.estatesales.net/5179785/1-1/3ebadce8-dc79-4747-8a79-1169e2aa13db.jpg",
+        "https://picturescdn.estatesales.net/5179785/1-1/8e91e4b0-cf68-4b43-bea3-50d94810f48c.jpg",
+        "https://picturescdn.estatesales.net/5179785/1-1/8d2ba6ae-1051-4559-be1e-a18f12975e31.jpg",
+        "https://picturescdn.estatesales.net/5179785/1-1/fd053209-71ae-4305-be2a-848788104933.jpg",
+        "https://picturescdn.estatesales.net/5179785/1-1/d2280492-4d8f-457c-a97e-06f879bf3648.jpg",
+        "https://picturescdn.estatesales.net/5179785/1-1/ecccb305-d531-48c3-a0ce-0241af7a99b1.jpg",
+        "https://picturescdn.estatesales.net/5179785/1-1/74f39992-5f93-4c72-aa83-1f41fecf7ffa.jpg",
+        "https://picturescdn.estatesales.net/5179785/1-1/705f3626-6561-4eb0-bfc9-4526779e2247.jpg",
+        "https://picturescdn.estatesales.net/5179785/1-1/c9322e00-1aeb-4472-88a6-148422779148.jpg",
+        "https://picturescdn.estatesales.net/5179785/1-1/4dcec525-5c23-43ca-9bf5-98ee62f1b914.jpg",
+        "https://picturescdn.estatesales.net/5179785/1-1/7dfe6b22-5e36-4115-933f-1d0dcb5ce98e.jpg"
+      ],
+      "digRating": "Deep Dig",
+      "ratingReasons": [
+        "62 photos",
+        "tools, furniture and kitchen in the listing"
+      ],
+      "photoKeywords": [
+        "tools",
+        "furniture",
+        "kitchen",
+        "clothing",
+        "art",
+        "lamps",
+        "christmas decor"
+      ],
+      "contentsLine": "Tools, furniture, kitchen, clothing and art.",
+      "lat": 33.6709975,
+      "lng": -112.3552134,
+      "approximate": true
+    },
+    {
+      "id": "e7a2093d15e3927d",
+      "title": "OPEN DOOR ESTATE SALES IS IN CHANDLER 12/10-12-12",
+      "company": "Open Door Estate Sales",
+      "streetAddress": null,
+      "city": "Chandler",
+      "state": "AZ",
+      "zip": "85224",
+      "addressHidden": true,
+      "sessions": [
+        {
+          "date": "2026-12-10",
+          "start": "08:00",
+          "end": "14:00"
+        },
+        {
+          "date": "2026-12-11",
+          "start": "08:00",
+          "end": "14:00"
+        },
+        {
+          "date": "2026-12-12",
+          "start": "08:00",
+          "end": "13:00"
+        }
+      ],
+      "sources": [
+        {
+          "name": "EstateSales.net",
+          "url": "https://www.estatesales.net/AZ/Chandler/85224/5179923"
+        }
+      ],
+      "categories": [],
+      "contactPhone": "(980) 867-3102",
+      "contactUrl": "https://www.opendoorestatesale.com",
+      "photoCount": 2,
+      "photoUrls": [
+        "https://picturescdn.estatesales.net/5179923/1-1/df188ed5-debd-40b1-b0e3-3dac1541256e.jpg",
+        "https://picturescdn.estatesales.net/5179923/1-1/6d231a73-36ac-485f-b454-99b9df2ca7bb.jpg"
+      ],
+      "digRating": "Slim Pickings",
+      "ratingReasons": [
+        "runs 3 days",
+        "only 2 photos",
+        "few details in the listing"
+      ],
+      "photoKeywords": [],
+      "lat": 33.3255635,
+      "lng": -111.875376,
       "approximate": true
     },
     {
@@ -3627,7 +4071,7 @@
       ],
       "contactPhone": "(480) 215-9409",
       "contactUrl": "http://www.radiantestatesales.com",
-      "photoCount": 1182,
+      "photoCount": 1200,
       "photoUrls": [
         "https://picturescdn.estatesales.net/5170668/1-1/c751e789-f325-424e-a317-21625c23121e.jpg",
         "https://picturescdn.estatesales.net/5170668/1-1/5b7fd472-3f50-4dc1-8b3a-42b4d1c1ee51.jpg",
@@ -3644,7 +4088,7 @@
       ],
       "digRating": "Deep Dig",
       "ratingReasons": [
-        "1182 photos",
+        "1200 photos",
         "furniture, vinyl & records and jewelry in the listing",
         "runs 3 days"
       ],
@@ -3663,6 +4107,51 @@
       "contentsLine": "Furniture, vinyl & records, jewelry, collectibles and vehicles.",
       "lat": 33.4387107,
       "lng": -111.8410782,
+      "approximate": true
+    },
+    {
+      "id": "f866420d1b570616",
+      "title": "OPEN DOOR ESTATE SALES IS IN CHANDLER 12/11-12/12",
+      "company": "Open Door Estate Sales",
+      "streetAddress": null,
+      "city": "Chandler",
+      "state": "AZ",
+      "zip": "85225",
+      "addressHidden": true,
+      "sessions": [
+        {
+          "date": "2026-12-11",
+          "start": "08:00",
+          "end": "13:00"
+        },
+        {
+          "date": "2026-12-12",
+          "start": "08:00",
+          "end": "13:00"
+        }
+      ],
+      "sources": [
+        {
+          "name": "EstateSales.net",
+          "url": "https://www.estatesales.net/AZ/Chandler/85225/5179932"
+        }
+      ],
+      "categories": [],
+      "contactPhone": "(980) 867-3102",
+      "contactUrl": "https://www.opendoorestatesale.com",
+      "photoCount": 2,
+      "photoUrls": [
+        "https://picturescdn.estatesales.net/5179932/1-1/36ab13d1-b3d2-4b5e-95ee-4c18a81eb6fc.jpg",
+        "https://picturescdn.estatesales.net/5179932/1-1/0427f539-0b36-4f76-a0d6-3c99adb77340.jpg"
+      ],
+      "digRating": "Slim Pickings",
+      "ratingReasons": [
+        "only 2 photos",
+        "few details in the listing"
+      ],
+      "photoKeywords": [],
+      "lat": 33.3133102,
+      "lng": -111.8281449,
       "approximate": true
     },
     {
@@ -3734,6 +4223,48 @@
       "contentsLine": "Furniture, vinyl & records, collectibles, books and antiques.",
       "lat": 33.5530221,
       "lng": -111.9622767,
+      "approximate": true
+    },
+    {
+      "id": "8341783e8974cac5",
+      "title": "Scottsdale Estate Sale",
+      "company": "Bee Organized",
+      "streetAddress": null,
+      "city": "Scottsdale",
+      "state": "AZ",
+      "zip": "85254",
+      "addressHidden": true,
+      "sessions": [
+        {
+          "date": "2026-12-11",
+          "start": "08:00",
+          "end": "13:00"
+        }
+      ],
+      "sources": [
+        {
+          "name": "EstateSales.net",
+          "url": "https://www.estatesales.net/AZ/Scottsdale/85254/5179593"
+        }
+      ],
+      "categories": [],
+      "contactPhone": "(602) 292-6379",
+      "contactUrl": "https://beeorganized.com/peoria-west-valley/",
+      "photoCount": 0,
+      "digRating": "Worth a Look",
+      "ratingReasons": [
+        "furniture, jewelry and kitchen in the listing"
+      ],
+      "photoKeywords": [
+        "furniture",
+        "jewelry",
+        "kitchen",
+        "clothing",
+        "china"
+      ],
+      "contentsLine": "Furniture, jewelry, kitchen, clothing and china.",
+      "lat": 33.6190495,
+      "lng": -111.9551044,
       "approximate": true
     },
     {
@@ -3896,13 +4427,13 @@
     },
     {
       "id": "4c04ffe27bd64ac5",
-      "title": "Fountain Hills 3 Million Dollar Home Estate Sale",
-      "company": "Fresh Start Estate Sales LLC",
-      "streetAddress": "14238 Territory Trail",
+      "title": "Ft Hills 3 Million Dollar Home Estate Sale",
+      "company": "Fresh Start Estate Sales",
+      "streetAddress": null,
       "city": "Fountain Hills",
       "state": "AZ",
       "zip": "85268",
-      "addressHidden": false,
+      "addressHidden": true,
       "sessions": [
         {
           "date": "2026-12-12",
@@ -3927,41 +4458,41 @@
       ],
       "categories": [],
       "contactPhone": "(480) 486-0606",
-      "contactUrl": "https://estatesales.org/estate-sale-companies/fresh-start-estate-sales-llc-21003",
+      "contactUrl": "http://www.freshstartestatesale.com",
       "photoCount": 178,
       "photoUrls": [
-        "https://eso-cdn.tlcdn.workers.dev/s-2476317-yx36iss32a06zlsh.jpg",
-        "https://eso-cdn.tlcdn.workers.dev/s-2476317-ruei01dq9d5g7m2q.jpg",
-        "https://eso-cdn.tlcdn.workers.dev/s-2476317-9zx2g4ruylf2aybn.jpg",
-        "https://eso-cdn.tlcdn.workers.dev/s-2476317-tko088fxt2ly48kx.jpg",
-        "https://eso-cdn.tlcdn.workers.dev/s-2476317-recyjhrd2lx0i43s.jpg",
-        "https://eso-cdn.tlcdn.workers.dev/s-2476317-so2fariieonyjj06.jpg",
-        "https://eso-cdn.tlcdn.workers.dev/s-2476317-hewi48jpyahf3ook.jpg",
-        "https://eso-cdn.tlcdn.workers.dev/s-2476317-bgwt7abw7bfp64xw.jpg",
-        "https://eso-cdn.tlcdn.workers.dev/s-2476317-bn5do9m29oq2mus8.jpg",
-        "https://eso-cdn.tlcdn.workers.dev/s-2476317-vcfwe379zgr1pwcl.jpg",
-        "https://eso-cdn.tlcdn.workers.dev/s-2476317-4txn7te4xh75ycm9.jpg",
-        "https://eso-cdn.tlcdn.workers.dev/s-2476317-ksrasbye9kavqbzv.jpg"
+        "https://picturescdn.estatesales.net/5167479/1-1/a1ec24da-809d-4006-998d-92ba7480681b.jpg",
+        "https://picturescdn.estatesales.net/5167479/1-1/fe7819af-9522-48f9-94d9-4fff2d61db10.jpg",
+        "https://picturescdn.estatesales.net/5167479/1-1/58724dd0-2fc8-4cc3-b7ba-cd3766b862a7.jpg",
+        "https://picturescdn.estatesales.net/5167479/1-1/81b0c045-d062-4ab2-9490-857222fa05ea.jpg",
+        "https://picturescdn.estatesales.net/5167479/1-1/1dbd19eb-1d78-4db7-a462-ad6caacbcda6.jpg",
+        "https://picturescdn.estatesales.net/5167479/1-1/348a6040-1ef3-42fe-b36c-eeae659e6399.jpg",
+        "https://picturescdn.estatesales.net/5167479/1-1/6b90446c-ba25-4a3f-ac6c-5cf16d332531.jpg",
+        "https://picturescdn.estatesales.net/5167479/1-1/1819045b-117e-4ba8-9089-91c7b11755f2.jpg",
+        "https://picturescdn.estatesales.net/5167479/1-1/eb8b59ca-bbbb-489b-b313-46c419e3c9c9.jpg",
+        "https://picturescdn.estatesales.net/5167479/1-1/7b12462e-15cd-403a-9044-221325d4cefc.jpg",
+        "https://picturescdn.estatesales.net/5167479/1-1/8dbda793-bc49-4587-b4c8-217e0ffacc78.jpg",
+        "https://picturescdn.estatesales.net/5167479/1-1/b0d7f852-661e-4d21-b734-a4b6c8d630a6.jpg"
       ],
       "digRating": "Deep Dig",
       "ratingReasons": [
         "178 photos",
         "tools, furniture and collectibles in the listing"
       ],
-      "photoKeywords": [
-        "tools",
-        "furniture",
-        "collectibles",
-        "kitchen",
-        "art",
-        "toys & games",
-        "rugs",
-        "christmas decor"
-      ],
-      "contentsLine": "Tools, furniture, collectibles, kitchen and art.",
       "lat": 33.5836697,
       "lng": -111.7327338,
-      "approximate": true
+      "approximate": true,
+      "photoKeywords": [
+        "sectional sofas",
+        "ottoman",
+        "round coffee table",
+        "throw pillows",
+        "ghost figurines",
+        "pumpkin decorations",
+        "framed prints"
+      ],
+      "contentsLine": "The sofas face a round coffee table and an ottoman. Shelves hold ghost figurines and pumpkin decorations.",
+      "photoRead": true
     },
     {
       "id": "6d11464686356fa2",
@@ -3989,10 +4520,25 @@
         "tools",
         "jewelry"
       ],
-      "digRating": "Slim Pickings",
+      "photoCount": 21,
+      "photoUrls": [
+        "https://images.craigslist.org/00D0D_lNKmjM4xIHe_0CI0t2_600x450.jpg",
+        "https://images.craigslist.org/00H0H_hBiU9YgRNJA_0Cz0t2_600x450.jpg",
+        "https://images.craigslist.org/00l0l_7kI1HvtyNn_0Cz0t2_600x450.jpg",
+        "https://images.craigslist.org/00p0p_cgWNspezJey_0Cz0t2_600x450.jpg",
+        "https://images.craigslist.org/00909_fY2zTYz4iON_0Cz0t2_600x450.jpg",
+        "https://images.craigslist.org/00D0D_huxabC9e1EB_0t20CI_600x450.jpg",
+        "https://images.craigslist.org/00y0y_bhEvuHul7Vo_0t20CI_600x450.jpg",
+        "https://images.craigslist.org/01111_efbCG72h6Ni_0t20CI_600x450.jpg",
+        "https://images.craigslist.org/00e0e_lKlbdBSsF5H_0t20Cz_600x450.jpg",
+        "https://images.craigslist.org/00n0n_g4JdMnkSOa8_0t20Cz_600x450.jpg",
+        "https://images.craigslist.org/00q0q_dHqj0249p3K_0t20Cz_600x450.jpg",
+        "https://images.craigslist.org/00c0c_7ptiXGecl7V_0t20Cz_600x450.jpg"
+      ],
+      "digRating": "Worth a Look",
       "ratingReasons": [
-        "tools and jewelry in the listing",
-        "no photo count from the source"
+        "21 photos",
+        "tools and jewelry in the listing"
       ],
       "photoKeywords": [
         "tools",
@@ -4001,6 +4547,50 @@
       "contentsLine": "Tools and jewelry.",
       "lat": 33.4484367,
       "lng": -112.074141,
+      "approximate": true
+    },
+    {
+      "id": "6be9235757035a70",
+      "title": "Estate Sale: Shop, Welding, Jewelry, Woodworking, & Garden Equipment (West Valley)",
+      "company": null,
+      "streetAddress": null,
+      "city": "Phoenix",
+      "state": "AZ",
+      "zip": "85037",
+      "addressHidden": true,
+      "sessions": [
+        {
+          "date": "2026-12-13",
+          "start": "09:00",
+          "end": "16:00"
+        }
+      ],
+      "sources": [
+        {
+          "name": "EstateSales.org",
+          "url": "https://estatesales.org/estate-sales/az/phoenix/85037/estate-sale-shop-welding-jewelry-2476337"
+        }
+      ],
+      "categories": [
+        "tools",
+        "jewelry"
+      ],
+      "photoCount": 1,
+      "photoUrls": [
+        "https://eso-cdn.tlcdn.workers.dev/s-2476337-hum10u4hpj7tqjet.webp"
+      ],
+      "digRating": "Slim Pickings",
+      "ratingReasons": [
+        "tools and jewelry in the listing",
+        "only 1 photo"
+      ],
+      "photoKeywords": [
+        "tools",
+        "jewelry"
+      ],
+      "contentsLine": "Tools and jewelry.",
+      "lat": 33.4921344,
+      "lng": -112.2619953,
       "approximate": true
     }
   ]
