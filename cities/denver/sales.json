@@ -1,6 +1,6 @@
 {
   "asOf": "2026-12-04",
-  "collectedAt": "2026-12-04T15:30:46.441Z",
+  "collectedAt": "2026-12-04T19:45:40.101Z",
   "window": {
     "start": "2026-12-04",
     "end": "2026-12-17",
@@ -13,10 +13,10 @@
   },
   "coverage": {
     "EstateSales.net": {
-      "status": "partial",
-      "detail": "Read the public sale sitemap. Checked 45/46 local candidate details. https://www.estatesales.net/CO/Denver/80228/5181516 — ETIMEDOUT",
-      "candidates": 27,
-      "included": 25
+      "status": "reached",
+      "detail": "Read the public sale sitemap. Checked 46/46 local candidate details.",
+      "candidates": 28,
+      "included": 26
     },
     "EstateSales.org": {
       "status": "reached",
@@ -26,7 +26,7 @@
     },
     "Craigslist Denver": {
       "status": "reached",
-      "detail": "16 directory listings discovered; 5 in-window estate listings before radius filtering",
+      "detail": "17 directory listings discovered; 5 in-window estate listings before radius filtering",
       "candidates": 5,
       "included": 3
     },
@@ -38,9 +38,9 @@
     }
   },
   "counts": {
-    "candidates": 39,
-    "listings": 33,
-    "sales": 28,
+    "candidates": 40,
+    "listings": 34,
+    "sales": 29,
     "duplicates": 5,
     "outsideRadius": 4,
     "unlocatedListings": 0
@@ -815,74 +815,6 @@
       "approximate": true
     },
     {
-      "id": "9948d6e39ea584d7",
-      "title": "2-DAY SALE – CLEARNACE SALE – EVERYTHING MUST GO",
-      "company": "Caring Transitions of Northwest Denver",
-      "streetAddress": "5812 West 80th Circle",
-      "city": "Arvada",
-      "state": "CO",
-      "zip": "80003",
-      "addressHidden": false,
-      "sessions": [
-        {
-          "date": "2026-12-04",
-          "start": "10:00",
-          "end": "16:00"
-        },
-        {
-          "date": "2026-12-05",
-          "start": "10:00",
-          "end": "16:00"
-        }
-      ],
-      "sources": [
-        {
-          "name": "EstateSales.org",
-          "url": "https://estatesales.org/estate-sales/co/arvada/80003/2day-sale-clearnace-sale-everything-2476150"
-        },
-        {
-          "name": "EstateSales.net",
-          "url": "https://www.estatesales.net/CO/Arvada/80003/5177763"
-        }
-      ],
-      "categories": [],
-      "contactPhone": "(720) 253-6911",
-      "contactUrl": "http://www.caringtransitionsnwdenver.com/",
-      "photoCount": 126,
-      "photoUrls": [
-        "https://picturescdn.estatesales.net/5177763/1-1/02b4f803-510d-4919-bf43-1e030f21ee0c.jpg",
-        "https://picturescdn.estatesales.net/5177763/1-1/cdbed299-0286-4eb4-a462-13fa89a8a129.jpg",
-        "https://picturescdn.estatesales.net/5177763/1-1/ee8cadc0-a39b-4b33-ab19-586287e3914e.jpg",
-        "https://picturescdn.estatesales.net/5177763/1-1/833faff7-2a09-4c2c-afa5-1fa502e90cf9.jpg",
-        "https://picturescdn.estatesales.net/5177763/1-1/2253acc9-055c-4f6b-a3b7-c3fdd18198cd.jpg",
-        "https://picturescdn.estatesales.net/5177763/1-1/88014d56-f4be-4397-9450-55da8950db13.jpg",
-        "https://picturescdn.estatesales.net/5177763/1-1/14c02c3d-9347-4948-b813-907fe62f2d08.jpg",
-        "https://picturescdn.estatesales.net/5177763/1-1/fb601118-2527-4c84-9bc9-e249ea47cf59.jpg",
-        "https://picturescdn.estatesales.net/5177763/1-1/2d589a2b-2eff-4290-8992-ba88ee5997bc.jpg",
-        "https://picturescdn.estatesales.net/5177763/1-1/09e43bd3-b3ae-4925-af09-c14c764896ac.jpg",
-        "https://picturescdn.estatesales.net/5177763/1-1/6b266929-158a-474c-9248-fff15c6bd68c.jpg",
-        "https://picturescdn.estatesales.net/5177763/1-1/d578075d-cd74-4952-8fdb-842ab5e3dda0.jpg"
-      ],
-      "digRating": "Deep Dig",
-      "ratingReasons": [
-        "126 photos",
-        "tools, furniture and kitchen in the listing"
-      ],
-      "lat": 39.842102,
-      "lng": -105.062428,
-      "approximate": false,
-      "photoKeywords": [
-        "boots",
-        "sneakers",
-        "handbags",
-        "jeans",
-        "blue armchairs",
-        "nightstands"
-      ],
-      "contentsLine": "Boots fill several shelves. Other photos show rows of sneakers, handbags, folded jeans and two blue armchairs.",
-      "photoRead": true
-    },
-    {
       "id": "487d9a3dc801904b",
       "title": "Great gifts, and the things you didn’t know you needed <3",
       "company": "Old Soul Estates",
@@ -1149,14 +1081,77 @@
       "photoRead": true
     },
     {
+      "id": "9948d6e39ea584d7",
+      "title": "1-DAY SALE – CLEARNACE SALE – EVERYTHING MUST GO",
+      "company": "Caring Transitions of Northwest Denver",
+      "streetAddress": "5812 West 80th Circle",
+      "city": "Arvada",
+      "state": "CO",
+      "zip": "80003",
+      "addressHidden": false,
+      "sessions": [
+        {
+          "date": "2026-12-05",
+          "start": "09:00",
+          "end": "17:00"
+        }
+      ],
+      "sources": [
+        {
+          "name": "EstateSales.org",
+          "url": "https://estatesales.org/estate-sales/co/arvada/80003/2day-sale-clearnace-sale-everything-2476150"
+        },
+        {
+          "name": "EstateSales.net",
+          "url": "https://www.estatesales.net/CO/Arvada/80003/5177763"
+        }
+      ],
+      "categories": [],
+      "contactPhone": "(720) 253-6911",
+      "contactUrl": "http://www.caringtransitionsnwdenver.com/",
+      "photoCount": 126,
+      "photoUrls": [
+        "https://picturescdn.estatesales.net/5177763/1-1/20b449c6-215d-4988-afd5-9ea7c70afe3b.jpg",
+        "https://picturescdn.estatesales.net/5177763/1-1/cdbed299-0286-4eb4-a462-13fa89a8a129.jpg",
+        "https://picturescdn.estatesales.net/5177763/1-1/ee8cadc0-a39b-4b33-ab19-586287e3914e.jpg",
+        "https://picturescdn.estatesales.net/5177763/1-1/833faff7-2a09-4c2c-afa5-1fa502e90cf9.jpg",
+        "https://picturescdn.estatesales.net/5177763/1-1/2253acc9-055c-4f6b-a3b7-c3fdd18198cd.jpg",
+        "https://picturescdn.estatesales.net/5177763/1-1/88014d56-f4be-4397-9450-55da8950db13.jpg",
+        "https://picturescdn.estatesales.net/5177763/1-1/14c02c3d-9347-4948-b813-907fe62f2d08.jpg",
+        "https://picturescdn.estatesales.net/5177763/1-1/fb601118-2527-4c84-9bc9-e249ea47cf59.jpg",
+        "https://picturescdn.estatesales.net/5177763/1-1/2d589a2b-2eff-4290-8992-ba88ee5997bc.jpg",
+        "https://picturescdn.estatesales.net/5177763/1-1/09e43bd3-b3ae-4925-af09-c14c764896ac.jpg",
+        "https://picturescdn.estatesales.net/5177763/1-1/6b266929-158a-474c-9248-fff15c6bd68c.jpg",
+        "https://picturescdn.estatesales.net/5177763/1-1/d578075d-cd74-4952-8fdb-842ab5e3dda0.jpg"
+      ],
+      "digRating": "Deep Dig",
+      "ratingReasons": [
+        "126 photos",
+        "tools, furniture and kitchen in the listing"
+      ],
+      "lat": 39.842102,
+      "lng": -105.062428,
+      "approximate": false,
+      "photoKeywords": [
+        "boots",
+        "sneakers",
+        "handbags",
+        "jeans",
+        "blue armchairs",
+        "nightstands"
+      ],
+      "contentsLine": "Boots fill several shelves. Other photos show rows of sneakers, handbags, folded jeans and two blue armchairs.",
+      "photoRead": true
+    },
+    {
       "id": "315b8b5ccb2f5053",
       "title": "Deals On The Hill, Come On For Real! 50% all day Boulder Dash",
       "company": "Front Porch Estate Sales",
-      "streetAddress": null,
+      "streetAddress": "7586 Chatham Way",
       "city": "Boulder",
       "state": "CO",
       "zip": "80301",
-      "addressHidden": true,
+      "addressHidden": false,
       "sessions": [
         {
           "date": "2026-12-05",
@@ -1206,86 +1201,19 @@
         "lamps"
       ],
       "contentsLine": "Tools, furniture, collectibles, kitchen and clothing.",
-      "lat": 40.0474398,
-      "lng": -105.2174744,
-      "approximate": true
-    },
-    {
-      "id": "efb7ef716f2d19f0",
-      "title": "Holiday Treasures & Fabulous Finds – A Five-Consignor Estate Sale in One Location!",
-      "company": "Clearpath Estate Sales, LLC",
-      "streetAddress": null,
-      "city": "Denver",
-      "state": "CO",
-      "zip": "80222",
-      "addressHidden": true,
-      "sessions": [
-        {
-          "date": "2026-12-05",
-          "start": "09:00",
-          "end": "14:00"
-        },
-        {
-          "date": "2026-12-06",
-          "start": "09:00",
-          "end": "14:00"
-        }
-      ],
-      "sources": [
-        {
-          "name": "EstateSales.net",
-          "url": "https://www.estatesales.net/CO/Denver/80222/5174253"
-        }
-      ],
-      "categories": [],
-      "contactPhone": "(303) 321-2884",
-      "contactUrl": "https://www.clearpathestatesales.com/",
-      "photoCount": 95,
-      "photoUrls": [
-        "https://picturescdn.estatesales.net/5174253/1-1/0da76175-297b-4211-b7ee-361ea238a4d2.jpg",
-        "https://picturescdn.estatesales.net/5174253/1-1/c9a8e731-3afa-4a6f-84a7-db179ae8a764.jpg",
-        "https://picturescdn.estatesales.net/5174253/1-1/d162c89b-f1a1-4d82-b191-731869fc9ff2.jpg",
-        "https://picturescdn.estatesales.net/5174253/1-1/b94b512a-a7ce-4ddb-87ed-37445eacb4f0.jpg",
-        "https://picturescdn.estatesales.net/5174253/1-1/174ec8ab-f86c-4eb9-9674-69747e9dbafd.jpg",
-        "https://picturescdn.estatesales.net/5174253/1-1/237cecf3-c906-46ac-9954-2a106f0b3361.jpg",
-        "https://picturescdn.estatesales.net/5174253/1-1/48ef18d8-0b35-4d67-91b3-2e06fc8ad5e0.jpg",
-        "https://picturescdn.estatesales.net/5174253/1-1/977699bd-6e67-4110-94ff-128332604de0.jpg",
-        "https://picturescdn.estatesales.net/5174253/1-1/053dec63-6d4d-424d-93d1-04bdbbe5cdff.jpg",
-        "https://picturescdn.estatesales.net/5174253/1-1/16aa4ee4-1bf9-44b5-bb6f-7403f6349464.jpg",
-        "https://picturescdn.estatesales.net/5174253/1-1/a9a35592-70d6-4667-a2c6-dde5915525e6.jpg",
-        "https://picturescdn.estatesales.net/5174253/1-1/16f35212-7ce2-4f32-a3b0-4bdb20ce61b1.jpg"
-      ],
-      "digRating": "Deep Dig",
-      "ratingReasons": [
-        "95 photos",
-        "tools, furniture and jewelry in the listing"
-      ],
-      "photoKeywords": [
-        "tools",
-        "furniture",
-        "jewelry",
-        "collectibles",
-        "kitchen",
-        "art",
-        "toys & games",
-        "figurines",
-        "dolls",
-        "christmas decor"
-      ],
-      "contentsLine": "Tools, furniture, jewelry, collectibles and kitchen.",
-      "lat": 39.6707747,
-      "lng": -104.9285199,
-      "approximate": true
+      "lat": 40.0584513,
+      "lng": -105.1764044,
+      "approximate": false
     },
     {
       "id": "62f82eeb36b1a7cf",
       "title": "New stock, Nostalgic Showroom Sale Saturday and Sunday",
       "company": "Caring Transitions Of North Aurora",
-      "streetAddress": null,
+      "streetAddress": "2360 Dayton St",
       "city": "Aurora",
       "state": "CO",
       "zip": "80010",
-      "addressHidden": true,
+      "addressHidden": false,
       "sessions": [
         {
           "date": "2026-12-05",
@@ -1343,9 +1271,9 @@
         "christmas decor"
       ],
       "contentsLine": "Tools, furniture, vinyl & records, collectibles and vehicles.",
-      "lat": 39.7393612,
-      "lng": -104.8648676,
-      "approximate": true
+      "lat": 39.7521388,
+      "lng": -104.8749812,
+      "approximate": false
     },
     {
       "id": "37eeda9228f044f3",
@@ -1424,11 +1352,11 @@
       "id": "69d85ecf252227b3",
       "title": "Down to the Wire? Come To Briar",
       "company": "Everyday Estate Management",
-      "streetAddress": null,
+      "streetAddress": "4854 Briar Ridge Court",
       "city": "Boulder",
       "state": "CO",
       "zip": "80301",
-      "addressHidden": true,
+      "addressHidden": false,
       "sessions": [
         {
           "date": "2026-12-05",
@@ -1463,9 +1391,9 @@
         "41 photos",
         "jewelry, kitchen and electronics in the listing"
       ],
-      "lat": 40.0474398,
-      "lng": -105.2174744,
-      "approximate": true,
+      "lat": 40.0633337,
+      "lng": -105.1815768,
+      "approximate": false,
       "photoKeywords": [
         "stemware",
         "divided serving dish",
@@ -1805,6 +1733,73 @@
       "approximate": true
     },
     {
+      "id": "efb7ef716f2d19f0",
+      "title": "Holiday Treasures & Fabulous Finds – A Five-Consignor Estate Sale in One Location!",
+      "company": "Clearpath Estate Sales, LLC",
+      "streetAddress": null,
+      "city": "Denver",
+      "state": "CO",
+      "zip": "80222",
+      "addressHidden": true,
+      "sessions": [
+        {
+          "date": "2026-12-12",
+          "start": "09:00",
+          "end": "14:00"
+        },
+        {
+          "date": "2026-12-13",
+          "start": "09:00",
+          "end": "14:00"
+        }
+      ],
+      "sources": [
+        {
+          "name": "EstateSales.net",
+          "url": "https://www.estatesales.net/CO/Denver/80222/5174253"
+        }
+      ],
+      "categories": [],
+      "contactPhone": "(303) 321-2884",
+      "contactUrl": "https://www.clearpathestatesales.com/",
+      "photoCount": 95,
+      "photoUrls": [
+        "https://picturescdn.estatesales.net/5174253/1-1/0da76175-297b-4211-b7ee-361ea238a4d2.jpg",
+        "https://picturescdn.estatesales.net/5174253/1-1/c9a8e731-3afa-4a6f-84a7-db179ae8a764.jpg",
+        "https://picturescdn.estatesales.net/5174253/1-1/d162c89b-f1a1-4d82-b191-731869fc9ff2.jpg",
+        "https://picturescdn.estatesales.net/5174253/1-1/b94b512a-a7ce-4ddb-87ed-37445eacb4f0.jpg",
+        "https://picturescdn.estatesales.net/5174253/1-1/174ec8ab-f86c-4eb9-9674-69747e9dbafd.jpg",
+        "https://picturescdn.estatesales.net/5174253/1-1/237cecf3-c906-46ac-9954-2a106f0b3361.jpg",
+        "https://picturescdn.estatesales.net/5174253/1-1/48ef18d8-0b35-4d67-91b3-2e06fc8ad5e0.jpg",
+        "https://picturescdn.estatesales.net/5174253/1-1/977699bd-6e67-4110-94ff-128332604de0.jpg",
+        "https://picturescdn.estatesales.net/5174253/1-1/053dec63-6d4d-424d-93d1-04bdbbe5cdff.jpg",
+        "https://picturescdn.estatesales.net/5174253/1-1/16aa4ee4-1bf9-44b5-bb6f-7403f6349464.jpg",
+        "https://picturescdn.estatesales.net/5174253/1-1/a9a35592-70d6-4667-a2c6-dde5915525e6.jpg",
+        "https://picturescdn.estatesales.net/5174253/1-1/16f35212-7ce2-4f32-a3b0-4bdb20ce61b1.jpg"
+      ],
+      "digRating": "Deep Dig",
+      "ratingReasons": [
+        "95 photos",
+        "tools, furniture and jewelry in the listing"
+      ],
+      "photoKeywords": [
+        "tools",
+        "furniture",
+        "jewelry",
+        "collectibles",
+        "kitchen",
+        "art",
+        "toys & games",
+        "figurines",
+        "dolls",
+        "christmas decor"
+      ],
+      "contentsLine": "Tools, furniture, jewelry, collectibles and kitchen.",
+      "lat": 39.6707747,
+      "lng": -104.9285199,
+      "approximate": true
+    },
+    {
       "id": "030e332e8fe91cd3",
       "title": "HUGE AURORA Estate Sale! FURNITURE, TOOLS,HOME FURNISHINGS,HOUSEHOLD ITEMS,ART,JEWELRY MORE",
       "company": null,
@@ -1871,6 +1866,64 @@
       ],
       "contentsLine": "Tables hold beaded necklaces, compact cameras and Xbox 360 games. A chandelier and ceiling fan sit on the floor.",
       "photoRead": true
+    },
+    {
+      "id": "2ef371505827b1fb",
+      "title": "A Little Something Fun in Lakewood - One Day Only",
+      "company": "Aardvark Estate Services And Appraisals",
+      "streetAddress": null,
+      "city": "Lakewood",
+      "state": "CO",
+      "zip": "80228",
+      "addressHidden": true,
+      "sessions": [
+        {
+          "date": "2026-12-12",
+          "start": "10:00",
+          "end": null
+        }
+      ],
+      "sources": [
+        {
+          "name": "EstateSales.net",
+          "url": "https://www.estatesales.net/CO/Denver/80228/5181516"
+        }
+      ],
+      "categories": [],
+      "contactPhone": "(720) 480-1038",
+      "contactUrl": "http://www.denverestatesales.com",
+      "photoCount": 64,
+      "photoUrls": [
+        "https://picturescdn.estatesales.net/5181516/1-1/f7c288e4-e795-48bb-964a-3d68d7b5a157.jpg",
+        "https://picturescdn.estatesales.net/5181516/1-1/a349a28c-9490-4bd0-9cbf-49f3ac6397b2.jpg",
+        "https://picturescdn.estatesales.net/5181516/1-1/ffc1a630-9b20-4495-b14c-7afeeaa92dbf.jpg",
+        "https://picturescdn.estatesales.net/5181516/1-1/76c44953-18a7-45aa-b0ed-ff5accf7111e.jpg",
+        "https://picturescdn.estatesales.net/5181516/1-1/48681ecd-234c-455b-9d3b-ff3f49e50eb9.jpg",
+        "https://picturescdn.estatesales.net/5181516/1-1/e5a4fa79-832f-4058-997c-15379ff989cf.jpg",
+        "https://picturescdn.estatesales.net/5181516/1-1/cd578554-a759-4725-b6c9-267ee8cc68f9.jpg",
+        "https://picturescdn.estatesales.net/5181516/1-1/28d8713a-6df0-4e0c-ad9e-7b140571c82c.jpg",
+        "https://picturescdn.estatesales.net/5181516/1-1/93b0f72b-cbab-47f5-8001-ce8f3a9914ac.jpg",
+        "https://picturescdn.estatesales.net/5181516/1-1/707623de-7511-45d3-894d-d41d8c387fe4.jpg",
+        "https://picturescdn.estatesales.net/5181516/1-1/85c8f608-4b4d-4580-b079-abdef1c30c3f.jpg",
+        "https://picturescdn.estatesales.net/5181516/1-1/20d21f5f-2c9e-4917-aa67-492180b1595f.jpg"
+      ],
+      "digRating": "Deep Dig",
+      "ratingReasons": [
+        "64 photos",
+        "tools, furniture and books in the listing"
+      ],
+      "photoKeywords": [
+        "tools",
+        "furniture",
+        "books",
+        "art",
+        "electronics",
+        "lamps"
+      ],
+      "contentsLine": "Tools, furniture, books, art and electronics.",
+      "lat": 39.7032209,
+      "lng": -105.1407228,
+      "approximate": true
     },
     {
       "id": "c0a56929c735a029",

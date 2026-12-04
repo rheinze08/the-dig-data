@@ -1,6 +1,6 @@
 {
   "asOf": "2026-12-04",
-  "collectedAt": "2026-12-04T15:26:07.406Z",
+  "collectedAt": "2026-12-04T19:42:18.212Z",
   "window": {
     "start": "2026-12-04",
     "end": "2026-12-17",
@@ -14,9 +14,9 @@
   "coverage": {
     "EstateSales.net": {
       "status": "reached",
-      "detail": "Read the public sale sitemap. Checked 100/100 local candidate details.",
-      "candidates": 69,
-      "included": 66
+      "detail": "Read the public sale sitemap. Checked 98/98 local candidate details.",
+      "candidates": 67,
+      "included": 64
     },
     "EstateSales.org": {
       "status": "partial",
@@ -26,9 +26,9 @@
     },
     "Craigslist Phoenix": {
       "status": "reached",
-      "detail": "72 directory listings discovered; 14 in-window estate listings before radius filtering",
-      "candidates": 14,
-      "included": 12
+      "detail": "78 directory listings discovered; 15 in-window estate listings before radius filtering",
+      "candidates": 15,
+      "included": 13
     },
     "GSALR.com": {
       "status": "partial",
@@ -38,9 +38,9 @@
     }
   },
   "counts": {
-    "candidates": 102,
-    "listings": 97,
-    "sales": 86,
+    "candidates": 101,
+    "listings": 96,
+    "sales": 85,
     "duplicates": 11,
     "outsideRadius": 4,
     "unlocatedListings": 1
@@ -442,70 +442,6 @@
       "photoRead": true
     },
     {
-      "id": "ba06ceee8145efe1",
-      "title": "AtoZ Estate Sales - Sun City Estate Sale No1 (SCC)",
-      "company": "A to Z Estate Sales",
-      "streetAddress": "15637 N Cameo Dr",
-      "city": "Sun City",
-      "state": "AZ",
-      "zip": "85351",
-      "addressHidden": false,
-      "sessions": [
-        {
-          "date": "2026-12-03",
-          "start": "07:00",
-          "end": "12:15"
-        },
-        {
-          "date": "2026-12-04",
-          "start": "07:00",
-          "end": "12:15"
-        }
-      ],
-      "sources": [
-        {
-          "name": "EstateSales.net",
-          "url": "https://www.estatesales.net/AZ/Sun-City/85351/5177907"
-        }
-      ],
-      "categories": [],
-      "contactPhone": "(623) 398-7376",
-      "contactUrl": "http://fromatozestatesales.com",
-      "photoCount": 185,
-      "photoUrls": [
-        "https://picturescdn.estatesales.net/5177907/1-1/9552e04c-0b98-46cc-bd9d-eea869952c0e.jpg",
-        "https://picturescdn.estatesales.net/5177907/1-1/0c97d4de-2954-45d8-8aa5-fc4575bc008d.jpg",
-        "https://picturescdn.estatesales.net/5177907/1-1/0404daed-dbd3-4f45-b6d8-e6a59ba99771.jpg",
-        "https://picturescdn.estatesales.net/5177907/1-1/4beac9bd-c86e-4eed-8281-02d2a3dc94a5.jpg",
-        "https://picturescdn.estatesales.net/5177907/1-1/56d664db-1b75-46da-9af7-d468e5786e8c.jpg",
-        "https://picturescdn.estatesales.net/5177907/1-1/3842ed9d-3fcb-46c1-9670-468d83eb1ad8.jpg",
-        "https://picturescdn.estatesales.net/5177907/1-1/3deca827-19e1-4e5e-9017-b3a652fcd33d.jpg",
-        "https://picturescdn.estatesales.net/5177907/1-1/c01e9101-adc2-4160-bdba-1cbbafaeef9d.jpg",
-        "https://picturescdn.estatesales.net/5177907/1-1/c8aa19d9-18f2-4230-b281-26ba22a674dd.jpg",
-        "https://picturescdn.estatesales.net/5177907/1-1/fd32eab6-2eae-49c0-baab-1cd2e58104c0.jpg",
-        "https://picturescdn.estatesales.net/5177907/1-1/69497f78-1128-4e2c-9738-b3297f920b37.jpg",
-        "https://picturescdn.estatesales.net/5177907/1-1/c9bfc5b8-3bd9-4994-b513-4ceb403b2135.jpg"
-      ],
-      "digRating": "Deep Dig",
-      "ratingReasons": [
-        "185 photos",
-        "furniture, collectibles and kitchen in the listing"
-      ],
-      "lat": 33.6259246,
-      "lng": -112.2629268,
-      "approximate": false,
-      "photoKeywords": [
-        "media cabinet",
-        "figurines",
-        "table lamp",
-        "flat-screen TV",
-        "TV stand",
-        "wall mirror"
-      ],
-      "contentsLine": "Figurines and a red-shaded lamp sit on a glass-front media cabinet. A flat-screen TV sits on a separate stand.",
-      "photoRead": true
-    },
-    {
       "id": "ed3271de159b0ab5",
       "title": "AtoZ Estate Sales - Sun City Estate Sale No2 (SCB)",
       "company": "A to Z Estate Sales",
@@ -665,6 +601,11 @@
           "date": "2026-12-04",
           "start": "07:30",
           "end": "13:00"
+        },
+        {
+          "date": "2026-12-05",
+          "start": "08:00",
+          "end": "12:00"
         }
       ],
       "sources": [
@@ -696,7 +637,8 @@
       "digRating": "Deep Dig",
       "ratingReasons": [
         "60 photos",
-        "furniture and electronics in the listing"
+        "furniture and electronics in the listing",
+        "runs 3 days"
       ],
       "photoKeywords": [
         "furniture",
@@ -726,12 +668,12 @@
         {
           "date": "2026-12-04",
           "start": "08:00",
-          "end": "14:00"
+          "end": "13:00"
         },
         {
           "date": "2026-12-05",
           "start": "08:00",
-          "end": "14:00"
+          "end": "15:00"
         }
       ],
       "sources": [
@@ -1595,69 +1537,6 @@
       "approximate": false
     },
     {
-      "id": "1d6252b163b6c34f",
-      "title": "AZ JeM Group - 50 % Friday",
-      "company": null,
-      "streetAddress": "13801 N 64th Street",
-      "city": "Scottsdale",
-      "state": "AZ",
-      "zip": "85254",
-      "addressHidden": false,
-      "sessions": [
-        {
-          "date": "2026-12-03",
-          "start": "11:00",
-          "end": "16:00"
-        },
-        {
-          "date": "2026-12-04",
-          "start": "10:00",
-          "end": "12:00"
-        }
-      ],
-      "sources": [
-        {
-          "name": "EstateSales.net",
-          "url": "https://www.estatesales.net/AZ/Scottsdale/85254/5177958"
-        }
-      ],
-      "categories": [],
-      "contactPhone": "6027909770",
-      "photoCount": 50,
-      "photoUrls": [
-        "https://picturescdn.estatesales.net/5177958/1-1/cfd205b0-ba82-46fe-a7ae-28714b795743.jpg",
-        "https://picturescdn.estatesales.net/5177958/1-1/7ab5698a-fa90-498a-b86a-743d103b84ac.jpg",
-        "https://picturescdn.estatesales.net/5177958/1-1/135754ea-59f6-428d-8b07-2fb391a3930b.jpg",
-        "https://picturescdn.estatesales.net/5177958/1-1/018163cb-a34e-4213-bb64-1d7a340e3d94.jpg",
-        "https://picturescdn.estatesales.net/5177958/1-1/02f3faee-e0fa-4542-8406-fdb76a82ed84.jpg",
-        "https://picturescdn.estatesales.net/5177958/1-1/63c641df-6373-4ff0-a6f8-eec8a2efc29f.jpg",
-        "https://picturescdn.estatesales.net/5177958/1-1/8e9d8c7b-a658-4723-9049-0c93b0bada17.jpg",
-        "https://picturescdn.estatesales.net/5177958/1-1/103a6418-becc-49c8-981e-0cbe24be0a27.jpg",
-        "https://picturescdn.estatesales.net/5177958/1-1/00596596-25f2-48b7-8df8-80c82bb5c806.jpg",
-        "https://picturescdn.estatesales.net/5177958/1-1/57d430cf-b113-4019-af4a-5e960bed5d05.jpg",
-        "https://picturescdn.estatesales.net/5177958/1-1/50335a34-2a36-4fba-aa07-efc317098579.jpg",
-        "https://picturescdn.estatesales.net/5177958/1-1/d17148d1-7d13-4b76-99eb-16fc7573aa38.jpg"
-      ],
-      "digRating": "Deep Dig",
-      "ratingReasons": [
-        "50 photos",
-        "tools, furniture and vinyl & records in the listing"
-      ],
-      "lat": 33.6116406,
-      "lng": -111.9428609,
-      "approximate": false,
-      "photoKeywords": [
-        "Wizard of Oz drinking glasses",
-        "Disney character tumblers",
-        "snack plates",
-        "teacups",
-        "serving trays",
-        "cabinet sewing machine"
-      ],
-      "contentsLine": "Wizard of Oz glasses stand on a shelf. Boxed cups and snack plates and a sewing machine in a cabinet are also pictured.",
-      "photoRead": true
-    },
-    {
       "id": "e53a34f6238b0274",
       "title": "sale by Cyndi 14440 N Sun Valley Drive, Sun City",
       "company": null,
@@ -2089,7 +1968,7 @@
       "categories": [],
       "contactPhone": "(623) 414-9963",
       "contactUrl": "http://wes-team.com",
-      "photoCount": 173,
+      "photoCount": 182,
       "photoUrls": [
         "https://picturescdn.estatesales.net/5181831/1-1/b8df07a5-ed97-45c8-8894-b9b549a93864.jpg",
         "https://picturescdn.estatesales.net/5181831/1-1/b0df4537-e7c8-4b5b-87ad-5b85a36238c5.jpg",
@@ -2106,7 +1985,7 @@
       ],
       "digRating": "Deep Dig",
       "ratingReasons": [
-        "173 photos",
+        "182 photos",
         "tools, furniture and clothing in the listing",
         "runs 3 days"
       ],
@@ -2179,6 +2058,63 @@
       "contentsLine": "Collectibles, vehicles, kitchen, electronics and toys & games.",
       "lat": 33.3618814,
       "lng": -112.1533861,
+      "approximate": true
+    },
+    {
+      "id": "24a0f6768f60ddaa",
+      "title": "Estate Sale this weekend Fri/Sat/Sun",
+      "company": null,
+      "streetAddress": "10015 W Thunderbird Blvd near 99th Ave & Thunderbird",
+      "city": "Sun City West",
+      "state": "AZ",
+      "zip": null,
+      "addressHidden": false,
+      "sessions": [
+        {
+          "date": "2026-12-04",
+          "start": "08:00",
+          "end": null
+        },
+        {
+          "date": "2026-12-05",
+          "start": "08:00",
+          "end": null
+        },
+        {
+          "date": "2026-12-06",
+          "start": "08:00",
+          "end": null
+        }
+      ],
+      "sources": [
+        {
+          "name": "Craigslist Phoenix",
+          "url": "https://www.craigslist.org/view/d/sun-city-west-estate-sale-this-weekend/jDyeBgw4CC5hbmK63fPuYL"
+        }
+      ],
+      "categories": [],
+      "photoCount": 6,
+      "photoUrls": [
+        "https://images.craigslist.org/00O0O_gaQri6IPeem_0CI0t2_600x450.jpg",
+        "https://images.craigslist.org/00J0J_hdy97EpcmL9_0CI0t2_600x450.jpg",
+        "https://images.craigslist.org/01212_eKc1ASTDzmr_0CI0t2_600x450.jpg",
+        "https://images.craigslist.org/00R0R_ibou5CoICnY_0CI0t2_600x450.jpg",
+        "https://images.craigslist.org/00c0c_9Eqmgz7QUAz_0CI0t2_600x450.jpg",
+        "https://images.craigslist.org/00x0x_fnGyhtSrKMh_0CI0t2_600x450.jpg"
+      ],
+      "digRating": "Worth a Look",
+      "ratingReasons": [
+        "6 photos",
+        "tools and furniture in the listing",
+        "runs 3 days"
+      ],
+      "photoKeywords": [
+        "tools",
+        "furniture"
+      ],
+      "contentsLine": "Tools and furniture.",
+      "lat": 33.6691873,
+      "lng": -112.3498066,
       "approximate": true
     },
     {
@@ -2276,24 +2212,24 @@
       "categories": [],
       "contactPhone": "(602) 810-6332",
       "contactUrl": "https://azelegantestates.com/",
-      "photoCount": 92,
+      "photoCount": 91,
       "photoUrls": [
         "https://picturescdn.estatesales.net/5153232/1-1/35c54735-c985-4e0a-95d2-c9c955987cb7.jpg",
         "https://picturescdn.estatesales.net/5153232/1-1/26509082-6093-4055-898e-8f376c5bec5a.jpg",
         "https://picturescdn.estatesales.net/5153232/1-1/fa3aaa56-f2d7-48f3-add9-70b6cbef3349.jpg",
         "https://picturescdn.estatesales.net/5153232/1-1/1d8d9713-d05a-4b6d-b0ff-5b99839be065.jpg",
         "https://picturescdn.estatesales.net/5153232/1-1/bdf71fdd-24c7-4b90-88c0-514c804f87f9.jpg",
-        "https://picturescdn.estatesales.net/5153232/1-1/f961cc61-b154-4ee9-a716-350dd569d2af.jpg",
         "https://picturescdn.estatesales.net/5153232/1-1/c97e13b9-e878-4501-adc2-a317b4738861.jpg",
-        "https://picturescdn.estatesales.net/5153232/1-1/390e0933-840a-4d5d-a7e2-f6a5c3b81f8e.jpg",
-        "https://picturescdn.estatesales.net/5153232/1-1/ae061d13-1814-4ce8-8381-6241c42812d2.jpg",
         "https://picturescdn.estatesales.net/5153232/1-1/52a0841f-5d2c-47f3-a1c5-34250dec4b13.jpg",
         "https://picturescdn.estatesales.net/5153232/1-1/17fd5fff-4103-4246-b50e-35453321ff3a.jpg",
-        "https://picturescdn.estatesales.net/5153232/1-1/32d1fbbf-ca56-4c21-80a6-b6c5e09eaf55.jpg"
+        "https://picturescdn.estatesales.net/5153232/1-1/32d1fbbf-ca56-4c21-80a6-b6c5e09eaf55.jpg",
+        "https://picturescdn.estatesales.net/5153232/1-1/1d7d5a74-9e42-457b-94b6-12134d021d86.jpg",
+        "https://picturescdn.estatesales.net/5153232/1-1/a5b26503-e36b-46ca-984b-c51b41424a67.jpg",
+        "https://picturescdn.estatesales.net/5153232/1-1/df048e85-8565-444d-bbb6-470b6e42f937.jpg"
       ],
       "digRating": "Deep Dig",
       "ratingReasons": [
-        "92 photos",
+        "91 photos",
         "furniture, kitchen and clothing in the listing"
       ],
       "lat": 33.6585925,
@@ -3571,15 +3507,16 @@
         "tools and furniture in the listing",
         "only 1 photo"
       ],
-      "photoKeywords": [
-        "tools",
-        "furniture",
-        "crystal"
-      ],
-      "contentsLine": "Tools, furniture and crystal.",
       "lat": 33.5946023,
       "lng": -111.9662447,
-      "approximate": false
+      "approximate": false,
+      "photoKeywords": [
+        "Dremel",
+        "zippered tool bag",
+        "webbing handles"
+      ],
+      "contentsLine": "A black Dremel tool bag has a zippered top and webbing handles.",
+      "photoRead": true
     },
     {
       "id": "9b268ff96e45c4a3",
@@ -3622,11 +3559,11 @@
       "id": "9ccc06d300992ba8",
       "title": "Upscale Phoenix Downsizing Estate Sale: Eileen Fisher, Coach, Dansko & Quality Home Goods",
       "company": null,
-      "streetAddress": null,
+      "streetAddress": "5825 N 12th St Unit 8",
       "city": "Phoenix",
       "state": "AZ",
       "zip": "85014",
-      "addressHidden": true,
+      "addressHidden": false,
       "sessions": [
         {
           "date": "2026-12-05",
@@ -3661,9 +3598,9 @@
         "33 photos",
         "furniture, collectibles and kitchen in the listing"
       ],
-      "lat": 33.5080999,
-      "lng": -112.0562104,
-      "approximate": true,
+      "lat": 33.523356,
+      "lng": -112.05597,
+      "approximate": false,
       "photoKeywords": [
         "Eileen Fisher cardigan",
         "UGG boots",
@@ -3680,11 +3617,11 @@
       "id": "57b2f6c80ec2f3bc",
       "title": "Mid-Century Charm & Vintage Treasures Estate Sale",
       "company": "Mc Estate Sales",
-      "streetAddress": null,
+      "streetAddress": "9350 E Palm Tree Dr",
       "city": "Scottsdale",
       "state": "AZ",
       "zip": "85255",
-      "addressHidden": true,
+      "addressHidden": false,
       "sessions": [
         {
           "date": "2026-12-05",
@@ -3726,9 +3663,9 @@
         "87 photos",
         "furniture, collectibles and kitchen in the listing"
       ],
-      "lat": 33.6676228,
-      "lng": -111.8861467,
-      "approximate": true,
+      "lat": 33.6611195,
+      "lng": -111.8790445,
+      "approximate": false,
       "photoKeywords": [
         "Nintendo GameCube",
         "GameCube controllers",
