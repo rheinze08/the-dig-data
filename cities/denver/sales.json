@@ -1,6 +1,6 @@
 {
   "asOf": "2026-12-05",
-  "collectedAt": "2026-12-05T14:39:35.980Z",
+  "collectedAt": "2026-12-05T19:13:48.134Z",
   "window": {
     "start": "2026-12-05",
     "end": "2026-12-18",
@@ -20,15 +20,15 @@
     },
     "EstateSales.org": {
       "status": "reached",
-      "detail": "Read 17 Denver directory cards over 1 pages. Checked 8/8 in-person local candidate details.",
-      "candidates": 8,
-      "included": 6
+      "detail": "Read 18 Denver directory cards over 1 pages. Checked 9/9 in-person local candidate details.",
+      "candidates": 9,
+      "included": 7
     },
     "Craigslist Denver": {
       "status": "reached",
-      "detail": "20 directory listings discovered; 7 in-window estate listings before radius filtering",
-      "candidates": 7,
-      "included": 5
+      "detail": "24 directory listings discovered; 8 in-window estate listings before radius filtering",
+      "candidates": 8,
+      "included": 6
     },
     "GSALR.com": {
       "status": "partial",
@@ -38,10 +38,10 @@
     }
   },
   "counts": {
-    "candidates": 45,
-    "listings": 39,
-    "sales": 33,
-    "duplicates": 6,
+    "candidates": 47,
+    "listings": 41,
+    "sales": 34,
+    "duplicates": 7,
     "outsideRadius": 4,
     "unlocatedListings": 0
   },
@@ -1079,7 +1079,7 @@
       "photoRead": true
     },
     {
-      "id": "315b8b5ccb2f5053",
+      "id": "6f6ae09ce0c5512d",
       "title": "Deals On The Hill, Come On For Real! 50% all day Boulder Dash",
       "company": "Front Porch Estate Sales",
       "streetAddress": "7586 Chatham Way",
@@ -1095,6 +1095,10 @@
         }
       ],
       "sources": [
+        {
+          "name": "Craigslist Denver",
+          "url": "https://www.craigslist.org/view/d/boulder-50-off-estate-sale-in-boulder/kcM6itXtkfiEaRUqkXXH7A"
+        },
         {
           "name": "EstateSales.net",
           "url": "https://www.estatesales.net/CO/Boulder/80301/5175924"
@@ -1234,7 +1238,7 @@
       "categories": [],
       "contactPhone": "(720) 642-1416",
       "contactUrl": "https://CaringTransitionsOfNorthAuroraCO.com",
-      "photoCount": 112,
+      "photoCount": 111,
       "photoUrls": [
         "https://picturescdn.estatesales.net/5180421/1-1/c6bfa51b-9ff8-42ad-b240-95a0d89d2ff3.jpg",
         "https://picturescdn.estatesales.net/5180421/1-1/93acbfb0-6268-439d-a0c8-df29e6e5e089.jpg",
@@ -1251,7 +1255,7 @@
       ],
       "digRating": "Deep Dig",
       "ratingReasons": [
-        "112 photos",
+        "111 photos",
         "tools, furniture and vinyl & records in the listing"
       ],
       "photoKeywords": [
@@ -1609,6 +1613,60 @@
       "contentsLine": "Tools, furniture, jewelry, collectibles and kitchen.",
       "lat": 39.5353016,
       "lng": -104.9313937,
+      "approximate": true
+    },
+    {
+      "id": "0f68ac62e3bd71d2",
+      "title": "Some of This - Some of That",
+      "company": "A New Life Estate Sales",
+      "streetAddress": null,
+      "city": "Edgewater",
+      "state": "CO",
+      "zip": "80214",
+      "addressHidden": true,
+      "sessions": [
+        {
+          "date": "2026-12-10",
+          "start": "09:00",
+          "end": "14:00"
+        },
+        {
+          "date": "2026-12-11",
+          "start": "09:00",
+          "end": "14:00"
+        },
+        {
+          "date": "2026-12-12",
+          "start": "09:00",
+          "end": "14:00"
+        }
+      ],
+      "sources": [
+        {
+          "name": "EstateSales.org",
+          "url": "https://estatesales.org/estate-sales/co/edgewater/80214/some-of-this-some-of-2476988"
+        }
+      ],
+      "categories": [],
+      "contactPhone": "(720) 333-6726",
+      "contactUrl": "https://estatesales.org/estate-sale-companies/a-new-life-23837",
+      "photoCount": 1,
+      "photoUrls": [
+        "https://eso-cdn.tlcdn.workers.dev/s-2476988-owdgm4xgb10hmbtz.webp"
+      ],
+      "digRating": "Slim Pickings",
+      "ratingReasons": [
+        "runs 3 days",
+        "only 1 photo",
+        "few details in the listing"
+      ],
+      "photoKeywords": [
+        "collectibles",
+        "antiques"
+      ],
+      "contentsLine": "Collectibles and antiques.",
+      "lat": 39.7460319,
+      "lng": -105.0636428,
       "approximate": true
     },
     {

@@ -1,6 +1,6 @@
 {
   "asOf": "2026-12-05",
-  "collectedAt": "2026-12-05T14:31:51.176Z",
+  "collectedAt": "2026-12-05T19:06:47.384Z",
   "window": {
     "start": "2026-12-05",
     "end": "2026-12-18",
@@ -14,19 +14,19 @@
   "coverage": {
     "EstateSales.net": {
       "status": "reached",
-      "detail": "Read the public sale sitemap. Checked 62/62 local candidate details.",
-      "candidates": 43,
-      "included": 31
+      "detail": "Read the public sale sitemap. Checked 61/61 local candidate details.",
+      "candidates": 42,
+      "included": 30
     },
     "EstateSales.org": {
       "status": "reached",
-      "detail": "Read 12 Austin directory cards over 1 pages. Checked 5/5 in-person local candidate details.",
-      "candidates": 4,
-      "included": 3
+      "detail": "Read 11 Austin directory cards over 1 pages. Checked 4/4 in-person local candidate details.",
+      "candidates": 3,
+      "included": 2
     },
     "Craigslist Austin": {
       "status": "reached",
-      "detail": "39 directory listings discovered; 4 in-window estate listings before radius filtering",
+      "detail": "40 directory listings discovered; 4 in-window estate listings before radius filtering",
       "candidates": 4,
       "included": 3
     },
@@ -38,10 +38,10 @@
     }
   },
   "counts": {
-    "candidates": 51,
-    "listings": 37,
-    "sales": 32,
-    "duplicates": 5,
+    "candidates": 49,
+    "listings": 35,
+    "sales": 31,
+    "duplicates": 4,
     "outsideRadius": 13,
     "unlocatedListings": 0
   },
@@ -1137,64 +1137,6 @@
       "approximate": false
     },
     {
-      "id": "50b912945174ae6e",
-      "title": "A Sweet Dripping Springs Casita! Appt Day is Dec 5th-25% Off",
-      "company": "Golden Soul Estate Sales",
-      "streetAddress": "Dripping Springs",
-      "city": "Dripping Springs",
-      "state": "TX",
-      "zip": "78620",
-      "addressHidden": false,
-      "sessions": [
-        {
-          "date": "2026-12-05",
-          "start": "10:00",
-          "end": "15:00"
-        }
-      ],
-      "sources": [
-        {
-          "name": "EstateSales.org",
-          "url": "https://estatesales.org/estate-sales/tx/dripping-springs/78620/a-sweet-dripping-springs-casita-2474633"
-        },
-        {
-          "name": "EstateSales.net",
-          "url": "https://www.estatesales.net/TX/Dripping-Springs/78620/5166702"
-        }
-      ],
-      "categories": [],
-      "contactPhone": "(512) 290-2196",
-      "contactUrl": "https://estatesales.org/estate-sale-companies/golden-soul-estate-sales-26337",
-      "photoCount": 239,
-      "photoUrls": [
-        "https://eso-cdn.tlcdn.workers.dev/s-2474633-eabmuabw9yn2389r.jpg",
-        "https://eso-cdn.tlcdn.workers.dev/s-2474633-yj2xu8o53f1ykzf1.jpg",
-        "https://eso-cdn.tlcdn.workers.dev/s-2474633-2n49703xgfwuw13y.jpg",
-        "https://eso-cdn.tlcdn.workers.dev/s-2474633-arsjlhe8xqw5n3u7.jpg",
-        "https://eso-cdn.tlcdn.workers.dev/s-2474633-u9h0fk8o4j0adn3z.jpg",
-        "https://eso-cdn.tlcdn.workers.dev/s-2474633-x2fwl4zjfs1rd0dz.jpg",
-        "https://eso-cdn.tlcdn.workers.dev/s-2474633-b5bgcb3fl1h8291x.jpg",
-        "https://eso-cdn.tlcdn.workers.dev/s-2474633-kpkohtixxpe43w0u.jpg",
-        "https://eso-cdn.tlcdn.workers.dev/s-2474633-8b2p75uddnkrtgka.jpg",
-        "https://eso-cdn.tlcdn.workers.dev/s-2474633-v80mbxgga5e4bew4.jpg",
-        "https://eso-cdn.tlcdn.workers.dev/s-2474633-sczqq5v54ieqw0a7.jpg",
-        "https://eso-cdn.tlcdn.workers.dev/s-2474633-74a5eydnhzn5uter.jpg"
-      ],
-      "digRating": "Deep Dig",
-      "ratingReasons": [
-        "239 photos",
-        "furniture and vehicles in the listing"
-      ],
-      "photoKeywords": [
-        "furniture",
-        "vehicles"
-      ],
-      "contentsLine": "Furniture and vehicles.",
-      "lat": 30.2632645,
-      "lng": -98.0625619,
-      "approximate": true
-    },
-    {
       "id": "7538c4922b70eacb",
       "title": "Boots are Made for Walking - Ready for round two? 25% off Sat 50% off Sun",
       "company": "Bartolini Estate Sales Texas",
@@ -1587,7 +1529,7 @@
         }
       ],
       "categories": [],
-      "photoCount": 14,
+      "photoCount": 39,
       "photoUrls": [
         "https://picturescdn.estatesales.net/5182743/1-1/3b369d6b-e206-4fe4-9609-2b18a3b39c9c.jpg",
         "https://picturescdn.estatesales.net/5182743/1-1/9dbc86b7-5ecb-4d54-8c0f-b31d1c50d36a.jpg",
@@ -1604,7 +1546,7 @@
       ],
       "digRating": "Deep Dig",
       "ratingReasons": [
-        "14 photos",
+        "39 photos",
         "tools, furniture and kitchen in the listing",
         "runs 3 days"
       ],
@@ -1763,15 +1705,22 @@
       "digRating": "Deep Dig",
       "ratingReasons": [
         "457 photos",
-        "tools and books in the listing",
+        "tools, jewelry and collectibles in the listing",
         "runs 3 days"
       ],
       "photoKeywords": [
         "tools",
+        "jewelry",
+        "collectibles",
+        "kitchen",
+        "clothing",
         "books",
-        "christmas decor"
+        "art",
+        "electronics",
+        "rugs",
+        "silver"
       ],
-      "contentsLine": "Tools, books and christmas decor.",
+      "contentsLine": "Tools, jewelry, collectibles, kitchen and clothing.",
       "lat": 30.5504457,
       "lng": -97.7400302,
       "approximate": true
@@ -1814,7 +1763,7 @@
       ],
       "contactPhone": "(512) 576-8062",
       "contactUrl": "https://simplyfelicia.com/",
-      "photoCount": 66,
+      "photoCount": 105,
       "photoUrls": [
         "https://picturescdn.estatesales.net/5174907/1-1/907a6792-8065-4275-8da3-3ef2afc9f5b5.jpg",
         "https://picturescdn.estatesales.net/5174907/1-1/a0f90ff7-c169-472e-b875-9be2431ac247.jpg",
@@ -1831,7 +1780,7 @@
       ],
       "digRating": "Deep Dig",
       "ratingReasons": [
-        "66 photos",
+        "105 photos",
         "furniture, jewelry and collectibles in the listing",
         "runs 3 days"
       ],
