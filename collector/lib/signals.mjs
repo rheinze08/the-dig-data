@@ -77,9 +77,9 @@ export function buildContentsLine(keywords) {
   return joined[0].toUpperCase() + joined.slice(1) + '.';
 }
 
-// Rating v1, deterministic. Points: photo count (30+ → 3, 10+ → 2, 5+ → 1),
-// breadth of categories (4+ → 3, 3 → 2, 2 → 1), and 3+ sale days → 1.
-// 4+ points is a Deep Dig, 2+ is Worth a Look, the rest is Slim Pickings.
+// Points: photo count (30+ → 3, 10+ → 2, 5+ → 1), breadth of categories
+// (3+ → 2, 2 → 1), and 3+ sale days → 1. Deep Dig needs 4+ points and
+// at least 10 photos. Other sales with 2+ points are Worth a Look.
 // Reasons always name the drivers that were actually there — and for Slim
 // Pickings, what was missing — so the badge can be argued with.
 export function rateSale({photoCount = null, categories = [], days = 1} = {}) {
@@ -91,7 +91,7 @@ export function rateSale({photoCount = null, categories = [], days = 1} = {}) {
     drivers.push(knownPhotos + ' photos');
   }
   if (categories.length >= 2) {
-    score += categories.length >= 4 ? 3 : categories.length === 3 ? 2 : 1;
+    score += categories.length >= 3 ? 2 : 1;
     const named = categories.slice(0, 3);
     drivers.push((named.length === 2 ? named.join(' and ') : named.slice(0, -1).join(', ') + ' and ' + named.at(-1))
       + ' in the listing');
@@ -100,7 +100,7 @@ export function rateSale({photoCount = null, categories = [], days = 1} = {}) {
     score += 1;
     drivers.push('runs ' + days + ' days');
   }
-  const digRating = score >= 4 ? 'Deep Dig' : score >= 2 ? 'Worth a Look' : 'Slim Pickings';
+  const digRating = score >= 4 && knownPhotos >= 10 ? 'Deep Dig' : score >= 2 ? 'Worth a Look' : 'Slim Pickings';
   const ratingReasons = [...drivers];
   if (digRating === 'Slim Pickings') {
     if (knownPhotos === null) ratingReasons.push('no photo count from the source');

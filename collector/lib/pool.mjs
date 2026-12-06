@@ -31,12 +31,14 @@ export function streetKey(address) {
 // Greats Estate Sales" on the other, "Rapid Estate Sales / Auctions" against
 // "/ Auction", "Top Shelf Estate Sales" against "Top Shelf & Co Realty &
 // Estate Sales". The key keeps only the words that name the business.
-const companyFiller = new Set(['llc', 'inc', 'incorporated', 'co', 'company', 'corp', 'ltd', 'the', 'and',
+const companyFiller = new Set(['llc', 'inc', 'incorporated', 'co', 'company', 'corp', 'ltd', 'the', 'of', 'and',
   'estate', 'estates', 'sale', 'sales', 'auction', 'auctions', 'appraisal', 'appraisals', 'realty',
   'liquidation', 'liquidations', 'services', 'service', 'group']);
 
 function companyKey(company) {
-  return words(company).split(/\s+/).filter(word => word && !companyFiller.has(word)).join('');
+  // Strip an article before a name, but keep the initial in "A & B" or "A and B".
+  const name = company?.replace(/^\s*an?\s+(?!and\b)(?=[a-z]{2})/i, '');
+  return words(name).split(/\s+/).filter(word => word && !companyFiller.has(word)).join('');
 }
 
 // Same business: the keys agree, or one is the other with words added after
@@ -142,9 +144,8 @@ function sameStreetSale(left, right) {
 
 // The fallback for a listing whose street address is still held: same
 // normalized company, overlapping dates, the same ZIP (or the same city when
-// a ZIP is missing), and titles that plausibly name the same sale. When both
-// listings carry street addresses this never applies: two different street
-// addresses are two sales, even for one company on one weekend.
+// a ZIP is missing), and titles that plausibly name the same sale. A company
+// match alone cannot override two differently written street addresses.
 function companyMatch(left, right) {
   if (left.streetAddress && right.streetAddress) return false;
   if (!sameCompany(left.company, right.company) || !datesOverlap(left, right)) return false;
@@ -188,13 +189,32 @@ function samePhone(left, right) {
 
 function sameDays(left, right) {
   const days = record => [...new Set(record.sessions.map(session => session.date))].sort().join(',');
-  return days(left) === days(right);
+  return left.sessions.length > 0 && days(left) === days(right);
+}
+
+function sameSessions(left, right) {
+  if (!left.sessions.length || left.sessions.length !== right.sessions.length) return false;
+  if (!left.sessions.every(({date, start, end}) => date && start && end)) return false;
+  const keys = record => record.sessions.map(({date, start, end}) => JSON.stringify([date, start, end])).sort();
+  const rightKeys = keys(right);
+  return keys(left).every((key, i) => key === rightKeys[i]);
+}
+
+function crossPostMatch(left, right) {
+  if (left.zip && left.zip === right.zip) {
+    // Contact and schedule can identify a cross-post even when both streets
+    // are public (e.g. a numbered address versus nearby cross streets).
+    if (samePhone(left, right) && sameDays(left, right) && titleSimilarity(left.title, right.title)) return true;
+    if ((!left.company?.trim() || !right.company?.trim()) && titlesSame(left.title, right.title)
+        && sameSessions(left, right)) return true;
+  }
+  return companyMatch(left, right);
 }
 
 function possibleCrossPost(leftGroup, rightGroup) {
   if (leftGroup.some(left => rightGroup.some(right => left.source.name === right.source.name))) return false;
   const zipClash = leftGroup.some(left => rightGroup.some(right => differentZips(left, right)));
-  if (!zipClash) return leftGroup.some(left => rightGroup.some(right => companyMatch(left, right)));
+  if (!zipClash) return leftGroup.some(left => rightGroup.some(right => crossPostMatch(left, right)));
   // Across different ZIPs every pair must pass, which only the held-ZIP rule allows.
   return leftGroup.every(left => rightGroup.every(right => companyMatch(left, right)));
 }
@@ -248,6 +268,8 @@ export function groupSales(records) {
 
 export function mergeGroup(group) {
   const anchor = group[0];
+  // When one source gives cross streets, keep the numbered address from its partner.
+  const address = group.find(r => /^\d+[a-z]?(?:-\d+)?\s/i.test(r.streetAddress)) ?? anchor;
   const sessions = new Map();
   for (const record of group) {
     for (const date of new Set(record.sessions.map(s => s.date))) {
@@ -279,10 +301,10 @@ export function mergeGroup(group) {
   const descriptions = group.map(record => record.description).filter(Boolean);
   return {
     title: anchor.title, company: group.find(r => r.company)?.company ?? null,
-    streetAddress: anchor.streetAddress || null,
-    city: anchor.city || group.find(r => r.city)?.city || null,
-    zip: anchor.zip || group.find(r => r.zip)?.zip || null,
-    addressHidden: !anchor.streetAddress,
+    streetAddress: address.streetAddress || null,
+    city: address.city || group.find(r => r.city)?.city || null,
+    zip: address.zip || group.find(r => r.zip)?.zip || null,
+    addressHidden: !address.streetAddress,
     sessions: [...sessions.values()].flat().sort((a, b) => a.date.localeCompare(b.date)
       || (a.start ?? '').localeCompare(b.start ?? '')),
     sources: group.map(r => r.source).sort((a, b) => a.url.localeCompare(b.url)),

@@ -242,15 +242,18 @@ test('both streets held across ZIPs stay separate without the same phone or the 
   assert.equal(otherDays.length, 2);
 });
 
-test('two listings on one source stay two sales (Blue Moon, Austin, 2026-11-25)', () => {
-  const sessions = days('2026-12-05', '2026-12-06');
-  const groups = groupSales([
-    net('austin-1', {title: 'Blue Moon Estate Sale in Spicewood at Balcones Village with MCM, fashion, art, furniture, and more!',
-      company: 'Blue Moon Estate Sales', city: 'Austin', zip: '78750', sessions}),
-    net('austin-2', {title: 'Blue Moon Estate Sale in Spicewood Estates', company: 'Blue Moon Estate Sales',
-      city: 'Austin', zip: '78750', sessions}),
-  ]);
-  assert.equal(groups.length, 2);
+test('the two Blue Moon Spicewood listings stay separate before and after their streets are released', () => {
+  const base = {company: 'Blue Moon Estate Sales', city: 'Austin', zip: '78750', contactPhone: '(512) 676-5834',
+    sessions: [{date: '2026-12-05', start: '09:00', end: '15:00'}, {date: '2026-12-06', start: '12:00', end: '15:00'}]};
+  const pair = [
+    net('5171430', {...base, title: 'Blue Moon Estate Sale in Spicewood at Balcones Village with MCM, fashion, art, furniture, and more!'}),
+    net('5171445', {...base, title: 'Blue Moon Estate Sale in Spicewood Estates'}),
+  ];
+  assert.equal(groupSales(pair).length, 2);
+  assert.equal(groupSales([{...pair[0], streetAddress: '11003 Plumewood Dr.'},
+    {...pair[1], streetAddress: '9005 Scotland Well Cove'}]).length, 2);
+  // A third listing with the shared phone and a title that fits either sale cannot choose between them.
+  assert.equal(groupSales([...pair, org('ambiguous', {...base, title: 'Blue Moon Spicewood'})]).length, 3);
 });
 
 test('a short company key must match exactly, never as a prefix', () => {
@@ -267,4 +270,130 @@ test('different businesses that share only filler words stay separate', () => {
     org('co-2', {title: 'Vintage Toys and Comics', company: 'Estate Sales LLC'}),
   ]);
   assert.equal(groups.length, 2);
+});
+
+const december = (dates, start, end) => dates.map(day => ({date: '2026-12-' + day, start, end}));
+
+test('Atlanta Tinkerer Extraordinaire pools the full gallery with the company missing on both sources', () => {
+  const sale = {title: 'Vintage appliances, gadgets and tools - Home liquidation of Tinkerer Extraordinaire',
+    city: 'Atlanta', zip: '30316', sessions: december(['11', '12', '13'], '10:00', '16:00')};
+  const groups = groupSales([org('2470658', {...sale, photoCount: 1}), net('5136564', {...sale, photoCount: 50})]);
+  assert.equal(groups.length, 1);
+  assert.equal(mergeGroup(groups[0]).photoCount, 50);
+});
+
+const decemberPairs = [
+  {
+    sale: {title: '2-DAY SALE – CLEARNACE SALE – EVERYTHING MUST GO', city: 'Arvada', zip: '80003',
+      contactPhone: '(720) 253-6911', sessions: december(['04', '05'], '10:00', '16:00')},
+    netId: '5177763', netFields: {company: 'Caring Transitions of Northwest Denver'},
+    orgId: '2476150', orgFields: {company: 'Caring Transitions North West Denver', streetAddress: '5812 W 80th Cir'},
+  },
+  {
+    sale: {title: 'WONDERFUL AND FULL HOME WITH A 2008 PRISTINE HONDA ACCORD EXL COUPE IN PHX. THIS WEEKEND!',
+      city: 'Phoenix', zip: '85044', sessions: december(['03', '04', '05'], '08:00', '11:30')},
+    netId: '5177676', netFields: {company: 'Trinity Sales Of Az', contactPhone: '(480) 604-9546'},
+    orgId: '2476136', orgFields: {company: 'Trinity AZ Estate Sales LLC'},
+  },
+  {
+    sale: {title: 'Blue Moon Estate Sale - Houston, TX', city: 'Houston', zip: '77089',
+      contactPhone: '(979) 446-6844', sessions: december(['04', '05'], '09:00', '15:00')},
+    netId: '5175600', netFields: {company: 'Blue Moon Estate Sales Central Houston'},
+    orgId: '2475906', orgFields: {company: 'Blue Moon Estate Sales Brazos Valley', title: 'Blue Moon Estate Sales - Houston, TX'},
+  },
+  {
+    sale: {title: 'Sun City Sale Estate Sale by Anchor Point Estates', city: 'Sun City', zip: '85351',
+      company: 'Anchor Point Estates', contactPhone: '(480) 978-7213', sessions: december(['04', '05'], '08:00', '13:00')},
+    netId: '5180220', netFields: {streetAddress: 'Thunderbird Blvd & Del Webb Blvd'},
+    orgId: '2476492', orgFields: {streetAddress: '13643 N 107th Ln'}, expectedStreet: '13643 N 107th Ln',
+  },
+  {
+    sale: {title: 'Sun City Sale Estate Sale #2 by Anchor Point Estates', city: 'Sun City', zip: '85373',
+      company: 'Anchor Point Estates', contactPhone: '(480) 978-7213', sessions: december(['05'], '08:00', '13:00')},
+    netId: '5181534', netFields: {streetAddress: '99th Ave & Union Hills'},
+    orgId: '2476697', orgFields: {streetAddress: '19214 N Concho Cir'}, expectedStreet: '19214 N Concho Cir',
+  },
+  {
+    sale: {title: '50% OFF! BEES KNEES IS IN SANDY SPRINGS', city: 'Atlanta', zip: '30342',
+      company: "Bee's Knees Estate Sales LLC", contactPhone: '(404) 974-7090', sessions: december(['03', '04', '05'], '10:00', '15:00')},
+    netId: '5173260', netFields: {streetAddress: '4684 LAKE FOREST DRIVE'},
+    orgId: '2475641', orgFields: {streetAddress: '4684 Lake Forrest Dr NW'},
+  },
+  {
+    sale: {title: 'ESTATE IN TIME® - NORTH SCOTTSDALE ESTATE SALE| EXTRAORDINARY ART & RARE TREASURES',
+      city: 'Scottsdale', zip: '85255', contactPhone: '(480) 276-8045',
+      sessions: [...december(['10'], '09:00', '14:00'), ...december(['11'], '09:00', '13:00'), ...december(['12'], '09:00', '12:00')]},
+    netId: '5136303', netFields: {company: 'An Estate In Time, LLC'},
+    orgId: '2476770', orgFields: {company: 'Estate In Time'},
+  },
+];
+
+for (const {sale, netId, netFields, orgId, orgFields, expectedStreet} of decemberPairs) {
+  test('December cross-post merges: ' + sale.title, () => {
+    const pair = [net(netId, {...sale, ...netFields}), org(orgId, {...sale, ...orgFields})];
+    for (const records of [pair, pair.toReversed()]) {
+      const groups = groupSales(records);
+      assert.equal(groups.length, 1);
+      if (expectedStreet) assert.equal(mergeGroup(groups[0]).streetAddress, expectedStreet);
+    }
+  });
+}
+
+test('leading articles normalize even without a contact phone', () => {
+  const sale = {title: 'North Scottsdale Art & Rare Treasures', zip: '85255'};
+  for (const company of ['A Sale In Time', 'An Estate In Time, LLC', 'The Estate In Time']) {
+    assert.equal(groupSales([net('scottsdale-1', {...sale, company}),
+      org('scottsdale-2', {...sale, company: 'Estate In Time'})]).length, 1, company);
+  }
+});
+
+test('company initials and state suffixes can distinguish two businesses', () => {
+  const sale = {title: 'Vintage Workshop Tools'};
+  for (const [left, right] of [['A & B Estate Sales', 'B Estate Sales'], ['A and B Estate Sales', 'B Estate Sales'],
+    ['Trinity AZ Estate Sales', 'Trinity TX Estate Sales']]) {
+    assert.equal(groupSales([net('business-net', {...sale, company: left}),
+      org('business-org', {...sale, company: right})]).length, 2, left);
+  }
+});
+
+test('phone fallback requires the full phone, ZIP, identical days and similar titles', () => {
+  const sale = {title: 'Blue Moon Houston', contactPhone: '+1 979-446-6844', sessions: days('2026-12-04', '2026-12-05')};
+  const left = net('phone-net', {...sale, company: 'Central Houston'});
+  const right = org('phone-org', {...sale, company: 'Brazos Valley', contactPhone: '(979) 446-6844',
+    title: 'Blue Moon Houston Antiques', sessions: december(['05', '04'], '10:00', '14:00')});
+  assert.equal(groupSales([left, right]).length, 1);
+  for (const change of [{zip: null}, {zip: '77006'}, {title: 'Vintage Workshop'},
+    {contactPhone: '979-446-6845'}, {sessions: days('2026-12-05')}]) {
+    assert.equal(groupSales([left, {...right, ...change}]).length, 2, JSON.stringify(change));
+  }
+  assert.equal(groupSales([{...left, contactPhone: '4466844'}, {...right, contactPhone: '4466844'}]).length, 2);
+});
+
+test('a missing company needs a distinctive matching title, ZIP and every session including both times', () => {
+  const sessions = [...december(['11', '12'], '10:00', '12:00'), ...december(['12'], '13:00', '16:00')];
+  const left = net('sessions-net', {title: 'Vintage Workshop Tools', company: 'Local Auctions', sessions});
+  const right = org('sessions-org', {title: 'Vintage Workshop Tools!', company: ' ', sessions: sessions.toReversed()});
+  assert.equal(groupSales([left, right]).length, 1);
+  for (const change of [{zip: null}, {zip: '77006'}, {title: 'Vintage Workshop'}, {sessions: sessions.slice(0, 2)}]) {
+    assert.equal(groupSales([left, {...right, ...change}]).length, 2, JSON.stringify(change));
+  }
+  for (const edit of [{start: '11:00'}, {end: '16:30'}, {end: null}, sessions[1]]) {
+    const changed = [sessions[0], sessions[1], {...sessions[2], ...edit}];
+    assert.equal(groupSales([left, {...right, sessions: changed}]).length, 2, JSON.stringify(edit));
+  }
+  assert.equal(groupSales([{...left, title: 'Estate Sale'}, {...right, title: 'Estate Sale'}]).length, 2);
+  const unknownHours = december(['11'], null, null);
+  assert.equal(groupSales([{...left, sessions: unknownHours}, {...right, sessions: unknownHours}]).length, 2);
+});
+
+test('the Blue Moon Atlanta Craigslist copy has only a city location and unparsed hours', () => {
+  const sale = {title: 'Huge Blue Moon Estate Sales Treasure Hunt in Atlanta-PRICED TO SELL!',
+    city: 'Atlanta', company: 'Blue Moon Estate Sales Buckhead', zip: '30327', streetAddress: '1054 Swathmore Dr NW',
+    contactPhone: '(770) 710-7513', sessions: [...december(['05'], '10:00', '16:00'), ...december(['06'], '12:00', '16:00')]};
+  const craigslist = listing({title: sale.title, city: 'ATLANTA', zip: null, photoCount: 14,
+    source: {name: 'Craigslist Atlanta', url: 'https://www.craigslist.org/view/d/atlanta-huge-blue-moon-estate-sales/6VZzm3s2iDNbG5mjopz7vQ'},
+    sessions: december(['05', '06'], '10AM SAT/12N SUN', null)});
+  const groups = groupSales([net('5174880', sale), org('2475822', sale), craigslist]);
+  assert.deepEqual(groups.map(group => group.map(record => record.source.name)),
+    [['EstateSales.net', 'EstateSales.org'], ['Craigslist Atlanta']]);
 });
