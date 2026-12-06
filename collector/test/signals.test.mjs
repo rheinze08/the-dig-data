@@ -20,6 +20,16 @@ test('a middle sale is Worth a Look', () => {
   assert.equal(ratingReasons[0], '12 photos');
 });
 
+test('Deep Dig starts at ten photos even for a long sale with broad contents', () => {
+  const categories = ['tools', 'furniture', 'kitchen', 'books'];
+  for (const photoCount of [null, 0, 4, 5, 9]) {
+    assert.equal(rateSale({photoCount, categories, days: 3}).digRating, 'Worth a Look', String(photoCount));
+  }
+  assert.equal(rateSale({photoCount: 10, categories, days: 1}).digRating, 'Deep Dig');
+  assert.equal(rateSale({photoCount: 10, categories: categories.slice(0, 2), days: 1}).digRating, 'Worth a Look');
+  assert.equal(rateSale({photoCount: 10, categories: categories.slice(0, 3), days: 1}).digRating, 'Deep Dig');
+});
+
 test('few photos and no contents signals make Slim Pickings, still with reasons', () => {
   const known = rateSale({photoCount: 2, categories: [], days: 1});
   assert.equal(known.digRating, 'Slim Pickings');
