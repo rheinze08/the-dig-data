@@ -1,9 +1,9 @@
 {
-  "asOf": "2026-12-06",
-  "collectedAt": "2026-12-06T19:09:48.991Z",
+  "asOf": "2026-12-07",
+  "collectedAt": "2026-12-07T14:28:05.082Z",
   "window": {
-    "start": "2026-12-06",
-    "end": "2026-12-19",
+    "start": "2026-12-07",
+    "end": "2026-12-20",
     "timeZone": "America/Denver"
   },
   "area": {
@@ -14,21 +14,21 @@
   "coverage": {
     "EstateSales.net": {
       "status": "reached",
-      "detail": "Read the public sale sitemap. Checked 39/39 local candidate details.",
-      "candidates": 18,
-      "included": 18
+      "detail": "Read the public sale sitemap. Checked 37/37 local candidate details.",
+      "candidates": 16,
+      "included": 16
     },
     "EstateSales.org": {
       "status": "reached",
-      "detail": "Read 15 Denver directory cards over 1 pages. Checked 6/6 in-person local candidate details.",
-      "candidates": 6,
-      "included": 6
+      "detail": "Read 16 Denver directory cards over 1 pages. Checked 5/5 in-person local candidate details.",
+      "candidates": 5,
+      "included": 5
     },
     "Craigslist Denver": {
       "status": "reached",
-      "detail": "11 directory listings discovered; 5 in-window estate listings before radius filtering",
-      "candidates": 5,
-      "included": 3
+      "detail": "5 directory listings discovered; 3 in-window estate listings before radius filtering",
+      "candidates": 3,
+      "included": 1
     },
     "GSALR.com": {
       "status": "partial",
@@ -38,157 +38,16 @@
     }
   },
   "counts": {
-    "candidates": 29,
-    "listings": 27,
-    "sales": 21,
-    "duplicates": 6,
+    "candidates": 24,
+    "listings": 22,
+    "sales": 17,
+    "duplicates": 5,
     "outsideRadius": 1,
     "unlocatedListings": 0
   },
   "unlocated": [],
   "geocodingNotes": [],
   "sales": [
-    {
-      "id": "c584d46ccd77dbcb",
-      "title": "Rewards of life in the sky... please see directions",
-      "company": "Estates By Dave",
-      "streetAddress": "5029 w Maplewood Pl.",
-      "city": "Littleton",
-      "state": "CO",
-      "zip": "80123",
-      "addressHidden": false,
-      "sessions": [
-        {
-          "date": "2026-12-03",
-          "start": "09:00",
-          "end": "16:00"
-        },
-        {
-          "date": "2026-12-04",
-          "start": "09:00",
-          "end": "16:00"
-        },
-        {
-          "date": "2026-12-05",
-          "start": "09:00",
-          "end": "16:00"
-        },
-        {
-          "date": "2026-12-06",
-          "start": "09:00",
-          "end": "16:00"
-        }
-      ],
-      "sources": [
-        {
-          "name": "EstateSales.net",
-          "url": "https://www.estatesales.net/CO/Littleton/80123/5175474"
-        }
-      ],
-      "categories": [],
-      "contactPhone": "(720) 473-0694",
-      "contactUrl": "https://estatesbydave.com/",
-      "photoCount": 364,
-      "photoUrls": [
-        "https://picturescdn.estatesales.net/5175474/1-1/2c7865f5-ceb3-4689-b536-c367986355c5.jpg",
-        "https://picturescdn.estatesales.net/5175474/1-1/233a7a2d-fef9-4cee-8939-4a27bed85c21.jpg",
-        "https://picturescdn.estatesales.net/5175474/1-1/c69e6604-a671-4d54-b29f-e6b980a5158c.jpg",
-        "https://picturescdn.estatesales.net/5175474/1-1/83e7fe52-d983-4675-86b2-b8db60aaebe3.jpg",
-        "https://picturescdn.estatesales.net/5175474/1-1/861eaf67-b6cf-4f7c-8528-f4e7f5edfa1e.jpg",
-        "https://picturescdn.estatesales.net/5175474/1-1/0a3a8071-250b-48ff-af64-0dc440b3eb22.jpg",
-        "https://picturescdn.estatesales.net/5175474/1-1/06667bdf-0038-4de5-955e-b7fa8878a62c.jpg",
-        "https://picturescdn.estatesales.net/5175474/1-1/0e2a81f0-4a7b-48a2-a394-7a1d812db392.jpg",
-        "https://picturescdn.estatesales.net/5175474/1-1/15fdd149-8d7a-4109-a692-420bc5e34e6a.jpg",
-        "https://picturescdn.estatesales.net/5175474/1-1/c9356494-7a21-4bac-a363-4565bbe4a77c.jpg",
-        "https://picturescdn.estatesales.net/5175474/1-1/fb5979a3-b040-41d7-9efb-2e99f7cc1553.jpg",
-        "https://picturescdn.estatesales.net/5175474/1-1/55d657cc-af63-4a73-acb3-bbc6fa974288.jpg"
-      ],
-      "digRating": "Deep Dig",
-      "ratingReasons": [
-        "364 photos",
-        "furniture and clothing in the listing",
-        "runs 4 days"
-      ],
-      "lat": 39.604781,
-      "lng": -105.0515014,
-      "approximate": false,
-      "photoKeywords": [
-        "red serving cart",
-        "ice bucket",
-        "tufted armchairs",
-        "floral wall art",
-        "teddy bear print",
-        "dresser with mirror",
-        "floral pitcher"
-      ],
-      "contentsLine": "A red three-tier serving cart holds an ice bucket. A blue-flowered pitcher sits on a dresser with a mirror.",
-      "photoRead": true
-    },
-    {
-      "id": "e189648f3cab3842",
-      "title": "Estate Sale- Everything Must Go!",
-      "company": null,
-      "streetAddress": "2732 W 37th Ave near 37th/Clay St",
-      "city": "Denver",
-      "state": "CO",
-      "zip": null,
-      "addressHidden": false,
-      "sessions": [
-        {
-          "date": "2026-12-04",
-          "start": "09:00",
-          "end": "12PM 4PM"
-        },
-        {
-          "date": "2026-12-05",
-          "start": "09:00",
-          "end": "12PM 4PM"
-        },
-        {
-          "date": "2026-12-06",
-          "start": "09:00",
-          "end": "12PM 4PM"
-        }
-      ],
-      "sources": [
-        {
-          "name": "Craigslist Denver",
-          "url": "https://www.craigslist.org/view/d/denver-estate-sale-everything-must-go/vnnqp7YVyY4gLb231sFb25"
-        }
-      ],
-      "categories": [],
-      "photoCount": 24,
-      "photoUrls": [
-        "https://images.craigslist.org/00c0c_59qcwfQINt8_0CI0t2_600x450.jpg",
-        "https://images.craigslist.org/00Z0Z_4mbrqPIx4DG_0CI0t2_600x450.jpg",
-        "https://images.craigslist.org/01515_G2yI3Cauw3_0t20CI_600x450.jpg",
-        "https://images.craigslist.org/00R0R_kk1Bwq6yUsD_0t20CI_600x450.jpg",
-        "https://images.craigslist.org/01010_kzqKUHTSChl_0CI0t2_600x450.jpg",
-        "https://images.craigslist.org/01515_hqduufLtHR_0CI0t2_600x450.jpg",
-        "https://images.craigslist.org/00p0p_iu1ava1nGEp_0t20CI_600x450.jpg",
-        "https://images.craigslist.org/00f0f_iZX1A0uJVYC_0t20CI_600x450.jpg",
-        "https://images.craigslist.org/00Y0Y_7arMdKTsgGZ_0t20CI_600x450.jpg",
-        "https://images.craigslist.org/00o0o_8trxJwFw6X7_0t20CI_600x450.jpg",
-        "https://images.craigslist.org/00U0U_51QruAktBZh_0t20CI_600x450.jpg",
-        "https://images.craigslist.org/00q0q_dU32i3dYxl7_0CI0t2_600x450.jpg"
-      ],
-      "digRating": "Deep Dig",
-      "ratingReasons": [
-        "24 photos",
-        "furniture and clothing in the listing",
-        "runs 3 days"
-      ],
-      "photoKeywords": [
-        "furniture",
-        "clothing",
-        "antiques",
-        "patio furniture"
-      ],
-      "contentsLine": "Furniture, clothing, antiques and patio furniture.",
-      "lat": 39.7392364,
-      "lng": -104.984862,
-      "approximate": true
-    },
     {
       "id": "778fa1f55742f981",
       "title": "All mile high estates Sunday 50% off",
@@ -254,92 +113,16 @@
         "tools, furniture and vinyl & records in the listing",
         "runs 4 days"
       ],
-      "photoKeywords": [
-        "tools",
-        "furniture",
-        "vinyl & records",
-        "jewelry",
-        "collectibles",
-        "vehicles",
-        "kitchen",
-        "clothing",
-        "art",
-        "electronics"
-      ],
-      "contentsLine": "Tools, furniture, vinyl & records, jewelry and collectibles.",
       "lat": 39.6812603,
       "lng": -105.1549717,
-      "approximate": false
-    },
-    {
-      "id": "62f82eeb36b1a7cf",
-      "title": "New stock, Nostalgic Showroom Sale Saturday and Sunday",
-      "company": "Caring Transitions Of North Aurora",
-      "streetAddress": "2360 Dayton St",
-      "city": "Aurora",
-      "state": "CO",
-      "zip": "80010",
-      "addressHidden": false,
-      "sessions": [
-        {
-          "date": "2026-12-05",
-          "start": "09:00",
-          "end": "16:00"
-        },
-        {
-          "date": "2026-12-06",
-          "start": "10:00",
-          "end": "15:00"
-        }
-      ],
-      "sources": [
-        {
-          "name": "EstateSales.org",
-          "url": "https://estatesales.org/estate-sales/co/aurora/80010/new-stock-nostalgic-showroom-sale-2476533"
-        },
-        {
-          "name": "EstateSales.net",
-          "url": "https://www.estatesales.net/CO/Aurora/80010/5180421"
-        }
-      ],
-      "categories": [],
-      "contactPhone": "(720) 642-1416",
-      "contactUrl": "https://CaringTransitionsOfNorthAuroraCO.com",
-      "photoCount": 111,
-      "photoUrls": [
-        "https://picturescdn.estatesales.net/5180421/1-1/c6bfa51b-9ff8-42ad-b240-95a0d89d2ff3.jpg",
-        "https://picturescdn.estatesales.net/5180421/1-1/93acbfb0-6268-439d-a0c8-df29e6e5e089.jpg",
-        "https://picturescdn.estatesales.net/5180421/1-1/1859a3bc-e4cc-42b2-9ea2-e11c84177cda.jpg",
-        "https://picturescdn.estatesales.net/5180421/1-1/7eb4e498-2834-4bbb-87b7-7725b653b374.jpg",
-        "https://picturescdn.estatesales.net/5180421/1-1/a2b9da45-af39-4325-90ba-b0a346a94e4a.jpg",
-        "https://picturescdn.estatesales.net/5180421/1-1/9c43c966-73b0-4b83-bb6c-4d93678344c5.jpg",
-        "https://picturescdn.estatesales.net/5180421/1-1/920d76ea-1c89-49c5-9f1e-33a9a7ef8dae.jpg",
-        "https://picturescdn.estatesales.net/5180421/1-1/3a61738c-f2ea-4490-a036-22c67f05c00c.jpg",
-        "https://picturescdn.estatesales.net/5180421/1-1/fe0f86fb-77a9-4994-9d2b-e0d8a39501d9.jpg",
-        "https://picturescdn.estatesales.net/5180421/1-1/ad2bdf06-4cc7-49fb-8074-1f2200644423.jpg",
-        "https://picturescdn.estatesales.net/5180421/1-1/215d9821-3698-4856-a87c-55057d27439c.jpg",
-        "https://picturescdn.estatesales.net/5180421/1-1/e523c389-b67f-4280-addc-4b3aa3db935f.jpg"
-      ],
-      "digRating": "Deep Dig",
-      "ratingReasons": [
-        "111 photos",
-        "tools, furniture and vinyl & records in the listing"
-      ],
+      "approximate": false,
       "photoKeywords": [
-        "tools",
-        "furniture",
-        "vinyl & records",
-        "collectibles",
-        "vehicles",
-        "books",
-        "art",
-        "toys & games",
-        "christmas decor"
+        "two-tone denim jackets",
+        "western vest",
+        "horse motifs"
       ],
-      "contentsLine": "Tools, furniture, vinyl & records, collectibles and vehicles.",
-      "lat": 39.7521388,
-      "lng": -104.8749812,
-      "approximate": false
+      "contentsLine": "Two-tone denim jackets feature horses on the back. A sleeveless vest shows three riders.",
+      "photoRead": true
     },
     {
       "id": "37eeda9228f044f3",
@@ -392,7 +175,7 @@
         "https://picturescdn.estatesales.net/5177646/1-1/081ef016-c199-417b-af79-440d0ee0eae5.jpg",
         "https://picturescdn.estatesales.net/5177646/1-1/25739b6d-5c64-4e9a-82c7-2336691539dd.jpg"
       ],
-      "digRating": "Deep Dig",
+      "digRating": "Worth a Look",
       "ratingReasons": [
         "25 photos",
         "tools, furniture and collectibles in the listing",
@@ -466,7 +249,7 @@
         "https://images.craigslist.org/00p0p_ducAffp7aqn_0Cz0t2_600x450.jpg",
         "https://images.craigslist.org/00z0z_4NrvWVDRyTX_0Cz0t2_600x450.jpg"
       ],
-      "digRating": "Deep Dig",
+      "digRating": "Worth a Look",
       "ratingReasons": [
         "24 photos",
         "tools, furniture and collectibles in the listing",
@@ -484,61 +267,6 @@
       "lat": 39.613321,
       "lng": -105.016649,
       "approximate": true
-    },
-    {
-      "id": "3b0dae93da4fbe1e",
-      "title": "Free estate sale leftovers now until 5pm",
-      "company": null,
-      "streetAddress": "2627 W 122nd Ave",
-      "city": "Westminster",
-      "state": "CO",
-      "zip": null,
-      "addressHidden": false,
-      "sessions": [
-        {
-          "date": "2026-12-06",
-          "start": "11:00",
-          "end": "17:00"
-        }
-      ],
-      "sources": [
-        {
-          "name": "Craigslist Denver",
-          "url": "https://www.craigslist.org/view/d/denver-free-estate-sale-leftovers-now/qRWRkZNXprQuihTMzyJhBg"
-        }
-      ],
-      "categories": [],
-      "photoCount": 24,
-      "photoUrls": [
-        "https://images.craigslist.org/00A0A_22PhdUBDPXC_0t20t2_600x450.jpg",
-        "https://images.craigslist.org/00g0g_fhmRWZ2qTxG_0t20t2_600x450.jpg",
-        "https://images.craigslist.org/00l0l_3yWAcveFINl_0t20t2_600x450.jpg",
-        "https://images.craigslist.org/00101_4ebxdQF9CiV_0t20t2_600x450.jpg",
-        "https://images.craigslist.org/00K0K_g09A0qh0haQ_0t20t2_600x450.jpg",
-        "https://images.craigslist.org/01313_1S4TbsEFkeE_0t20t2_600x450.jpg",
-        "https://images.craigslist.org/00404_eQyCHaWZOus_0t20t2_600x450.jpg",
-        "https://images.craigslist.org/01212_erWOGGIlWu_0t20t2_600x450.jpg",
-        "https://images.craigslist.org/00K0K_by1HVSFyhQC_0t20t2_600x450.jpg",
-        "https://images.craigslist.org/00N0N_kFQ8tkRMS3m_0t20t2_600x450.jpg",
-        "https://images.craigslist.org/00Y0Y_bJJ3rjhVkQw_0t20t2_600x450.jpg",
-        "https://images.craigslist.org/00a0a_6WQV7ZZTfJ9_0t20t2_600x450.jpg"
-      ],
-      "digRating": "Deep Dig",
-      "ratingReasons": [
-        "24 photos",
-        "tools, furniture and clothing in the listing"
-      ],
-      "photoKeywords": [
-        "tools",
-        "furniture",
-        "clothing",
-        "art",
-        "patio furniture"
-      ],
-      "contentsLine": "Tools, furniture, clothing, art and patio furniture.",
-      "lat": 39.9169438,
-      "lng": -105.0191216,
-      "approximate": false
     },
     {
       "id": "b09e1f104bb3b810",
@@ -661,7 +389,7 @@
       "categories": [],
       "contactPhone": "(720) 333-6726",
       "contactUrl": "http://www.anewlifesales.com",
-      "photoCount": 308,
+      "photoCount": 330,
       "photoUrls": [
         "https://picturescdn.estatesales.net/5183151/1-1/17997281-004e-4482-aa98-df2833783aba.jpg",
         "https://picturescdn.estatesales.net/5183151/1-1/387ee201-6ce1-40cb-a2da-d2ccb86c8055.jpg",
@@ -678,25 +406,23 @@
       ],
       "digRating": "Deep Dig",
       "ratingReasons": [
-        "308 photos",
+        "330 photos",
         "tools, jewelry and collectibles in the listing",
         "runs 3 days"
       ],
-      "photoKeywords": [
-        "tools",
-        "jewelry",
-        "collectibles",
-        "kitchen",
-        "books",
-        "art",
-        "china",
-        "antiques",
-        "christmas decor"
-      ],
-      "contentsLine": "Tools, jewelry, collectibles, kitchen and books.",
       "lat": 39.7460319,
       "lng": -105.0636428,
-      "approximate": true
+      "approximate": true,
+      "photoKeywords": [
+        "Marilyn Monroe poster",
+        "framed portraits",
+        "gargoyle statue",
+        "knight figurine",
+        "lidded stein",
+        "blue and white planter"
+      ],
+      "contentsLine": "A framed Marilyn Monroe poster and portraits sit by a winged gargoyle. Other photos show a knight and a lidded stein.",
+      "photoRead": true
     },
     {
       "id": "a3af9a0feff8388e",
@@ -761,17 +487,21 @@
         "tools, jewelry and collectibles in the listing",
         "runs 3 days"
       ],
-      "photoKeywords": [
-        "tools",
-        "jewelry",
-        "collectibles",
-        "toys & games",
-        "mid-century"
-      ],
-      "contentsLine": "Tools, jewelry, collectibles, toys & games and mid-century.",
       "lat": 39.5836488,
       "lng": -104.9651044,
-      "approximate": true
+      "approximate": true,
+      "photoKeywords": [
+        "wristwatches",
+        "belt buckles",
+        "charm bracelets",
+        "rings",
+        "brooches",
+        "bolo ties",
+        "necklaces",
+        "railroad patch"
+      ],
+      "contentsLine": "The tray holds wristwatches, charm bracelets, rings, a bison belt buckle and a Clinchfield Railroad patch.",
+      "photoRead": true
     },
     {
       "id": "8d76474c61d6223b",
@@ -960,7 +690,7 @@
         "https://picturescdn.estatesales.net/5175744/1-1/07837dcc-1841-4b66-93d5-255d9583132a.jpg",
         "https://picturescdn.estatesales.net/5175744/1-1/0d34091b-7464-44d3-8b6d-9085bbb3bb07.jpg"
       ],
-      "digRating": "Deep Dig",
+      "digRating": "Worth a Look",
       "ratingReasons": [
         "352 photos",
         "runs 3 days"
@@ -1087,7 +817,7 @@
         "https://picturescdn.estatesales.net/5171919/1-1/ac8e857d-eb24-4a0d-9adf-16fa6cbdcf90.jpg",
         "https://picturescdn.estatesales.net/5171919/1-1/e9ccd42f-327e-4e07-aa9e-3635592e3a31.jpg"
       ],
-      "digRating": "Deep Dig",
+      "digRating": "Worth a Look",
       "ratingReasons": [
         "162 photos",
         "tools, furniture and vinyl & records in the listing"
@@ -1154,7 +884,7 @@
         "https://picturescdn.estatesales.net/5174253/1-1/a9a35592-70d6-4667-a2c6-dde5915525e6.jpg",
         "https://picturescdn.estatesales.net/5174253/1-1/16f35212-7ce2-4f32-a3b0-4bdb20ce61b1.jpg"
       ],
-      "digRating": "Deep Dig",
+      "digRating": "Worth a Look",
       "ratingReasons": [
         "95 photos",
         "tools, furniture and jewelry in the listing"
@@ -1224,7 +954,7 @@
         "https://picturescdn.estatesales.net/5041998/1-1/68906600-7246-4edc-9a1c-0e47a938ddfa.jpg",
         "https://picturescdn.estatesales.net/5041998/1-1/5a34973d-fb9d-4c43-8b00-dd284cf00e92.jpg"
       ],
-      "digRating": "Deep Dig",
+      "digRating": "Worth a Look",
       "ratingReasons": [
         "45 photos",
         "tools, furniture and jewelry in the listing"
@@ -1284,7 +1014,7 @@
         "https://picturescdn.estatesales.net/5181516/1-1/85c8f608-4b4d-4580-b079-abdef1c30c3f.jpg",
         "https://picturescdn.estatesales.net/5181516/1-1/20d21f5f-2c9e-4917-aa67-492180b1595f.jpg"
       ],
-      "digRating": "Deep Dig",
+      "digRating": "Worth a Look",
       "ratingReasons": [
         "64 photos",
         "tools, furniture and books in the listing"
@@ -1358,7 +1088,7 @@
         "https://picturescdn.estatesales.net/5174238/1-1/78053eb5-3838-4c61-a0d8-c7a9aba082ab.jpg",
         "https://picturescdn.estatesales.net/5174238/1-1/46d7e380-8a43-49f2-a275-15bdc483a266.jpg"
       ],
-      "digRating": "Deep Dig",
+      "digRating": "Worth a Look",
       "ratingReasons": [
         "125 photos",
         "tools, collectibles and vehicles in the listing",
@@ -1433,21 +1163,26 @@
         "https://picturescdn.estatesales.net/5183526/1-1/9e1607b0-7666-47ee-87e7-2c88d9c9f470.jpg",
         "https://picturescdn.estatesales.net/5183526/1-1/87b6323e-96ea-471c-b9d8-6d5040faa9e3.jpg"
       ],
-      "digRating": "Deep Dig",
+      "digRating": "Worth a Look",
       "ratingReasons": [
         "143 photos",
         "tools, jewelry and collectibles in the listing",
         "runs 3 days"
       ],
-      "photoKeywords": [
-        "tools",
-        "jewelry",
-        "collectibles"
-      ],
-      "contentsLine": "Tools, jewelry and collectibles.",
       "lat": 39.5499097,
       "lng": -105.0065973,
-      "approximate": true
+      "approximate": true,
+      "photoKeywords": [
+        "dining table",
+        "ladder-back chairs",
+        "china cabinet",
+        "decorative plates",
+        "candlesticks",
+        "figurines",
+        "vase"
+      ],
+      "contentsLine": "A dining table and ladder-back chairs stand beside a china cabinet holding tree-patterned plates and figurines.",
+      "photoRead": true
     },
     {
       "id": "877767a082a3d1d5",
