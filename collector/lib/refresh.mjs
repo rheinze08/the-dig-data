@@ -2,15 +2,10 @@
 // promotion rule, then rebuild cities.json and search.json.
 import {copyFile, readdir, rm} from 'node:fs/promises';
 import {collectionOrder, loadCities, paths, readJson, writeJson} from './config.mjs';
-import {buildIndex, buildSearch} from './publish.mjs';
+import {buildIndex, buildSearch, removeEndedSales} from './publish.mjs';
+import {localDate} from './pool.mjs';
 import {reconcilePhotos} from './photo-pass.mjs';
 import {advanceStreak, promotionDecision, PROMOTION} from './rules.mjs';
-
-function localDate(timeZone, instant) {
-  const parts = new Intl.DateTimeFormat('en-US', {timeZone, year: 'numeric', month: '2-digit', day: '2-digit'})
-    .formatToParts(instant);
-  return ['year', 'month', 'day'].map(name => parts.find(part => part.type === name).value).join('-');
-}
 
 // `collect(city)` collects one city into the home and resolves true on success.
 // It must leave the city's previous feed in place when it fails.
@@ -25,13 +20,13 @@ export async function refresh({home, collect = null, log = console.log, now = ()
   runs.cities ??= {};
   const feeds = {};
   const report = [];
+  const cities = collectionOrder(config);
+  const cleanCities = new Set();
 
-  for (const city of collectionOrder(config)) {
-    if (!collect) {
-      feeds[city.slug] = await readJson(at.feed(city), null);
-      continue;
-    }
-    const before = (await readJson(at.feed(city), null))?.collectedAt ?? null;
+  for (const city of cities) {
+    const previous = await readJson(at.feed(city), null);
+    feeds[city.slug] = previous;
+    if (!collect) continue;
     let ok = false;
     try {
       ok = await collect(city) === true;
@@ -40,12 +35,24 @@ export async function refresh({home, collect = null, log = console.log, now = ()
     }
     const feed = feeds[city.slug] = await readJson(at.feed(city), null);
     // A clean collection always leaves a new snapshot behind.
-    if (ok && (!feed || feed.collectedAt === before)) {
-      ok = false;
-      log(`Collection for ${city.slug} reported success but wrote no new feed.`);
+    if (ok) {
+      if (feed && feed.collectedAt !== previous?.collectedAt) cleanCities.add(city.slug);
+      else log(`Collection for ${city.slug} reported success but wrote no new feed.`);
     }
+  }
+
+  // All cities share a publication instant, even if collection crossed
+  // midnight or a failed city is still using an earlier snapshot.
+  const instant = now();
+  const changedCities = new Set();
+  for (const city of cities) {
+    const feed = feeds[city.slug];
+    const today = localDate(city.timeZone, instant);
+    if (feed && removeEndedSales(feed, today)) changedCities.add(city.slug);
+    if (!collect) continue;
+    const ok = cleanCities.has(city.slug);
     const run = runs.cities[city.slug] = advanceStreak(runs.cities[city.slug],
-      {date: ok ? feed.asOf : localDate(city.timeZone, now()), ok});
+      {date: ok ? feed.asOf : today, ok});
     const entry = {slug: city.slug, name: city.name, ok, was: city.status, sales: feed ? feed.sales.length : null,
       collectedAt: feed?.collectedAt ?? null, cleanRuns: run.cleanRuns, promoted: false, note: ''};
     if (!ok) {
@@ -85,10 +92,11 @@ export async function refresh({home, collect = null, log = console.log, now = ()
   // Include retained city feeds: a failed collection doesn't expire a read.
   // Merge before publishing either the Houston mirror or the search index.
   const originalReads = await readJson(at.photoReads, {});
-  const generatedAt = now().toISOString();
+  const generatedAt = instant.toISOString();
   const photos = reconcilePhotos(feeds, originalReads, await readJson(at.photoState, {}), generatedAt);
   await writeJson(at.photoState, photos.state);
-  for (const slug of photos.changedCities) await writeJson(at.feed({slug}), feeds[slug]);
+  for (const slug of photos.changedCities) changedCities.add(slug);
+  for (const slug of changedCities) await writeJson(at.feed({slug}), feeds[slug]);
   await writeJson(at.photoQueue, photos.queue);
   if (Object.keys(photos.reads).length !== Object.keys(originalReads).length) await writeJson(at.photoReads, photos.reads);
   if (promoted.length) await writeJson(config.file, config);
