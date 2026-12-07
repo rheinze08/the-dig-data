@@ -6,6 +6,12 @@ export function milesBetween(center, {lat, lng}) {
   return 3958.76 * 2 * Math.asin(Math.sqrt(halfChord));
 }
 
+export function localDate(timeZone, instant) {
+  const parts = new Intl.DateTimeFormat('en-US', {timeZone, year: 'numeric', month: '2-digit', day: '2-digit'})
+    .formatToParts(instant);
+  return ['year', 'month', 'day'].map(name => parts.find(part => part.type === name).value).join('-');
+}
+
 // The window selects listings. A qualifying listing keeps its full published schedule.
 export function hasSessionInWindow(sessions, today, through) {
   return sessions.some(({date}) => date >= today && date <= through);

@@ -5,9 +5,9 @@ import {setTimeout as delay} from 'node:timers/promises';
 import {collectNet, collectOrg} from './lib/net-org.mjs';
 import {collectCl, collectCom, collectGsalr} from './lib/com-cl.mjs';
 import {createLocator} from './lib/locate.mjs';
-import {groupSales, hasSessionInWindow, mergeGroup, milesBetween} from './lib/pool.mjs';
+import {groupSales, hasSessionInWindow, localDate, mergeGroup, milesBetween} from './lib/pool.mjs';
 import {categorize} from './lib/categories.mjs';
-import {publicPhotoUrls} from './lib/publish.mjs';
+import {publicPhotoUrls, removeEndedSales} from './lib/publish.mjs';
 import {saleSignals} from './lib/signals.mjs';
 import {enrichSalesWithVision, visionFromEnv} from './lib/vision.mjs';
 import {lostSources} from './lib/rules.mjs';
@@ -45,11 +45,7 @@ const sources = [
   ['gsalr', 'GSALR.com', collectGsalr],
 ].filter(([key]) => city.sources[key]).map(([, name, collect]) => [name, collect]);
 const zone = city.timeZone;
-const localParts = new Intl.DateTimeFormat('en-US', {
-  timeZone: zone, year: 'numeric', month: '2-digit', day: '2-digit',
-}).formatToParts(new Date());
-const localDate = ['year', 'month', 'day'].map(name => localParts.find(part => part.type === name).value).join('-');
-const today = options.date || localDate;
+const today = options.date || localDate(zone, new Date());
 const midnight = new Date(today + 'T00:00:00Z');
 if (!/^\d{4}-\d{2}-\d{2}$/.test(today) || !Number.isFinite(+midnight)
     || midnight.toISOString().slice(0, 10) !== today) {
@@ -215,15 +211,19 @@ async function refresh() {
   const listings = sales.reduce((n, s) => n + s.sources.length, 0);
   const counts = {candidates: records.length, listings, sales: sales.length,
     duplicates: listings - sales.length, outsideRadius, unlocatedListings: unlocated.length};
-  const snapshot = {asOf: today, collectedAt: new Date().toISOString(), window: {start: today, end: through, timeZone: zone},
+  const collectedAt = new Date();
+  const snapshot = {asOf: today, collectedAt: collectedAt.toISOString(), window: {start: today, end: through, timeZone: zone},
     area: {lat: city.center.lat, lng: city.center.lng, radiusMiles: city.radiusMiles}, coverage, counts, unlocated,
     geocodingNotes: [...locator.errors], sales};
-  if (!options.reportOnly) await mkdir(at.feedDir(city), {recursive: true});
+  if (!options.reportOnly) {
+    removeEndedSales(snapshot, localDate(zone, collectedAt));
+    await mkdir(at.feedDir(city), {recursive: true});
+  }
   await writeJson(feedFile, snapshot);
   // The root sales.json is the default city's feed at the address app v0.1.1 reads.
   if (!options.reportOnly && city.slug === config.defaultCity) await copyFile(feedFile, at.rootFeed);
   console.log(JSON.stringify(counts));
-  console.log(`${options.reportOnly ? 'Measured' : 'Collected'} ${city.slug}: sales=${sales.length} window=${today}..${through} collectedAt=${snapshot.collectedAt}`
+  console.log(`${options.reportOnly ? 'Measured' : 'Collected'} ${city.slug}: sales=${counts.sales} window=${today}..${through} collectedAt=${snapshot.collectedAt}`
     + (options.reportOnly ? ' (report only, nothing published)' : ''));
   if (unlocated.length || locator.errors.size) console.log({unlocated, geocodingNotes: [...locator.errors]});
 }

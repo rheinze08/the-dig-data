@@ -6,12 +6,10 @@ import {buildContentsLine, extractKeywords, rateSale, saleSignals} from '../lib/
 
 test('many photos and broad contents make a Deep Dig, with the reasons spelled out', () => {
   const {digRating, ratingReasons} = rateSale({
-    photoCount: 38, categories: ['tools', 'furniture', 'kitchen', 'books'], days: 3,
+    photoCount: 150, categories: ['tools', 'furniture', 'kitchen', 'books'], days: 3,
   });
   assert.equal(digRating, 'Deep Dig');
-  assert.equal(ratingReasons[0], '38 photos');
-  assert.match(ratingReasons.join(' '), /tools, furniture and kitchen in the listing/);
-  assert.ok(ratingReasons.length >= 2 && ratingReasons.length <= 3);
+  assert.deepEqual(ratingReasons, ['150 photos', 'tools, furniture and kitchen in the listing', 'runs 3 days']);
 });
 
 test('a middle sale is Worth a Look', () => {
@@ -20,14 +18,22 @@ test('a middle sale is Worth a Look', () => {
   assert.equal(ratingReasons[0], '12 photos');
 });
 
-test('Deep Dig starts at ten photos even for a long sale with broad contents', () => {
-  const categories = ['tools', 'furniture', 'kitchen', 'books'];
-  for (const photoCount of [null, 0, 4, 5, 9]) {
-    assert.equal(rateSale({photoCount, categories, days: 3}).digRating, 'Worth a Look', String(photoCount));
+test('photo tiers, named inventory and distinct sale days determine the badge together', () => {
+  const categories = ['tools', 'furniture', 'kitchen'];
+  for (const [photos, breadth, days, expected] of [
+    [4, 0, 1, 'Slim Pickings'], [5, 2, 1, 'Worth a Look'],
+    [9, 0, 1, 'Slim Pickings'], [10, 0, 1, 'Worth a Look'],
+    [null, 3, 3, 'Worth a Look'], [149, 3, 3, 'Worth a Look'],
+    [150, 3, 2, 'Worth a Look'], [150, 2, 3, 'Worth a Look'], [150, 3, 3, 'Deep Dig'],
+    [299, 3, 1, 'Worth a Look'], [300, 3, 1, 'Deep Dig'],
+    [300, 2, 2, 'Worth a Look'], [300, 2, 3, 'Deep Dig'], [1600, 1, 4, 'Worth a Look'],
+  ]) {
+    assert.equal(rateSale({photoCount: photos, categories: categories.slice(0, breadth), days}).digRating,
+      expected, JSON.stringify({photos, breadth, days}));
   }
-  assert.equal(rateSale({photoCount: 10, categories, days: 1}).digRating, 'Deep Dig');
-  assert.equal(rateSale({photoCount: 10, categories: categories.slice(0, 2), days: 1}).digRating, 'Worth a Look');
-  assert.equal(rateSale({photoCount: 10, categories: categories.slice(0, 3), days: 1}).digRating, 'Deep Dig');
+  const splitSessions = ['2026-12-06', '2026-12-06', '2026-12-07'].map(date => ({date}));
+  assert.equal(saleSignals({title: 'Tools, furniture and books', photoCount: 150, sessions: splitSessions}).digRating,
+    'Worth a Look');
 });
 
 test('few photos and no contents signals make Slim Pickings, still with reasons', () => {

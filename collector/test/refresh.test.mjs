@@ -28,10 +28,11 @@ async function makeHome(cities) {
 }
 
 const json = async (dir, path) => JSON.parse(await readFile(join(dir, path), 'utf8'));
-const sale = (slug, n) => ({
+const offsetDate = (date, days) => new Date(Date.parse(date + 'T00:00:00Z') + days * 86400000).toISOString().slice(0, 10);
+const sale = (slug, n, date) => ({
   id: `${slug}-${n}`, title: n === 0 ? 'Tools & Furniture' : 'Estate Sale', company: n % 2 ? 'Acme Estate Sales' : null,
   streetAddress: null, city: 'Somewhere', state: 'TX', zip: '77001', addressHidden: true,
-  sessions: [{date: '2026-11-21', start: '09:00', end: '15:00'}, {date: '2026-11-19', start: '09:00', end: '15:00'}],
+  sessions: [1, -1].map(days => ({date: offsetDate(date, days), start: '09:00', end: '15:00'})),
   sources: [{name: 'EstateSales.net', url: `https://www.estatesales.net/TX/X/77001/${n}`}],
   categories: n === 0 ? ['tools', 'furniture'] : [], lat: 30, lng: -97, approximate: true,
 });
@@ -44,7 +45,7 @@ function collector(dir, date, plan) {
     await mkdir(join(dir, 'cities', entry.slug), {recursive: true});
     const feed = {asOf: date, collectedAt: `${date}T11:00:00.${String(tick++).padStart(3, '0')}Z`,
       window: {start: date, end: date, timeZone: 'America/Chicago'},
-      sales: Array.from({length: plan[entry.slug]}, (_, n) => sale(entry.slug, n))};
+      sales: Array.from({length: plan[entry.slug]}, (_, n) => sale(entry.slug, n, date))};
     await writeFile(join(dir, 'cities', entry.slug, 'sales.json'), JSON.stringify(feed, null, 2) + '\n');
     return true;
   };
@@ -163,11 +164,48 @@ test('index-only rebuilds the public files without moving a streak', async () =>
     await rm(join(dir, 'search.json'));
     await refresh({home: dirUrl(dir), log: quiet, now: () => new Date('2026-11-25T17:00:00Z')});
     assert.equal(await readFile(join(dir, 'collector/state/runs.json'), 'utf8'), runs);
-    assert.deepEqual((await json(dir, 'cities.json')).cities.map(c => c.cleanRuns), [1, 1]);
-    assert.equal((await json(dir, 'search.json')).sales.length, 54);
+    assert.deepEqual((await json(dir, 'cities.json')).cities.map(c => [c.cleanRuns, c.sales]), [[1, 0], [1, 0]]);
+    assert.equal((await json(dir, 'search.json')).sales.length, 0);
   } finally {
     await rm(dir, {recursive: true});
   }
+});
+
+test('publication drops ended sales at local midnight, including from failed-city feeds', async t => {
+  const cities = [['houston', 'America/Chicago'], ['phoenix', 'America/Phoenix'], ['atlanta', 'America/New_York']]
+    .map(([slug, timeZone]) => ({...city(slug, 'live'), timeZone}));
+  const dir = await makeHome(cities);
+  t.after(() => rm(dir, {recursive: true}));
+  const date = '2026-12-06';
+  const writeFixtures = async entry => {
+    await collector(dir, date, {[entry.slug]: 3})(entry);
+    const path = join(dir, 'cities', entry.slug, 'sales.json');
+    const feed = JSON.parse(await readFile(path));
+    // Yesterday, today with posted hours already over, and an in-progress sale with unsorted sessions.
+    feed.sales[0].sessions = [{date: '2026-12-05'}];
+    feed.sales[1].sessions = [{date, end: '09:00'}];
+    feed.sales[2].sessions = [{date: '2026-12-08'}, {date: '2026-12-05'}];
+    feed.counts = {sales: 3, listings: 3, duplicates: 0, candidates: 4};
+    feed.coverage = {'EstateSales.net': {included: 3, candidates: 4}};
+    await writeFile(path, JSON.stringify(feed));
+    return true;
+  };
+  const home = dirUrl(dir);
+  await refresh({home, collect: writeFixtures, log: quiet, now: () => new Date('2026-12-07T04:59:59Z')});
+  const result = await refresh({home, collect: async () => false, log: quiet, now: () => new Date('2026-12-07T05:00:00Z')});
+  assert.deepEqual(result.report.map(city => [city.slug, city.ok, city.sales]),
+    [['houston', false, 2], ['phoenix', false, 2], ['atlanta', false, 1]]);
+  const search = await json(dir, 'search.json');
+  assert.deepEqual(search.sales.map(s => s.id), ['houston-1', 'houston-2', 'phoenix-1', 'phoenix-2', 'atlanta-2']);
+  assert.deepEqual(search.cities.map(c => c.sales), [2, 2, 1]);
+  assert.deepEqual(search.cities.map(c => c.timeZone), cities.map(c => c.timeZone));
+  assert.deepEqual((await json(dir, 'cities.json')).cities.map(c => c.sales), [2, 2, 1]);
+  const atlanta = await json(dir, 'cities/atlanta/sales.json');
+  assert.deepEqual(atlanta.sales[0].sessions, [{date: '2026-12-08'}, {date: '2026-12-05'}]);
+  assert.deepEqual(atlanta.counts, {sales: 1, listings: 1, duplicates: 0, candidates: 4});
+  assert.deepEqual(atlanta.coverage['EstateSales.net'], {included: 1, candidates: 4});
+  assert.equal(atlanta.asOf, date);
+  assert.deepEqual((await json(dir, 'sales.json')).sales.map(s => s.id), ['houston-1', 'houston-2']);
 });
 
 test('photo reads override all published copies, survive a failed city and expire with its sale', async () => {
@@ -188,7 +226,7 @@ test('photo reads override all published copies, survive a failed city and expir
       return true;
     };
     await setReads({[id]: read, 'expired-id': read});
-    await refresh({home, collect, log: quiet});
+    await refresh({home, collect, log: quiet, now: () => new Date(date + 'T17:00:00Z')});
     const assertRead = async expected => {
       for (const file of ['cities/houston/sales.json', 'sales.json', 'search.json']) {
         const sale = (await json(dir, file)).sales.find(sale => sale.id === id);
@@ -211,7 +249,7 @@ test('photo reads override all published copies, survive a failed city and expir
     // Undo a read on retained/index-only data: the exact original contents
     // line was absent, and the keywords originally came from a source caption.
     await setReads({});
-    await refresh({home, log: quiet});
+    await refresh({home, log: quiet, now: () => new Date('2026-11-21T17:00:00Z')});
     await assertRead({keywords: text});
     assert.ok((await queue()).some(sale => sale.id === id));
     await setReads({[id]: read});

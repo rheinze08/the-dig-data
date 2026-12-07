@@ -77,9 +77,9 @@ export function buildContentsLine(keywords) {
   return joined[0].toUpperCase() + joined.slice(1) + '.';
 }
 
-// Points: photo count (30+ → 3, 10+ → 2, 5+ → 1), breadth of categories
-// (3+ → 2, 2 → 1), and 3+ sale days → 1. Deep Dig needs 4+ points and
-// at least 10 photos. Other sales with 2+ points are Worth a Look.
+// One point per photo tier reached, up to two for breadth (2 or 3+
+// categories), and one for 3+ distinct sale days. At six points a Deep
+// Dig always has both a substantial gallery and named inventory.
 // Reasons always name the drivers that were actually there — and for Slim
 // Pickings, what was missing — so the badge can be argued with.
 export function rateSale({photoCount = null, categories = [], days = 1} = {}) {
@@ -87,7 +87,7 @@ export function rateSale({photoCount = null, categories = [], days = 1} = {}) {
   let score = 0;
   const drivers = [];
   if (knownPhotos !== null && knownPhotos >= 5) {
-    score += knownPhotos >= 30 ? 3 : knownPhotos >= 10 ? 2 : 1;
+    score += [5, 10, 150, 300].filter(min => knownPhotos >= min).length;
     drivers.push(knownPhotos + ' photos');
   }
   if (categories.length >= 2) {
@@ -100,7 +100,7 @@ export function rateSale({photoCount = null, categories = [], days = 1} = {}) {
     score += 1;
     drivers.push('runs ' + days + ' days');
   }
-  const digRating = score >= 4 && knownPhotos >= 10 ? 'Deep Dig' : score >= 2 ? 'Worth a Look' : 'Slim Pickings';
+  const digRating = score >= 6 ? 'Deep Dig' : score >= 2 ? 'Worth a Look' : 'Slim Pickings';
   const ratingReasons = [...drivers];
   if (digRating === 'Slim Pickings') {
     if (knownPhotos === null) ratingReasons.push('no photo count from the source');

@@ -13,6 +13,22 @@ export function publicPhotoUrls(urls) {
   return [...new Set(kept)].slice(0, PHOTO_URL_LIMIT);
 }
 
+// A retained snapshot can span several refreshes. Keep its collection time
+// and candidate diagnostics, but make its published totals match the rows.
+export function removeEndedSales(feed, today) {
+  const sales = feed.sales.filter(sale => !sale.sessions.length || sale.sessions.some(({date}) => date >= today));
+  if (sales.length === feed.sales.length) return false;
+  feed.sales = sales;
+  const listings = sales.flatMap(sale => sale.sources);
+  for (const [name, source] of Object.entries(feed.coverage ?? {})) {
+    source.included = listings.filter(listing => listing.name === name).length;
+  }
+  if (feed.counts) Object.assign(feed.counts, {
+    sales: sales.length, listings: listings.length, duplicates: listings.length - sales.length,
+  });
+  return true;
+}
+
 // cities.json: one entry per city. `feeds` maps a slug to its feed, or null
 // when the city has never collected. `enabled` is true only for live cities:
 // app v0.2.0 and the website list a city when it is enabled and has a feed.
@@ -45,7 +61,7 @@ export function buildSearch(config, feeds, generatedAt) {
   for (const city of config.cities) {
     const feed = feeds[city.slug];
     if (!feed) continue;
-    cities.push({slug: city.slug, name: city.name, state: city.state.code, status: city.status,
+    cities.push({slug: city.slug, name: city.name, state: city.state.code, status: city.status, timeZone: city.timeZone,
       sales: feed.sales.length, collectedAt: feed.collectedAt});
     for (const sale of feed.sales) {
       const dates = sale.sessions.map(session => session.date).sort();
