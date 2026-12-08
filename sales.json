@@ -1,6 +1,6 @@
 {
   "asOf": "2026-12-07",
-  "collectedAt": "2026-12-07T14:20:41.465Z",
+  "collectedAt": "2026-12-08T00:15:04.532Z",
   "window": {
     "start": "2026-12-07",
     "end": "2026-12-20",
@@ -14,13 +14,13 @@
   "coverage": {
     "EstateSales.net": {
       "status": "reached",
-      "detail": "Read the public sale sitemap. Checked 41/41 local candidate details.",
-      "candidates": 25,
+      "detail": "Read the public sale sitemap. Checked 43/43 local candidate details.",
+      "candidates": 27,
       "included": 21
     },
     "EstateSales.org": {
       "status": "reached",
-      "detail": "Read 25 Houston directory cards over 2 pages. Checked 2/2 in-person local candidate details.",
+      "detail": "Read 28 Houston directory cards over 2 pages. Checked 2/2 in-person local candidate details.",
       "candidates": 2,
       "included": 2
     },
@@ -32,8 +32,8 @@
     },
     "Craigslist Houston": {
       "status": "reached",
-      "detail": "4 directory listings discovered; 0 in-window estate listings before radius filtering",
-      "candidates": 0,
+      "detail": "5 directory listings discovered; 2 in-window estate listings before radius filtering",
+      "candidates": 2,
       "included": 0
     },
     "GSALR.com": {
@@ -44,11 +44,11 @@
     }
   },
   "counts": {
-    "candidates": 27,
+    "candidates": 31,
     "listings": 23,
     "sales": 22,
     "duplicates": 1,
-    "outsideRadius": 4,
+    "outsideRadius": 8,
     "unlocatedListings": 0
   },
   "unlocated": [],
@@ -129,83 +129,6 @@
       "photoRead": true
     },
     {
-      "id": "7d4ab6b4d36662bd",
-      "title": "Amazing Nassau Bay Estate!",
-      "company": "J&a Findings",
-      "streetAddress": "2414 Baycrest Dr.",
-      "city": "Houston",
-      "state": "TX",
-      "zip": "77058",
-      "addressHidden": false,
-      "sessions": [
-        {
-          "date": "2026-12-04",
-          "start": "10:00",
-          "end": "16:00"
-        },
-        {
-          "date": "2026-12-05",
-          "start": "10:00",
-          "end": "16:00"
-        },
-        {
-          "date": "2026-12-06",
-          "start": "10:00",
-          "end": "16:00"
-        },
-        {
-          "date": "2026-12-07",
-          "start": "10:00",
-          "end": "16:00"
-        }
-      ],
-      "sources": [
-        {
-          "name": "EstateSales.net",
-          "url": "https://www.estatesales.net/TX/Houston/77058/5180694"
-        }
-      ],
-      "categories": [],
-      "contactPhone": "(832) 899-0081",
-      "contactUrl": "https://www.estatesales.net/companies/TX/Houston/77034/160097",
-      "photoCount": 200,
-      "photoUrls": [
-        "https://picturescdn.estatesales.net/5180694/1-1/926f41aa-9341-4336-90a1-396b7f7b01a0.jpg",
-        "https://picturescdn.estatesales.net/5180694/1-1/f7b861c5-3089-4c0f-8cda-a0912ae62adb.jpg",
-        "https://picturescdn.estatesales.net/5180694/1-1/e0ef6322-059c-4864-9fc5-6190eb4651bc.jpg",
-        "https://picturescdn.estatesales.net/5180694/1-1/62e5f2be-3261-40c9-a1f6-29f40730b8cd.jpg",
-        "https://picturescdn.estatesales.net/5180694/1-1/18b70898-b517-4db9-920f-46efa323784a.jpg",
-        "https://picturescdn.estatesales.net/5180694/1-1/7d458646-f6f3-496f-8d0d-a49f9dce1ff5.jpg",
-        "https://picturescdn.estatesales.net/5180694/1-1/29271636-58ec-45c9-b920-07c22ca4c6a4.jpg",
-        "https://picturescdn.estatesales.net/5180694/1-1/9e1c6b0d-8226-4e36-9212-b8811d2e5323.jpg",
-        "https://picturescdn.estatesales.net/5180694/1-1/4aceea22-f62a-44b6-89b8-4406754e87e4.jpg",
-        "https://picturescdn.estatesales.net/5180694/1-1/109be6a1-2562-4123-9a6c-96ffc28f5130.jpg",
-        "https://picturescdn.estatesales.net/5180694/1-1/68536370-8172-47a0-9799-07d2cc64bc41.jpg",
-        "https://picturescdn.estatesales.net/5180694/1-1/7080f6b3-d303-4a0e-8289-ace3ea77638d.jpg"
-      ],
-      "digRating": "Deep Dig",
-      "ratingReasons": [
-        "200 photos",
-        "tools, jewelry and collectibles in the listing",
-        "runs 4 days"
-      ],
-      "lat": 29.5497398,
-      "lng": -95.0823287,
-      "approximate": false,
-      "photoKeywords": [
-        "apothecary-style cabinet",
-        "nesting tables",
-        "decanter",
-        "barrister bookcase",
-        "cushioned armchairs",
-        "footstools",
-        "floral dinnerware",
-        "pedestal desk"
-      ],
-      "contentsLine": "A decanter rests on nesting tables. Other photos show a many-drawer cabinet, a glass-front bookcase and floral dishes.",
-      "photoRead": true
-    },
-    {
       "id": "b8dc952fecb98f40",
       "title": "75%- 50% OFF Winter Final Blowout | We’re Clearing Out the Warehouse!",
       "company": "Sharp Family Estate Sales",
@@ -281,74 +204,77 @@
       "approximate": false
     },
     {
-      "id": "c413e5c1a71b0b80",
-      "title": "Montrose Museum Quality Estate! MAGRITTE MIRO ERNST",
-      "company": "Aloha Estate Sales Of Houston",
-      "streetAddress": "603 Welch",
-      "city": "Houston",
+      "id": "6110487998d2b3e8",
+      "title": "Hunter's Creek Lane Estate Sale",
+      "company": "K. Hester Estate Sales",
+      "streetAddress": null,
+      "city": "Baytown",
       "state": "TX",
-      "zip": "77006",
-      "addressHidden": false,
+      "zip": "77521",
+      "addressHidden": true,
       "sessions": [
         {
-          "date": "2026-12-05",
-          "start": "10:00",
-          "end": "16:00"
+          "date": "2026-12-09",
+          "start": "08:00",
+          "end": "17:00"
         },
         {
-          "date": "2026-12-06",
-          "start": "12:00",
-          "end": "16:00"
+          "date": "2026-12-10",
+          "start": "08:00",
+          "end": "17:00"
         },
         {
-          "date": "2026-12-07",
-          "start": "10:00",
+          "date": "2026-12-11",
+          "start": "08:00",
+          "end": "17:00"
+        },
+        {
+          "date": "2026-12-12",
+          "start": "08:00",
           "end": "15:00"
         }
       ],
       "sources": [
         {
           "name": "EstateSales.net",
-          "url": "https://www.estatesales.net/TX/Houston/77006/5148879"
+          "url": "https://www.estatesales.net/TX/Baytown/77521/5180571"
         }
       ],
       "categories": [],
-      "contactUrl": "https://www.facebook.com/AlohaEstateSalesofHouston/",
-      "photoCount": 163,
+      "photoCount": 68,
       "photoUrls": [
-        "https://picturescdn.estatesales.net/5148879/1-1/663f38aa-8e2f-4525-8929-39edec7278af.jpg",
-        "https://picturescdn.estatesales.net/5148879/1-1/b7cd3714-8117-43da-b169-811741f25ac0.jpg",
-        "https://picturescdn.estatesales.net/5148879/1-1/c6b971c5-b4cc-4d9c-9e99-907e1ec988b4.jpg",
-        "https://picturescdn.estatesales.net/5148879/1-1/97f57d73-f0a6-4e15-a705-8fe79e91c608.jpg",
-        "https://picturescdn.estatesales.net/5148879/1-1/ac853953-0c70-412f-9434-4f7e860ad99e.jpg",
-        "https://picturescdn.estatesales.net/5148879/1-1/79352c3c-f300-475a-8c46-a27dbfc2c53b.jpg",
-        "https://picturescdn.estatesales.net/5148879/1-1/8e04b382-fbee-4626-8006-f7584b9fb68e.jpg",
-        "https://picturescdn.estatesales.net/5148879/1-1/bd4b031a-ae52-4ce6-8864-e4d21b6fa098.jpg",
-        "https://picturescdn.estatesales.net/5148879/1-1/e74d66e5-ff15-40c2-a112-16fb16dd68fa.jpg",
-        "https://picturescdn.estatesales.net/5148879/1-1/f6f7407f-dd75-4355-afc3-cdd7278df749.jpg",
-        "https://picturescdn.estatesales.net/5148879/1-1/dfdc4569-e1b4-44f1-a51b-cfe3cdb4c462.jpg",
-        "https://picturescdn.estatesales.net/5148879/1-1/7b163312-b51e-4042-ba08-abbfa9a40b23.jpg"
+        "https://picturescdn.estatesales.net/5180571/1-1/911339a6-2504-4115-b15a-18b221680b65.jpg",
+        "https://picturescdn.estatesales.net/5180571/1-1/78403c00-a770-4c00-b170-6d0cf83af50a.jpg",
+        "https://picturescdn.estatesales.net/5180571/1-1/54b0e756-e375-4cd8-8c37-fcf214ef73c6.jpg",
+        "https://picturescdn.estatesales.net/5180571/1-1/a8f8ee53-2423-4f1d-bb3f-8400694f7d01.jpg",
+        "https://picturescdn.estatesales.net/5180571/1-1/098e591a-3dda-4e25-86c6-00e297006505.jpg",
+        "https://picturescdn.estatesales.net/5180571/1-1/3042aed8-8dc3-44f5-bc32-0d25dddf2ebd.jpg",
+        "https://picturescdn.estatesales.net/5180571/1-1/e55b3790-d1db-4319-a6ff-f82d0583aafd.jpg",
+        "https://picturescdn.estatesales.net/5180571/1-1/c40a2edd-031d-4ad3-8fd7-8ad4c2f0d361.jpg",
+        "https://picturescdn.estatesales.net/5180571/1-1/3c7ab570-6c30-4262-8574-c4d004f7f676.jpg",
+        "https://picturescdn.estatesales.net/5180571/1-1/10a57382-4814-47db-9ceb-4ed7a8994637.jpg",
+        "https://picturescdn.estatesales.net/5180571/1-1/3db6bf8b-39a7-437a-977a-4f134a7e19f9.jpg",
+        "https://picturescdn.estatesales.net/5180571/1-1/4219f7e2-2e6f-4a9e-b3f1-5b0299d7f347.jpg"
       ],
-      "digRating": "Deep Dig",
+      "digRating": "Worth a Look",
       "ratingReasons": [
-        "163 photos",
-        "vinyl & records, jewelry and kitchen in the listing",
-        "runs 3 days"
+        "68 photos",
+        "runs 4 days"
       ],
+      "lat": 29.7899305,
+      "lng": -94.9812266,
+      "approximate": true,
       "photoKeywords": [
-        "vinyl & records",
-        "jewelry",
-        "kitchen",
-        "clothing",
-        "books",
-        "art",
-        "silver",
-        "christmas decor"
+        "Barbie dolls",
+        "Christmas ornaments",
+        "flame-print shirt",
+        "scarves",
+        "coat rack",
+        "wall crosses",
+        "picture frames"
       ],
-      "contentsLine": "Vinyl & records, jewelry, kitchen, clothing and books.",
-      "lat": 29.749942,
-      "lng": -95.388288,
-      "approximate": false
+      "contentsLine": "Boxed Barbie dolls share the room with Christmas ornaments, a blue flame-print shirt and scarves on a coat rack.",
+      "photoRead": true
     },
     {
       "id": "028b0ad39ae77c89",
@@ -502,78 +428,80 @@
       "photoRead": true
     },
     {
-      "id": "6110487998d2b3e8",
-      "title": "Hunter's Creek Lane Estate Sale",
-      "company": "K. Hester Estate Sales",
+      "id": "cd3402be452bbd16",
+      "title": "The Williams Estate by Emily Styles",
+      "company": "Emily Styles",
       "streetAddress": null,
-      "city": "Baytown",
+      "city": "League City",
       "state": "TX",
-      "zip": "77521",
+      "zip": "77573",
       "addressHidden": true,
       "sessions": [
         {
           "date": "2026-12-09",
-          "start": "16:00",
-          "end": "18:00"
+          "start": "09:30",
+          "end": "14:30"
         },
         {
           "date": "2026-12-10",
-          "start": "08:00",
-          "end": "17:00"
+          "start": "09:30",
+          "end": "14:30"
         },
         {
           "date": "2026-12-11",
-          "start": "08:00",
-          "end": "17:00"
+          "start": "09:30",
+          "end": "14:30"
         },
         {
           "date": "2026-12-12",
-          "start": "08:00",
-          "end": "15:00"
+          "start": "09:30",
+          "end": "14:30"
         }
       ],
       "sources": [
         {
           "name": "EstateSales.net",
-          "url": "https://www.estatesales.net/TX/Baytown/77521/5180571"
+          "url": "https://www.estatesales.net/TX/League-City/77573/5185347"
         }
       ],
       "categories": [],
-      "contactPhone": "(281) 734-9376",
-      "photoCount": 64,
+      "contactPhone": "(832) 652-4805",
+      "contactUrl": "http://www.emilystylesestates.com",
+      "photoCount": 16,
       "photoUrls": [
-        "https://picturescdn.estatesales.net/5180571/1-1/911339a6-2504-4115-b15a-18b221680b65.jpg",
-        "https://picturescdn.estatesales.net/5180571/1-1/78403c00-a770-4c00-b170-6d0cf83af50a.jpg",
-        "https://picturescdn.estatesales.net/5180571/1-1/54b0e756-e375-4cd8-8c37-fcf214ef73c6.jpg",
-        "https://picturescdn.estatesales.net/5180571/1-1/a8f8ee53-2423-4f1d-bb3f-8400694f7d01.jpg",
-        "https://picturescdn.estatesales.net/5180571/1-1/098e591a-3dda-4e25-86c6-00e297006505.jpg",
-        "https://picturescdn.estatesales.net/5180571/1-1/3042aed8-8dc3-44f5-bc32-0d25dddf2ebd.jpg",
-        "https://picturescdn.estatesales.net/5180571/1-1/e55b3790-d1db-4319-a6ff-f82d0583aafd.jpg",
-        "https://picturescdn.estatesales.net/5180571/1-1/c40a2edd-031d-4ad3-8fd7-8ad4c2f0d361.jpg",
-        "https://picturescdn.estatesales.net/5180571/1-1/3c7ab570-6c30-4262-8574-c4d004f7f676.jpg",
-        "https://picturescdn.estatesales.net/5180571/1-1/10a57382-4814-47db-9ceb-4ed7a8994637.jpg",
-        "https://picturescdn.estatesales.net/5180571/1-1/3db6bf8b-39a7-437a-977a-4f134a7e19f9.jpg",
-        "https://picturescdn.estatesales.net/5180571/1-1/4219f7e2-2e6f-4a9e-b3f1-5b0299d7f347.jpg"
+        "https://picturescdn.estatesales.net/5185347/1-1/d200df75-5965-4cbf-b275-ce6e49cd2a01.jpg",
+        "https://picturescdn.estatesales.net/5185347/1-1/aae5160a-746e-4517-83b0-24695d853806.jpg",
+        "https://picturescdn.estatesales.net/5185347/1-1/fe7ca7e6-903a-44e9-95d8-f3777888834c.jpg",
+        "https://picturescdn.estatesales.net/5185347/1-1/21bfd0e8-c810-48ba-8853-2073dae613de.jpg",
+        "https://picturescdn.estatesales.net/5185347/1-1/e52a4cb7-9b15-4cee-bd01-b85bef1ccd59.jpg",
+        "https://picturescdn.estatesales.net/5185347/1-1/fbb52783-791a-4921-8fbe-80fc479935c4.jpg",
+        "https://picturescdn.estatesales.net/5185347/1-1/4b8b4c3a-f929-4c4c-bf00-8769fbc13154.jpg",
+        "https://picturescdn.estatesales.net/5185347/1-1/68a872b9-ff63-4f21-9bce-c9fb22d65244.jpg",
+        "https://picturescdn.estatesales.net/5185347/1-1/7189ac43-2a6d-41c1-825f-305845d0e66a.jpg",
+        "https://picturescdn.estatesales.net/5185347/1-1/ca0ba1b9-3878-4b13-a6f8-b0ddf19491ac.jpg",
+        "https://picturescdn.estatesales.net/5185347/1-1/6ca1ddcb-dfe2-4891-b801-25f1722e45fd.jpg",
+        "https://picturescdn.estatesales.net/5185347/1-1/85427984-bf38-434a-aea9-f39f70ea56af.jpg"
       ],
       "digRating": "Worth a Look",
       "ratingReasons": [
-        "64 photos",
+        "16 photos",
+        "furniture, jewelry and collectibles in the listing",
         "runs 4 days"
       ],
-      "lat": 29.7899305,
-      "lng": -94.9812266,
-      "approximate": true,
       "photoKeywords": [
-        "Barbie dolls",
-        "Christmas ornaments",
-        "flame-print shirt",
-        "scarves",
-        "coat rack",
-        "wall crosses",
-        "picture frames"
+        "furniture",
+        "jewelry",
+        "collectibles",
+        "vehicles",
+        "kitchen",
+        "clothing",
+        "art",
+        "antiques"
       ],
-      "contentsLine": "Boxed Barbie dolls share the room with Christmas ornaments, a blue flame-print shirt and scarves on a coat rack.",
-      "photoRead": true
+      "contentsLine": "Furniture, jewelry, collectibles, vehicles and kitchen.",
+      "lat": 29.4988871,
+      "lng": -95.0991214,
+      "approximate": true
     },
     {
       "id": "73bcb5f50d091fa0",
@@ -773,7 +701,7 @@
     },
     {
       "id": "8908f974e2c43159",
-      "title": "Last wknd",
+      "title": "FINAL WEEKEND –Estate Sale | Newly Unpacked Treasures & Sports Memorabilia Auction!",
       "company": "Soussan Estates",
       "streetAddress": null,
       "city": "Houston",
@@ -808,17 +736,39 @@
           "url": "https://www.estatesales.net/TX/Houston/77074/5183799"
         }
       ],
-      "categories": [],
+      "categories": [
+        "collectibles"
+      ],
       "contactPhone": "(832) 250-5444",
       "contactUrl": "https://www.estatesales.net/companies/TX/Houston/77074/173072",
-      "photoCount": 0,
-      "digRating": "Slim Pickings",
-      "ratingReasons": [
-        "runs 4 days",
-        "no photos in the listing",
-        "few details in the listing"
+      "photoCount": 18,
+      "photoUrls": [
+        "https://picturescdn.estatesales.net/5183799/1-1/21f1cc21-d497-4a50-83c9-a0a2ebc1a59d.jpg",
+        "https://picturescdn.estatesales.net/5183799/1-1/34c64538-6d6e-41f7-834e-54a5c96c1705.jpg",
+        "https://picturescdn.estatesales.net/5183799/1-1/8b301ad9-7405-438f-bbcd-44c969820a13.jpg",
+        "https://picturescdn.estatesales.net/5183799/1-1/f4c2855f-d610-445c-9975-f2cd8bf09bdd.jpg",
+        "https://picturescdn.estatesales.net/5183799/1-1/d8b5aba4-3b96-44e4-888a-22594888ba0a.jpg",
+        "https://picturescdn.estatesales.net/5183799/1-1/4b69333b-77f1-46e8-9ccc-110a72a0d30c.jpg",
+        "https://picturescdn.estatesales.net/5183799/1-1/4e18ce9b-2087-4ce6-8aa1-ec44d9b23398.jpg",
+        "https://picturescdn.estatesales.net/5183799/1-1/ac6af3fe-ac23-4691-abfe-661339715891.jpg",
+        "https://picturescdn.estatesales.net/5183799/1-1/c7469c2d-5c44-4e7e-86fb-32a271c3a987.jpg",
+        "https://picturescdn.estatesales.net/5183799/1-1/8ebed1da-bec3-4093-8829-5169f0b77d81.jpg",
+        "https://picturescdn.estatesales.net/5183799/1-1/445d17b5-9825-4bbb-8f80-ec3a3da1e8ff.jpg",
+        "https://picturescdn.estatesales.net/5183799/1-1/859d82e9-4831-43b5-bf2d-430836de48e2.jpg"
       ],
-      "photoKeywords": [],
+      "digRating": "Worth a Look",
+      "ratingReasons": [
+        "18 photos",
+        "collectibles and clothing in the listing",
+        "runs 4 days"
+      ],
+      "photoKeywords": [
+        "collectibles",
+        "clothing",
+        "crystal",
+        "christmas decor"
+      ],
+      "contentsLine": "Collectibles, clothing, crystal and christmas decor.",
       "lat": 29.6839743,
       "lng": -95.5056867,
       "approximate": true
@@ -853,7 +803,7 @@
       "categories": [],
       "contactPhone": "(281) 628-4755",
       "contactUrl": "http://www.tendertransitions.com",
-      "photoCount": 39,
+      "photoCount": 70,
       "photoUrls": [
         "https://picturescdn.estatesales.net/5170299/1-1/79459cb9-4347-41d3-93b6-30a5f616e242.jpg",
         "https://picturescdn.estatesales.net/5170299/1-1/f756c9bb-c91f-4b2d-9cda-8546d35f5fad.jpg",
@@ -865,12 +815,12 @@
         "https://picturescdn.estatesales.net/5170299/1-1/e2d938b2-287d-484d-911d-8c7ac0f929ee.jpg",
         "https://picturescdn.estatesales.net/5170299/1-1/f2abe5bc-5dd0-46ec-b40f-a08143e9cab1.jpg",
         "https://picturescdn.estatesales.net/5170299/1-1/6ef23014-ebc7-44b6-9e14-052cb7403cb5.jpg",
-        "https://picturescdn.estatesales.net/5170299/1-1/77b170c5-6b3d-465b-9e6e-0a0f10540d30.jpg",
-        "https://picturescdn.estatesales.net/5170299/1-1/932d7394-36ad-4397-b431-d7fba3c184ee.jpg"
+        "https://picturescdn.estatesales.net/5170299/1-1/57f15e46-0f24-40bd-931a-a78f4ebccb67.jpg",
+        "https://picturescdn.estatesales.net/5170299/1-1/d7e6aeed-5232-4529-b83b-b8e3c866a52e.jpg"
       ],
       "digRating": "Worth a Look",
       "ratingReasons": [
-        "39 photos",
+        "70 photos",
         "furniture, kitchen and clothing in the listing"
       ],
       "photoKeywords": [
@@ -883,6 +833,64 @@
       "contentsLine": "Furniture, kitchen, clothing, art and lamps.",
       "lat": 29.7944547,
       "lng": -95.3711337,
+      "approximate": true
+    },
+    {
+      "id": "66ff7d3560127b19",
+      "title": "GALVESTON ESTATE SALE",
+      "company": "K & D Estate Sales",
+      "streetAddress": null,
+      "city": "Galveston",
+      "state": "TX",
+      "zip": "77554",
+      "addressHidden": true,
+      "sessions": [
+        {
+          "date": "2026-12-11",
+          "start": "08:00",
+          "end": "16:00"
+        },
+        {
+          "date": "2026-12-12",
+          "start": "08:00",
+          "end": "16:00"
+        },
+        {
+          "date": "2026-12-13",
+          "start": "10:00",
+          "end": "14:00"
+        }
+      ],
+      "sources": [
+        {
+          "name": "EstateSales.net",
+          "url": "https://www.estatesales.net/TX/Galveston/77554/5184723"
+        }
+      ],
+      "categories": [],
+      "contactPhone": "(409) 789-7047",
+      "contactUrl": "https://www.estatesales.net/companies/TX/Galveston/77550/10619",
+      "photoCount": 0,
+      "digRating": "Worth a Look",
+      "ratingReasons": [
+        "furniture, jewelry and kitchen in the listing",
+        "runs 3 days"
+      ],
+      "photoKeywords": [
+        "furniture",
+        "jewelry",
+        "kitchen",
+        "clothing",
+        "books",
+        "art",
+        "toys & games",
+        "china",
+        "crystal",
+        "silver"
+      ],
+      "contentsLine": "Furniture, jewelry, kitchen, clothing and books.",
+      "lat": 29.2743047,
+      "lng": -94.9161403,
       "approximate": true
     },
     {
@@ -993,7 +1001,7 @@
       "categories": [],
       "contactPhone": "(281) 788-4110",
       "contactUrl": "https://www.estatesales.net/companies/TX/La-Porte/77571/143945",
-      "photoCount": 99,
+      "photoCount": 100,
       "photoUrls": [
         "https://picturescdn.estatesales.net/5181171/1-1/6da976d9-8872-43ad-a3aa-a4425405a63f.jpg",
         "https://picturescdn.estatesales.net/5181171/1-1/6833ea24-1b62-41e9-8602-e5a7f1b8a03f.jpg",
@@ -1010,7 +1018,7 @@
       ],
       "digRating": "Worth a Look",
       "ratingReasons": [
-        "99 photos",
+        "100 photos",
         "tools, furniture and collectibles in the listing",
         "runs 3 days"
       ],
@@ -1302,7 +1310,7 @@
       ],
       "categories": [],
       "contactUrl": "http://www.lynhuck.com/",
-      "photoCount": 100,
+      "photoCount": 116,
       "photoUrls": [
         "https://picturescdn.estatesales.net/5174841/1-1/97751c70-2a36-410f-b9f1-1a9dff8d4c38.jpg",
         "https://picturescdn.estatesales.net/5174841/1-1/5c442fd9-95be-4809-a2df-4223dce6f78c.jpg",
@@ -1310,16 +1318,16 @@
         "https://picturescdn.estatesales.net/5174841/1-1/3c751f83-9ac9-4090-90a6-393266707449.jpg",
         "https://picturescdn.estatesales.net/5174841/1-1/3287b26d-70db-469d-bd98-0bc4a04696e8.jpg",
         "https://picturescdn.estatesales.net/5174841/1-1/8efcaec1-9cb9-49cf-8a42-2fbc5e781310.jpg",
+        "https://picturescdn.estatesales.net/5174841/1-1/84aca87a-2bdb-42ae-b827-9e2cbd4b03c8.jpg",
+        "https://picturescdn.estatesales.net/5174841/1-1/e23da13c-a991-4bd3-b66f-ebaf044738c3.jpg",
+        "https://picturescdn.estatesales.net/5174841/1-1/33a01b5e-9aed-4a1e-9fb4-390e1124d1d2.jpg",
+        "https://picturescdn.estatesales.net/5174841/1-1/21864f5a-92a4-4c85-af15-527d8667d7e8.jpg",
         "https://picturescdn.estatesales.net/5174841/1-1/00af19ec-2288-4fc7-baab-ba712ec16a0c.jpg",
-        "https://picturescdn.estatesales.net/5174841/1-1/0b36e958-677e-4e51-b1ae-b4d05d3d5f4a.jpg",
-        "https://picturescdn.estatesales.net/5174841/1-1/9df498ac-958e-4985-ac48-7f0bd61938a2.jpg",
-        "https://picturescdn.estatesales.net/5174841/1-1/b5237d6f-225d-4aa8-aa29-c209f507cb84.jpg",
-        "https://picturescdn.estatesales.net/5174841/1-1/f05d237c-4ee9-4c63-a6c0-843ceca8213f.jpg",
-        "https://picturescdn.estatesales.net/5174841/1-1/c3101afb-8430-4154-b9d3-3ed717c4a9f1.jpg"
+        "https://picturescdn.estatesales.net/5174841/1-1/0b36e958-677e-4e51-b1ae-b4d05d3d5f4a.jpg"
       ],
       "digRating": "Worth a Look",
       "ratingReasons": [
-        "100 photos",
+        "116 photos",
         "furniture, jewelry and collectibles in the listing",
         "runs 3 days"
       ],

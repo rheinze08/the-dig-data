@@ -1,6 +1,6 @@
 {
   "asOf": "2026-12-07",
-  "collectedAt": "2026-12-07T14:28:48.909Z",
+  "collectedAt": "2026-12-08T00:23:34.125Z",
   "window": {
     "start": "2026-12-07",
     "end": "2026-12-20",
@@ -14,15 +14,15 @@
   "coverage": {
     "EstateSales.net": {
       "status": "reached",
-      "detail": "Read the public sale sitemap. Checked 37/37 local candidate details.",
-      "candidates": 26,
-      "included": 23
+      "detail": "Read the public sale sitemap. Checked 36/36 local candidate details.",
+      "candidates": 23,
+      "included": 20
     },
     "EstateSales.org": {
       "status": "reached",
-      "detail": "Read 13 Nashville directory cards over 1 pages. Checked 10/10 in-person local candidate details.",
-      "candidates": 7,
-      "included": 7
+      "detail": "Read 15 Nashville directory cards over 1 pages. Checked 11/11 in-person local candidate details.",
+      "candidates": 8,
+      "included": 8
     },
     "Craigslist Nashville": {
       "status": "reached",
@@ -38,93 +38,16 @@
     }
   },
   "counts": {
-    "candidates": 33,
-    "listings": 30,
-    "sales": 24,
-    "duplicates": 6,
+    "candidates": 31,
+    "listings": 28,
+    "sales": 21,
+    "duplicates": 7,
     "outsideRadius": 3,
     "unlocatedListings": 0
   },
   "unlocated": [],
   "geocodingNotes": [],
   "sales": [
-    {
-      "id": "25e07869ba3add3c",
-      "title": "75% OFF MONDAY Newsom Station - Bellevue Vintage Toys, Tools, Decor & Mens Clothing",
-      "company": "Best Of The Mess",
-      "streetAddress": "8417 Merrymount Drive",
-      "city": "Nashville",
-      "state": "TN",
-      "zip": "37221",
-      "addressHidden": false,
-      "sessions": [
-        {
-          "date": "2026-12-05",
-          "start": "09:00",
-          "end": "16:00"
-        },
-        {
-          "date": "2026-12-06",
-          "start": "09:00",
-          "end": "16:00"
-        },
-        {
-          "date": "2026-12-07",
-          "start": "10:00",
-          "end": "15:00"
-        }
-      ],
-      "sources": [
-        {
-          "name": "EstateSales.net",
-          "url": "https://www.estatesales.net/TN/Nashville/37221/5174367"
-        }
-      ],
-      "categories": [
-        "tools",
-        "clothing",
-        "toys & games"
-      ],
-      "contactPhone": "(404) 259-2618",
-      "contactUrl": "https://www.estatesales.net/companies/TN/Nashville/37209/173489",
-      "photoCount": 572,
-      "photoUrls": [
-        "https://picturescdn.estatesales.net/5174367/1-1/9106981d-c9ea-41bf-a261-5527a41f4539.jpg",
-        "https://picturescdn.estatesales.net/5174367/1-1/90f1f845-dd83-44ca-bfb5-e727fd177c35.jpg",
-        "https://picturescdn.estatesales.net/5174367/1-1/cbde03f3-2567-412c-856b-5c64d54deba3.jpg",
-        "https://picturescdn.estatesales.net/5174367/1-1/1a10f65d-61ae-4597-93a1-345c2f1f0e10.jpg",
-        "https://picturescdn.estatesales.net/5174367/1-1/45a9987c-1159-4b07-aed6-ec0de559c466.jpg",
-        "https://picturescdn.estatesales.net/5174367/1-1/f501d320-29f7-48ac-b511-c809390081bf.jpg",
-        "https://picturescdn.estatesales.net/5174367/1-1/59acf610-ec08-4273-a086-e5cd1526a4be.jpg",
-        "https://picturescdn.estatesales.net/5174367/1-1/846b07ee-53dd-4ee5-9913-e233a57109e5.jpg",
-        "https://picturescdn.estatesales.net/5174367/1-1/70ce5e8b-8d95-4256-9321-92c652b85d16.jpg",
-        "https://picturescdn.estatesales.net/5174367/1-1/3087c223-89eb-47df-a236-4d5bfd529f8d.jpg",
-        "https://picturescdn.estatesales.net/5174367/1-1/b99f2b22-3492-48e8-b4f1-0ce6b6376a41.jpg",
-        "https://picturescdn.estatesales.net/5174367/1-1/49fc1e38-878b-4376-9edf-0d37dbaf4efb.jpg"
-      ],
-      "digRating": "Deep Dig",
-      "ratingReasons": [
-        "572 photos",
-        "tools, furniture and collectibles in the listing",
-        "runs 3 days"
-      ],
-      "photoKeywords": [
-        "tools",
-        "furniture",
-        "collectibles",
-        "vehicles",
-        "kitchen",
-        "clothing",
-        "books",
-        "electronics",
-        "toys & games",
-        "figurines"
-      ],
-      "contentsLine": "Tools, furniture, collectibles, vehicles and kitchen.",
-      "lat": 36.0840615,
-      "lng": -86.9896545,
-      "approximate": false
-    },
     {
       "id": "94572a97665f58fa",
       "title": "“Holiday Wrap Up!”",
@@ -403,11 +326,11 @@
       "id": "fee5aa425a7aa049",
       "title": "Grasons of Nashville - West Meade Estate Sale - Treasures before Teardown",
       "company": "Grasons Of Nashville, TN",
-      "streetAddress": "801 Belton Drive",
+      "streetAddress": null,
       "city": "Nashville",
       "state": "TN",
       "zip": "37205",
-      "addressHidden": false,
+      "addressHidden": true,
       "sessions": [
         {
           "date": "2026-12-10",
@@ -463,9 +386,9 @@
         "mid-century"
       ],
       "contentsLine": "Furniture and mid-century.",
-      "lat": 36.1235538,
-      "lng": -86.8912236,
-      "approximate": false
+      "lat": 36.1166075,
+      "lng": -86.8559033,
+      "approximate": true
     },
     {
       "id": "5433ef1047adebde",
@@ -507,7 +430,7 @@
       "categories": [],
       "contactPhone": "(208) 860-2280",
       "contactUrl": "https://www.estatesales.net/companies/TN/Kingston-Springs/37082/176861",
-      "photoCount": 301,
+      "photoCount": 328,
       "photoUrls": [
         "https://picturescdn.estatesales.net/5172942/1-1/963ecbe7-0362-4439-94da-c231ed6d9fc1.jpg",
         "https://picturescdn.estatesales.net/5172942/1-1/1daac5b3-ec6c-446c-8650-a6945e13c80b.jpg",
@@ -524,7 +447,7 @@
       ],
       "digRating": "Deep Dig",
       "ratingReasons": [
-        "301 photos",
+        "328 photos",
         "tools, furniture and vehicles in the listing",
         "runs 4 days"
       ],
@@ -575,17 +498,35 @@
       "categories": [],
       "contactPhone": "(615) 406-8476",
       "contactUrl": "http://www.dogwoodestatesales.com",
-      "photoCount": 0,
-      "digRating": "Slim Pickings",
+      "photoCount": 115,
+      "photoUrls": [
+        "https://picturescdn.estatesales.net/5166318/1-1/093e6821-b007-43a5-ad3d-2bfab80999db.jpg",
+        "https://picturescdn.estatesales.net/5166318/1-1/6c951d11-390f-4d00-a316-841ae81dc6c4.jpg",
+        "https://picturescdn.estatesales.net/5166318/1-1/ecd35ca3-62b0-44d1-aafe-2e58e3eb8115.jpg",
+        "https://picturescdn.estatesales.net/5166318/1-1/511514bb-0651-4875-a3a2-900702aa5b76.jpg",
+        "https://picturescdn.estatesales.net/5166318/1-1/25494e29-7912-4280-8093-b41b6d872718.jpg",
+        "https://picturescdn.estatesales.net/5166318/1-1/efea65ef-0802-4c57-80d4-360b29ff0ffa.jpg",
+        "https://picturescdn.estatesales.net/5166318/1-1/19ac0e07-77c9-4298-9bc7-5376f8022dab.jpg",
+        "https://picturescdn.estatesales.net/5166318/1-1/2b768b82-3856-4565-9211-2e98ebc65687.jpg",
+        "https://picturescdn.estatesales.net/5166318/1-1/ab4c0b4c-7575-41d4-8b0d-df4a60b630ac.jpg",
+        "https://picturescdn.estatesales.net/5166318/1-1/233aea2c-75f8-485a-9c82-3af8aeff616a.jpg",
+        "https://picturescdn.estatesales.net/5166318/1-1/ab9dc906-2e57-4300-a98c-8a6ca62a4386.jpg",
+        "https://picturescdn.estatesales.net/5166318/1-1/aa10cfc1-133c-41f4-af0b-0c1af983aadd.jpg"
+      ],
+      "digRating": "Worth a Look",
       "ratingReasons": [
-        "furniture and kitchen in the listing",
-        "no photos in the listing"
+        "115 photos",
+        "furniture, kitchen and books in the listing"
       ],
       "photoKeywords": [
         "furniture",
-        "kitchen"
+        "kitchen",
+        "books",
+        "toys & games",
+        "china",
+        "pianos"
       ],
-      "contentsLine": "Furniture and kitchen.",
+      "contentsLine": "Furniture, kitchen, books, toys & games and china.",
       "lat": 35.9796806,
       "lng": -86.8992191,
       "approximate": true
@@ -658,7 +599,7 @@
       "approximate": true
     },
     {
-      "id": "a36f7a1bafceb92b",
+      "id": "127a5b2a88c9109c",
       "title": "Franklin Full House | Franklin, TN Estate Sale",
       "company": "Estate Greats",
       "streetAddress": null,
@@ -685,6 +626,10 @@
       ],
       "sources": [
         {
+          "name": "EstateSales.org",
+          "url": "https://estatesales.org/estate-sales/tn/franklin/37064/franklin-full-house-franklin-tn-2474696"
+        },
+        {
           "name": "EstateSales.net",
           "url": "https://www.estatesales.net/TN/Franklin/37064/5167074"
         }
@@ -692,12 +637,24 @@
       "categories": [],
       "contactPhone": "(615) 899-4222",
       "contactUrl": "https://estategreats.net",
-      "photoCount": 1,
+      "photoCount": 17,
       "photoUrls": [
-        "https://picturescdn.estatesales.net/5167074/1-1/c24d950b-3194-4e1f-ae00-d67aef7bb795.jpg"
+        "https://picturescdn.estatesales.net/5167074/1-1/2d2ca036-ff6f-4979-8373-2bd14d0a8d46.jpg",
+        "https://picturescdn.estatesales.net/5167074/1-1/bf7164a3-8861-4a13-9349-21521d35a622.jpg",
+        "https://picturescdn.estatesales.net/5167074/1-1/62a97dc7-810a-48ab-a5ea-13ca4572d76d.jpg",
+        "https://picturescdn.estatesales.net/5167074/1-1/0f2dc220-5614-4032-a4d2-810836c6aef9.jpg",
+        "https://picturescdn.estatesales.net/5167074/1-1/542d0952-adfe-43a5-a5d2-83b4f1eddcc4.jpg",
+        "https://picturescdn.estatesales.net/5167074/1-1/bcc914ad-8a62-4fdf-b3dd-2f05d5a994f8.jpg",
+        "https://picturescdn.estatesales.net/5167074/1-1/8653be9e-7aff-4975-899c-3cca0b9399c2.jpg",
+        "https://picturescdn.estatesales.net/5167074/1-1/b6679ba8-37dc-4ea3-a1dd-26c4b296b35d.jpg",
+        "https://picturescdn.estatesales.net/5167074/1-1/7b08ed51-a6f6-4265-a86d-6df23f420320.jpg",
+        "https://picturescdn.estatesales.net/5167074/1-1/662d58f9-d153-46f7-bb44-6e061dda81fb.jpg",
+        "https://picturescdn.estatesales.net/5167074/1-1/b40381c7-8813-41a7-9880-e1c334429e35.jpg",
+        "https://picturescdn.estatesales.net/5167074/1-1/5aab77fb-6d28-4a2a-9fa6-494c9045f777.jpg"
       ],
       "digRating": "Worth a Look",
       "ratingReasons": [
+        "17 photos",
         "furniture, kitchen and art in the listing",
         "runs 3 days"
       ],
@@ -711,56 +668,6 @@
       "contentsLine": "Furniture, kitchen, art, lamps and mirrors.",
       "lat": 35.9062737,
       "lng": -86.8682941,
-      "approximate": true
-    },
-    {
-      "id": "d87899fb8a64f644",
-      "title": "BEAUTIFUL BRENTWOOD ESTATE SALE!!!",
-      "company": "Estate Sales By Sheila",
-      "streetAddress": null,
-      "city": "Brentwood",
-      "state": "TN",
-      "zip": "37027",
-      "addressHidden": true,
-      "sessions": [
-        {
-          "date": "2026-12-12",
-          "start": "08:00",
-          "end": "17:00"
-        },
-        {
-          "date": "2026-12-13",
-          "start": "08:00",
-          "end": "17:00"
-        }
-      ],
-      "sources": [
-        {
-          "name": "EstateSales.net",
-          "url": "https://www.estatesales.net/TN/Brentwood/37027/5184357"
-        }
-      ],
-      "categories": [],
-      "contactPhone": "(615) 202-8401",
-      "contactUrl": "https://estatesalesbysheila.com/",
-      "photoCount": 0,
-      "digRating": "Worth a Look",
-      "ratingReasons": [
-        "tools, furniture and kitchen in the listing"
-      ],
-      "photoKeywords": [
-        "tools",
-        "furniture",
-        "kitchen",
-        "china",
-        "crystal",
-        "rugs",
-        "christmas decor",
-        "patio furniture"
-      ],
-      "contentsLine": "Tools, furniture, kitchen, china and crystal.",
-      "lat": 35.997952,
-      "lng": -86.7739498,
       "approximate": true
     },
     {
@@ -1158,69 +1065,6 @@
       ],
       "contentsLine": "Wall art includes a pale dog, a woman reading, a woodland scene and a framed Girl with a Pearl Earring.",
       "photoRead": true
-    },
-    {
-      "id": "5ca233bca50e5e9b",
-      "title": "Fanklin Moving Sale",
-      "company": "Busy Bee Moving Sales",
-      "streetAddress": null,
-      "city": "Franklin",
-      "state": "TN",
-      "zip": "37064",
-      "addressHidden": true,
-      "sessions": [
-        {
-          "date": "2026-12-18",
-          "start": "08:00",
-          "end": "15:00"
-        },
-        {
-          "date": "2026-12-19",
-          "start": "08:00",
-          "end": "15:00"
-        }
-      ],
-      "sources": [
-        {
-          "name": "EstateSales.net",
-          "url": "https://www.estatesales.net/TN/Franklin/37064/5132115"
-        }
-      ],
-      "categories": [],
-      "contactPhone": "9404653535",
-      "contactUrl": "http://www.busybeemovingsales.com",
-      "photoCount": 45,
-      "photoUrls": [
-        "https://picturescdn.estatesales.net/5132115/1-1/0d083cf0-ff20-4831-8b25-4848da72b07d.jpg",
-        "https://picturescdn.estatesales.net/5132115/1-1/11bc9e0e-403c-43bf-b2c1-cc62386e2879.jpg",
-        "https://picturescdn.estatesales.net/5132115/1-1/298f4a75-17c0-4064-91bd-53d5f1bc2167.jpg",
-        "https://picturescdn.estatesales.net/5132115/1-1/e57f300e-0a92-4317-9bf2-1d3918890476.jpg",
-        "https://picturescdn.estatesales.net/5132115/1-1/fc6a0fc9-1ad7-4194-ab4b-9880cc1643c0.jpg",
-        "https://picturescdn.estatesales.net/5132115/1-1/4201af3e-0c1f-4fc3-99a5-5c704a780f79.jpg",
-        "https://picturescdn.estatesales.net/5132115/1-1/ec54f9e7-29dc-482d-b00f-abcf605574e5.jpg",
-        "https://picturescdn.estatesales.net/5132115/1-1/9a0c4b50-3d4f-4e60-a3f4-e91bb5ef4465.jpg",
-        "https://picturescdn.estatesales.net/5132115/1-1/8b151f8b-46eb-4c6a-b5d6-8a2f6b194a4a.jpg",
-        "https://picturescdn.estatesales.net/5132115/1-1/a725012d-4cd9-40b5-ac0c-097665c04ebe.jpg",
-        "https://picturescdn.estatesales.net/5132115/1-1/dcfee341-0e7d-4560-bf6d-effd15c3374c.jpg",
-        "https://picturescdn.estatesales.net/5132115/1-1/6f3b5136-f719-4266-a894-83b1c3187c44.jpg"
-      ],
-      "digRating": "Worth a Look",
-      "ratingReasons": [
-        "45 photos",
-        "furniture, art and electronics in the listing"
-      ],
-      "photoKeywords": [
-        "furniture",
-        "art",
-        "electronics",
-        "lamps",
-        "mirrors",
-        "patio furniture"
-      ],
-      "contentsLine": "Furniture, art, electronics, lamps and mirrors.",
-      "lat": 35.9062737,
-      "lng": -86.8682941,
-      "approximate": true
     },
     {
       "id": "d60dfe445cf24c54",

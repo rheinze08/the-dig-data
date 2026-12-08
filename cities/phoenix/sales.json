@@ -1,6 +1,6 @@
 {
   "asOf": "2026-12-07",
-  "collectedAt": "2026-12-07T14:25:42.149Z",
+  "collectedAt": "2026-12-08T00:20:25.823Z",
   "window": {
     "start": "2026-12-07",
     "end": "2026-12-20",
@@ -14,21 +14,21 @@
   "coverage": {
     "EstateSales.net": {
       "status": "reached",
-      "detail": "Read the public sale sitemap. Checked 60/60 local candidate details.",
-      "candidates": 33,
-      "included": 32
+      "detail": "Read the public sale sitemap. Checked 64/64 local candidate details.",
+      "candidates": 35,
+      "included": 33
     },
     "EstateSales.org": {
       "status": "reached",
-      "detail": "Read 22 Phoenix directory cards over 2 pages. Checked 10/10 in-person local candidate details.",
-      "candidates": 8,
+      "detail": "Read 24 Phoenix directory cards over 2 pages. Checked 11/11 in-person local candidate details.",
+      "candidates": 9,
       "included": 8
     },
     "Craigslist Phoenix": {
       "status": "reached",
-      "detail": "16 directory listings discovered; 5 in-window estate listings before radius filtering",
-      "candidates": 5,
-      "included": 4
+      "detail": "15 directory listings discovered; 4 in-window estate listings before radius filtering",
+      "candidates": 4,
+      "included": 3
     },
     "GSALR.com": {
       "status": "partial",
@@ -38,75 +38,16 @@
     }
   },
   "counts": {
-    "candidates": 46,
+    "candidates": 48,
     "listings": 44,
     "sales": 37,
     "duplicates": 7,
-    "outsideRadius": 2,
+    "outsideRadius": 3,
     "unlocatedListings": 0
   },
   "unlocated": [],
   "geocodingNotes": [],
   "sales": [
-    {
-      "id": "00c1593de9c0eb5b",
-      "title": "Estate sale 61 yrs 50% monday december 7th . 8 to 6 make offers",
-      "company": null,
-      "streetAddress": "51st ave. . near Komatke lane",
-      "city": "Laveen",
-      "state": "AZ",
-      "zip": null,
-      "addressHidden": false,
-      "sessions": [
-        {
-          "date": "2026-12-07",
-          "start": "08:00",
-          "end": "18:00"
-        }
-      ],
-      "sources": [
-        {
-          "name": "Craigslist Phoenix",
-          "url": "https://www.craigslist.org/view/d/laveen-estate-sale-61-yrs-50-monday/nMkJymcHKeF3iPFGS2USYG"
-        }
-      ],
-      "categories": [],
-      "photoCount": 24,
-      "photoUrls": [
-        "https://images.craigslist.org/00303_aoExRBO3nKl_0CI0t2_600x450.jpg",
-        "https://images.craigslist.org/00n0n_jLwc8GQ4PIT_0CI0t2_600x450.jpg",
-        "https://images.craigslist.org/00L0L_j5MMqQEwkMU_13O0Nm_600x450.jpg",
-        "https://images.craigslist.org/00202_dZexOBVE0HV_0Nm13O_600x450.jpg",
-        "https://images.craigslist.org/00O0O_5YjoHU1WMj1_0CI0t2_600x450.jpg",
-        "https://images.craigslist.org/00808_cBbHpbyg0VW_0CI0t2_600x450.jpg",
-        "https://images.craigslist.org/00F0F_6gASe69j8PJ_13O0Nm_600x450.jpg",
-        "https://images.craigslist.org/00g0g_7afE11XFgEk_0Nm13O_600x450.jpg",
-        "https://images.craigslist.org/00D0D_geSklITD8SV_13O0Nm_600x450.jpg",
-        "https://images.craigslist.org/00X0X_5qZWxkymUWL_0CI0t2_600x450.jpg",
-        "https://images.craigslist.org/00m0m_ly96iHhWYA6_0Nm13O_600x450.jpg",
-        "https://images.craigslist.org/00y0y_j6AC5OPP16L_0Nm13O_600x450.jpg"
-      ],
-      "digRating": "Worth a Look",
-      "ratingReasons": [
-        "24 photos",
-        "collectibles, vehicles and kitchen in the listing"
-      ],
-      "photoKeywords": [
-        "collectibles",
-        "vehicles",
-        "kitchen",
-        "toys & games",
-        "antiques",
-        "silver",
-        "coins",
-        "dolls",
-        "christmas decor"
-      ],
-      "contentsLine": "Collectibles, vehicles, kitchen, toys & games and antiques.",
-      "lat": 33.3618814,
-      "lng": -112.1533861,
-      "approximate": true
-    },
     {
       "id": "17a6ac79e55572e4",
       "title": "Ultra Modern Furniture & Decor Mixed with Everyday Useable Household Items",
@@ -214,7 +155,7 @@
       "categories": [],
       "contactPhone": "6233290997",
       "contactUrl": "https://www.facebook.com/share/1Ps2fTuS4a/",
-      "photoCount": 32,
+      "photoCount": 77,
       "photoUrls": [
         "https://picturescdn.estatesales.net/5181924/1-1/2af2e3eb-9a76-441e-9a50-805140592dd6.jpg",
         "https://picturescdn.estatesales.net/5181924/1-1/1fd364be-44ee-4703-85c4-9975a4437c07.jpg",
@@ -231,7 +172,8 @@
       ],
       "digRating": "Worth a Look",
       "ratingReasons": [
-        "32 photos"
+        "77 photos",
+        "tools and furniture in the listing"
       ],
       "lat": 33.6617412,
       "lng": -112.2899359,
@@ -464,6 +406,66 @@
       ],
       "contentsLine": "Two table lamps sit on a paneled cabinet. A desk holds framed mountain and flower pictures and a round clock.",
       "photoRead": true
+    },
+    {
+      "id": "b1cd3861a10ab694",
+      "title": "Quilters/crafters and everything in-between!!!",
+      "company": "Amazing Finds Estate Sales",
+      "streetAddress": null,
+      "city": "Sun City West",
+      "state": "AZ",
+      "zip": "85375",
+      "addressHidden": true,
+      "sessions": [
+        {
+          "date": "2026-12-10",
+          "start": "07:00",
+          "end": "12:00"
+        },
+        {
+          "date": "2026-12-11",
+          "start": "07:00",
+          "end": "12:00"
+        },
+        {
+          "date": "2026-12-12",
+          "start": "07:00",
+          "end": "12:00"
+        }
+      ],
+      "sources": [
+        {
+          "name": "EstateSales.net",
+          "url": "https://www.estatesales.net/AZ/Sun-City-West/85375/5169495"
+        }
+      ],
+      "categories": [],
+      "contactPhone": "(623) 256-4976",
+      "contactUrl": "https://www.amazingfindsestatesales.com/",
+      "photoCount": 287,
+      "photoUrls": [
+        "https://picturescdn.estatesales.net/5169495/1-1/3e6e33e6-1f7e-4507-a9e7-95fe2084faa0.jpg",
+        "https://picturescdn.estatesales.net/5169495/1-1/bb2ec46b-027a-4195-9039-62d3877b6962.jpg",
+        "https://picturescdn.estatesales.net/5169495/1-1/739faf86-937b-4e41-8f51-64329c1e7cea.jpg",
+        "https://picturescdn.estatesales.net/5169495/1-1/e1c4e234-75a6-422d-8176-ffa912ddf897.jpg",
+        "https://picturescdn.estatesales.net/5169495/1-1/dbfb7b84-38f4-4757-b78e-716bc5ee3de6.jpg",
+        "https://picturescdn.estatesales.net/5169495/1-1/884c52cb-d476-42ea-af67-5bb7e2ff4b19.jpg",
+        "https://picturescdn.estatesales.net/5169495/1-1/deb52ebd-7f3d-4e9d-9d2e-4f46669b683f.jpg",
+        "https://picturescdn.estatesales.net/5169495/1-1/1b8101da-c742-42ac-8dd9-4bffeb6bb392.jpg",
+        "https://picturescdn.estatesales.net/5169495/1-1/ea939167-6995-43dc-bf75-0baae2558054.jpg",
+        "https://picturescdn.estatesales.net/5169495/1-1/1631fd26-11c3-4a4b-b996-d02ffd456024.jpg",
+        "https://picturescdn.estatesales.net/5169495/1-1/263d8771-c49f-4a9a-9973-c7a659b144da.jpg",
+        "https://picturescdn.estatesales.net/5169495/1-1/0bacc3f6-a85d-4008-a3c8-022c16fdde10.jpg"
+      ],
+      "digRating": "Worth a Look",
+      "ratingReasons": [
+        "287 photos",
+        "runs 3 days"
+      ],
+      "photoKeywords": [],
+      "lat": 33.6709975,
+      "lng": -112.3552134,
+      "approximate": true
     },
     {
       "id": "12973b93d83529e9",
@@ -860,7 +862,7 @@
       "categories": [],
       "contactPhone": "(623) 695-9200",
       "contactUrl": "https://openarmsestatesaleshomeservice.com/",
-      "photoCount": 208,
+      "photoCount": 205,
       "photoUrls": [
         "https://picturescdn.estatesales.net/5180976/1-1/698c781d-af03-4b87-a437-408ed8e5c8a3.jpg",
         "https://picturescdn.estatesales.net/5180976/1-1/f705ae65-bb2e-4d4d-9363-878c0615b0e1.jpg",
@@ -877,7 +879,7 @@
       ],
       "digRating": "Deep Dig",
       "ratingReasons": [
-        "208 photos",
+        "205 photos",
         "tools, furniture and collectibles in the listing",
         "runs 3 days"
       ],
@@ -1122,7 +1124,7 @@
       "categories": [],
       "contactPhone": "(480) 521-3777",
       "contactUrl": "https://www.alotsalesandauctions.com/",
-      "photoCount": 84,
+      "photoCount": 114,
       "photoUrls": [
         "https://picturescdn.estatesales.net/5183865/1-1/f1d70a2e-b13b-4a6e-8ca9-9199669c0d6d.jpg",
         "https://picturescdn.estatesales.net/5183865/1-1/2598de93-3895-4717-a763-b8de676f1c69.jpg",
@@ -1139,7 +1141,7 @@
       ],
       "digRating": "Worth a Look",
       "ratingReasons": [
-        "84 photos",
+        "114 photos",
         "jewelry, clothing and electronics in the listing",
         "runs 4 days"
       ],
@@ -1308,7 +1310,7 @@
       ],
       "contactPhone": "(480) 215-9409",
       "contactUrl": "http://www.radiantestatesales.com",
-      "photoCount": 1514,
+      "photoCount": 1592,
       "photoUrls": [
         "https://picturescdn.estatesales.net/5170668/1-1/c751e789-f325-424e-a317-21625c23121e.jpg",
         "https://picturescdn.estatesales.net/5170668/1-1/5b7fd472-3f50-4dc1-8b3a-42b4d1c1ee51.jpg",
@@ -1325,7 +1327,7 @@
       ],
       "digRating": "Deep Dig",
       "ratingReasons": [
-        "1514 photos",
+        "1592 photos",
         "tools, furniture and vinyl & records in the listing",
         "runs 3 days"
       ],
@@ -1385,18 +1387,18 @@
       "contactUrl": "http://www.fullhouseestatesales.net",
       "photoCount": 141,
       "photoUrls": [
+        "https://picturescdn.estatesales.net/5157996/1-1/3e19ddde-dde2-4bfc-9e75-99c6bcb2e52a.jpg",
+        "https://picturescdn.estatesales.net/5157996/1-1/9621f081-daf7-4443-a26f-a5ba6092a096.jpg",
+        "https://picturescdn.estatesales.net/5157996/1-1/d46f4621-9d09-4bae-a612-48b10a687d00.jpg",
+        "https://picturescdn.estatesales.net/5157996/1-1/2eadc81c-bec4-4ed2-852b-d7eab6101424.jpg",
+        "https://picturescdn.estatesales.net/5157996/1-1/a1424ffd-f955-4746-a971-37d93a9f487d.jpg",
         "https://picturescdn.estatesales.net/5157996/1-1/d3cd8b6a-1586-4400-bf27-d48796191b16.jpg",
         "https://picturescdn.estatesales.net/5157996/1-1/554e8c36-c748-4e76-87d9-c075214cb9af.jpg",
         "https://picturescdn.estatesales.net/5157996/1-1/44dcaa6c-e77d-4c15-a54a-3366c4fbc0e9.jpg",
         "https://picturescdn.estatesales.net/5157996/1-1/439727ef-5083-465f-81fb-73a5f2faeaa6.jpg",
-        "https://picturescdn.estatesales.net/5157996/1-1/a1424ffd-f955-4746-a971-37d93a9f487d.jpg",
         "https://picturescdn.estatesales.net/5157996/1-1/84b81c63-a10d-4906-96d0-cbdadaff8031.jpg",
         "https://picturescdn.estatesales.net/5157996/1-1/84c1f5f5-ccf8-4ce1-a38a-7ff1ed3e428e.jpg",
-        "https://picturescdn.estatesales.net/5157996/1-1/679279f8-f13c-4369-ad65-79e0d9a8c8ec.jpg",
-        "https://picturescdn.estatesales.net/5157996/1-1/590e6aba-aa67-4232-adcb-a62b078e9db1.jpg",
-        "https://picturescdn.estatesales.net/5157996/1-1/7baad7ae-211e-46e5-bf29-5c1e94ffba0b.jpg",
-        "https://picturescdn.estatesales.net/5157996/1-1/1aa769e0-d890-4aa8-8b92-2c3a7f32745e.jpg",
-        "https://picturescdn.estatesales.net/5157996/1-1/83dc932f-a0a0-4a16-894c-5f034b699fd1.jpg"
+        "https://picturescdn.estatesales.net/5157996/1-1/679279f8-f13c-4369-ad65-79e0d9a8c8ec.jpg"
       ],
       "digRating": "Worth a Look",
       "ratingReasons": [
@@ -1409,10 +1411,14 @@
         "vinyl & records",
         "collectibles",
         "books",
+        "toys & games",
+        "china",
         "antiques",
-        "mid-century"
+        "mid-century",
+        "rugs",
+        "patio furniture"
       ],
-      "contentsLine": "Furniture, vinyl & records, collectibles, books and antiques.",
+      "contentsLine": "Furniture, vinyl & records, collectibles, books and toys & games.",
       "lat": 33.5530221,
       "lng": -111.9622767,
       "approximate": true
@@ -1693,24 +1699,24 @@
       "categories": [],
       "contactPhone": "(480) 720-7310",
       "contactUrl": "http://www.bluebarnestatesales.com",
-      "photoCount": 17,
+      "photoCount": 47,
       "photoUrls": [
         "https://picturescdn.estatesales.net/5142696/1-1/1a03a0ee-b8c3-48c1-8ff6-eb08503ed20f.jpg",
         "https://picturescdn.estatesales.net/5142696/1-1/7599a882-a185-4d10-82b0-a3a051eb67ff.jpg",
         "https://picturescdn.estatesales.net/5142696/1-1/f25c1d18-78c1-4f1f-9130-05ffbbf8b389.jpg",
         "https://picturescdn.estatesales.net/5142696/1-1/678b253e-15e9-4aec-ba11-392c7bfe2a97.jpg",
+        "https://picturescdn.estatesales.net/5142696/1-1/a3bc0264-e42d-4095-b228-ae87d869132d.jpg",
         "https://picturescdn.estatesales.net/5142696/1-1/d290bb1c-2507-48ca-a15c-6748680eb01b.jpg",
         "https://picturescdn.estatesales.net/5142696/1-1/3d0b50b7-747b-44d4-8c59-d843755df09e.jpg",
         "https://picturescdn.estatesales.net/5142696/1-1/627b49d5-2ee1-4512-9a89-29aaf283495d.jpg",
-        "https://picturescdn.estatesales.net/5142696/1-1/cc388867-9697-4b92-b3e7-e19d042e39fc.jpg",
+        "https://picturescdn.estatesales.net/5142696/2-1/864fa5e1-bcde-4b1f-bbce-41c623cfa0f3.jpg",
         "https://picturescdn.estatesales.net/5142696/1-1/25b349c8-4c20-4dd1-ab7e-9362b3a58aad.jpg",
         "https://picturescdn.estatesales.net/5142696/1-1/0725fe10-e6a0-4ac6-b6a7-54008bcfafb1.jpg",
-        "https://picturescdn.estatesales.net/5142696/1-1/d5f258c1-eba2-46d9-9d99-f95f2cabefdc.jpg",
-        "https://picturescdn.estatesales.net/5142696/1-1/51bf43da-f596-4aba-b353-78b90b469087.jpg"
+        "https://picturescdn.estatesales.net/5142696/1-1/d5f258c1-eba2-46d9-9d99-f95f2cabefdc.jpg"
       ],
       "digRating": "Worth a Look",
       "ratingReasons": [
-        "17 photos",
+        "47 photos",
         "furniture, vinyl & records and collectibles in the listing",
         "runs 3 days"
       ],
@@ -1719,14 +1725,14 @@
         "vinyl & records",
         "collectibles",
         "kitchen",
+        "books",
         "art",
         "electronics",
         "toys & games",
         "antiques",
-        "mid-century",
-        "pianos"
+        "mid-century"
       ],
-      "contentsLine": "Furniture, vinyl & records, collectibles, kitchen and art.",
+      "contentsLine": "Furniture, vinyl & records, collectibles, kitchen and books.",
       "lat": 33.3255635,
       "lng": -111.875376,
       "approximate": true
@@ -2174,7 +2180,7 @@
       ],
       "categories": [],
       "contactPhone": "4807764466",
-      "photoCount": 41,
+      "photoCount": 50,
       "photoUrls": [
         "https://picturescdn.estatesales.net/5183952/1-1/b19a39ef-80ab-4f78-a922-b67d502f5b65.jpg",
         "https://picturescdn.estatesales.net/5183952/1-1/6bb29ebd-c7c9-4ac5-b5a5-0da853b37d58.jpg",
@@ -2191,7 +2197,7 @@
       ],
       "digRating": "Worth a Look",
       "ratingReasons": [
-        "41 photos",
+        "50 photos",
         "runs 3 days"
       ],
       "photoKeywords": [],
@@ -2353,13 +2359,37 @@
       "categories": [],
       "contactPhone": "(480) 486-0606",
       "contactUrl": "http://www.freshstartestatesale.com",
-      "photoCount": 0,
-      "digRating": "Slim Pickings",
-      "ratingReasons": [
-        "no photos in the listing",
-        "few details in the listing"
+      "photoCount": 218,
+      "photoUrls": [
+        "https://picturescdn.estatesales.net/5161464/1-1/53431d43-0205-4b58-854e-6561afb478c9.jpg",
+        "https://picturescdn.estatesales.net/5161464/1-1/3c5cf75b-e0af-45a0-9d71-7b152e97738c.jpg",
+        "https://picturescdn.estatesales.net/5161464/1-1/d9b61ea3-aa1f-4ec1-9ca8-973c9b128c38.jpg",
+        "https://picturescdn.estatesales.net/5161464/1-1/3de299cc-eddd-4cbc-825f-369a9323d76f.jpg",
+        "https://picturescdn.estatesales.net/5161464/1-1/878aa0b7-85c2-4a59-8ed9-18ed7a5ec7d5.jpg",
+        "https://picturescdn.estatesales.net/5161464/1-1/f6154578-3f30-4564-93ec-5e744d40f147.jpg",
+        "https://picturescdn.estatesales.net/5161464/1-1/e2bede55-1770-46ee-8af3-0a6eed9d076a.jpg",
+        "https://picturescdn.estatesales.net/5161464/1-1/9c199e18-9c0e-450b-9611-b8169dd019e0.jpg",
+        "https://picturescdn.estatesales.net/5161464/1-1/6466c40d-05e3-406a-90cd-f31c41404786.jpg",
+        "https://picturescdn.estatesales.net/5161464/1-1/83c064c0-ef9d-4e7b-aad9-b2963e04ac87.jpg",
+        "https://picturescdn.estatesales.net/5161464/1-1/ce34b06f-26de-44cb-af7a-b590a88b8e5b.jpg",
+        "https://picturescdn.estatesales.net/5161464/1-1/58eec4f3-c8cf-40a5-820c-4cb685ce86f9.jpg"
       ],
-      "photoKeywords": [],
+      "digRating": "Worth a Look",
+      "ratingReasons": [
+        "218 photos",
+        "furniture, kitchen and clothing in the listing"
+      ],
+      "photoKeywords": [
+        "furniture",
+        "kitchen",
+        "clothing",
+        "art",
+        "electronics",
+        "lamps",
+        "mirrors",
+        "cameras"
+      ],
+      "contentsLine": "Furniture, kitchen, clothing, art and electronics.",
       "lat": 33.5865332,
       "lng": -111.8191136,
       "approximate": true
