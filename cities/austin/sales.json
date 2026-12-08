@@ -1,9 +1,9 @@
 {
-  "asOf": "2026-12-07",
-  "collectedAt": "2026-12-08T00:18:21.240Z",
+  "asOf": "2026-12-08",
+  "collectedAt": "2026-12-08T22:14:39.109Z",
   "window": {
-    "start": "2026-12-07",
-    "end": "2026-12-20",
+    "start": "2026-12-08",
+    "end": "2026-12-21",
     "timeZone": "America/Chicago"
   },
   "area": {
@@ -14,21 +14,21 @@
   "coverage": {
     "EstateSales.net": {
       "status": "reached",
-      "detail": "Read the public sale sitemap. Checked 40/40 local candidate details.",
-      "candidates": 22,
-      "included": 19
+      "detail": "Read the public sale sitemap. Checked 43/43 local candidate details.",
+      "candidates": 24,
+      "included": 20
     },
     "EstateSales.org": {
       "status": "reached",
-      "detail": "Read 10 Austin directory cards over 1 pages. Checked 0/0 in-person local candidate details.",
-      "candidates": 0,
-      "included": 0
+      "detail": "Read 12 Austin directory cards over 1 pages. Checked 2/2 in-person local candidate details.",
+      "candidates": 2,
+      "included": 1
     },
     "Craigslist Austin": {
       "status": "reached",
-      "detail": "6 directory listings discovered; 1 in-window estate listings before radius filtering",
-      "candidates": 1,
-      "included": 1
+      "detail": "9 directory listings discovered; 2 in-window estate listings before radius filtering",
+      "candidates": 2,
+      "included": 2
     },
     "GSALR.com": {
       "status": "partial",
@@ -38,16 +38,85 @@
     }
   },
   "counts": {
-    "candidates": 23,
-    "listings": 20,
-    "sales": 20,
+    "candidates": 28,
+    "listings": 23,
+    "sales": 23,
     "duplicates": 0,
-    "outsideRadius": 3,
+    "outsideRadius": 4,
     "unlocatedListings": 0
   },
   "unlocated": [],
   "geocodingNotes": [],
   "sales": [
+    {
+      "id": "0018bda0d022a209",
+      "title": "FLASH WHOLE HOME SALE Restoration Hardware,Kitchen/Bathroom,Original Artwork,Mens Designer clothes",
+      "company": null,
+      "streetAddress": "14610 Ryder Gray Dr",
+      "city": "Austin",
+      "state": "TX",
+      "zip": "78738",
+      "addressHidden": false,
+      "sessions": [
+        {
+          "date": "2026-12-08",
+          "start": "09:00",
+          "end": "23:45"
+        },
+        {
+          "date": "2026-12-09",
+          "start": "05:00",
+          "end": "10:30"
+        }
+      ],
+      "sources": [
+        {
+          "name": "EstateSales.net",
+          "url": "https://www.estatesales.net/TX/Austin/78738/5186448"
+        }
+      ],
+      "categories": [
+        "furniture",
+        "kitchen",
+        "clothing",
+        "art"
+      ],
+      "contactPhone": "7372682355",
+      "photoCount": 50,
+      "photoUrls": [
+        "https://picturescdn.estatesales.net/5186448/1-1/713bdd8c-71b0-48e6-abb0-c8b352e0ae0b.jpg",
+        "https://picturescdn.estatesales.net/5186448/1-1/84f65793-3976-45f2-9784-e39eaaf7103f.jpg",
+        "https://picturescdn.estatesales.net/5186448/1-1/8d6d51c8-643e-41cd-86f7-657708e75b61.jpg",
+        "https://picturescdn.estatesales.net/5186448/1-1/187ff4e0-aa3f-4269-823b-47083cf0cc29.jpg",
+        "https://picturescdn.estatesales.net/5186448/1-1/b6e0e40b-026c-416e-8559-dab30a4148a6.jpg",
+        "https://picturescdn.estatesales.net/5186448/1-1/43e41100-a260-460d-8768-4f323446e461.jpg",
+        "https://picturescdn.estatesales.net/5186448/1-1/98d7d4e2-180a-469b-8733-378bb866ef06.jpg",
+        "https://picturescdn.estatesales.net/5186448/1-1/a3ff5216-e8b7-43dc-9012-c7c66366ec06.jpg",
+        "https://picturescdn.estatesales.net/5186448/1-1/cb5aafe1-fd18-478c-a125-1f01ebc60c90.jpg",
+        "https://picturescdn.estatesales.net/5186448/1-1/7849fe3f-0349-40e7-b744-b91107176a9a.jpg",
+        "https://picturescdn.estatesales.net/5186448/1-1/c4f563a9-f744-465e-a127-4fdd07ae1083.jpg",
+        "https://picturescdn.estatesales.net/5186448/1-1/b92f5dc6-ecde-443e-9586-38f12b19faeb.jpg"
+      ],
+      "digRating": "Worth a Look",
+      "ratingReasons": [
+        "50 photos",
+        "furniture, collectibles and kitchen in the listing"
+      ],
+      "photoKeywords": [
+        "furniture",
+        "collectibles",
+        "kitchen",
+        "clothing",
+        "art",
+        "antiques",
+        "rugs",
+        "lamps"
+      ],
+      "contentsLine": "Furniture, collectibles, kitchen, clothing and art.",
+      "lat": 30.314196,
+      "lng": -97.970176,
+      "approximate": false
+    },
     {
       "id": "642d0aebd3edf1ed",
       "title": "Private Furniture Sale / Furniture and Interiors",
@@ -128,11 +197,11 @@
       "id": "5e7c92748ed4a8f6",
       "title": "Pflugerville Sale! Tons of Christmas Village, Peanuts, Tom Clark Gnomes, and more!",
       "company": "Aloe Vera Estate Sales",
-      "streetAddress": null,
+      "streetAddress": "19624 Sangremon Way",
       "city": "Pflugerville",
       "state": "TX",
       "zip": "78660",
-      "addressHidden": true,
+      "addressHidden": false,
       "sessions": [
         {
           "date": "2026-12-09",
@@ -164,7 +233,7 @@
       "categories": [],
       "contactPhone": "(512) 919-0233",
       "contactUrl": "https://aloeveraestatesales.com/",
-      "photoCount": 504,
+      "photoCount": 503,
       "photoUrls": [
         "https://picturescdn.estatesales.net/5184015/1-1/9bade7ea-1f8f-4f63-9ece-c7973f94acbb.jpg",
         "https://picturescdn.estatesales.net/5184015/1-1/e1cd12b3-ac56-4efa-b444-e83d81eceb8f.jpg",
@@ -181,7 +250,7 @@
       ],
       "digRating": "Deep Dig",
       "ratingReasons": [
-        "504 photos",
+        "503 photos",
         "tools, furniture and collectibles in the listing",
         "runs 4 days"
       ],
@@ -196,9 +265,9 @@
         "christmas decor"
       ],
       "contentsLine": "Tools, furniture, collectibles, kitchen and art.",
-      "lat": 30.4415884,
-      "lng": -97.6096771,
-      "approximate": true
+      "lat": 30.466745,
+      "lng": -97.571699,
+      "approximate": false
     },
     {
       "id": "065bdbecd973aa9e",
@@ -240,7 +309,7 @@
       "categories": [],
       "contactPhone": "(512) 786-1926",
       "contactUrl": "http://www.unityestateservices.com",
-      "photoCount": 280,
+      "photoCount": 322,
       "photoUrls": [
         "https://picturescdn.estatesales.net/5172288/1-1/f19af3cc-188b-44f9-8d34-8311b1f7d40b.jpg",
         "https://picturescdn.estatesales.net/5172288/1-1/1345798e-ddea-4c4e-bb62-fcdd1050331f.jpg",
@@ -257,23 +326,23 @@
       ],
       "digRating": "Deep Dig",
       "ratingReasons": [
-        "280 photos",
-        "tools, furniture and collectibles in the listing",
+        "322 photos",
+        "tools, furniture and jewelry in the listing",
         "runs 4 days"
       ],
       "photoKeywords": [
         "tools",
         "furniture",
+        "jewelry",
         "collectibles",
         "art",
         "electronics",
         "china",
         "crystal",
         "mid-century",
-        "lamps",
-        "christmas decor"
+        "lamps"
       ],
-      "contentsLine": "Tools, furniture, collectibles, art and electronics.",
+      "contentsLine": "Tools, furniture, jewelry, collectibles and art.",
       "lat": 30.3813323,
       "lng": -97.7080251,
       "approximate": true
@@ -382,17 +451,40 @@
       "categories": [],
       "contactPhone": "(512) 983-6142",
       "contactUrl": "http://www.rememberwhentx.com",
-      "photoCount": 1,
+      "photoCount": 422,
       "photoUrls": [
-        "https://picturescdn.estatesales.net/5184792/1-1/272ab403-269d-4233-85e1-dae29d0864f0.jpg"
+        "https://picturescdn.estatesales.net/5184792/1-1/272ab403-269d-4233-85e1-dae29d0864f0.jpg",
+        "https://picturescdn.estatesales.net/5184792/1-1/1744d9f0-4e8c-4d43-bdf8-353de7cdbdd9.jpg",
+        "https://picturescdn.estatesales.net/5184792/1-1/47a554ce-0952-42c5-a40c-04d9eb3f0253.jpg",
+        "https://picturescdn.estatesales.net/5184792/1-1/d6e512f5-e18b-421e-88ac-d1fd1dab26a5.jpg",
+        "https://picturescdn.estatesales.net/5184792/1-1/4ca69b51-973a-4c02-9a36-bc0f804bf333.jpg",
+        "https://picturescdn.estatesales.net/5184792/1-1/119de69c-c93a-499a-b046-2bc27a122497.jpg",
+        "https://picturescdn.estatesales.net/5184792/1-1/648b02a6-c2ef-4a67-8672-c2f1f7fc0708.jpg",
+        "https://picturescdn.estatesales.net/5184792/1-1/5fcb9d84-5a73-415e-9f80-286030a997d5.jpg",
+        "https://picturescdn.estatesales.net/5184792/1-1/166d8333-2c77-46ed-abd5-13685a0ccfde.jpg",
+        "https://picturescdn.estatesales.net/5184792/1-1/53354d0c-c415-4362-b70d-49da83bab60c.jpg",
+        "https://picturescdn.estatesales.net/5184792/1-1/5a46cfd6-9471-4753-828d-c6f7915fca7a.jpg",
+        "https://picturescdn.estatesales.net/5184792/1-1/b2387288-51f6-4a2f-a2aa-9b1d07ad6dc1.jpg"
       ],
-      "digRating": "Slim Pickings",
+      "digRating": "Deep Dig",
       "ratingReasons": [
-        "runs 3 days",
-        "only 1 photo",
-        "few details in the listing"
+        "422 photos",
+        "tools, furniture and vehicles in the listing",
+        "runs 3 days"
       ],
-      "photoKeywords": [],
+      "photoKeywords": [
+        "tools",
+        "furniture",
+        "vehicles",
+        "kitchen",
+        "clothing",
+        "books",
+        "art",
+        "electronics",
+        "toys & games",
+        "rugs"
+      ],
+      "contentsLine": "Tools, furniture, vehicles, kitchen and clothing.",
       "lat": 30.3222519,
       "lng": -97.9716074,
       "approximate": true
@@ -513,7 +605,7 @@
       ],
       "contactPhone": "(814) 441-5701",
       "contactUrl": "https://nostalgiaamericana.net/",
-      "photoCount": 268,
+      "photoCount": 271,
       "photoUrls": [
         "https://picturescdn.estatesales.net/5172906/2-1/f56d6892-07c2-4a34-a131-488460e67099.jpg",
         "https://picturescdn.estatesales.net/5172906/1-1/8f8b8e3c-7dc0-4cbc-bb70-8f403427a910.jpg",
@@ -530,7 +622,7 @@
       ],
       "digRating": "Deep Dig",
       "ratingReasons": [
-        "268 photos",
+        "271 photos",
         "furniture, vinyl & records and jewelry in the listing",
         "runs 4 days"
       ],
@@ -542,6 +634,7 @@
         "clothing",
         "books",
         "art",
+        "electronics",
         "mid-century",
         "watches"
       ],
@@ -549,6 +642,61 @@
       "lat": 30.425422,
       "lng": -97.7991759,
       "approximate": true
+    },
+    {
+      "id": "42552e4f174bbdfc",
+      "title": "A Woodworker’s Paradise & a Book Lover’s Dream | Round Rock Estate Sale",
+      "company": null,
+      "streetAddress": "4182 Kingsley Ave",
+      "city": "Round Rock",
+      "state": "TX",
+      "zip": null,
+      "addressHidden": false,
+      "sessions": [
+        {
+          "date": "2026-12-10",
+          "start": "13:00",
+          "end": null
+        }
+      ],
+      "sources": [
+        {
+          "name": "Craigslist Austin",
+          "url": "https://www.craigslist.org/view/d/round-rock-woodworkers-paradise-book/ay1qbPKKd43izRNHr3Y9ew"
+        }
+      ],
+      "categories": [
+        "books"
+      ],
+      "photoCount": 12,
+      "photoUrls": [
+        "https://images.craigslist.org/00B0B_9kRtqSe0bPY_0t20CI_600x450.jpg",
+        "https://images.craigslist.org/00Q0Q_ca8ucSyyald_0t20CI_600x450.jpg",
+        "https://images.craigslist.org/00H0H_hrXmaX7EAAJ_0t20CI_600x450.jpg",
+        "https://images.craigslist.org/00j0j_i5jFX9pRyP3_0CI0t2_600x450.jpg",
+        "https://images.craigslist.org/00f0f_kTnv3FlDd2f_0t20CI_600x450.jpg",
+        "https://images.craigslist.org/00e0e_lUiR4WFbUik_0t20CI_600x450.jpg",
+        "https://images.craigslist.org/00A0A_4zV777tLYAg_0CI0t2_600x450.jpg",
+        "https://images.craigslist.org/00101_fDNIBCyZu8F_0CI0t2_600x450.jpg",
+        "https://images.craigslist.org/00X0X_6PYkXQF3RsI_0t20CI_600x450.jpg",
+        "https://images.craigslist.org/00a0a_ePRVYhm7dHL_0t20CI_600x450.jpg",
+        "https://images.craigslist.org/01414_hbb9N39zyza_0CI0t2_600x450.jpg",
+        "https://images.craigslist.org/00U0U_4Y0DxroaayM_0t20CI_600x450.jpg"
+      ],
+      "digRating": "Worth a Look",
+      "ratingReasons": [
+        "12 photos",
+        "tools, furniture and books in the listing"
+      ],
+      "photoKeywords": [
+        "tools",
+        "furniture",
+        "books"
+      ],
+      "contentsLine": "Tools, furniture and books.",
+      "lat": 30.5692707,
+      "lng": -97.7450277,
+      "approximate": false
     },
     {
       "id": "edc900ce07c20f80",
@@ -588,7 +736,7 @@
       ],
       "contactPhone": "(512) 991-1877",
       "contactUrl": "http://www.heirloomharvesters.com",
-      "photoCount": 457,
+      "photoCount": 455,
       "photoUrls": [
         "https://picturescdn.estatesales.net/5182617/1-1/fcc0fb22-2453-4e0c-908e-b2a3716d44a5.jpg",
         "https://picturescdn.estatesales.net/5182617/1-1/5f07774a-4426-4eef-8adc-853fbc021159.jpg",
@@ -605,7 +753,7 @@
       ],
       "digRating": "Deep Dig",
       "ratingReasons": [
-        "457 photos",
+        "455 photos",
         "tools, jewelry and collectibles in the listing",
         "runs 3 days"
       ],
@@ -664,9 +812,10 @@
       ],
       "contactPhone": "(512) 576-8062",
       "contactUrl": "https://simplyfelicia.com/",
-      "photoCount": 192,
+      "photoCount": 201,
       "photoUrls": [
-        "https://picturescdn.estatesales.net/5174907/1-1/29fe36c8-57ac-407a-afdc-1fd5184597af.jpg",
+        "https://picturescdn.estatesales.net/5174907/1-1/d05c8425-08b7-4fc7-9ce3-b8e0adac1165.jpg",
+        "https://picturescdn.estatesales.net/5174907/1-1/d3309950-9ab0-4fdd-86a4-15dad039e5ee.jpg",
         "https://picturescdn.estatesales.net/5174907/1-1/1449002c-4e6d-4080-9e73-c26e91821779.jpg",
         "https://picturescdn.estatesales.net/5174907/1-1/907a6792-8065-4275-8da3-3ef2afc9f5b5.jpg",
         "https://picturescdn.estatesales.net/5174907/1-1/a0f90ff7-c169-472e-b875-9be2431ac247.jpg",
@@ -676,12 +825,11 @@
         "https://picturescdn.estatesales.net/5174907/1-1/fdad6f83-e270-4be9-ae85-8dfa665511f0.jpg",
         "https://picturescdn.estatesales.net/5174907/1-1/e53af5f9-0ccf-4075-a27e-bc6507ba8c67.jpg",
         "https://picturescdn.estatesales.net/5174907/1-1/45f52b75-5953-4bae-8b20-a2c517578df4.jpg",
-        "https://picturescdn.estatesales.net/5174907/1-1/fea2f67a-565f-4eba-9818-1f8f72dd8bbc.jpg",
-        "https://picturescdn.estatesales.net/5174907/1-1/6c2e0bd9-a642-4cfd-ad8c-d9d692f80923.jpg"
+        "https://picturescdn.estatesales.net/5174907/1-1/fea2f67a-565f-4eba-9818-1f8f72dd8bbc.jpg"
       ],
       "digRating": "Deep Dig",
       "ratingReasons": [
-        "192 photos",
+        "201 photos",
         "furniture, jewelry and collectibles in the listing",
         "runs 3 days"
       ],
@@ -689,9 +837,15 @@
         "furniture",
         "jewelry",
         "collectibles",
-        "art"
+        "clothing",
+        "books",
+        "art",
+        "china",
+        "rugs",
+        "lamps",
+        "comics"
       ],
-      "contentsLine": "Furniture, jewelry, collectibles and art.",
+      "contentsLine": "Furniture, jewelry, collectibles, clothing and books.",
       "lat": 30.2096979,
       "lng": -97.9331525,
       "approximate": true
@@ -734,7 +888,7 @@
       ],
       "contactPhone": "(512) 501-4098",
       "contactUrl": "https://goldenticketestatesales.com/",
-      "photoCount": 50,
+      "photoCount": 59,
       "photoUrls": [
         "https://picturescdn.estatesales.net/5184387/1-1/ce0e7718-bb88-49a9-b840-b4adf933485f.jpg",
         "https://picturescdn.estatesales.net/5184387/1-1/5ca0751a-dc11-4c21-a34e-4cddffb17176.jpg",
@@ -751,7 +905,7 @@
       ],
       "digRating": "Worth a Look",
       "ratingReasons": [
-        "50 photos",
+        "59 photos",
         "collectibles, vehicles and books in the listing",
         "runs 3 days"
       ],
@@ -822,7 +976,7 @@
     },
     {
       "id": "7b0973f37d037bc7",
-      "title": "Downsizing Sale in Westlake!",
+      "title": "Downsizing Sale in Westlake - Honda Accord, MCM Furniture and More!",
       "company": "Burgess Estate Sales",
       "streetAddress": null,
       "city": "Austin",
@@ -852,27 +1006,29 @@
           "url": "https://www.estatesales.net/TX/Austin/78746/5183472"
         }
       ],
-      "categories": [],
+      "categories": [
+        "furniture"
+      ],
       "contactPhone": "5126493584",
       "contactUrl": "https://www.burgess-estate-sales.com/",
-      "photoCount": 65,
+      "photoCount": 76,
       "photoUrls": [
+        "https://picturescdn.estatesales.net/5183472/1-1/ddfff0d8-27ee-40a7-b93b-f0356b17b3b7.jpg",
+        "https://picturescdn.estatesales.net/5183472/1-1/4578bd66-e346-4602-ac13-b59e1079b064.jpg",
+        "https://picturescdn.estatesales.net/5183472/1-1/5f8551f8-0d09-44bf-b7ad-16df149d4ec6.jpg",
+        "https://picturescdn.estatesales.net/5183472/1-1/93d31290-b052-4124-a6a6-563d3ca874eb.jpg",
+        "https://picturescdn.estatesales.net/5183472/1-1/8d663f85-c34b-483d-a07b-40d486f31d64.jpg",
+        "https://picturescdn.estatesales.net/5183472/1-1/c3215b4e-90d6-43b7-a1f7-8431b214916c.jpg",
+        "https://picturescdn.estatesales.net/5183472/1-1/3a31b6cd-a529-4377-807f-83ca105ced32.jpg",
+        "https://picturescdn.estatesales.net/5183472/1-1/2b82f8f6-a80a-4f25-89c6-a470df1957fa.jpg",
+        "https://picturescdn.estatesales.net/5183472/1-1/64fd1c2d-65a6-4ded-9a1b-0fa6a83f2c5d.jpg",
         "https://picturescdn.estatesales.net/5183472/1-1/bfd6c1ee-e40a-4a29-988e-f232495b8576.jpg",
         "https://picturescdn.estatesales.net/5183472/1-1/ec7ee55d-83cd-4515-8623-09b4ed85b812.jpg",
-        "https://picturescdn.estatesales.net/5183472/1-1/e3c7d095-e04a-4023-a7c7-a3bee7939406.jpg",
-        "https://picturescdn.estatesales.net/5183472/1-1/1dc90176-ce1a-4765-9b0d-6361fcb47adb.jpg",
-        "https://picturescdn.estatesales.net/5183472/1-1/641e8da8-21f6-4a69-bc23-b85b08bf77e1.jpg",
-        "https://picturescdn.estatesales.net/5183472/1-1/5f9342ee-a515-4419-9dcc-3bc94c3d2a2e.jpg",
-        "https://picturescdn.estatesales.net/5183472/1-1/d5e29026-f8ab-4b1c-ac62-8ff15c9b2d61.jpg",
-        "https://picturescdn.estatesales.net/5183472/1-1/e2d4b57c-30f3-4b9a-b088-7d38e02d421e.jpg",
-        "https://picturescdn.estatesales.net/5183472/1-1/8b124392-b209-4f32-8f75-efe1e80456e5.jpg",
-        "https://picturescdn.estatesales.net/5183472/1-1/adbcc1e2-d9e7-4444-85e7-853a281a3c9e.jpg",
-        "https://picturescdn.estatesales.net/5183472/1-1/928f8806-1dee-41aa-a46d-dd64dd1937ae.jpg",
-        "https://picturescdn.estatesales.net/5183472/1-1/6cbc5005-1b9a-4de3-9ae8-9dd67dbb0878.jpg"
+        "https://picturescdn.estatesales.net/5183472/1-1/e3c7d095-e04a-4023-a7c7-a3bee7939406.jpg"
       ],
       "digRating": "Worth a Look",
       "ratingReasons": [
-        "65 photos",
+        "76 photos",
         "tools, furniture and collectibles in the listing",
         "runs 3 days"
       ],
@@ -1219,6 +1375,60 @@
       ],
       "contentsLine": "A blue and teal striped blanket covers a white bed beside a nightstand, a low bookcase and a tall floor lamp.",
       "photoRead": true
+    },
+    {
+      "id": "8037c36e3b79d253",
+      "title": "EAST AUSTIN Garage and Driveway Bonanza!",
+      "company": null,
+      "streetAddress": null,
+      "city": "Austin",
+      "state": "TX",
+      "zip": "78702",
+      "addressHidden": true,
+      "sessions": [
+        {
+          "date": "2026-12-12",
+          "start": "10:00",
+          "end": "14:00"
+        }
+      ],
+      "sources": [
+        {
+          "name": "EstateSales.org",
+          "url": "https://estatesales.org/estate-sales/tx/austin/78702/east-austin-garage-and-driveway-2477438"
+        }
+      ],
+      "categories": [],
+      "photoCount": 11,
+      "photoUrls": [
+        "https://eso-cdn.tlcdn.workers.dev/s-2477438-8mx1dndlxsf5hcan.jpg",
+        "https://eso-cdn.tlcdn.workers.dev/s-2477438-336hk0cvrrr95g2z.jpg",
+        "https://eso-cdn.tlcdn.workers.dev/s-2477438-l2knddjg5dr9kwbw.jpg",
+        "https://eso-cdn.tlcdn.workers.dev/s-2477438-i0dlc1jxkrgnbm1c.jpg",
+        "https://eso-cdn.tlcdn.workers.dev/s-2477438-3f4exda2zs5uv053.jpg",
+        "https://eso-cdn.tlcdn.workers.dev/s-2477438-heshp6j5ckvl6x2x.jpg",
+        "https://eso-cdn.tlcdn.workers.dev/s-2477438-9d0gso728wlrvemw.jpg",
+        "https://eso-cdn.tlcdn.workers.dev/s-2477438-0f6m2c2ke98nv47x.jpg",
+        "https://eso-cdn.tlcdn.workers.dev/s-2477438-9sykgtz30h6uirm2.jpg",
+        "https://eso-cdn.tlcdn.workers.dev/s-2477438-4uy48hfri4mmo4b9.jpg",
+        "https://eso-cdn.tlcdn.workers.dev/s-2477438-rzpx9kduvq4pxx89.jpg"
+      ],
+      "digRating": "Worth a Look",
+      "ratingReasons": [
+        "11 photos",
+        "furniture, kitchen and clothing in the listing"
+      ],
+      "photoKeywords": [
+        "furniture",
+        "kitchen",
+        "clothing",
+        "books",
+        "christmas decor"
+      ],
+      "contentsLine": "Furniture, kitchen, clothing, books and christmas decor.",
+      "lat": 30.2681362,
+      "lng": -97.7173904,
+      "approximate": true
     },
     {
       "id": "d7e51905a9627388",

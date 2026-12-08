@@ -1,9 +1,9 @@
 {
-  "asOf": "2026-12-07",
-  "collectedAt": "2026-12-08T00:22:52.529Z",
+  "asOf": "2026-12-08",
+  "collectedAt": "2026-12-08T22:19:58.236Z",
   "window": {
-    "start": "2026-12-07",
-    "end": "2026-12-20",
+    "start": "2026-12-08",
+    "end": "2026-12-21",
     "timeZone": "America/Denver"
   },
   "area": {
@@ -14,21 +14,21 @@
   "coverage": {
     "EstateSales.net": {
       "status": "reached",
-      "detail": "Read the public sale sitemap. Checked 39/39 local candidate details.",
-      "candidates": 15,
-      "included": 15
+      "detail": "Read the public sale sitemap. Checked 42/42 local candidate details.",
+      "candidates": 17,
+      "included": 17
     },
     "EstateSales.org": {
       "status": "reached",
-      "detail": "Read 17 Denver directory cards over 1 pages. Checked 4/4 in-person local candidate details.",
-      "candidates": 4,
-      "included": 4
+      "detail": "Read 19 Denver directory cards over 1 pages. Checked 5/5 in-person local candidate details.",
+      "candidates": 5,
+      "included": 5
     },
     "Craigslist Denver": {
       "status": "reached",
-      "detail": "6 directory listings discovered; 5 in-window estate listings before radius filtering",
-      "candidates": 5,
-      "included": 3
+      "detail": "8 directory listings discovered; 6 in-window estate listings before radius filtering",
+      "candidates": 6,
+      "included": 4
     },
     "GSALR.com": {
       "status": "partial",
@@ -38,10 +38,10 @@
     }
   },
   "counts": {
-    "candidates": 24,
-    "listings": 22,
-    "sales": 18,
-    "duplicates": 4,
+    "candidates": 28,
+    "listings": 26,
+    "sales": 21,
+    "duplicates": 5,
     "outsideRadius": 1,
     "unlocatedListings": 0
   },
@@ -662,12 +662,21 @@
         "https://picturescdn.estatesales.net/5175744/1-1/07837dcc-1841-4b66-93d5-255d9583132a.jpg",
         "https://picturescdn.estatesales.net/5175744/1-1/0d34091b-7464-44d3-8b6d-9085bbb3bb07.jpg"
       ],
-      "digRating": "Worth a Look",
+      "digRating": "Deep Dig",
       "ratingReasons": [
         "352 photos",
+        "tools, furniture and kitchen in the listing",
         "runs 3 days"
       ],
-      "photoKeywords": [],
+      "photoKeywords": [
+        "tools",
+        "furniture",
+        "kitchen",
+        "clothing",
+        "books",
+        "electronics"
+      ],
+      "contentsLine": "Tools, furniture, kitchen, clothing and books.",
       "lat": 39.8116585,
       "lng": -105.1087251,
       "approximate": true
@@ -877,6 +886,82 @@
       "approximate": true
     },
     {
+      "id": "9cd7ee73b3374c60",
+      "title": "Broomfield beautiful loving home more pictures coming soon",
+      "company": "One Stop Estate Sale LLC",
+      "streetAddress": null,
+      "city": "Broomfield",
+      "state": "CO",
+      "zip": "80020",
+      "addressHidden": true,
+      "sessions": [
+        {
+          "date": "2026-12-11",
+          "start": "11:00",
+          "end": "16:00"
+        },
+        {
+          "date": "2026-12-12",
+          "start": "09:30",
+          "end": "15:00"
+        },
+        {
+          "date": "2026-12-13",
+          "start": "09:30",
+          "end": "15:00"
+        }
+      ],
+      "sources": [
+        {
+          "name": "EstateSales.org",
+          "url": "https://estatesales.org/estate-sales/co/broomfield/80020/broomfield-collectibles-and-so-much-2477372"
+        },
+        {
+          "name": "EstateSales.net",
+          "url": "https://www.estatesales.net/CO/Broomfield/80020/5186007"
+        }
+      ],
+      "categories": [],
+      "contactPhone": "(303) 523-0035",
+      "contactUrl": "https://www.onestopestatesalesllc.com/",
+      "photoCount": 306,
+      "photoUrls": [
+        "https://picturescdn.estatesales.net/5186007/1-1/1b342f76-9c77-4e2d-b550-929e721f9773.jpg",
+        "https://picturescdn.estatesales.net/5186007/1-1/ae710fe7-8f07-4f06-bf75-a9889f3ee97e.jpg",
+        "https://picturescdn.estatesales.net/5186007/1-1/771f6f31-4ab1-4adb-b2ae-7948ad82af08.jpg",
+        "https://picturescdn.estatesales.net/5186007/1-1/1ad24bba-9b87-4c2c-a24a-8d736af94b09.jpg",
+        "https://picturescdn.estatesales.net/5186007/1-1/f9a3b0a3-f41c-4da4-8929-f8591408560e.jpg",
+        "https://picturescdn.estatesales.net/5186007/1-1/55ef908f-8bd1-4c66-819d-21f4c4bb4d67.jpg",
+        "https://picturescdn.estatesales.net/5186007/1-1/3e65ca8b-1e50-41d5-b4fe-a5a9b0f78231.jpg",
+        "https://picturescdn.estatesales.net/5186007/1-1/4b98e111-749f-4f74-9a4d-de740ea960ff.jpg",
+        "https://picturescdn.estatesales.net/5186007/1-1/3e59afc0-623c-4990-9334-d0703dc11f12.jpg",
+        "https://picturescdn.estatesales.net/5186007/1-1/2f5968d4-e29a-4300-a5d3-83faea589e2e.jpg",
+        "https://picturescdn.estatesales.net/5186007/1-1/f233fc46-e188-46a3-a099-ae88863bad59.jpg",
+        "https://picturescdn.estatesales.net/5186007/1-1/0f6a959a-0c62-4b9e-b206-0ca3e0fc129a.jpg"
+      ],
+      "digRating": "Deep Dig",
+      "ratingReasons": [
+        "306 photos",
+        "tools, furniture and vinyl & records in the listing",
+        "runs 3 days"
+      ],
+      "photoKeywords": [
+        "tools",
+        "furniture",
+        "vinyl & records",
+        "jewelry",
+        "collectibles",
+        "kitchen",
+        "clothing",
+        "figurines",
+        "christmas decor"
+      ],
+      "contentsLine": "Tools, furniture, vinyl & records, jewelry and collectibles.",
+      "lat": 39.924616,
+      "lng": -105.0608115,
+      "approximate": true
+    },
+    {
       "id": "efb7ef716f2d19f0",
       "title": "Holiday Treasures & Fabulous Finds – A Five-Consignor Estate Sale in One Location!",
       "company": "Clearpath Estate Sales, LLC",
@@ -906,9 +991,10 @@
       "categories": [],
       "contactPhone": "(303) 321-2884",
       "contactUrl": "https://www.clearpathestatesales.com/",
-      "photoCount": 95,
+      "photoCount": 96,
       "photoUrls": [
-        "https://picturescdn.estatesales.net/5174253/1-1/0da76175-297b-4211-b7ee-361ea238a4d2.jpg",
+        "https://picturescdn.estatesales.net/5174253/1-1/e1203492-1afa-4977-9fbf-2d385ceee535.jpg",
+        "https://picturescdn.estatesales.net/5174253/1-1/77c64496-27dd-43c2-ab99-3c6149c84283.jpg",
         "https://picturescdn.estatesales.net/5174253/1-1/c9a8e731-3afa-4a6f-84a7-db179ae8a764.jpg",
         "https://picturescdn.estatesales.net/5174253/1-1/d162c89b-f1a1-4d82-b191-731869fc9ff2.jpg",
         "https://picturescdn.estatesales.net/5174253/1-1/9c1676c5-2c07-4a62-ab6a-4ca5d6fed1e6.jpg",
@@ -918,12 +1004,11 @@
         "https://picturescdn.estatesales.net/5174253/1-1/977699bd-6e67-4110-94ff-128332604de0.jpg",
         "https://picturescdn.estatesales.net/5174253/1-1/053dec63-6d4d-424d-93d1-04bdbbe5cdff.jpg",
         "https://picturescdn.estatesales.net/5174253/1-1/16aa4ee4-1bf9-44b5-bb6f-7403f6349464.jpg",
-        "https://picturescdn.estatesales.net/5174253/1-1/a9a35592-70d6-4667-a2c6-dde5915525e6.jpg",
-        "https://picturescdn.estatesales.net/5174253/1-1/16f35212-7ce2-4f32-a3b0-4bdb20ce61b1.jpg"
+        "https://picturescdn.estatesales.net/5174253/1-1/a9a35592-70d6-4667-a2c6-dde5915525e6.jpg"
       ],
       "digRating": "Worth a Look",
       "ratingReasons": [
-        "95 photos",
+        "96 photos",
         "tools, furniture and jewelry in the listing"
       ],
       "photoKeywords": [
@@ -1012,6 +1097,54 @@
       "photoRead": true
     },
     {
+      "id": "1b0fc0215e4847f4",
+      "title": "Southeast Denver Estate Sale | Dec. 12–13 | 9 AM–2 PM both days",
+      "company": null,
+      "streetAddress": null,
+      "city": "Denver",
+      "state": "CO",
+      "zip": null,
+      "addressHidden": true,
+      "sessions": [
+        {
+          "date": "2026-12-12",
+          "start": "09:00",
+          "end": null
+        },
+        {
+          "date": "2026-12-20",
+          "start": "09:00",
+          "end": null
+        }
+      ],
+      "sources": [
+        {
+          "name": "Craigslist Denver",
+          "url": "https://www.craigslist.org/view/d/denver-southeast-denver-estate-sale-dec/oAHtt2ujqR3w8kUxzmt1ir"
+        }
+      ],
+      "categories": [],
+      "photoCount": 2,
+      "photoUrls": [
+        "https://images.craigslist.org/00k0k_gB6xSvY8Zoo_0qY0fb_600x450.jpg",
+        "https://images.craigslist.org/00Q0Q_a85BxC1Kv0Z_0fb0qY_600x450.jpg"
+      ],
+      "digRating": "Worth a Look",
+      "ratingReasons": [
+        "tools, furniture and jewelry in the listing"
+      ],
+      "photoKeywords": [
+        "tools",
+        "furniture",
+        "jewelry",
+        "art"
+      ],
+      "contentsLine": "Tools, furniture, jewelry and art.",
+      "lat": 39.7392364,
+      "lng": -104.984862,
+      "approximate": true
+    },
+    {
       "id": "2ef371505827b1fb",
       "title": "A Little Something Fun in Lakewood - One Day Only",
       "company": "Aardvark Estate Services And Appraisals",
@@ -1043,13 +1176,13 @@
         "https://picturescdn.estatesales.net/5181516/1-1/ffc1a630-9b20-4495-b14c-7afeeaa92dbf.jpg",
         "https://picturescdn.estatesales.net/5181516/1-1/76c44953-18a7-45aa-b0ed-ff5accf7111e.jpg",
         "https://picturescdn.estatesales.net/5181516/1-1/48681ecd-234c-455b-9d3b-ff3f49e50eb9.jpg",
-        "https://picturescdn.estatesales.net/5181516/1-1/e5a4fa79-832f-4058-997c-15379ff989cf.jpg",
         "https://picturescdn.estatesales.net/5181516/1-1/cd578554-a759-4725-b6c9-267ee8cc68f9.jpg",
         "https://picturescdn.estatesales.net/5181516/1-1/28d8713a-6df0-4e0c-ad9e-7b140571c82c.jpg",
         "https://picturescdn.estatesales.net/5181516/1-1/93b0f72b-cbab-47f5-8001-ce8f3a9914ac.jpg",
         "https://picturescdn.estatesales.net/5181516/1-1/707623de-7511-45d3-894d-d41d8c387fe4.jpg",
         "https://picturescdn.estatesales.net/5181516/1-1/85c8f608-4b4d-4580-b079-abdef1c30c3f.jpg",
-        "https://picturescdn.estatesales.net/5181516/1-1/20d21f5f-2c9e-4917-aa67-492180b1595f.jpg"
+        "https://picturescdn.estatesales.net/5181516/1-1/20d21f5f-2c9e-4917-aa67-492180b1595f.jpg",
+        "https://picturescdn.estatesales.net/5181516/1-1/f45bbe68-0aa5-4158-ae2e-b7040382a2f0.jpg"
       ],
       "digRating": "Worth a Look",
       "ratingReasons": [
@@ -1143,6 +1276,79 @@
       ],
       "contentsLine": "Boxed LGB trains sit above loose cabooses and freight cars. A wooden crate holds Trains magazines.",
       "photoRead": true
+    },
+    {
+      "id": "e8da60c1c4fbeb59",
+      "title": "Parker Rugs, Decor, Asian and more Blue Moon Estate Sale",
+      "company": "Blue Moon Estate Sales",
+      "streetAddress": null,
+      "city": "Parker",
+      "state": "CO",
+      "zip": "80134",
+      "addressHidden": true,
+      "sessions": [
+        {
+          "date": "2026-12-17",
+          "start": "10:00",
+          "end": "14:00"
+        },
+        {
+          "date": "2026-12-18",
+          "start": "10:00",
+          "end": "14:00"
+        },
+        {
+          "date": "2026-12-19",
+          "start": "10:00",
+          "end": "14:00"
+        }
+      ],
+      "sources": [
+        {
+          "name": "EstateSales.net",
+          "url": "https://www.estatesales.net/CO/Parker/80134/5186172"
+        }
+      ],
+      "categories": [],
+      "contactPhone": "(303) 646-6000",
+      "contactUrl": "https://www.bluemoonestatesales.com/se-denver",
+      "photoCount": 664,
+      "photoUrls": [
+        "https://picturescdn.estatesales.net/5186172/1-1/b7609825-be8a-4068-a1cd-f4a3980ac296.jpg",
+        "https://picturescdn.estatesales.net/5186172/1-1/2ad36abe-6e49-4829-aff0-e74d95bdb485.jpg",
+        "https://picturescdn.estatesales.net/5186172/1-1/627463e8-10ed-4205-bf07-344fcecad74c.jpg",
+        "https://picturescdn.estatesales.net/5186172/1-1/763120d7-c215-4563-897b-c8d15ccf2d58.jpg",
+        "https://picturescdn.estatesales.net/5186172/1-1/91b7e98d-b449-4b43-8fa9-ed7c0e455a58.jpg",
+        "https://picturescdn.estatesales.net/5186172/1-1/9d20868e-f13b-42be-bb5b-0e9aebd16484.jpg",
+        "https://picturescdn.estatesales.net/5186172/1-1/6e167569-0648-4857-8a47-03fee91377fc.jpg",
+        "https://picturescdn.estatesales.net/5186172/1-1/c2208f84-3662-4d3b-ae1b-265a721d51da.jpg",
+        "https://picturescdn.estatesales.net/5186172/1-1/f1b334cf-4c57-4738-8d5d-a140b0223b54.jpg",
+        "https://picturescdn.estatesales.net/5186172/1-1/d535b0fe-fbf5-43ee-ab03-b8afcfbf290a.jpg",
+        "https://picturescdn.estatesales.net/5186172/1-1/fc5320da-3e3c-492c-becd-bad63238ca7f.jpg",
+        "https://picturescdn.estatesales.net/5186172/1-1/805c1494-15dc-4069-9a7b-2c04797cf405.jpg"
+      ],
+      "digRating": "Deep Dig",
+      "ratingReasons": [
+        "664 photos",
+        "tools, furniture and jewelry in the listing",
+        "runs 3 days"
+      ],
+      "photoKeywords": [
+        "tools",
+        "furniture",
+        "jewelry",
+        "collectibles",
+        "vehicles",
+        "kitchen",
+        "clothing",
+        "books",
+        "art",
+        "electronics"
+      ],
+      "contentsLine": "Tools, furniture, jewelry, collectibles and vehicles.",
+      "lat": 39.5049489,
+      "lng": -104.787509,
+      "approximate": true
     },
     {
       "id": "dda6868fcbe948d1",
