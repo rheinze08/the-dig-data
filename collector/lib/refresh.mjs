@@ -1,6 +1,7 @@
 // The daily refresh: collect every city, keep each city's streak, apply the
 // promotion rule, then rebuild cities.json and search.json.
 import {copyFile, readdir, rm} from 'node:fs/promises';
+import {isDeepStrictEqual} from 'node:util';
 import {collectionOrder, loadCities, paths, readJson, writeJson} from './config.mjs';
 import {buildIndex, buildSearch, removeEndedSales} from './publish.mjs';
 import {localDate} from './pool.mjs';
@@ -98,7 +99,7 @@ export async function refresh({home, collect = null, log = console.log, now = ()
   for (const slug of photos.changedCities) changedCities.add(slug);
   for (const slug of changedCities) await writeJson(at.feed({slug}), feeds[slug]);
   await writeJson(at.photoQueue, photos.queue);
-  if (Object.keys(photos.reads).length !== Object.keys(originalReads).length) await writeJson(at.photoReads, photos.reads);
+  if (!isDeepStrictEqual(photos.reads, originalReads)) await writeJson(at.photoReads, photos.reads);
   if (promoted.length) await writeJson(config.file, config);
   if (collect) await writeJson(at.runs, runs);
   const fallback = config.cities.find(city => city.slug === config.defaultCity);

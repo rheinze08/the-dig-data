@@ -76,6 +76,10 @@ export function buildSearch(config, feeds, generatedAt) {
       // Phase 9 search signals ride along when the feed carries them, so a
       // keyword search can match what a sale is selling. Feeds written
       // before those fields existed keep their previous search shape.
+      const aliases = Array.isArray(sale.aliases)
+        ? [...new Set(sale.aliases.filter(alias => typeof alias === 'string' && alias && alias !== sale.id))]
+        : [];
+      if (aliases.length) entry.aliases = aliases;
       if (sale.digRating) entry.digRating = sale.digRating;
       if (Number.isFinite(sale.photoCount)) entry.photoCount = sale.photoCount;
       if (Array.isArray(sale.photoKeywords) && sale.photoKeywords.length) entry.photoKeywords = sale.photoKeywords;

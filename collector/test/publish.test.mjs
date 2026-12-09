@@ -54,3 +54,15 @@ test('publicPhotoUrls keeps only http(s) address strings and never invents a lis
   assert.deepEqual(publicPhotoUrls(['https://a.example/2.jpg', 'https://a.example/1.jpg', 'https://a.example/2.jpg']),
     ['https://a.example/2.jpg', 'https://a.example/1.jpg']);
 });
+
+test('aliases reach search.json when non-empty and stay absent on single-ID sales', () => {
+  const feed = {collectedAt: '2026-12-09T15:00:00.000Z', sales: [
+    {...baseSale, id: '6110487998d2b3e8', aliases: ['73bcb5f50d091fa0', '6110487998d2b3e8', '73bcb5f50d091fa0', 'f0e9ddbc9e189764']},
+    {...baseSale, id: 'single-empty', aliases: []},
+    {...baseSale, id: 'single-none'},
+  ]};
+  const [merged, empty, none] = buildSearch(config, {houston: feed}, '2026-12-09T15:00:00.000Z').sales;
+  assert.deepEqual(merged.aliases, ['73bcb5f50d091fa0', 'f0e9ddbc9e189764']);
+  assert.equal(Object.hasOwn(empty, 'aliases'), false);
+  assert.equal(Object.hasOwn(none, 'aliases'), false);
+});

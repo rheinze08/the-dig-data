@@ -261,3 +261,67 @@ test('photo reads override all published copies, survive a failed city and expir
     await rm(dir, {recursive: true});
   }
 });
+
+test('photo read re-keys and carries over when an alias merges into an earlier primary ID', async () => {
+  const dir = await makeHome([city('houston', 'live')]);
+  try {
+    const home = dirUrl(dir);
+    const read = {
+      keywords: ['Barbie dolls', 'Christmas ornaments', 'scarves'],
+      contentsLine: 'Boxed Barbie dolls share the room with Christmas ornaments and scarves.',
+      readAt: '2026-12-08T14:00:00.000Z',
+    };
+    const writeFeed = async (date, sales) => {
+      await mkdir(join(dir, 'cities/houston'), {recursive: true});
+      await writeFile(join(dir, 'cities/houston/sales.json'), JSON.stringify({
+        asOf: date, collectedAt: `${date}T11:00:00.000Z`,
+        window: {start: date, end: date, timeZone: 'America/Chicago'}, sales,
+      }, null, 2) + '\n');
+      return true;
+    };
+    // Day 1: two separate listings, photo read exists on the .net member (alias on Day 2).
+    const base = {
+      title: "Hunter's Creek Lane Estate Sale", company: 'K. Hester Estate Sales',
+      streetAddress: "6719 Hunter's Creek Lane", city: 'Baytown', state: 'TX', zip: '77521', addressHidden: false,
+      sessions: [{date: '2026-12-10', start: '08:00', end: '17:00'}], categories: [],
+      photoUrls: ['https://photos.example/baytown.jpg'], photoKeywords: ['furniture', 'antiques', 'lamps'],
+      contentsLine: 'Furniture, antiques and lamps.', lat: 29.8, lng: -94.9, approximate: false,
+    };
+    await writeFile(join(dir, 'photo-reads.json'), JSON.stringify({'6110487998d2b3e8': read}));
+    await refresh({
+      home, log: quiet, now: () => new Date('2026-12-08T17:00:00Z'),
+      collect: () => writeFeed('2026-12-08', [
+        {...base, id: '73bcb5f50d091fa0', sources: [{name: 'EstateSales.org', url: 'https://estatesales.org/estate-sales/tx/baytown/77521/very-large-estate-sale-2476569'}]},
+        {...base, id: '6110487998d2b3e8', sources: [{name: 'EstateSales.net', url: 'https://www.estatesales.net/TX/Baytown/77521/5180571'}]},
+      ]),
+    });
+
+    // Day 2: they merge under primary ID 73bcb5f50d091fa0 with alias 6110487998d2b3e8;
+    // photo-reads.json key count stays 1, so refresh must detect the re-key and write it.
+    await refresh({
+      home, log: quiet, now: () => new Date('2026-12-09T17:00:00Z'),
+      collect: () => writeFeed('2026-12-09', [
+        {
+          ...base, id: '73bcb5f50d091fa0', aliases: ['6110487998d2b3e8', 'f0e9ddbc9e189764'],
+          sources: [
+            {name: 'EstateSales.org', url: 'https://estatesales.org/estate-sales/tx/baytown/77521/very-large-4-day-estate-2476569'},
+            {name: 'EstateSales.net', url: 'https://www.estatesales.net/TX/Baytown/77521/5180571'},
+          ],
+        },
+      ]),
+    });
+
+    for (const file of ['cities/houston/sales.json', 'sales.json', 'search.json']) {
+      const [published] = (await json(dir, file)).sales;
+      assert.equal(published.id, '73bcb5f50d091fa0');
+      assert.deepEqual(published.aliases, ['6110487998d2b3e8', 'f0e9ddbc9e189764']);
+      assert.equal(published.photoRead, true);
+      assert.deepEqual(published.photoKeywords, read.keywords);
+      assert.equal(published.contentsLine, read.contentsLine);
+    }
+    assert.deepEqual(await json(dir, 'photo-reads.json'), {'73bcb5f50d091fa0': read});
+    assert.deepEqual(await json(dir, 'collector/state/photo-queue.json'), []);
+  } finally {
+    await rm(dir, {recursive: true});
+  }
+});

@@ -2,7 +2,7 @@
 // node --test collector/test/*.test.mjs
 import assert from 'node:assert/strict';
 import {test} from 'node:test';
-import {groupSales, mergeGroup, titleSimilarity} from '../lib/pool.mjs';
+import {groupSales, listingId, mergeGroup, resolveSaleIds, sourceListingKey, titleSimilarity} from '../lib/pool.mjs';
 
 let seq = 0;
 const listing = (over = {}) => ({
@@ -396,4 +396,186 @@ test('the Blue Moon Atlanta Craigslist copy has only a city location and unparse
   const groups = groupSales([net('5174880', sale), org('2475822', sale), craigslist]);
   assert.deepEqual(groups.map(group => group.map(record => record.source.name)),
     [['EstateSales.net', 'EstateSales.org'], ['Craigslist Atlanta']]);
+});
+
+test('Atlanta Donna Davis cross-post merges across different titles and trailing company descriptors (eff8f10)', () => {
+  const sessions = december(['11', '12', '13'], '10:00', '16:00');
+  const orgListing = org('estate-sales/ga/atlanta/30350/donna-davis-estate-sales-llc-2475846', {
+    title: 'Donna Davis Estate Sales LLC presents the estate of famous author Margaret Boyles. Furniture, original art , vintage and antiques',
+    company: 'Donna Davis Estate Sales LLC, Downsizing, Senior Moves',
+    city: 'Atlanta', zip: '30350', contactPhone: '(770) 235-7638', photoCount: 15, sessions,
+  });
+  const netListing = net('GA/Atlanta/30350/5172864', {
+    title: 'Donna Davis LLC - Estate of Margaret Boyles, Paintings, Furniture, Books, Lrg Perfume Btl Coll.',
+    company: 'Donna Davis Estate Sales LLC, Downsizing and Estate Appraisal Services',
+    city: 'Atlanta', zip: '30350', contactPhone: '(770) 235-7638', photoCount: 242, sessions,
+  });
+  for (const pair of [[orgListing, netListing], [netListing, orgListing]]) {
+    const groups = groupSales(pair);
+    assert.equal(groups.length, 1);
+    const merged = mergeGroup(groups[0]);
+    assert.equal(merged.sources.length, 2);
+    assert.equal(merged.photoCount, 242);
+  }
+});
+
+test('company core strips LLC/Inc/punctuation and trailing service descriptors without collapsing distinct businesses', () => {
+  const base = {city: 'Atlanta', zip: '30350', contactPhone: '(770) 235-7638',
+    sessions: december(['11', '12', '13'], '10:00', '16:00')};
+  for (const [leftCo, rightCo] of [
+    ['Donna Davis Estate Sales LLC, Senior Moves', 'Donna Davis Estate Sales LLC, Estate Cleanouts'],
+    ['Donna Davis Estate Sales, Downsizing & Senior Moves', 'Donna Davis Estate Sales, Appraisals & Cleanouts'],
+    ['Donna Davis LLC', 'Donna Davis Estate Sales LLC, Downsizing, Senior Moves'],
+    ['Not Your Mama\'s Estate Liquidators L.l.c.', 'Not Your Mama\'s Estate Liquidators'],
+    ['Mary Monroe Ltd (moving On Estate Sale)', 'Mary Monroe Estate Sales'],
+  ]) {
+    const groups = groupSales([
+      org('core-org', {...base, title: 'Paintings, Books & Perfume Collection', company: leftCo}),
+      net('core-net', {...base, title: 'Famous Author Estate Furniture & Antiques', company: rightCo}),
+    ]);
+    assert.equal(groups.length, 1, `${leftCo} vs ${rightCo}`);
+  }
+  for (const [leftCo, rightCo] of [
+    ['Busy Bee Moving Sales', 'Busy Bees Concierge & Home Services of AZ, LLC'],
+    ['DFW Estate Liquidators', 'Estate Sales Dfw'],
+    ['Estate Liquidators Dallas - Ruth McLeod', 'Triguytreasures'],
+  ]) {
+    const groups = groupSales([
+      org('diff-org', {...base, title: 'Paintings & Books', company: leftCo}),
+      net('diff-net', {...base, title: 'Tools & Garage Workshop', company: rightCo}),
+    ]);
+    assert.equal(groups.length, 2, `${leftCo} vs ${rightCo}`);
+  }
+});
+
+test('Dec 9 must-stay-separate pairs remain separate', () => {
+  // Phoenix Sun City Amazing Finds: same site (EstateSales.net), same phone, same ZIP, identical sessions.
+  const sunCity = {title: 'Amazing Finds Estate Sales', company: 'Amazing Finds Estate Sales',
+    city: 'Sun City', zip: '85373', contactPhone: '(623) 256-4976',
+    sessions: december(['10', '11', '12'], '07:00', '12:00')};
+  assert.equal(groupSales([net('AZ/Sun-City/85373/5178798', sunCity), net('AZ/Sun-City/85373/5169489', sunCity)]).length, 2);
+
+  // Chandler The Selling Sisters: same company/phone/ZIP, different sales & sessions.
+  const sistersBase = {company: 'The Selling Sisters Estate Experts', city: 'Sun Lakes', zip: '85248',
+    contactPhone: '(480) 582-8085'};
+  const sistersA = net('AZ/Chandler/85248/5186421', {...sistersBase,
+    title: 'Designer Furniture + Brand New Kitchenaid Mixer + Sleep Number Beds + Patio Decor & more.....',
+    sessions: [{date: '2026-12-18', start: '08:30', end: '12:30'}, {date: '2026-12-19', start: '08:00', end: '12:00'}]});
+  const sistersB = net('AZ/Chandler/85248/5186409', {...sistersBase,
+    title: 'Talavera Patio Decor + Gorgeous Dining Room Furniture + Clothing & Jewelry + Collectibles',
+    sessions: [{date: '2026-12-18', start: '08:30', end: '12:30'}, {date: '2026-12-19', start: '08:30', end: null}]});
+  assert.equal(groupSales([sistersA, sistersB]).length, 2);
+  // Even across different sites, differing sessions keep them separate.
+  assert.equal(groupSales([sistersA, {...sistersB, source: {name: 'EstateSales.org', url: 'https://estatesales.org/sisters-b'}}]).length, 2);
+
+  // Southlake: different companies, phones and sessions.
+  const southlakeA = net('TX/Southlake/76092/5180856', {title: 'Southlake Estate Sale',
+    company: 'Estate Liquidators Dallas - Ruth McLeod', city: 'Southlake', zip: '76092',
+    contactPhone: '(972) 818-3000', sessions: december(['10', '11', '12'], '10:00', '17:00')});
+  const southlakeB = net('TX/Southlake/76092/5186523', {title: 'Packed Estate Sale!',
+    company: 'Triguytreasures', city: 'Southlake', zip: '76092',
+    contactPhone: '(817) 500-5831', sessions: december(['11', '12', '13', '14'], '09:00', '17:00')});
+  assert.equal(groupSales([southlakeA, southlakeB]).length, 2);
+});
+
+test('cross-site phone+sessions+company rule requires different sites, exact sessions, same ZIP and at most one released street', () => {
+  const sessions = december(['11', '12', '13'], '10:00', '16:00');
+  const left = org('rule-org', {title: 'Mid-Century Living Room & Art', company: 'Donna Davis Estate Sales LLC, Senior Moves',
+    city: 'Atlanta', zip: '30350', contactPhone: '(770) 235-7638', sessions});
+  const right = net('rule-net', {title: 'Garage Workshop, Tools & Lawn Equipment', company: 'Donna Davis Estate Sales LLC, Appraisals',
+    city: 'Atlanta', zip: '30350', contactPhone: '(770) 235-7638', sessions});
+  assert.equal(groupSales([left, right]).length, 1);
+  // One street released + one held still merges.
+  assert.equal(groupSales([left, {...right, streetAddress: '100 Peachtree Rd'}]).length, 1);
+  // Two different released streets must not merge without title similarity.
+  assert.equal(groupSales([{...left, streetAddress: '100 Peachtree Rd'}, {...right, streetAddress: '200 Roswell Rd'}]).length, 2);
+  // Same site must not merge.
+  assert.equal(groupSales([left, {...right, source: {name: 'EstateSales.org', url: 'https://estatesales.org/rule-org-2'}}]).length, 2);
+  // Different session times, different ZIP, or different phone keep them separate.
+  assert.equal(groupSales([left, {...right, sessions: december(['11', '12', '13'], '10:00', '15:00')}]).length, 2);
+  assert.equal(groupSales([left, {...right, zip: '30328'}]).length, 2);
+  assert.equal(groupSales([left, {...right, contactPhone: '(770) 555-0199'}]).length, 2);
+});
+
+test('resolveSaleIds keeps the Baytown ID stable across merge, slug rename and later refreshes', () => {
+  const netUrl = 'https://www.estatesales.net/TX/Baytown/77521/5180571';
+  const oldOrgUrl = 'https://estatesales.org/estate-sales/tx/baytown/77521/very-large-estate-sale-2476569';
+  const newOrgUrl = 'https://estatesales.org/estate-sales/tx/baytown/77521/very-large-4-day-estate-2476569';
+  assert.equal(listingId(netUrl), '6110487998d2b3e8');
+  assert.equal(listingId(oldOrgUrl), '73bcb5f50d091fa0');
+  assert.equal(listingId(newOrgUrl), 'f0e9ddbc9e189764');
+  assert.equal(sourceListingKey({name: 'EstateSales.org', url: oldOrgUrl}),
+    sourceListingKey({name: 'EstateSales.org', url: newOrgUrl}));
+
+  const prevSales = [
+    {id: '6110487998d2b3e8', photoRead: true, sources: [{name: 'EstateSales.net', url: netUrl}]},
+    {id: '73bcb5f50d091fa0', sources: [{name: 'EstateSales.org', url: oldOrgUrl}]},
+  ];
+  const photoState = {
+    '6110487998d2b3e8': {firstSeen: '2026-12-03T04:45:39.448Z'},
+    '73bcb5f50d091fa0': {firstSeen: '2026-12-03T04:45:39.448Z'},
+  };
+  const merged = {sources: [{name: 'EstateSales.org', url: newOrgUrl}, {name: 'EstateSales.net', url: netUrl}]};
+  const [first] = resolveSaleIds([merged], {previousSales: prevSales, photoState});
+  assert.equal(first.id, '6110487998d2b3e8');
+  assert.deepEqual(first.aliases, ['73bcb5f50d091fa0', 'f0e9ddbc9e189764']);
+
+  // Subsequent refresh keeps the exact same ID and aliases, even if one source drops.
+  const published = {...merged, id: first.id, aliases: first.aliases};
+  const [second] = resolveSaleIds([merged], {previousSales: [published], photoState});
+  assert.deepEqual(second, first);
+  const [orgOnly] = resolveSaleIds([{sources: [{name: 'EstateSales.org', url: newOrgUrl}]}],
+    {previousSales: [published], photoState});
+  assert.deepEqual(orgOnly, first);
+});
+
+test('resolveSaleIds keeps earliest-published ID when a second source joins or two sales merge', () => {
+  const netUrl = 'https://www.estatesales.net/GA/Lawrenceville/30044/5185776';
+  const orgUrl = 'https://estatesales.org/estate-sales/ga/lawrenceville/30044/lawrenceville-sale-2477001';
+  const netId = listingId(netUrl), orgId = listingId(orgUrl);
+  // Even though orgUrl sorts before netUrl, the previously published netId stays primary.
+  const [gained] = resolveSaleIds(
+    [{sources: [{name: 'EstateSales.org', url: orgUrl}, {name: 'EstateSales.net', url: netUrl}]}],
+    {previousSales: [{id: netId, sources: [{name: 'EstateSales.net', url: netUrl}]}]},
+  );
+  assert.equal(gained.id, netId);
+  assert.deepEqual(gained.aliases, [orgId]);
+
+  // Merging two previously separate sales picks the earliest firstSeen regardless of order.
+  const donnaOrg = 'https://estatesales.org/estate-sales/ga/atlanta/30350/donna-davis-estate-sales-llc-2475846';
+  const donnaNet = 'https://www.estatesales.net/GA/Atlanta/30350/5172864';
+  const prev = [
+    {id: listingId(donnaNet), sources: [{name: 'EstateSales.net', url: donnaNet}]},
+    {id: listingId(donnaOrg), sources: [{name: 'EstateSales.org', url: donnaOrg}]},
+  ];
+  const state = {
+    [listingId(donnaOrg)]: {firstSeen: '2026-11-29T19:08:37.710Z'},
+    [listingId(donnaNet)]: {firstSeen: '2026-12-04T19:46:44.213Z'},
+  };
+  const [donna] = resolveSaleIds(
+    [{sources: [{name: 'EstateSales.org', url: donnaOrg}, {name: 'EstateSales.net', url: donnaNet}]}],
+    {previousSales: prev, photoState: state},
+  );
+  assert.equal(donna.id, 'ee7e77beda36efcc');
+  assert.deepEqual(donna.aliases, ['8d54f40e3c82961f']);
+});
+
+test('resolveSaleIds keeps single-source sales alias-free and avoids collisions on splits', () => {
+  const urlA = 'https://estatesales.org/estate-sales/tx/houston/77005/sale-a-1001';
+  const urlB = 'https://www.estatesales.net/TX/Houston/77005/2002';
+  const [fresh] = resolveSaleIds([{sources: [{name: 'EstateSales.net', url: urlB}]}]);
+  assert.equal(fresh.id, listingId(urlB));
+  assert.deepEqual(fresh.aliases, []);
+
+  // Previously merged sale splits back into two separate sales: no duplicate IDs or stolen aliases.
+  const prevMerged = {
+    id: listingId(urlA),
+    aliases: [listingId(urlB)],
+    sources: [{name: 'EstateSales.org', url: urlA}, {name: 'EstateSales.net', url: urlB}],
+  };
+  const split = resolveSaleIds(
+    [{sources: [{name: 'EstateSales.org', url: urlA}]}, {sources: [{name: 'EstateSales.net', url: urlB}]}],
+    {previousSales: [prevMerged]},
+  );
+  assert.deepEqual(split, [{id: listingId(urlA), aliases: []}, {id: listingId(urlB), aliases: []}]);
 });
