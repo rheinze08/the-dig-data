@@ -1,9 +1,9 @@
 {
-  "asOf": "2026-12-08",
-  "collectedAt": "2026-12-08T22:15:42.640Z",
+  "asOf": "2026-12-09",
+  "collectedAt": "2026-12-09T15:06:14.023Z",
   "window": {
-    "start": "2026-12-08",
-    "end": "2026-12-21",
+    "start": "2026-12-09",
+    "end": "2026-12-22",
     "timeZone": "America/Chicago"
   },
   "area": {
@@ -14,19 +14,19 @@
   "coverage": {
     "EstateSales.net": {
       "status": "reached",
-      "detail": "Read the public sale sitemap. Checked 52/52 local candidate details.",
-      "candidates": 32,
-      "included": 23
+      "detail": "Read the public sale sitemap. Checked 57/57 local candidate details.",
+      "candidates": 37,
+      "included": 28
     },
     "EstateSales.org": {
       "status": "reached",
-      "detail": "Read 14 San Antonio directory cards over 1 pages. Checked 5/5 in-person local candidate details.",
+      "detail": "Read 15 San Antonio directory cards over 1 pages. Checked 5/5 in-person local candidate details.",
       "candidates": 5,
       "included": 3
     },
     "Craigslist San Antonio": {
       "status": "reached",
-      "detail": "20 directory listings discovered; 2 in-window estate listings before radius filtering",
+      "detail": "21 directory listings discovered; 2 in-window estate listings before radius filtering",
       "candidates": 2,
       "included": 0
     },
@@ -38,9 +38,9 @@
     }
   },
   "counts": {
-    "candidates": 39,
-    "listings": 26,
-    "sales": 24,
+    "candidates": 44,
+    "listings": 31,
+    "sales": 29,
     "duplicates": 2,
     "outsideRadius": 11,
     "unlocatedListings": 0
@@ -204,11 +204,20 @@
       ],
       "contactPhone": "(210) 826-7653",
       "contactUrl": "http://www.professionalestatesales.com",
-      "photoCount": 0,
-      "digRating": "Slim Pickings",
+      "photoCount": 7,
+      "photoUrls": [
+        "https://picturescdn.estatesales.net/5168286/1-1/bff5e339-ff1a-4b9d-bfea-18f999497ad2.jpg",
+        "https://picturescdn.estatesales.net/5168286/1-1/f8d3bc6b-9454-4cda-9f16-9c0ff84d957e.jpg",
+        "https://picturescdn.estatesales.net/5168286/1-1/40368519-1add-45d5-9668-e3e341b09ad5.jpg",
+        "https://picturescdn.estatesales.net/5168286/1-1/1b8c83b9-fe9e-4621-acbf-edd55d77610d.jpg",
+        "https://picturescdn.estatesales.net/5168286/1-1/70c9faca-cf51-4ada-ac5b-9d3450afb99d.jpg",
+        "https://picturescdn.estatesales.net/5168286/1-1/3bf36e19-244c-4117-8b88-347bb3a4c535.jpg",
+        "https://picturescdn.estatesales.net/5168286/1-1/c5984deb-9fbf-4d78-9c40-ae24f7a487ab.jpg"
+      ],
+      "digRating": "Worth a Look",
       "ratingReasons": [
-        "jewelry and clothing in the listing",
-        "no photos in the listing"
+        "7 photos",
+        "jewelry and clothing in the listing"
       ],
       "photoKeywords": [
         "jewelry",
@@ -263,7 +272,7 @@
       ],
       "contactPhone": "(210) 827-7115",
       "contactUrl": "https://www.estatesales.net/companies/TX/San-Antonio/78259/158639",
-      "photoCount": 280,
+      "photoCount": 355,
       "photoUrls": [
         "https://picturescdn.estatesales.net/5182008/1-1/4db93327-ba36-44db-b4a7-345cf4bba5ad.jpg",
         "https://picturescdn.estatesales.net/5182008/1-1/776b40a2-a78c-4b8b-9f02-b2238a00c29d.jpg",
@@ -280,7 +289,7 @@
       ],
       "digRating": "Deep Dig",
       "ratingReasons": [
-        "280 photos",
+        "355 photos",
         "tools, vinyl & records and collectibles in the listing",
         "runs 4 days"
       ],
@@ -369,6 +378,50 @@
       "approximate": true
     },
     {
+      "id": "70c59f7f4fe2a3af",
+      "title": "One day, bag, sale, blowout",
+      "company": "Top Hat Estate Sales",
+      "streetAddress": null,
+      "city": "San Antonio",
+      "state": "TX",
+      "zip": "78212",
+      "addressHidden": true,
+      "sessions": [
+        {
+          "date": "2026-12-10",
+          "start": "09:00",
+          "end": "13:00"
+        }
+      ],
+      "sources": [
+        {
+          "name": "EstateSales.net",
+          "url": "https://www.estatesales.net/TX/San-Antonio/78212/5187135"
+        }
+      ],
+      "categories": [],
+      "contactPhone": "(210) 838-4654",
+      "contactUrl": "https://www.estatesales.net/companies/TX/San-Antonio/78208/135248",
+      "photoCount": 1,
+      "photoUrls": [
+        "https://picturescdn.estatesales.net/5187135/1-1/fdb5c298-a0c2-4b3d-910a-6ea0afe6b899.jpg"
+      ],
+      "digRating": "Worth a Look",
+      "ratingReasons": [
+        "furniture, clothing and books in the listing"
+      ],
+      "photoKeywords": [
+        "furniture",
+        "clothing",
+        "books",
+        "art"
+      ],
+      "contentsLine": "Furniture, clothing, books and art.",
+      "lat": 29.461887,
+      "lng": -98.4941623,
+      "approximate": true
+    },
+    {
       "id": "8033c7f7ede8b892",
       "title": "Emerald Forest",
       "company": "Estate Solutions",
@@ -403,7 +456,7 @@
       "categories": [],
       "contactPhone": "2106300035",
       "contactUrl": "https://www.estatesales.net/companies/TX/Cibolo/78108/37535",
-      "photoCount": 192,
+      "photoCount": 244,
       "photoUrls": [
         "https://picturescdn.estatesales.net/5183985/1-1/881c0eb6-5518-429b-bf95-083eca81544a.jpg",
         "https://picturescdn.estatesales.net/5183985/1-1/adab3501-7b5c-4ea9-820f-36b470e5eeb7.jpg",
@@ -420,7 +473,7 @@
       ],
       "digRating": "Deep Dig",
       "ratingReasons": [
-        "192 photos",
+        "244 photos",
         "furniture, kitchen and art in the listing",
         "runs 3 days"
       ],
@@ -654,11 +707,11 @@
       "id": "d2ff6e0b4de88831",
       "title": "PACKED HOUSE ON THE NORTH SIDE",
       "company": "Complete Estate Sale Services",
-      "streetAddress": null,
+      "streetAddress": "527 Stockton Drive",
       "city": "San Antonio",
       "state": "TX",
       "zip": "78216",
-      "addressHidden": true,
+      "addressHidden": false,
       "sessions": [
         {
           "date": "2026-12-10",
@@ -719,9 +772,9 @@
         "christmas decor"
       ],
       "contentsLine": "Tools, furniture, kitchen, clothing and books.",
-      "lat": 29.5396288,
-      "lng": -98.4966516,
-      "approximate": true
+      "lat": 29.5165048,
+      "lng": -98.4873157,
+      "approximate": false
     },
     {
       "id": "5006059f31eb9ed8",
@@ -864,7 +917,7 @@
     },
     {
       "id": "990b83236464028a",
-      "title": "Boerne",
+      "title": "Boerne Part 1",
       "company": "Southern Charm Estate Sales",
       "streetAddress": null,
       "city": "Boerne",
@@ -897,7 +950,7 @@
       "categories": [],
       "contactPhone": "(210) 237-2278",
       "contactUrl": "http://www.southerncharmestatesale.com",
-      "photoCount": 58,
+      "photoCount": 47,
       "photoUrls": [
         "https://picturescdn.estatesales.net/5147292/1-1/92b327ba-eed6-45c2-90e2-57b3b1407b96.jpg",
         "https://picturescdn.estatesales.net/5147292/1-1/85c74d7c-a0c8-4412-9213-3cefbeab9f77.jpg",
@@ -914,7 +967,7 @@
       ],
       "digRating": "Worth a Look",
       "ratingReasons": [
-        "58 photos",
+        "47 photos",
         "runs 3 days"
       ],
       "photoKeywords": [],
@@ -1051,21 +1104,83 @@
         "48 photos",
         "tools, furniture and kitchen in the listing"
       ],
+      "lat": 29.5547985,
+      "lng": -98.3719097,
+      "approximate": true,
+      "photoKeywords": [
+        "ladybug garden stake",
+        "rooster planter",
+        "pedestal birdbath",
+        "garden sundial"
+      ],
+      "contentsLine": "A red ladybug garden stake, a rooster-decorated planter, two pedestal basins and a round sundial.",
+      "photoRead": true
+    },
+    {
+      "id": "a8275f0f9fa3e389",
+      "title": "Yesterday's treasures",
+      "company": "The Southern Lady",
+      "streetAddress": null,
+      "city": "Universal City",
+      "state": "TX",
+      "zip": "78148",
+      "addressHidden": true,
+      "sessions": [
+        {
+          "date": "2026-12-11",
+          "start": "09:00",
+          "end": "16:00"
+        },
+        {
+          "date": "2026-12-12",
+          "start": "09:00",
+          "end": "16:00"
+        }
+      ],
+      "sources": [
+        {
+          "name": "EstateSales.net",
+          "url": "https://www.estatesales.net/TX/Universal-City/78148/5187171"
+        }
+      ],
+      "categories": [],
+      "contactPhone": "(210) 913-5737",
+      "contactUrl": "https://www.estatesales.net/companies/TX/Universal-City/78148/167459",
+      "photoCount": 74,
+      "photoUrls": [
+        "https://picturescdn.estatesales.net/5187171/1-1/fe31e994-d99c-4936-a7ae-34b821cde8fb.jpg",
+        "https://picturescdn.estatesales.net/5187171/1-1/db2129bf-4328-4237-adc8-233c97efe6b6.jpg",
+        "https://picturescdn.estatesales.net/5187171/1-1/45880f75-47fb-4566-bc07-3b9893d1253f.jpg",
+        "https://picturescdn.estatesales.net/5187171/1-1/2ae01273-0fbb-489f-ac6c-b737d2e9bae2.jpg",
+        "https://picturescdn.estatesales.net/5187171/1-1/4b04f224-4831-47fb-bee2-d816c1a28cb3.jpg",
+        "https://picturescdn.estatesales.net/5187171/1-1/f59633be-98a3-4a4d-9db7-7b17b0d51ae1.jpg",
+        "https://picturescdn.estatesales.net/5187171/1-1/252affef-8ccf-484d-b65e-5d38c9131d55.jpg",
+        "https://picturescdn.estatesales.net/5187171/1-1/e8e52925-337b-46a4-8053-fb501c3e501f.jpg",
+        "https://picturescdn.estatesales.net/5187171/1-1/ee75df89-b315-46c1-887f-06259d3e9cc4.jpg",
+        "https://picturescdn.estatesales.net/5187171/1-1/3a970335-3b95-42ee-8600-fecc218109cc.jpg",
+        "https://picturescdn.estatesales.net/5187171/1-1/58beec77-e321-47d9-9577-67927a20a185.jpg",
+        "https://picturescdn.estatesales.net/5187171/1-1/540ab364-3160-462c-bf04-6b956c26f404.jpg"
+      ],
+      "digRating": "Worth a Look",
+      "ratingReasons": [
+        "74 photos",
+        "tools, furniture and kitchen in the listing"
+      ],
       "photoKeywords": [
         "tools",
         "furniture",
         "kitchen",
-        "art",
-        "crystal"
+        "clothing",
+        "christmas decor"
       ],
-      "contentsLine": "Tools, furniture, kitchen, art and crystal.",
-      "lat": 29.5547985,
-      "lng": -98.3719097,
+      "contentsLine": "Tools, furniture, kitchen, clothing and christmas decor.",
+      "lat": 29.5423733,
+      "lng": -98.2942339,
       "approximate": true
     },
     {
       "id": "949f76638e78aaf2",
-      "title": "Bulverde Estate Sale",
+      "title": "Bulverde Estate Sale…pictures added",
       "company": "The Elite Group Estate Sales, LLC",
       "streetAddress": null,
       "city": "San Antonio",
@@ -1098,7 +1213,7 @@
       "categories": [],
       "contactPhone": "2107094401",
       "contactUrl": "https://www.estatesales.net/companies/TX/San-Antonio/78245/148898",
-      "photoCount": 151,
+      "photoCount": 208,
       "photoUrls": [
         "https://picturescdn.estatesales.net/5157930/1-1/0e48b806-fd81-460b-93fa-c118eed96e99.jpg",
         "https://picturescdn.estatesales.net/5157930/1-1/b17990fe-ef1d-4072-8617-aa76c3b602ee.jpg",
@@ -1115,7 +1230,7 @@
       ],
       "digRating": "Deep Dig",
       "ratingReasons": [
-        "151 photos",
+        "208 photos",
         "tools, furniture and vinyl & records in the listing",
         "runs 3 days"
       ],
@@ -1300,15 +1415,20 @@
         "93 photos",
         "furniture, collectibles and kitchen in the listing"
       ],
-      "photoKeywords": [
-        "furniture",
-        "collectibles",
-        "kitchen"
-      ],
-      "contentsLine": "Furniture, collectibles and kitchen.",
       "lat": 29.5143913,
       "lng": -98.5200298,
-      "approximate": true
+      "approximate": true,
+      "photoKeywords": [
+        "stemmed glasses",
+        "dinner plates",
+        "bird figurines",
+        "dresser with mirror",
+        "upright vacuum",
+        "coffee table",
+        "table lamps"
+      ],
+      "contentsLine": "Shelves hold stemmed glasses and bird figurines. Other photos show dinner plates, a vacuum and a dresser with a mirror.",
+      "photoRead": true
     },
     {
       "id": "19df1414d111e83b",
@@ -1359,14 +1479,218 @@
       "ratingReasons": [
         "369 photos"
       ],
-      "photoKeywords": [
-        "jewelry",
-        "silver",
-        "christmas decor"
-      ],
-      "contentsLine": "Jewelry, silver and christmas decor.",
       "lat": 29.717573,
       "lng": -98.4637654,
+      "approximate": true,
+      "photoKeywords": [
+        "floral armchair",
+        "hat rack",
+        "baseball caps",
+        "framed street scene",
+        "lidded glass dish",
+        "decorative egg"
+      ],
+      "contentsLine": "A floral armchair sits by a hat rack. Other photos show a framed street scene, a lidded glass dish and a decorative egg.",
+      "photoRead": true
+    },
+    {
+      "id": "6f8a52e55015de03",
+      "title": "Tis The Season For Last Minute Holiday Shopping - 2 DAYS ONLY!",
+      "company": "Dragonflies Vintage Items And Estate Sales, LLC",
+      "streetAddress": null,
+      "city": "San Antonio",
+      "state": "TX",
+      "zip": "78249",
+      "addressHidden": true,
+      "sessions": [
+        {
+          "date": "2026-12-12",
+          "start": "09:00",
+          "end": "16:00"
+        },
+        {
+          "date": "2026-12-13",
+          "start": "09:00",
+          "end": "15:00"
+        }
+      ],
+      "sources": [
+        {
+          "name": "EstateSales.net",
+          "url": "https://www.estatesales.net/TX/San-Antonio/78249/5186859"
+        }
+      ],
+      "categories": [],
+      "contactPhone": "(210) 850-7372",
+      "contactUrl": "https://dragonfliesvintage.com",
+      "photoCount": 187,
+      "photoUrls": [
+        "https://picturescdn.estatesales.net/5186859/1-1/89813107-fd09-4c8b-83d5-47e2a14636d5.jpg",
+        "https://picturescdn.estatesales.net/5186859/1-1/8d274d82-cce9-4f08-af48-d2dc5a599520.jpg",
+        "https://picturescdn.estatesales.net/5186859/1-1/5f42d5a8-d580-441c-a78c-5c238317223f.jpg",
+        "https://picturescdn.estatesales.net/5186859/1-1/1f2ce926-6d19-48a4-98d3-7576d159e3df.jpg",
+        "https://picturescdn.estatesales.net/5186859/1-1/e1f407f6-9504-44f9-ac2c-7351bee582d2.jpg",
+        "https://picturescdn.estatesales.net/5186859/1-1/85b4a3d2-f5e9-4810-ac61-33f133f29635.jpg",
+        "https://picturescdn.estatesales.net/5186859/1-1/16f964c2-f463-4100-a171-6f47a07d4f71.jpg",
+        "https://picturescdn.estatesales.net/5186859/1-1/1e5d83ea-7948-4400-8a89-01dd154a9fbd.jpg",
+        "https://picturescdn.estatesales.net/5186859/1-1/b6902b46-d8b1-450c-a735-da4a7b6a8eb4.jpg",
+        "https://picturescdn.estatesales.net/5186859/1-1/a8bf8aa1-4000-4b34-ab8c-9cfc9c163816.jpg",
+        "https://picturescdn.estatesales.net/5186859/1-1/c9acbb26-ddca-4c17-9a97-6b083f12119f.jpg",
+        "https://picturescdn.estatesales.net/5186859/1-1/c5ef5647-b379-4259-ac30-23bb76c87b66.jpg"
+      ],
+      "digRating": "Worth a Look",
+      "ratingReasons": [
+        "187 photos",
+        "furniture, jewelry and kitchen in the listing"
+      ],
+      "photoKeywords": [
+        "furniture",
+        "jewelry",
+        "kitchen",
+        "books",
+        "art",
+        "electronics",
+        "antiques",
+        "mid-century",
+        "mirrors",
+        "silver"
+      ],
+      "contentsLine": "Furniture, jewelry, kitchen, books and art.",
+      "lat": 29.5638506,
+      "lng": -98.6155369,
+      "approximate": true
+    },
+    {
+      "id": "fcc2befb11ebcc79",
+      "title": "ALL IS MERRY AND BRIGHT IN WINDCREST !! READ -AD AMAZING SALE",
+      "company": "Always Remembered",
+      "streetAddress": null,
+      "city": "San Antonio",
+      "state": "TX",
+      "zip": "78239",
+      "addressHidden": true,
+      "sessions": [
+        {
+          "date": "2026-12-17",
+          "start": "09:30",
+          "end": "16:00"
+        },
+        {
+          "date": "2026-12-18",
+          "start": "09:30",
+          "end": "16:00"
+        },
+        {
+          "date": "2026-12-19",
+          "start": "09:30",
+          "end": "16:30"
+        }
+      ],
+      "sources": [
+        {
+          "name": "EstateSales.net",
+          "url": "https://www.estatesales.net/TX/San-Antonio/78239/5187498"
+        }
+      ],
+      "categories": [],
+      "contactPhone": "(210) 363-6603",
+      "contactUrl": "https://www.estatesales.net/companies/TX/San-Antonio/78248/50918",
+      "photoCount": 55,
+      "photoUrls": [
+        "https://picturescdn.estatesales.net/5187498/1-1/ddd6465f-37cf-4142-8fde-c0ee7dab3c4d.jpg",
+        "https://picturescdn.estatesales.net/5187498/1-1/0d7e3399-d1a8-410f-89ba-15a9c16c1278.jpg",
+        "https://picturescdn.estatesales.net/5187498/1-1/73f26f58-cdc9-4974-ad96-399a5c474932.jpg",
+        "https://picturescdn.estatesales.net/5187498/1-1/e3730565-dcb7-4f7a-a2fe-491807708cd7.jpg",
+        "https://picturescdn.estatesales.net/5187498/1-1/a8284161-6b36-47bd-83f8-478522ea29c5.jpg",
+        "https://picturescdn.estatesales.net/5187498/1-1/a6c6df45-2067-4272-96e3-9ac81920211e.jpg",
+        "https://picturescdn.estatesales.net/5187498/1-1/ce90a6fe-4fcd-4afb-8ccd-6be0fcf8ce33.jpg",
+        "https://picturescdn.estatesales.net/5187498/1-1/73adbab4-f67d-4bd2-a8bd-e510d0dddd48.jpg",
+        "https://picturescdn.estatesales.net/5187498/1-1/fd1f4b60-881f-4c2a-adcc-2794b86e1cf3.jpg",
+        "https://picturescdn.estatesales.net/5187498/1-1/163d98cf-90b5-4b84-9a2b-8bfc0f70bde9.jpg",
+        "https://picturescdn.estatesales.net/5187498/1-1/0c2f0751-f9b3-498f-a2b7-ce8b7c47004a.jpg",
+        "https://picturescdn.estatesales.net/5187498/1-1/1163c6f4-a4cf-4375-8bb1-5a2f28d85f17.jpg"
+      ],
+      "digRating": "Worth a Look",
+      "ratingReasons": [
+        "55 photos",
+        "tools, furniture and vinyl & records in the listing",
+        "runs 3 days"
+      ],
+      "photoKeywords": [
+        "tools",
+        "furniture",
+        "vinyl & records",
+        "jewelry",
+        "collectibles",
+        "vehicles",
+        "kitchen",
+        "clothing",
+        "books",
+        "electronics"
+      ],
+      "contentsLine": "Tools, furniture, vinyl & records, jewelry and collectibles.",
+      "lat": 29.5177775,
+      "lng": -98.3748987,
+      "approximate": true
+    },
+    {
+      "id": "cf7aae66ba3515ad",
+      "title": "Boerne",
+      "company": "Southern Charm Estate Sales",
+      "streetAddress": null,
+      "city": "Boerne",
+      "state": "TX",
+      "zip": "78015",
+      "addressHidden": true,
+      "sessions": [
+        {
+          "date": "2026-12-18",
+          "start": "09:00",
+          "end": "15:00"
+        },
+        {
+          "date": "2026-12-19",
+          "start": "09:00",
+          "end": "15:00"
+        },
+        {
+          "date": "2026-12-20",
+          "start": "09:00",
+          "end": "15:00"
+        }
+      ],
+      "sources": [
+        {
+          "name": "EstateSales.net",
+          "url": "https://www.estatesales.net/TX/Boerne/78015/5186841"
+        }
+      ],
+      "categories": [],
+      "contactPhone": "(210) 237-2278",
+      "contactUrl": "http://www.southerncharmestatesale.com",
+      "photoCount": 18,
+      "photoUrls": [
+        "https://picturescdn.estatesales.net/5186841/1-1/3367327b-9038-4b69-9d4e-6e62d81c4a04.jpg",
+        "https://picturescdn.estatesales.net/5186841/1-1/cf811f3c-85ae-47ba-8c35-72677c7ffce5.jpg",
+        "https://picturescdn.estatesales.net/5186841/1-1/8dcd8c38-abaa-4148-b3b6-56ac1dc82aa3.jpg",
+        "https://picturescdn.estatesales.net/5186841/1-1/9c06fbbe-6dd7-4c33-bf67-3595ade5fd7a.jpg",
+        "https://picturescdn.estatesales.net/5186841/1-1/d10f1160-7388-4a21-855c-b3393005f453.jpg",
+        "https://picturescdn.estatesales.net/5186841/1-1/cda2ca96-54e0-4b19-8a31-b3d97951427b.jpg",
+        "https://picturescdn.estatesales.net/5186841/1-1/ee19e299-6f8a-4ba5-861c-e59e77df17c0.jpg",
+        "https://picturescdn.estatesales.net/5186841/1-1/ce81d3d7-80a2-44eb-b13f-2358e4438c88.jpg",
+        "https://picturescdn.estatesales.net/5186841/1-1/b4c5c356-af2a-4a4e-b125-b12257294e39.jpg",
+        "https://picturescdn.estatesales.net/5186841/1-1/e51125ca-98d5-4241-97a8-d24d2ff1177e.jpg",
+        "https://picturescdn.estatesales.net/5186841/1-1/8dd00891-0d2d-4860-8dbd-c21e9b9da527.jpg",
+        "https://picturescdn.estatesales.net/5186841/1-1/fcc326ee-3914-4920-9e66-1410c6b38e50.jpg"
+      ],
+      "digRating": "Worth a Look",
+      "ratingReasons": [
+        "18 photos",
+        "runs 3 days"
+      ],
+      "photoKeywords": [],
+      "lat": 29.7099405,
+      "lng": -98.6398306,
       "approximate": true
     },
     {
@@ -1530,21 +1854,18 @@
         "16 photos",
         "furniture, kitchen and clothing in the listing"
       ],
-      "photoKeywords": [
-        "furniture",
-        "kitchen",
-        "clothing",
-        "art",
-        "toys & games",
-        "rugs",
-        "lamps",
-        "mirrors",
-        "christmas decor"
-      ],
-      "contentsLine": "Furniture, kitchen, clothing, art and toys & games.",
       "lat": 29.6392642,
       "lng": -98.6097086,
-      "approximate": true
+      "approximate": true,
+      "photoKeywords": [
+        "floral high heels",
+        "round coffee table",
+        "brown armchair",
+        "framed horse artwork",
+        "quilted handbag"
+      ],
+      "contentsLine": "Photos show floral heels, a chain-strap handbag, framed horse artwork and a round coffee table in front of an armchair.",
+      "photoRead": true
     },
     {
       "id": "36336db68e8e93ae",

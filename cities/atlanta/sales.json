@@ -1,9 +1,9 @@
 {
-  "asOf": "2026-12-08",
-  "collectedAt": "2026-12-08T22:19:08.729Z",
+  "asOf": "2026-12-09",
+  "collectedAt": "2026-12-09T15:10:13.416Z",
   "window": {
-    "start": "2026-12-08",
-    "end": "2026-12-21",
+    "start": "2026-12-09",
+    "end": "2026-12-22",
     "timeZone": "America/New_York"
   },
   "area": {
@@ -14,21 +14,21 @@
   "coverage": {
     "EstateSales.net": {
       "status": "reached",
-      "detail": "Read the public sale sitemap. Checked 91/91 local candidate details.",
-      "candidates": 57,
-      "included": 39
+      "detail": "Read the public sale sitemap. Checked 93/93 local candidate details.",
+      "candidates": 61,
+      "included": 42
     },
     "EstateSales.org": {
       "status": "reached",
-      "detail": "Read 19 Atlanta directory cards over 1 pages. Checked 11/11 in-person local candidate details.",
-      "candidates": 8,
-      "included": 6
+      "detail": "Read 21 Atlanta directory cards over 2 pages. Checked 13/13 in-person local candidate details.",
+      "candidates": 10,
+      "included": 8
     },
     "Craigslist Atlanta": {
       "status": "reached",
-      "detail": "6 directory listings discovered; 2 in-window estate listings before radius filtering",
-      "candidates": 2,
-      "included": 2
+      "detail": "7 directory listings discovered; 3 in-window estate listings before radius filtering",
+      "candidates": 3,
+      "included": 3
     },
     "GSALR.com": {
       "status": "partial",
@@ -38,15 +38,17 @@
     }
   },
   "counts": {
-    "candidates": 67,
-    "listings": 47,
-    "sales": 42,
-    "duplicates": 5,
-    "outsideRadius": 18,
+    "candidates": 74,
+    "listings": 53,
+    "sales": 46,
+    "duplicates": 7,
+    "outsideRadius": 19,
     "unlocatedListings": 0
   },
   "unlocated": [],
-  "geocodingNotes": [],
+  "geocodingNotes": [
+    "Nominatim: The operation was aborted due to timeout"
+  ],
   "sales": [
     {
       "id": "15b4d7fc55b2c39a",
@@ -191,86 +193,14 @@
       "photoRead": true
     },
     {
-      "id": "7fd45c998d597313",
-      "title": "Recliner, Dresser and a few more",
-      "company": "Dunwoody Estate Treasures",
-      "streetAddress": null,
-      "city": "Sandy Springs",
-      "state": "GA",
-      "zip": "30328",
-      "addressHidden": true,
-      "sessions": [
-        {
-          "date": "2026-12-09",
-          "start": "10:00",
-          "end": null
-        },
-        {
-          "date": "2026-12-10",
-          "start": "10:00",
-          "end": "18:00"
-        },
-        {
-          "date": "2026-12-11",
-          "start": "11:15",
-          "end": "17:45"
-        }
-      ],
-      "sources": [
-        {
-          "name": "EstateSales.net",
-          "url": "https://www.estatesales.net/GA/Atlanta/30328/5176569"
-        }
-      ],
-      "categories": [
-        "furniture"
-      ],
-      "contactPhone": "7706095146",
-      "contactUrl": "Https://www.dunwoodyestatetreasures.com ",
-      "photoCount": 67,
-      "photoUrls": [
-        "https://picturescdn.estatesales.net/5136282/1-1/6e68fcde-4c05-4cc7-9f3d-2c06ea3411f9.jpg",
-        "https://picturescdn.estatesales.net/5136282/1-1/575af4bf-e2df-4e6c-b64e-cd521ba64a0e.jpg",
-        "https://picturescdn.estatesales.net/5136282/1-1/4aa90fc8-8d7d-4536-b95b-43539e400302.jpg",
-        "https://picturescdn.estatesales.net/5136282/2-1/51f05fe2-ed6e-4fe1-8df2-6d89aa54e738.jpg",
-        "https://picturescdn.estatesales.net/5136282/1-1/5b653b5b-9193-4e72-889f-fd3e2b5b5a63.jpg",
-        "https://picturescdn.estatesales.net/5136282/1-1/8b5f467b-a62d-42b8-bc71-6f4993f0f60f.jpg",
-        "https://picturescdn.estatesales.net/5136282/2-1/229c3d7b-3634-43e8-aa34-2413e7f329cd.jpg",
-        "https://picturescdn.estatesales.net/5136282/1-1/014af2bc-6fd8-400e-86dd-60f9ccb7bddb.jpg",
-        "https://picturescdn.estatesales.net/5176569/1-1/a49bc8cc-079b-49b6-bb7e-86f2801321de.jpg",
-        "https://picturescdn.estatesales.net/5136282/1-1/88a78c0a-18c9-4fc6-8204-c81dcc28ae7c.jpg",
-        "https://picturescdn.estatesales.net/5176569/1-1/ce4a935e-abf0-4c20-b552-2331b026625a.jpg",
-        "https://picturescdn.estatesales.net/5136282/1-1/c113a4a2-2025-4cb9-ac78-2f79761e419e.jpg"
-      ],
-      "digRating": "Worth a Look",
-      "ratingReasons": [
-        "67 photos",
-        "furniture and electronics in the listing",
-        "runs 3 days"
-      ],
-      "photoKeywords": [
-        "furniture",
-        "electronics",
-        "crystal",
-        "antiques",
-        "mid-century",
-        "silver",
-        "patio furniture"
-      ],
-      "contentsLine": "Furniture, electronics, crystal, antiques and mid-century.",
-      "lat": 33.9332303,
-      "lng": -84.3827283,
-      "approximate": true
-    },
-    {
       "id": "2233106051d21319",
       "title": "Huge Atlanta Antique Estate Liquidation",
       "company": "JOHNEVIEVE",
-      "streetAddress": null,
+      "streetAddress": "556 Tift street",
       "city": "Atlanta",
       "state": "GA",
       "zip": "30310",
-      "addressHidden": true,
+      "addressHidden": false,
       "sessions": [
         {
           "date": "2026-12-10",
@@ -297,7 +227,7 @@
       "categories": [],
       "contactPhone": "7146544483",
       "contactUrl": "http://johnevieve.com",
-      "photoCount": 129,
+      "photoCount": 207,
       "photoUrls": [
         "https://picturescdn.estatesales.net/5181033/1-1/c2f1a8e9-7868-4059-9819-0e9b8f360d71.jpg",
         "https://picturescdn.estatesales.net/5181033/1-1/f5772296-ba2e-4e82-83f0-6ae5af686fdb.jpg",
@@ -314,13 +244,13 @@
       ],
       "digRating": "Worth a Look",
       "ratingReasons": [
-        "129 photos",
+        "207 photos",
         "collectibles and vehicles in the listing",
         "runs 3 days"
       ],
-      "lat": 33.7273675,
-      "lng": -84.4233455,
-      "approximate": true,
+      "lat": 33.740004,
+      "lng": -84.409754,
+      "approximate": false,
       "photoKeywords": [
         "upholstered settee",
         "four-drawer dresser",
@@ -337,11 +267,11 @@
       "id": "984bfc208ed5cb9a",
       "title": "25% OFF THURSDAY- GOING OUT OF BUSINESS!! Home Staging Business Closing Sale!",
       "company": "The Perfect Piece Estate Liquidators, Inc.",
-      "streetAddress": null,
+      "streetAddress": "1761 McCoba Dr",
       "city": "Smyrna",
       "state": "GA",
       "zip": "30080",
-      "addressHidden": true,
+      "addressHidden": false,
       "sessions": [
         {
           "date": "2026-12-10",
@@ -398,9 +328,9 @@
         "furniture, vehicles and art in the listing",
         "runs 4 days"
       ],
-      "lat": 33.8787066,
-      "lng": -84.5052053,
-      "approximate": true,
+      "lat": 33.890034,
+      "lng": -84.502266,
+      "approximate": false,
       "photoKeywords": [
         "bird and blossom wall art",
         "moose wall art",
@@ -486,14 +416,145 @@
       "approximate": false
     },
     {
+      "id": "7fd45c998d597313",
+      "title": "50% OFF:Designer Bar Stools, Recliner, Dresser and a few more",
+      "company": "Dunwoody Estate Treasures",
+      "streetAddress": null,
+      "city": "Sandy Springs",
+      "state": "GA",
+      "zip": "30328",
+      "addressHidden": true,
+      "sessions": [
+        {
+          "date": "2026-12-10",
+          "start": "10:00",
+          "end": "18:00"
+        },
+        {
+          "date": "2026-12-11",
+          "start": "11:15",
+          "end": "17:45"
+        }
+      ],
+      "sources": [
+        {
+          "name": "EstateSales.net",
+          "url": "https://www.estatesales.net/GA/Atlanta/30328/5176569"
+        }
+      ],
+      "categories": [
+        "furniture"
+      ],
+      "contactPhone": "7706095146",
+      "contactUrl": "Https://www.dunwoodyestatetreasures.com ",
+      "photoCount": 65,
+      "photoUrls": [
+        "https://picturescdn.estatesales.net/5136282/1-1/6e68fcde-4c05-4cc7-9f3d-2c06ea3411f9.jpg",
+        "https://picturescdn.estatesales.net/5136282/1-1/575af4bf-e2df-4e6c-b64e-cd521ba64a0e.jpg",
+        "https://picturescdn.estatesales.net/5136282/1-1/4aa90fc8-8d7d-4536-b95b-43539e400302.jpg",
+        "https://picturescdn.estatesales.net/5136282/2-1/51f05fe2-ed6e-4fe1-8df2-6d89aa54e738.jpg",
+        "https://picturescdn.estatesales.net/5136282/1-1/5b653b5b-9193-4e72-889f-fd3e2b5b5a63.jpg",
+        "https://picturescdn.estatesales.net/5136282/2-1/229c3d7b-3634-43e8-aa34-2413e7f329cd.jpg",
+        "https://picturescdn.estatesales.net/5136282/1-1/014af2bc-6fd8-400e-86dd-60f9ccb7bddb.jpg",
+        "https://picturescdn.estatesales.net/5176569/1-1/a49bc8cc-079b-49b6-bb7e-86f2801321de.jpg",
+        "https://picturescdn.estatesales.net/5136282/1-1/88a78c0a-18c9-4fc6-8204-c81dcc28ae7c.jpg",
+        "https://picturescdn.estatesales.net/5176569/1-1/ce4a935e-abf0-4c20-b552-2331b026625a.jpg",
+        "https://picturescdn.estatesales.net/5136282/1-1/c113a4a2-2025-4cb9-ac78-2f79761e419e.jpg",
+        "https://picturescdn.estatesales.net/5136282/1-1/c098167f-05b9-47a0-9415-9db38985b7df.jpg"
+      ],
+      "digRating": "Worth a Look",
+      "ratingReasons": [
+        "65 photos",
+        "furniture and electronics in the listing"
+      ],
+      "photoKeywords": [
+        "furniture",
+        "electronics",
+        "mid-century",
+        "silver",
+        "patio furniture"
+      ],
+      "contentsLine": "Furniture, electronics, mid-century, silver and patio furniture.",
+      "lat": 33.9332303,
+      "lng": -84.3827283,
+      "approximate": true
+    },
+    {
+      "id": "db9ec92ccfd9672c",
+      "title": "ANOTHER GREAT SALE IN SNELLVILLE BY KICKIN' & PICKIN'! 879 PICTURES ADDED",
+      "company": "A Kickin' & Pickin' Estate Sales",
+      "streetAddress": "2480 BANGOR COURT",
+      "city": "Snellville",
+      "state": "GA",
+      "zip": "30078",
+      "addressHidden": false,
+      "sessions": [
+        {
+          "date": "2026-12-10",
+          "start": "10:00",
+          "end": "16:00"
+        },
+        {
+          "date": "2026-12-11",
+          "start": "10:00",
+          "end": "16:00"
+        },
+        {
+          "date": "2026-12-12",
+          "start": "10:00",
+          "end": "15:00"
+        }
+      ],
+      "sources": [
+        {
+          "name": "EstateSales.net",
+          "url": "https://www.estatesales.net/GA/Snellville/30078/5105694"
+        }
+      ],
+      "categories": [],
+      "contactPhone": "(678) 234-6956",
+      "contactUrl": "https://www.estatesales.net/companies/GA/Loganville/30052/27368",
+      "photoCount": 879,
+      "photoUrls": [
+        "https://picturescdn.estatesales.net/5105694/1-1/3fefb5bf-28a1-46d8-9525-da38fd561d23.jpg",
+        "https://picturescdn.estatesales.net/5105694/1-1/022cc3be-4261-42dc-8a39-9bebdf338903.jpg",
+        "https://picturescdn.estatesales.net/5105694/1-1/b711bf88-c843-4fd5-92ab-575de08b2d56.jpg",
+        "https://picturescdn.estatesales.net/5105694/1-1/5ba35016-148b-4e9f-a5c8-52b2010df51b.jpg",
+        "https://picturescdn.estatesales.net/5105694/1-1/b1fbd7c3-9a9e-49ed-bd95-50a2a18e5a76.jpg",
+        "https://picturescdn.estatesales.net/5105694/1-1/9148957d-f61a-4932-af96-8e645e5b271c.jpg",
+        "https://picturescdn.estatesales.net/5105694/1-1/d5f28f78-9c75-4be9-8f29-2481f14b51a7.jpg",
+        "https://picturescdn.estatesales.net/5105694/1-1/f038ef92-4570-48c2-9a6a-c251affcb372.jpg",
+        "https://picturescdn.estatesales.net/5105694/1-1/890e3b10-26e1-4574-8b04-72961b8ade4b.jpg",
+        "https://picturescdn.estatesales.net/5105694/1-1/e5656c70-ba66-42fe-8441-3ed5185c12f2.jpg",
+        "https://picturescdn.estatesales.net/5105694/1-1/502bb77d-36d3-46b0-afa1-d944ca11bd45.jpg",
+        "https://picturescdn.estatesales.net/5105694/1-1/536d5cc9-accd-463d-8d8c-057824039c4c.jpg"
+      ],
+      "digRating": "Deep Dig",
+      "ratingReasons": [
+        "879 photos",
+        "tools, furniture and toys & games in the listing",
+        "runs 3 days"
+      ],
+      "photoKeywords": [
+        "tools",
+        "furniture",
+        "toys & games",
+        "patio furniture"
+      ],
+      "contentsLine": "Tools, furniture, toys & games and patio furniture.",
+      "lat": 33.879046,
+      "lng": -84.032671,
+      "approximate": false
+    },
+    {
       "id": "017c499e34d92acf",
       "title": "Benson Estate Sales: RSVP NOW! Sugarloaf Country Club",
       "company": "Benson Estate Sales & Liquidations",
-      "streetAddress": null,
+      "streetAddress": "2848 Major Ridge Trail",
       "city": "Duluth",
       "state": "GA",
       "zip": "30097",
-      "addressHidden": true,
+      "addressHidden": false,
       "sessions": [
         {
           "date": "2026-12-10",
@@ -535,9 +596,9 @@
         "136 photos",
         "furniture, vehicles and toys & games in the listing"
       ],
-      "lat": 34.0324786,
-      "lng": -84.1587421,
-      "approximate": true,
+      "lat": 33.997574,
+      "lng": -84.115404,
+      "approximate": false,
       "photoKeywords": [
         "gold-tone wall mirror",
         "oval-back armchairs",
@@ -552,11 +613,11 @@
       "id": "6f19555888b3e2be",
       "title": "Buckhead Elegance....Presented by Nanette",
       "company": "Signature Estate Sales",
-      "streetAddress": null,
+      "streetAddress": "1696 W Westley Rd.",
       "city": "Atlanta",
       "state": "GA",
       "zip": "30327",
-      "addressHidden": true,
+      "addressHidden": false,
       "sessions": [
         {
           "date": "2026-12-10",
@@ -582,31 +643,53 @@
       ],
       "categories": [],
       "contactUrl": "http://www.SignatureEstateSalesAtlanta.com",
-      "photoCount": 2,
+      "photoCount": 544,
       "photoUrls": [
         "https://picturescdn.estatesales.net/5150661/1-1/72765ed7-8e6d-4594-a36e-e5edde5c87b6.jpg",
-        "https://picturescdn.estatesales.net/5150661/1-1/9f22e791-e05f-4290-9c31-19a0703aed7b.jpg"
+        "https://picturescdn.estatesales.net/5150661/1-1/7c1b659c-e9d9-447f-9061-df1087759d74.jpg",
+        "https://picturescdn.estatesales.net/5150661/1-1/a2701c82-3f9a-47f7-bde6-78141e01bfd6.jpg",
+        "https://picturescdn.estatesales.net/5150661/1-1/fedda1bc-79d3-4acb-8c30-993fe209e0c1.jpg",
+        "https://picturescdn.estatesales.net/5150661/1-1/59528310-a498-4d63-850d-212c5e05321c.jpg",
+        "https://picturescdn.estatesales.net/5150661/1-1/9671f95e-2669-4bf0-9143-af48fd52890d.jpg",
+        "https://picturescdn.estatesales.net/5150661/1-1/25ed9c57-1a0d-4076-b306-7e967c78e108.jpg",
+        "https://picturescdn.estatesales.net/5150661/1-1/f215e220-f406-4415-844d-efbc2a3c6250.jpg",
+        "https://picturescdn.estatesales.net/5150661/1-1/c7042ea9-b992-4906-a529-bee01c0d48f3.jpg",
+        "https://picturescdn.estatesales.net/5150661/1-1/c76301ca-671a-4fa2-bf58-a4c0101b2a01.jpg",
+        "https://picturescdn.estatesales.net/5150661/1-1/bca98342-4a80-417b-abe2-eca39bf999f0.jpg",
+        "https://picturescdn.estatesales.net/5150661/1-1/89fe69eb-87bb-4ea4-b9d9-8208ba4bebed.jpg"
       ],
-      "digRating": "Slim Pickings",
+      "digRating": "Deep Dig",
       "ratingReasons": [
-        "runs 3 days",
-        "only 2 photos",
-        "few details in the listing"
+        "544 photos",
+        "furniture, collectibles and kitchen in the listing",
+        "runs 3 days"
       ],
-      "photoKeywords": [],
-      "lat": 33.8644888,
-      "lng": -84.4185391,
-      "approximate": true
+      "photoKeywords": [
+        "furniture",
+        "collectibles",
+        "kitchen",
+        "clothing",
+        "art",
+        "figurines",
+        "china",
+        "crystal",
+        "antiques",
+        "mid-century"
+      ],
+      "contentsLine": "Furniture, collectibles, kitchen, clothing and art.",
+      "lat": 33.838937,
+      "lng": -84.443078,
+      "approximate": false
     },
     {
       "id": "3ad726400d7e1dd1",
       "title": "Buckhead Multi Estate Sale- Antiques, Jewelry, Fine Art, Designer Clothing, Furniture, China & More",
       "company": "Peachtree Battle Estate Sales",
-      "streetAddress": null,
+      "streetAddress": "700 Miami Circle",
       "city": "Atlanta",
       "state": "GA",
       "zip": "30324",
-      "addressHidden": true,
+      "addressHidden": false,
       "sessions": [
         {
           "date": "2026-12-10",
@@ -643,7 +726,7 @@
       ],
       "contactPhone": "6785965473",
       "contactUrl": "http://www.atlantaestatesales.com",
-      "photoCount": 683,
+      "photoCount": 733,
       "photoUrls": [
         "https://picturescdn.estatesales.net/5182908/1-1/db1edf34-dc38-447f-8c7c-d979e0293f17.jpg",
         "https://picturescdn.estatesales.net/5182908/1-1/b2aca5a5-e69a-4210-8f93-704258c3fb37.jpg",
@@ -660,7 +743,7 @@
       ],
       "digRating": "Deep Dig",
       "ratingReasons": [
-        "683 photos",
+        "733 photos",
         "furniture, jewelry and collectibles in the listing",
         "runs 4 days"
       ],
@@ -677,19 +760,19 @@
         "crystal"
       ],
       "contentsLine": "Furniture, jewelry, collectibles, kitchen and clothing.",
-      "lat": 33.8147146,
-      "lng": -84.3584602,
-      "approximate": true
+      "lat": 33.830253,
+      "lng": -84.364107,
+      "approximate": false
     },
     {
       "id": "bb329da154006dcd",
       "title": "Discover Where Vintage Charm Meets Timeless Treasures and Unexpected Finds in Chamblee Estate Sale",
       "company": "Metro Atlanta Estate Services",
-      "streetAddress": null,
+      "streetAddress": "2885 Dreseden Way",
       "city": "Chamblee",
       "state": "GA",
       "zip": "30341",
-      "addressHidden": true,
+      "addressHidden": false,
       "sessions": [
         {
           "date": "2026-12-10",
@@ -755,19 +838,19 @@
         "silver"
       ],
       "contentsLine": "Furniture, vinyl & records, jewelry, collectibles and clothing.",
-      "lat": 33.8914923,
-      "lng": -84.2909754,
-      "approximate": true
+      "lat": 33.871339,
+      "lng": -84.29127,
+      "approximate": false
     },
     {
       "id": "0236b9a8c72ccac6",
       "title": "It's a Waterford Christmas. And great treasures.",
       "company": "Elite Treasures",
-      "streetAddress": null,
+      "streetAddress": "4393 Fitzpatrick way",
       "city": "Peachtree Corners",
       "state": "GA",
       "zip": "30092",
-      "addressHidden": true,
+      "addressHidden": false,
       "sessions": [
         {
           "date": "2026-12-10",
@@ -791,7 +874,7 @@
       ],
       "contactPhone": "(770) 318-6826",
       "contactUrl": "https://www.estatesales.net/companies/GA/Lawrenceville/30044/149525",
-      "photoCount": 95,
+      "photoCount": 113,
       "photoUrls": [
         "https://picturescdn.estatesales.net/5186040/1-1/ee0e2720-c57a-4e45-b4c7-3d3f5460d143.jpg",
         "https://picturescdn.estatesales.net/5186040/1-1/aa7f8e62-9691-4037-90a7-589f308b02ac.jpg",
@@ -808,25 +891,22 @@
       ],
       "digRating": "Worth a Look",
       "ratingReasons": [
-        "95 photos",
+        "113 photos",
         "tools, furniture and jewelry in the listing"
       ],
+      "lat": 33.989387,
+      "lng": -84.2384609,
+      "approximate": false,
       "photoKeywords": [
-        "tools",
-        "furniture",
-        "jewelry",
-        "collectibles",
-        "kitchen",
-        "clothing",
-        "electronics",
-        "crystal",
-        "antiques",
-        "christmas decor"
+        "stemware",
+        "Spalding football",
+        "stagecoach figurine",
+        "wicker carriage",
+        "books",
+        "red platter"
       ],
-      "contentsLine": "Tools, furniture, jewelry, collectibles and kitchen.",
-      "lat": 33.9664631,
-      "lng": -84.2433532,
-      "approximate": true
+      "contentsLine": "Patterned stemware, a boxed Spalding football, a red stagecoach figurine and a small wicker carriage are pictured.",
+      "photoRead": true
     },
     {
       "id": "1ee0339953df788d",
@@ -888,7 +968,7 @@
       "digRating": "Worth a Look",
       "ratingReasons": [
         "143 photos",
-        "furniture, collectibles and art in the listing",
+        "furniture, collectibles and kitchen in the listing",
         "runs 4 days"
       ],
       "lat": 33.9441071,
@@ -910,11 +990,11 @@
       "id": "be56dcbc29c8b09d",
       "title": "Maple Street Estate Sales: East Cobb Estate Sale - Vintage 80's Toys - Jaguar / Lincoln Town Car",
       "company": "Maple Street Estate Sales",
-      "streetAddress": null,
+      "streetAddress": "1411 Gatewood Ct SE",
       "city": "Marietta",
       "state": "GA",
       "zip": "30067",
-      "addressHidden": true,
+      "addressHidden": false,
       "sessions": [
         {
           "date": "2026-12-10",
@@ -944,7 +1024,7 @@
       ],
       "contactPhone": "(678) 878-4570",
       "contactUrl": "https://maplestreetestates.com",
-      "photoCount": 341,
+      "photoCount": 350,
       "photoUrls": [
         "https://picturescdn.estatesales.net/5170404/1-1/1b55834b-14e9-4034-aa57-31a25be46fbc.jpg",
         "https://picturescdn.estatesales.net/5170404/1-1/3f256592-d00d-4432-a6b8-297be7eea3d3.jpg",
@@ -961,7 +1041,7 @@
       ],
       "digRating": "Deep Dig",
       "ratingReasons": [
-        "341 photos",
+        "350 photos",
         "tools, furniture and collectibles in the listing",
         "runs 3 days"
       ],
@@ -978,61 +1058,9 @@
         "china"
       ],
       "contentsLine": "Tools, furniture, collectibles, vehicles and clothing.",
-      "lat": 33.9283727,
-      "lng": -84.4701928,
-      "approximate": true
-    },
-    {
-      "id": "db9ec92ccfd9672c",
-      "title": "PICTURES ON DEC 8TH FOR ANOTHER GREAT SALE IN SNELLVILLE BY KICKIN' & PICKIN'! STAY TUNED",
-      "company": "A Kickin' & Pickin' Estate Sales",
-      "streetAddress": null,
-      "city": "Snellville",
-      "state": "GA",
-      "zip": "30078",
-      "addressHidden": true,
-      "sessions": [
-        {
-          "date": "2026-12-10",
-          "start": "10:00",
-          "end": "16:00"
-        },
-        {
-          "date": "2026-12-11",
-          "start": "10:00",
-          "end": "16:00"
-        },
-        {
-          "date": "2026-12-12",
-          "start": "10:00",
-          "end": "15:00"
-        }
-      ],
-      "sources": [
-        {
-          "name": "EstateSales.net",
-          "url": "https://www.estatesales.net/GA/Snellville/30078/5105694"
-        }
-      ],
-      "categories": [],
-      "contactPhone": "(678) 234-6956",
-      "contactUrl": "https://www.estatesales.net/companies/GA/Loganville/30052/27368",
-      "photoCount": 0,
-      "digRating": "Worth a Look",
-      "ratingReasons": [
-        "tools, furniture and toys & games in the listing",
-        "runs 3 days"
-      ],
-      "photoKeywords": [
-        "tools",
-        "furniture",
-        "toys & games",
-        "patio furniture"
-      ],
-      "contentsLine": "Tools, furniture, toys & games and patio furniture.",
-      "lat": 33.8699756,
-      "lng": -84.0186653,
-      "approximate": true
+      "lat": 33.848851,
+      "lng": -84.41877,
+      "approximate": false
     },
     {
       "id": "7bab4c9ddc156d4e",
@@ -1111,6 +1139,76 @@
       "lat": 33.955369,
       "lng": -84.430908,
       "approximate": false
+    },
+    {
+      "id": "9435a19d509bcaa7",
+      "title": "ECLECTIC FINDS, UNIQUE TREASURES & SOMETHING FOR EVERYONE!",
+      "company": null,
+      "streetAddress": "2478 Batavia Street",
+      "city": "East Point",
+      "state": "GA",
+      "zip": null,
+      "addressHidden": false,
+      "sessions": [
+        {
+          "date": "2026-12-10",
+          "start": "9:00 (AM/PM unspecified)",
+          "end": null
+        },
+        {
+          "date": "2026-12-12",
+          "start": "9:00 (AM/PM unspecified)",
+          "end": null
+        },
+        {
+          "date": "2026-12-20",
+          "start": "9:00 (AM/PM unspecified)",
+          "end": null
+        }
+      ],
+      "sources": [
+        {
+          "name": "Craigslist Atlanta",
+          "url": "https://www.craigslist.org/view/d/atlanta-eclectic-finds-unique-treasures/1ce3M7L4nnWBUitK8qoxZi"
+        }
+      ],
+      "categories": [],
+      "photoCount": 24,
+      "photoUrls": [
+        "https://images.craigslist.org/00X0X_dLMqihGo8w1_0CI0t2_600x450.jpg",
+        "https://images.craigslist.org/00909_kwa16R09RjX_0lR0t2_600x450.jpg",
+        "https://images.craigslist.org/01313_pReURg71SD_0lR0t2_600x450.jpg",
+        "https://images.craigslist.org/00101_awHZJmvy6nS_0lR0t2_600x450.jpg",
+        "https://images.craigslist.org/00J0J_haWrolQl5FM_0lR0t2_600x450.jpg",
+        "https://images.craigslist.org/01111_gFP4KiGyrEl_0lR0t2_600x450.jpg",
+        "https://images.craigslist.org/00u0u_ygo96ryAwc_0lR0t2_600x450.jpg",
+        "https://images.craigslist.org/00J0J_ihpah29WJpO_0lR0t2_600x450.jpg",
+        "https://images.craigslist.org/00101_4ulwShp9fLR_0lR0t2_600x450.jpg",
+        "https://images.craigslist.org/00505_jpPPyAbSXdU_0dW0iA_600x450.jpg",
+        "https://images.craigslist.org/00404_jU6kiXsCUlb_0dp0t2_600x450.jpg",
+        "https://images.craigslist.org/00Y0Y_6HTPqTgLn6z_0lM0t2_600x450.jpg"
+      ],
+      "digRating": "Worth a Look",
+      "ratingReasons": [
+        "24 photos",
+        "furniture, collectibles and vehicles in the listing",
+        "runs 3 days"
+      ],
+      "photoKeywords": [
+        "furniture",
+        "collectibles",
+        "vehicles",
+        "clothing",
+        "art",
+        "electronics",
+        "antiques",
+        "mid-century",
+        "lamps"
+      ],
+      "contentsLine": "Furniture, collectibles, vehicles, clothing and art.",
+      "lat": 33.6795531,
+      "lng": -84.4393724,
+      "approximate": true
     },
     {
       "id": "232ff2af742c2112",
@@ -1312,7 +1410,7 @@
       "photoRead": true
     },
     {
-      "id": "867ffbc255a9e2c5",
+      "id": "b43491aed49cff9f",
       "title": "Lawrenceville Estate Sale in Heritage Commons | Our Last Sale of 2026!",
       "company": "Top Shelf & Co Realty & Estate Sales",
       "streetAddress": null,
@@ -1334,6 +1432,10 @@
       ],
       "sources": [
         {
+          "name": "EstateSales.org",
+          "url": "https://estatesales.org/estate-sales/ga/lawrenceville/30044/lawrenceville-estate-sale-in-heritage-2477342"
+        },
+        {
           "name": "EstateSales.net",
           "url": "https://www.estatesales.net/GA/Lawrenceville/30044/5185776"
         }
@@ -1341,20 +1443,39 @@
       "categories": [],
       "contactPhone": "(678) 614-1869",
       "contactUrl": "http://www.topshelfandco.com",
-      "photoCount": 0,
+      "photoCount": 75,
+      "photoUrls": [
+        "https://picturescdn.estatesales.net/5185776/1-1/5b2abdc3-6d87-42b8-b6cc-669da6fd5e67.jpg",
+        "https://picturescdn.estatesales.net/5185776/1-1/52c90294-156a-474a-a614-a0203e589c3b.jpg",
+        "https://picturescdn.estatesales.net/5185776/1-1/1d4df2d1-2a30-4dff-a800-2145a64c5250.jpg",
+        "https://picturescdn.estatesales.net/5185776/1-1/c5ebe72e-6aa0-4560-8998-7273e3597064.jpg",
+        "https://picturescdn.estatesales.net/5185776/1-1/adab756c-37fe-4d17-b81e-ece7881006e0.jpg",
+        "https://picturescdn.estatesales.net/5185776/1-1/1b09cca9-7d0f-44b2-895f-5f2553868324.jpg",
+        "https://picturescdn.estatesales.net/5185776/1-1/01992165-fe33-4a7a-b4fa-06cc6153d800.jpg",
+        "https://picturescdn.estatesales.net/5185776/1-1/47a0bff4-9bb9-4207-a1f8-627555861471.jpg",
+        "https://picturescdn.estatesales.net/5185776/1-1/184de1b3-0744-4488-84b9-cfdc6e8e2716.jpg",
+        "https://picturescdn.estatesales.net/5185776/1-1/6bad3e63-e081-411e-bf74-1ff06948678c.jpg",
+        "https://picturescdn.estatesales.net/5185776/1-1/b39c20de-5a46-467c-9bd4-028883792279.jpg",
+        "https://picturescdn.estatesales.net/5185776/1-1/17ba23dc-431a-405b-bd05-dd08c050afd0.jpg"
+      ],
       "digRating": "Worth a Look",
       "ratingReasons": [
-        "furniture, vehicles and kitchen in the listing"
+        "75 photos",
+        "tools, furniture and collectibles in the listing"
       ],
       "photoKeywords": [
+        "tools",
         "furniture",
+        "collectibles",
         "vehicles",
         "kitchen",
         "clothing",
-        "lamps",
-        "mirrors"
+        "books",
+        "art",
+        "electronics",
+        "lamps"
       ],
-      "contentsLine": "Furniture, vehicles, kitchen, clothing and lamps.",
+      "contentsLine": "Tools, furniture, collectibles, vehicles and kitchen.",
       "lat": 33.9246119,
       "lng": -84.065582,
       "approximate": true
@@ -1428,6 +1549,66 @@
       "photoRead": true
     },
     {
+      "id": "dd39b2ef6b7329f2",
+      "title": "12 Clarendon - Avondale Estate Sale",
+      "company": null,
+      "streetAddress": null,
+      "city": "Avondale Estates",
+      "state": "GA",
+      "zip": "30002",
+      "addressHidden": true,
+      "sessions": [
+        {
+          "date": "2026-12-11",
+          "start": "10:00",
+          "end": "15:00"
+        },
+        {
+          "date": "2026-12-12",
+          "start": "10:00",
+          "end": "15:00"
+        }
+      ],
+      "sources": [
+        {
+          "name": "EstateSales.net",
+          "url": "https://www.estatesales.net/GA/Avondale-Estates/30002/5186790"
+        }
+      ],
+      "categories": [],
+      "contactPhone": "4042477002",
+      "photoCount": 47,
+      "photoUrls": [
+        "https://picturescdn.estatesales.net/5186790/1-1/1a1022be-373b-4654-8580-a7e73dfd8bb9.jpg",
+        "https://picturescdn.estatesales.net/5186790/1-1/296c49a9-d39a-4246-b857-c6913af0d236.jpg",
+        "https://picturescdn.estatesales.net/5186790/1-1/6287b915-26ce-4bdd-9411-b012f2f89480.jpg",
+        "https://picturescdn.estatesales.net/5186790/1-1/0240e0f5-eeea-490e-aac0-d2ddfaf130f1.jpg",
+        "https://picturescdn.estatesales.net/5186790/1-1/8f73bc57-e46f-4a4e-874c-f613574359b9.jpg",
+        "https://picturescdn.estatesales.net/5186790/1-1/d6a1950e-b333-46d5-bc55-88921ebc6e9d.jpg",
+        "https://picturescdn.estatesales.net/5186790/1-1/6d0bbe90-e746-4c4f-848a-c06ddd144efa.jpg",
+        "https://picturescdn.estatesales.net/5186790/1-1/a1219128-5baf-4b52-a32a-e80d21efa643.jpg",
+        "https://picturescdn.estatesales.net/5186790/1-1/6c1bd1ad-4284-4462-b624-88fc141f2daa.jpg",
+        "https://picturescdn.estatesales.net/5186790/1-1/a5fd925c-cd8a-4f4e-b8ad-7c2876318dd5.jpg",
+        "https://picturescdn.estatesales.net/5186790/1-1/f7ccb279-fde9-49fd-a9e8-e8fd9da3a378.jpg",
+        "https://picturescdn.estatesales.net/5186790/1-1/3968628e-54e8-4fb4-b984-235238793317.jpg"
+      ],
+      "digRating": "Worth a Look",
+      "ratingReasons": [
+        "47 photos",
+        "tools and furniture in the listing"
+      ],
+      "photoKeywords": [
+        "tools",
+        "furniture",
+        "antiques",
+        "lamps"
+      ],
+      "contentsLine": "Tools, furniture, antiques and lamps.",
+      "lat": 33.771508,
+      "lng": -84.2627418,
+      "approximate": true
+    },
+    {
       "id": "05e98950fa215bf6",
       "title": "BEE'S KNEES IS IN MARIETTA",
       "company": "Bee's Knees Estate Sales LLC",
@@ -1480,10 +1661,20 @@
       "ratingReasons": [
         "255 photos"
       ],
-      "photoKeywords": [],
       "lat": 33.8953837,
       "lng": -84.5860111,
-      "approximate": true
+      "approximate": true,
+      "photoKeywords": [
+        "cat figurines",
+        "handbags",
+        "hats",
+        "marbles",
+        "table lamps",
+        "picture frames",
+        "white dress"
+      ],
+      "contentsLine": "A pair of tall cat figurines, handbags, a white dress, a blue table lamp and a jar of marbles are on display.",
+      "photoRead": true
     },
     {
       "id": "bf0122139cb3da39",
@@ -1520,7 +1711,7 @@
       "categories": [],
       "contactPhone": "(404) 630-0774",
       "contactUrl": "https://georgiabeanes.com",
-      "photoCount": 267,
+      "photoCount": 275,
       "photoUrls": [
         "https://picturescdn.estatesales.net/5172342/1-1/d5ff2990-c8ba-42d0-93c0-be2ef5804fa7.jpg",
         "https://picturescdn.estatesales.net/5172342/1-1/73e94b06-5487-4716-9737-c27f9be255a9.jpg",
@@ -1537,7 +1728,7 @@
       ],
       "digRating": "Deep Dig",
       "ratingReasons": [
-        "267 photos",
+        "275 photos",
         "furniture, vinyl & records and collectibles in the listing",
         "runs 3 days"
       ],
@@ -1908,10 +2099,17 @@
         "437 photos",
         "runs 3 days"
       ],
-      "photoKeywords": [],
       "lat": 33.8644888,
       "lng": -84.4185391,
-      "approximate": true
+      "approximate": true,
+      "photoKeywords": [
+        "decorated egg cups",
+        "character figurines",
+        "display shelves",
+        "tree wall plaque"
+      ],
+      "contentsLine": "Patterned egg cups line clear shelves. A separate shelf holds character figurines, and a wall plaque depicts a tree.",
+      "photoRead": true
     },
     {
       "id": "8aba69d7f68a7fe1",
@@ -1968,22 +2166,19 @@
         "tools, furniture and collectibles in the listing",
         "runs 3 days"
       ],
-      "photoKeywords": [
-        "tools",
-        "furniture",
-        "collectibles",
-        "kitchen",
-        "clothing",
-        "art",
-        "electronics",
-        "china",
-        "crystal",
-        "antiques"
-      ],
-      "contentsLine": "Tools, furniture, collectibles, kitchen and clothing.",
       "lat": 33.8914923,
       "lng": -84.2909754,
-      "approximate": true
+      "approximate": true,
+      "photoKeywords": [
+        "china cabinet",
+        "wine glasses",
+        "dinner plates",
+        "serving trays",
+        "cane-back dining chairs",
+        "dining table"
+      ],
+      "contentsLine": "A glass-front china cabinet holds dinner plates and stemware. Serving trays and blue goblets cover the dining table.",
+      "photoRead": true
     },
     {
       "id": "729289c8108ba78f",
@@ -2015,9 +2210,11 @@
       "categories": [],
       "contactPhone": "(404) 422-0654",
       "contactUrl": "https://www.estatesales.net/companies/GA/Marietta/30062/160019",
-      "photoCount": 285,
+      "photoCount": 306,
       "photoUrls": [
         "https://picturescdn.estatesales.net/5184552/1-1/826aaf9a-0b18-4e17-8da1-407b031dcafc.jpg",
+        "https://picturescdn.estatesales.net/5184552/1-1/571682a4-3677-40eb-9c74-79f07f3895a2.jpg",
+        "https://picturescdn.estatesales.net/5184552/1-1/ba14e7d8-8dc7-4124-acb7-ee26dd780a11.jpg",
         "https://picturescdn.estatesales.net/5184552/1-1/f0df9ee1-b6f9-46d6-b98e-258e2d4bf8be.jpg",
         "https://picturescdn.estatesales.net/5184552/1-1/9fde24e5-fb11-4f3f-aab7-c6a4018f31a2.jpg",
         "https://picturescdn.estatesales.net/5184552/1-1/7a6dd4bf-ae73-4a3b-b1c9-262f0b065f2e.jpg",
@@ -2025,14 +2222,12 @@
         "https://picturescdn.estatesales.net/5184552/1-1/1e59cde1-0962-4524-8ac1-8a75f2d937cc.jpg",
         "https://picturescdn.estatesales.net/5184552/1-1/0e087be0-30a4-40e8-913f-215ee208237c.jpg",
         "https://picturescdn.estatesales.net/5184552/1-1/6b3a692d-cbb8-4c84-8ae5-490ffe08d882.jpg",
-        "https://picturescdn.estatesales.net/5184552/1-1/9ef569fb-5ec1-4216-8b77-3f226edd4c87.jpg",
-        "https://picturescdn.estatesales.net/5184552/1-1/af6123cb-3010-420b-98d8-49aaa4f6a05a.jpg",
-        "https://picturescdn.estatesales.net/5184552/1-1/f29825ff-510d-4090-9c19-d99acce86a22.jpg",
-        "https://picturescdn.estatesales.net/5184552/1-1/129a8296-c278-42c4-b63b-50097546eeb6.jpg"
+        "https://picturescdn.estatesales.net/5184552/1-1/f0b8e71e-fb8d-4261-b6b5-ec7304e89335.jpg",
+        "https://picturescdn.estatesales.net/5184552/1-1/5fbb962e-97f8-4286-9717-24352ae19193.jpg"
       ],
-      "digRating": "Worth a Look",
+      "digRating": "Deep Dig",
       "ratingReasons": [
-        "285 photos",
+        "306 photos",
         "tools, furniture and collectibles in the listing"
       ],
       "photoKeywords": [
@@ -2224,7 +2419,7 @@
         "art"
       ],
       "contactUrl": "http://www.certifiedestatesales.com",
-      "photoCount": 560,
+      "photoCount": 852,
       "photoUrls": [
         "https://picturescdn.estatesales.net/5169924/1-1/7af60733-c6ec-4f9c-b925-fff1d471690d.jpg",
         "https://picturescdn.estatesales.net/5169924/1-1/950ed406-813e-4d9b-9604-b812b43c19b0.jpg",
@@ -2241,7 +2436,7 @@
       ],
       "digRating": "Deep Dig",
       "ratingReasons": [
-        "560 photos",
+        "852 photos",
         "furniture, vinyl & records and collectibles in the listing",
         "runs 3 days"
       ],
@@ -2309,10 +2504,19 @@
       "ratingReasons": [
         "24 photos"
       ],
-      "photoKeywords": [],
       "lat": 33.952845,
       "lng": -84.5496054,
-      "approximate": true
+      "approximate": true,
+      "photoKeywords": [
+        "cat figurines",
+        "owl figurine",
+        "handbags",
+        "table lamps",
+        "wall mirrors",
+        "picture frames"
+      ],
+      "contentsLine": "Two tall cat figurines and a red owl are pictured alongside handbags, mirrors, framed pictures and a blue table lamp.",
+      "photoRead": true
     },
     {
       "id": "c08f83896b28bf14",
@@ -2364,7 +2568,67 @@
       "approximate": true
     },
     {
-      "id": "265c7fbb6b1eea9c",
+      "id": "22c7f63b75450d83",
+      "title": "50% OFF FOR ONE DAY ONLY!!",
+      "company": null,
+      "streetAddress": null,
+      "city": "Peachtree Corners",
+      "state": "GA",
+      "zip": "30092",
+      "addressHidden": true,
+      "sessions": [
+        {
+          "date": "2026-12-12",
+          "start": "09:00",
+          "end": "15:00"
+        }
+      ],
+      "sources": [
+        {
+          "name": "EstateSales.net",
+          "url": "https://www.estatesales.net/GA/Peachtree-Corners/30092/5187459"
+        }
+      ],
+      "categories": [],
+      "photoCount": 18,
+      "photoUrls": [
+        "https://picturescdn.estatesales.net/5187459/1-1/246c5cef-be17-4734-a532-9198223ca64b.jpg",
+        "https://picturescdn.estatesales.net/5187459/1-1/57464325-d512-447b-95da-4101e306292a.jpg",
+        "https://picturescdn.estatesales.net/5187459/1-1/25ddf576-054d-4d94-913e-3bcec1056d0f.jpg",
+        "https://picturescdn.estatesales.net/5187459/1-1/5b8f5f4f-ebac-4e4d-98c9-4754813efba9.jpg",
+        "https://picturescdn.estatesales.net/5187459/1-1/1750a788-3b3c-43f8-9546-6b0eaf87bd58.jpg",
+        "https://picturescdn.estatesales.net/5187459/1-1/b59d3a55-b6b2-41ed-88a5-6b22ab9f16cc.jpg",
+        "https://picturescdn.estatesales.net/5187459/1-1/d4864022-e3c0-41dd-96b7-bd14e9349bd5.jpg",
+        "https://picturescdn.estatesales.net/5187459/1-1/43f82fd1-b9cd-4206-9cee-d2fcd0dd5f3f.jpg",
+        "https://picturescdn.estatesales.net/5187459/1-1/7dcf6b62-c1a3-473a-bfb6-756a403ab485.jpg",
+        "https://picturescdn.estatesales.net/5187459/1-1/1d7adf9b-8e6b-412a-a48a-05e9548beafb.jpg",
+        "https://picturescdn.estatesales.net/5187459/1-1/08346380-17c4-46f2-a082-a0936e1e89c5.jpg",
+        "https://picturescdn.estatesales.net/5187459/1-1/45ab6333-7338-4c15-86ad-0ec9f7257630.jpg"
+      ],
+      "digRating": "Worth a Look",
+      "ratingReasons": [
+        "18 photos",
+        "furniture, jewelry and collectibles in the listing"
+      ],
+      "photoKeywords": [
+        "furniture",
+        "jewelry",
+        "collectibles",
+        "kitchen",
+        "art",
+        "electronics",
+        "figurines",
+        "lamps",
+        "mirrors",
+        "silver"
+      ],
+      "contentsLine": "Furniture, jewelry, collectibles, kitchen and art.",
+      "lat": 33.9664631,
+      "lng": -84.2433532,
+      "approximate": true
+    },
+    {
+      "id": "dabdf125309684cb",
       "title": "BLOWOUT SALE in Snellville | 50% Off or More! | Saturday Only, 9 AM to 1 PM",
       "company": "Top Shelf & Co Realty & Estate Sales",
       "streetAddress": null,
@@ -2381,6 +2645,10 @@
       ],
       "sources": [
         {
+          "name": "EstateSales.org",
+          "url": "https://estatesales.org/estate-sales/ga/snellville/30039/blowout-sale-in-snellville-saturday-2477343"
+        },
+        {
           "name": "EstateSales.net",
           "url": "https://www.estatesales.net/GA/Snellville/30039/5185782"
         }
@@ -2388,19 +2656,117 @@
       "categories": [],
       "contactPhone": "(678) 614-1869",
       "contactUrl": "http://www.topshelfandco.com",
-      "photoCount": 0,
+      "photoCount": 28,
+      "photoUrls": [
+        "https://picturescdn.estatesales.net/5185782/1-1/c8c4d46a-80d2-41a5-8878-43677240051f.jpg",
+        "https://picturescdn.estatesales.net/5185782/1-1/8e932e1a-fb8f-4fd6-bdd6-f7431bb7aad3.jpg",
+        "https://picturescdn.estatesales.net/5185782/1-1/7bfdf154-204a-48a7-b6b2-ee973c61de13.jpg",
+        "https://picturescdn.estatesales.net/5185782/1-1/fb1a3839-ffba-4b57-a2bb-5d8b904b007a.jpg",
+        "https://picturescdn.estatesales.net/5185782/1-1/aa35a837-9ffc-48f4-a9f5-0893d696d6b6.jpg",
+        "https://picturescdn.estatesales.net/5185782/1-1/85caa2f8-87f7-4c22-b40f-f761d26fc135.jpg",
+        "https://picturescdn.estatesales.net/5185782/1-1/b9280392-e15b-45ad-9ddd-7f884ac00249.jpg",
+        "https://picturescdn.estatesales.net/5185782/1-1/a6204754-e06b-42aa-b760-725d0719aac7.jpg",
+        "https://picturescdn.estatesales.net/5185782/1-1/ef356de9-da8d-4bfe-b38c-3e545efeeee7.jpg",
+        "https://picturescdn.estatesales.net/5185782/1-1/39196e23-19c2-49c7-8817-f446ffc58637.jpg",
+        "https://picturescdn.estatesales.net/5185782/1-1/4ec9acd8-17e4-419e-944a-9391dfcefff3.jpg",
+        "https://picturescdn.estatesales.net/5185782/1-1/013528fa-009b-4e96-9210-7e5180bfb031.jpg"
+      ],
       "digRating": "Worth a Look",
       "ratingReasons": [
-        "furniture, vehicles and kitchen in the listing"
+        "28 photos",
+        "tools, furniture and collectibles in the listing"
+      ],
+      "photoKeywords": [
+        "tools",
+        "furniture",
+        "collectibles",
+        "vehicles",
+        "kitchen",
+        "clothing",
+        "books",
+        "electronics",
+        "toys & games",
+        "figurines"
+      ],
+      "contentsLine": "Tools, furniture, collectibles, vehicles and kitchen.",
+      "lat": 33.8108899,
+      "lng": -84.043116,
+      "approximate": true
+    },
+    {
+      "id": "3929236d7871e878",
+      "title": "Eclectic Offerings in East Point",
+      "company": null,
+      "streetAddress": null,
+      "city": "East Point",
+      "state": "GA",
+      "zip": "30344",
+      "addressHidden": true,
+      "sessions": [
+        {
+          "date": "2026-12-12",
+          "start": "09:00",
+          "end": "15:00"
+        },
+        {
+          "date": "2026-12-13",
+          "start": "09:00",
+          "end": "15:00"
+        },
+        {
+          "date": "2026-12-14",
+          "start": "10:00",
+          "end": "15:00"
+        },
+        {
+          "date": "2026-12-15",
+          "start": "10:00",
+          "end": "15:00"
+        }
+      ],
+      "sources": [
+        {
+          "name": "EstateSales.net",
+          "url": "https://www.estatesales.net/GA/Atlanta/30344/5186976"
+        }
+      ],
+      "categories": [],
+      "photoCount": 41,
+      "photoUrls": [
+        "https://picturescdn.estatesales.net/5186976/1-1/1ee5e6a5-8d4f-404b-a2e8-722b73876ba7.jpg",
+        "https://picturescdn.estatesales.net/5186976/1-1/bdd38459-caa9-45ad-b850-dc361a551192.jpg",
+        "https://picturescdn.estatesales.net/5186976/1-1/f00c9777-b1b2-4dbc-99be-746ce8c031eb.jpg",
+        "https://picturescdn.estatesales.net/5186976/1-1/84ba87cc-7e8d-4a51-85e5-8a96d46c4f49.jpg",
+        "https://picturescdn.estatesales.net/5186976/1-1/adf71e06-d68a-4a27-aa7c-9ce730375279.jpg",
+        "https://picturescdn.estatesales.net/5186976/1-1/d86a67a0-a416-4ccf-9c05-7103900a38d3.jpg",
+        "https://picturescdn.estatesales.net/5186976/1-1/d476dd70-0f5b-48b5-829f-d3c198771727.jpg",
+        "https://picturescdn.estatesales.net/5186976/1-1/ec20a7ff-cdb7-4335-b894-74d9fe7d28a1.jpg",
+        "https://picturescdn.estatesales.net/5186976/1-1/b62ba93c-a19e-40fc-af98-fb2518e4fb78.jpg",
+        "https://picturescdn.estatesales.net/5186976/1-1/6f848084-503d-4fd1-81fe-6b276418c5ee.jpg",
+        "https://picturescdn.estatesales.net/5186976/1-1/58dd0513-8aad-47ff-a7da-ea5b9acdc14c.jpg",
+        "https://picturescdn.estatesales.net/5186976/1-1/78bb5bad-e52d-4588-96d2-14f2ef08ec7f.jpg"
+      ],
+      "digRating": "Worth a Look",
+      "ratingReasons": [
+        "41 photos",
+        "furniture, collectibles and vehicles in the listing",
+        "runs 4 days"
       ],
       "photoKeywords": [
         "furniture",
+        "collectibles",
         "vehicles",
-        "kitchen"
+        "clothing",
+        "books",
+        "art",
+        "electronics",
+        "antiques",
+        "mid-century",
+        "lamps"
       ],
-      "contentsLine": "Furniture, vehicles and kitchen.",
-      "lat": 33.8108899,
-      "lng": -84.043116,
+      "contentsLine": "Furniture, collectibles, vehicles, clothing and books.",
+      "lat": 33.6784314,
+      "lng": -84.4554028,
       "approximate": true
     },
     {
@@ -2513,22 +2879,18 @@
         "127 photos",
         "tools, furniture and jewelry in the listing"
       ],
-      "photoKeywords": [
-        "tools",
-        "furniture",
-        "jewelry",
-        "collectibles",
-        "kitchen",
-        "clothing",
-        "books",
-        "art",
-        "antiques",
-        "silver"
-      ],
-      "contentsLine": "Tools, furniture, jewelry, collectibles and kitchen.",
       "lat": 33.9976213,
       "lng": -84.4695068,
-      "approximate": true
+      "approximate": true,
+      "photoKeywords": [
+        "washstand",
+        "pitcher",
+        "seashells",
+        "framed photographs",
+        "landscape art"
+      ],
+      "contentsLine": "A pitcher and seashells sit on a tile-backed washstand. Framed pictures show seated people and a tree-lined track.",
+      "photoRead": true
     },
     {
       "id": "395106383f4a249e",
