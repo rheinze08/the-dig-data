@@ -1,6 +1,7 @@
 // Listing sites don't share a publication clock. Track when an ID first enters
 // the collector's feeds, retaining that timestamp while any city publishes it.
 import {isDeepStrictEqual} from 'node:util';
+import {listingId} from './pool.mjs';
 
 const queueLimit = 60;
 const photosPerSale = 6;
@@ -28,18 +29,57 @@ function originalSignals(sale) {
   return fields;
 }
 
+function saleMemberIds(sale) {
+  const ids = new Set([sale.id]);
+  for (const alias of sale.aliases ?? []) {
+    if (typeof alias === 'string' && alias) ids.add(alias);
+  }
+  for (const source of sale.sources ?? []) {
+    if (typeof source?.url === 'string' && source.url) ids.add(listingId(source.url));
+  }
+  return ids;
+}
+
 export function reconcilePhotos(feeds, reads, previous, observedAt) {
   validatePhotoReads(reads);
+  const knownIdsById = new Map();
+  for (const feed of Object.values(feeds)) {
+    for (const sale of feed?.sales ?? []) {
+      let known = knownIdsById.get(sale.id);
+      if (!known) knownIdsById.set(sale.id, known = new Set());
+      for (const memberId of saleMemberIds(sale)) known.add(memberId);
+    }
+  }
+
+  const firstSeenById = new Map();
+  const resolvedReads = new Map();
+  for (const [id, known] of knownIdsById) {
+    const seenDates = [...known].map(memberId => previous[memberId]?.firstSeen).filter(Boolean).sort();
+    firstSeenById.set(id, seenDates[0] ?? observedAt);
+    if (Object.hasOwn(reads, id)) {
+      resolvedReads.set(id, reads[id]);
+      continue;
+    }
+    const inherited = [...known]
+      .filter(memberId => memberId !== id && Object.hasOwn(reads, memberId))
+      .sort((a, b) => reads[b].readAt.localeCompare(reads[a].readAt) || a.localeCompare(b));
+    if (inherited.length) resolvedReads.set(id, reads[inherited[0]]);
+  }
+
   const state = {};
   const candidates = new Map();
   const changedCities = new Set();
   for (const [city, feed] of Object.entries(feeds)) {
     for (const sale of feed?.sales ?? []) {
       const {id, title} = sale;
-      const record = state[id] ??= {firstSeen: previous[id]?.firstSeen ?? observedAt};
-      const read = reads[id];
+      const record = state[id] ??= {firstSeen: firstSeenById.get(id) ?? observedAt};
+      const read = resolvedReads.get(id);
       if (read || sale.photoRead === true) {
-        const fallback = sale.photoRead === true ? previous[id]?.originals?.[city] : originalSignals(sale);
+        const known = knownIdsById.get(id);
+        const fallback = sale.photoRead === true
+          ? previous[id]?.originals?.[city]
+            ?? [...known].map(memberId => previous[memberId]?.originals?.[city]).find(Boolean)
+          : originalSignals(sale);
         if (!fallback) throw Error('Missing original photo signals for ' + city + '/' + id);
         // Save the original before changing a feed, even when undoing a
         // read, so an interrupted write can be safely retried.
@@ -73,9 +113,16 @@ export function reconcilePhotos(feeds, reads, previous, observedAt) {
   const queue = [...candidates.values()].sort((a, b) => b.firstSeen.localeCompare(a.firstSeen)
     || b.firstDate.localeCompare(a.firstDate) || a.entry.id.localeCompare(b.entry.id))
     .slice(0, queueLimit).map(candidate => candidate.entry);
+  const reconciledReads = {};
+  for (const [id] of Object.entries(reads)) {
+    if (resolvedReads.has(id)) reconciledReads[id] = resolvedReads.get(id);
+  }
+  for (const id of [...resolvedReads.keys()].sort()) {
+    if (!Object.hasOwn(reconciledReads, id)) reconciledReads[id] = resolvedReads.get(id);
+  }
   return {
     state: Object.fromEntries(Object.entries(state).sort(([a], [b]) => a.localeCompare(b))),
-    reads: Object.fromEntries(Object.entries(reads).filter(([id]) => Object.hasOwn(state, id))),
+    reads: reconciledReads,
     queue, changedCities,
   };
 }

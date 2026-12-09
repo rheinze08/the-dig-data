@@ -1,11 +1,10 @@
 // Collects one city and writes its feed. refresh.mjs runs this for every city.
-import {createHash} from 'node:crypto';
 import {copyFile, mkdir, open, rm} from 'node:fs/promises';
 import {setTimeout as delay} from 'node:timers/promises';
 import {collectNet, collectOrg} from './lib/net-org.mjs';
 import {collectCl, collectCom, collectGsalr} from './lib/com-cl.mjs';
 import {createLocator} from './lib/locate.mjs';
-import {groupSales, hasSessionInWindow, localDate, mergeGroup, milesBetween} from './lib/pool.mjs';
+import {groupSales, hasSessionInWindow, localDate, mergeGroup, milesBetween, resolveSaleIds} from './lib/pool.mjs';
 import {categorize} from './lib/categories.mjs';
 import {publicPhotoUrls, removeEndedSales} from './lib/publish.mjs';
 import {saleSignals} from './lib/signals.mjs';
@@ -138,7 +137,10 @@ async function refresh() {
   if (!records.length && Object.values(coverage).some(s => s.status !== 'reached')) {
     throw Error('No fresh listings and incomplete coverage. The previous sales.json has been retained. ' + JSON.stringify(coverage));
   }
-  if (!options.reportOnly) checkAgainstPrevious(await readJson(feedFile, null), coverage);
+  const previousFeed = await readJson(options.reportOnly ? at.feed(city) : feedFile, null);
+  if (!options.reportOnly) checkAgainstPrevious(previousFeed, coverage);
+  const photoState = await readJson(at.photoState, {});
+  const photoReads = await readJson(at.photoReads, {});
 
   const sales = [];
   const unlocated = [];
@@ -155,15 +157,13 @@ async function refresh() {
       continue;
     }
     for (const {name} of sale.sources) coverage[name].included++;
-    const fingerprint = sale.sources[0].url;
-    const id = createHash('sha256').update(fingerprint).digest('hex').slice(0, 16);
     const {title, company, streetAddress, city: town, zip, addressHidden, sessions, sources: listings,
       contactPhone, contactUrl, photoCount, photoUrls} = sale;
     // Phase 9A fields. Contact and photo facts appear only when a source
     // publicly carried them; the rating, its reasons and the keywords are
     // derived from those facts by lib/signals.mjs. Published photo URLs stop
     // at PHOTO_URL_LIMIT (lib/publish.mjs); the count stays the source's true count.
-    const published = {id, title, company, streetAddress, city: town, state: city.state.code, zip, addressHidden, sessions,
+    const published = {id: '', title, company, streetAddress, city: town, state: city.state.code, zip, addressHidden, sessions,
       sources: listings, categories: categorize(title)};
     if (contactPhone) published.contactPhone = contactPhone;
     if (contactUrl) published.contactUrl = contactUrl;
@@ -176,6 +176,11 @@ async function refresh() {
     published.photoKeywords = signals.photoKeywords;
     if (signals.contentsLine) published.contentsLine = signals.contentsLine;
     sales.push({...published, ...location});
+  }
+  const identities = resolveSaleIds(sales, {previousSales: previousFeed?.sales ?? [], photoState, photoReads});
+  for (const [index, sale] of sales.entries()) {
+    sale.id = identities[index].id;
+    if (identities[index].aliases.length) sale.aliases = identities[index].aliases;
   }
   await writeJson(cacheFile, Object.fromEntries(Object.entries(cache).sort(([a], [b]) => a.localeCompare(b))));
   if (unlocated.length && !sales.length) throw Error('Geocoding was incomplete; previous sales.json retained. ' + [...locator.errors]);

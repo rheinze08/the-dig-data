@@ -1,3 +1,5 @@
+import {createHash} from 'node:crypto';
+
 // The map uses straight-line miles from the city's configured reference point.
 export function milesBetween(center, {lat, lng}) {
   const radians = degrees => degrees * Math.PI / 180;
@@ -36,26 +38,56 @@ export function streetKey(address) {
 // Company names drift between sources: "Estate Greats" on one and "Estate
 // Greats Estate Sales" on the other, "Rapid Estate Sales / Auctions" against
 // "/ Auction", "Top Shelf Estate Sales" against "Top Shelf & Co Realty &
-// Estate Sales". The key keeps only the words that name the business.
+// Estate Sales", or "Donna Davis Estate Sales LLC, Downsizing, Senior Moves"
+// against "Donna Davis Estate Sales LLC, Downsizing and Estate Appraisal
+// Services". The core strips legal suffixes, punctuation, filler words and
+// trailing service descriptors to keep only the words that name the business.
 const companyFiller = new Set(['llc', 'inc', 'incorporated', 'co', 'company', 'corp', 'ltd', 'the', 'of', 'and',
   'estate', 'estates', 'sale', 'sales', 'auction', 'auctions', 'appraisal', 'appraisals', 'realty',
   'liquidation', 'liquidations', 'services', 'service', 'group']);
+const trailingServiceWords = new Set(['downsizing', 'senior', 'seniors', 'move', 'moves', 'moving',
+  'relocation', 'relocations', 'cleanout', 'cleanouts', 'staging', 'consignment', 'consignments',
+  'buyout', 'buyouts', 'concierge', 'organizing', 'organization']);
+const legalSuffix = /\b(?:l\.?\s*l\.?\s*c\.?|inc(?:orporated)?\.?|corp(?:oration)?\.?|ltd\.?|p\.?\s*l\.?\s*l\.?\s*c\.?|l\.?\s*l\.?\s*p\.?)\b/i;
 
-function companyKey(company) {
+function coreTokens(text) {
   // Strip an article before a name, but keep the initial in "A & B" or "A and B".
-  const name = company?.replace(/^\s*an?\s+(?!and\b)(?=[a-z]{2})/i, '');
-  return words(name).split(/\s+/).filter(word => word && !companyFiller.has(word)).join('');
+  const name = text?.replace(/^\s*an?\s+(?!and\b)(?=[a-z]{2})/i, '');
+  const tokens = words(name).split(/\s+/).filter(word => word && !companyFiller.has(word));
+  while (tokens.length > 1 && trailingServiceWords.has(tokens.at(-1))) tokens.pop();
+  return tokens;
 }
 
-// Same business: the keys agree, or one is the other with words added after
-// it ("topshelf" / "topshelfrealty"). A key of under four letters must agree
-// exactly, so "bb" never swallows "bbcollectibles".
+function companyCoreTokens(company) {
+  if (!company) return [];
+  let head = company;
+  const legal = head.match(legalSuffix);
+  if (legal && coreTokens(head.slice(0, legal.index)).length) head = head.slice(0, legal.index);
+  const sep = head.match(/[,(|/]|\s+[–—-]\s+/);
+  if (sep && coreTokens(head.slice(0, sep.index)).length) head = head.slice(0, sep.index);
+  return coreTokens(head);
+}
+
+function hasJoinedPrefix(shortKey, longTokens) {
+  let prefix = '';
+  for (const token of longTokens) {
+    prefix += token;
+    if (prefix === shortKey) return true;
+    if (prefix.length >= shortKey.length) return false;
+  }
+  return false;
+}
+
+// Same business: the core keys agree, or one is a whole-word prefix of the
+// other ("bluemoon" / "bluemoon hill country"). A key of under four letters
+// must agree exactly, so "bb" never swallows "bbcollectibles".
 function sameCompany(left, right) {
-  const a = companyKey(left), b = companyKey(right);
+  const aTokens = companyCoreTokens(left), bTokens = companyCoreTokens(right);
+  const a = aTokens.join(''), b = bTokens.join('');
   if (!a || !b) return false;
   if (a === b) return true;
-  const [short, long] = a.length <= b.length ? [a, b] : [b, a];
-  return short.length >= 4 && long.startsWith(short);
+  const [shortKey, longTokens] = a.length <= b.length ? [a, bTokens] : [b, aTokens];
+  return shortKey.length >= 4 && hasJoinedPrefix(shortKey, longTokens);
 }
 
 // One source can write a street name as two words where another writes one
@@ -211,6 +243,14 @@ function crossPostMatch(left, right) {
     // Contact and schedule can identify a cross-post even when both streets
     // are public (e.g. a numbered address versus nearby cross streets).
     if (samePhone(left, right) && sameDays(left, right) && titleSimilarity(left.title, right.title)) return true;
+    // Different source sites sharing the same ZIP, phone, exact session set
+    // and leading company core identify one sale even when each site writes
+    // a different title summary (Donna Davis / Margaret Boyles, Atlanta
+    // 2026-12-09). Never overrides two released streets or merges same-site listings.
+    if (left.source?.name && right.source?.name && left.source.name !== right.source.name
+        && !(left.streetAddress && right.streetAddress)
+        && samePhone(left, right) && sameSessions(left, right)
+        && sameCompany(left.company, right.company)) return true;
     if ((!left.company?.trim() || !right.company?.trim()) && titlesSame(left.title, right.title)
         && sameSessions(left, right)) return true;
   }
@@ -321,4 +361,175 @@ export function mergeGroup(group) {
     description: descriptions.sort((a, b) => b.length - a.length)[0] ?? null,
     photoText: [...new Set(group.map(record => record.photoText).filter(Boolean))].join(' ') || null,
   };
+}
+
+export function listingId(url) {
+  return createHash('sha256').update(url).digest('hex').slice(0, 16);
+}
+
+// A per-source listing key that survives URL slug edits (e.g. EstateSales.org
+// rewriting its title slug when a seller edits a title, or EstateSales.net
+// changing a city slug for the same numeric sale ID).
+export function sourceListingKey(source) {
+  const url = source?.url ?? '';
+  if (source?.name === 'EstateSales.org') {
+    const match = url.match(/^https?:\/\/(?:www\.)?estatesales\.org\/estate-sales\/[a-z]{2}\/[^/]+\/\d{5}\/(?:[^/?#]*-)?(\d+)(?:[/?#]|$)/i);
+    if (match) return 'EstateSales.org:' + match[1];
+  }
+  if (source?.name === 'EstateSales.net') {
+    const match = url.match(/^https?:\/\/(?:www\.)?estatesales\.net\/[A-Z]{2}\/[^/]+\/\d{5}\/(\d+)(?:[/?#]|$)/i);
+    if (match) return 'EstateSales.net:' + match[1];
+  }
+  if (source?.name === 'EstateSale.com') {
+    const match = url.match(/^https?:\/\/(?:www\.)?estatesale\.com\/sales\/view\/(\d+)(?:\.html)?(?:[?#]|$)/i);
+    if (match) return 'EstateSale.com:' + match[1];
+  }
+  if (source?.name?.startsWith('Craigslist')) {
+    const match = url.match(/\/d\/[^/]+\/([A-Za-z0-9]+)(?:\.html)?(?:[/?#]|$)/i);
+    if (match) return 'Craigslist:' + match[1];
+  }
+  return url;
+}
+
+function earliestSeen(ids, photoState) {
+  let earliest = null;
+  for (const id of ids) {
+    const seen = photoState?.[id]?.firstSeen;
+    if (typeof seen === 'string' && seen && (!earliest || seen < earliest)) earliest = seen;
+  }
+  return earliest;
+}
+
+function compareIdCandidates(a, b) {
+  if (a.firstSeen !== b.firstSeen) {
+    if (!a.firstSeen) return 1;
+    if (!b.firstSeen) return -1;
+    const order = a.firstSeen.localeCompare(b.firstSeen);
+    if (order) return order;
+  }
+  if (a.hasRead !== b.hasRead) return Number(b.hasRead) - Number(a.hasRead);
+  return a.id.localeCompare(b.id);
+}
+
+// Assign a deterministic, refresh-stable primary `id` and sorted `aliases`
+// list to every merged sale in a city feed. Once a sale has been published,
+// gaining a second source, merging with another published sale, or changing a
+// source URL slug keeps the earliest-published member ID and lists every other
+// member ID (past or present) under `aliases`.
+export function resolveSaleIds(sales, {previousSales = [], photoState = {}, photoReads = {}} = {}) {
+  const prevByUrl = new Map();
+  const prevByKey = new Map();
+  const prevById = new Map();
+  const addIndex = (map, key, prev) => {
+    if (!key) return;
+    let bucket = map.get(key);
+    if (!bucket) map.set(key, bucket = new Set());
+    bucket.add(prev);
+  };
+  for (const prev of previousSales ?? []) {
+    if (!prev?.id) continue;
+    addIndex(prevById, prev.id, prev);
+    for (const alias of prev.aliases ?? []) {
+      if (typeof alias === 'string' && alias) addIndex(prevById, alias, prev);
+    }
+    for (const source of prev.sources ?? []) {
+      addIndex(prevByUrl, source.url, prev);
+      addIndex(prevByKey, sourceListingKey(source), prev);
+    }
+  }
+
+  const entries = sales.map(sale => {
+    const sources = sale.sources ?? [];
+    const memberIds = [...new Set(sources.map(src => listingId(src.url)))];
+    const memberIdSet = new Set(memberIds);
+    const memberKeySet = new Set(sources.map(src => sourceListingKey(src)));
+    const matched = new Set();
+    for (const source of sources) {
+      for (const prev of prevByUrl.get(source.url) ?? []) matched.add(prev);
+      for (const prev of prevByKey.get(sourceListingKey(source)) ?? []) matched.add(prev);
+      for (const prev of prevById.get(listingId(source.url)) ?? []) matched.add(prev);
+    }
+    return {sources, memberIds, memberIdSet, memberKeySet, matched};
+  });
+
+  // If a previously merged sale splits back into separate sales on a later
+  // refresh, only the new sale that still owns the previous primary ID keeps it.
+  const prevClaimants = new Map();
+  for (const entry of entries) {
+    for (const prev of entry.matched) {
+      let list = prevClaimants.get(prev);
+      if (!list) prevClaimants.set(prev, list = []);
+      list.push(entry);
+    }
+  }
+  const splitAwayIds = new Map();
+  for (const [prev, claimants] of prevClaimants) {
+    if (claimants.length <= 1) continue;
+    const primaryPrevSource = (prev.sources ?? []).find(src => listingId(src.url) === prev.id);
+    const primaryPrevKey = primaryPrevSource ? sourceListingKey(primaryPrevSource) : null;
+    const ranked = [...claimants].sort((a, b) => {
+      const aDirect = a.memberIdSet.has(prev.id) ? 0 : 1;
+      const bDirect = b.memberIdSet.has(prev.id) ? 0 : 1;
+      if (aDirect !== bDirect) return aDirect - bDirect;
+      const aKey = primaryPrevKey && a.memberKeySet.has(primaryPrevKey) ? 0 : 1;
+      const bKey = primaryPrevKey && b.memberKeySet.has(primaryPrevKey) ? 0 : 1;
+      if (aKey !== bKey) return aKey - bKey;
+      const aMin = [...a.memberIds].sort()[0] ?? '';
+      const bMin = [...b.memberIds].sort()[0] ?? '';
+      return aMin.localeCompare(bMin);
+    });
+    const owner = ranked[0];
+    let excluded = splitAwayIds.get(owner);
+    if (!excluded) splitAwayIds.set(owner, excluded = new Set());
+    for (const loser of ranked.slice(1)) {
+      loser.matched.delete(prev);
+      for (const mid of loser.memberIds) excluded.add(mid);
+    }
+  }
+
+  const chosen = entries.map(entry => {
+    const matched = [...entry.matched];
+    let id;
+    if (matched.length) {
+      const candidates = matched.map(prev => {
+        const prevIds = [prev.id, ...(Array.isArray(prev.aliases) ? prev.aliases : [])];
+        return {
+          id: prev.id,
+          firstSeen: earliestSeen(prevIds, photoState),
+          hasRead: prev.photoRead === true || prevIds.some(candidateId => Object.hasOwn(photoReads, candidateId)),
+        };
+      }).sort(compareIdCandidates);
+      id = candidates[0].id;
+    } else {
+      const known = entry.memberIds
+        .filter(mid => photoState?.[mid]?.firstSeen || Object.hasOwn(photoReads, mid))
+        .map(mid => ({
+          id: mid,
+          firstSeen: earliestSeen([mid], photoState),
+          hasRead: Object.hasOwn(photoReads, mid),
+        }))
+        .sort(compareIdCandidates);
+      id = known.length ? known[0].id : listingId(entry.sources[0].url);
+    }
+    return {entry, id};
+  });
+
+  const primaryIds = new Set(chosen.map(item => item.id));
+  return chosen.map(({entry, id}) => {
+    const aliases = new Set(entry.memberIds);
+    const excluded = splitAwayIds.get(entry);
+    for (const prev of entry.matched) {
+      aliases.add(prev.id);
+      for (const alias of prev.aliases ?? []) {
+        if (typeof alias === 'string' && alias) aliases.add(alias);
+      }
+      for (const source of prev.sources ?? []) {
+        if (source?.url) aliases.add(listingId(source.url));
+      }
+    }
+    aliases.delete(id);
+    for (const otherId of primaryIds) aliases.delete(otherId);
+    if (excluded) for (const mid of excluded) aliases.delete(mid);
+    return {id, aliases: [...aliases].sort()};
+  });
 }
