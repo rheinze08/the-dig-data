@@ -1,6 +1,6 @@
 {
   "asOf": "2026-12-09",
-  "collectedAt": "2026-12-09T15:05:02.171Z",
+  "collectedAt": "2026-12-10T01:18:15.348Z",
   "window": {
     "start": "2026-12-09",
     "end": "2026-12-22",
@@ -14,9 +14,9 @@
   "coverage": {
     "EstateSales.net": {
       "status": "reached",
-      "detail": "Read the public sale sitemap. Checked 47/47 local candidate details.",
-      "candidates": 26,
-      "included": 22
+      "detail": "Read the public sale sitemap. Checked 48/48 local candidate details.",
+      "candidates": 25,
+      "included": 21
     },
     "EstateSales.org": {
       "status": "reached",
@@ -26,7 +26,7 @@
     },
     "Craigslist Austin": {
       "status": "reached",
-      "detail": "11 directory listings discovered; 2 in-window estate listings before radius filtering",
+      "detail": "13 directory listings discovered; 2 in-window estate listings before radius filtering",
       "candidates": 2,
       "included": 2
     },
@@ -38,85 +38,16 @@
     }
   },
   "counts": {
-    "candidates": 31,
-    "listings": 25,
-    "sales": 25,
-    "duplicates": 0,
+    "candidates": 30,
+    "listings": 24,
+    "sales": 23,
+    "duplicates": 1,
     "outsideRadius": 5,
     "unlocatedListings": 0
   },
   "unlocated": [],
   "geocodingNotes": [],
   "sales": [
-    {
-      "id": "0018bda0d022a209",
-      "title": "FLASH WHOLE HOME SALE Restoration Hardware,Kitchen/Bathroom,Original Artwork,Mens Designer clothes",
-      "company": null,
-      "streetAddress": "14610 Ryder Gray Dr",
-      "city": "Austin",
-      "state": "TX",
-      "zip": "78738",
-      "addressHidden": false,
-      "sessions": [
-        {
-          "date": "2026-12-08",
-          "start": "09:00",
-          "end": "23:45"
-        },
-        {
-          "date": "2026-12-09",
-          "start": "05:00",
-          "end": "10:30"
-        }
-      ],
-      "sources": [
-        {
-          "name": "EstateSales.net",
-          "url": "https://www.estatesales.net/TX/Austin/78738/5186448"
-        }
-      ],
-      "categories": [
-        "furniture",
-        "kitchen",
-        "clothing",
-        "art"
-      ],
-      "contactPhone": "7372682355",
-      "photoCount": 50,
-      "photoUrls": [
-        "https://picturescdn.estatesales.net/5186448/1-1/713bdd8c-71b0-48e6-abb0-c8b352e0ae0b.jpg",
-        "https://picturescdn.estatesales.net/5186448/1-1/84f65793-3976-45f2-9784-e39eaaf7103f.jpg",
-        "https://picturescdn.estatesales.net/5186448/1-1/8d6d51c8-643e-41cd-86f7-657708e75b61.jpg",
-        "https://picturescdn.estatesales.net/5186448/1-1/187ff4e0-aa3f-4269-823b-47083cf0cc29.jpg",
-        "https://picturescdn.estatesales.net/5186448/1-1/b6e0e40b-026c-416e-8559-dab30a4148a6.jpg",
-        "https://picturescdn.estatesales.net/5186448/1-1/43e41100-a260-460d-8768-4f323446e461.jpg",
-        "https://picturescdn.estatesales.net/5186448/1-1/98d7d4e2-180a-469b-8733-378bb866ef06.jpg",
-        "https://picturescdn.estatesales.net/5186448/1-1/a3ff5216-e8b7-43dc-9012-c7c66366ec06.jpg",
-        "https://picturescdn.estatesales.net/5186448/1-1/cb5aafe1-fd18-478c-a125-1f01ebc60c90.jpg",
-        "https://picturescdn.estatesales.net/5186448/1-1/7849fe3f-0349-40e7-b744-b91107176a9a.jpg",
-        "https://picturescdn.estatesales.net/5186448/1-1/c4f563a9-f744-465e-a127-4fdd07ae1083.jpg",
-        "https://picturescdn.estatesales.net/5186448/1-1/b92f5dc6-ecde-443e-9586-38f12b19faeb.jpg"
-      ],
-      "digRating": "Worth a Look",
-      "ratingReasons": [
-        "50 photos",
-        "furniture, collectibles and kitchen in the listing"
-      ],
-      "photoKeywords": [
-        "furniture",
-        "collectibles",
-        "kitchen",
-        "clothing",
-        "art",
-        "antiques",
-        "rugs",
-        "lamps"
-      ],
-      "contentsLine": "Furniture, collectibles, kitchen, clothing and art.",
-      "lat": 30.314196,
-      "lng": -97.970176,
-      "approximate": false
-    },
     {
       "id": "642d0aebd3edf1ed",
       "title": "Private Furniture Sale / Furniture and Interiors",
@@ -159,7 +90,7 @@
       ],
       "contactPhone": "(512) 925-0917",
       "contactUrl": "http://www.armstrongestatesales.com",
-      "photoCount": 61,
+      "photoCount": 62,
       "photoUrls": [
         "https://picturescdn.estatesales.net/5181423/1-1/eaa71c22-5efe-46bc-86ba-e58ca47fd34e.jpg",
         "https://picturescdn.estatesales.net/5181423/1-1/8b6b92aa-c361-4696-8cb7-7b8233f80c6b.jpg",
@@ -176,7 +107,7 @@
       ],
       "digRating": "Worth a Look",
       "ratingReasons": [
-        "61 photos",
+        "62 photos",
         "furniture, art and electronics in the listing",
         "runs 4 days"
       ],
@@ -275,11 +206,11 @@
       "id": "065bdbecd973aa9e",
       "title": "\"THE TREASURE SEEKER\"",
       "company": "Unity Estate Services",
-      "streetAddress": null,
+      "streetAddress": "2308 Galway St.",
       "city": "Austin",
       "state": "TX",
       "zip": "78758",
-      "addressHidden": true,
+      "addressHidden": false,
       "sessions": [
         {
           "date": "2026-12-10",
@@ -345,19 +276,19 @@
         "lamps"
       ],
       "contentsLine": "Tools, furniture, jewelry, collectibles and art.",
-      "lat": 30.3813323,
-      "lng": -97.7080251,
-      "approximate": true
+      "lat": 30.417414,
+      "lng": -97.701268,
+      "approximate": false
     },
     {
       "id": "0a1281ddd7a793b3",
       "title": "Hidden Gems of Round Rock",
       "company": "Sunrise Estate Sales",
-      "streetAddress": null,
+      "streetAddress": "1403 Greenlawn Blvd",
       "city": "Round Rock",
       "state": "TX",
       "zip": "78664",
-      "addressHidden": true,
+      "addressHidden": false,
       "sessions": [
         {
           "date": "2026-12-10",
@@ -414,9 +345,9 @@
         "crystal"
       ],
       "contentsLine": "Tools, furniture, collectibles, electronics and toys & games.",
-      "lat": 30.4868565,
-      "lng": -97.6497712,
-      "approximate": true
+      "lat": 30.4978497,
+      "lng": -97.664925,
+      "approximate": false
     },
     {
       "id": "b11beb00a27aaf79",
@@ -719,73 +650,14 @@
       "approximate": false
     },
     {
-      "id": "42552e4f174bbdfc",
-      "title": "A Woodworker’s Paradise & a Book Lover’s Dream | Round Rock Estate Sale",
-      "company": null,
-      "streetAddress": "4182 Kingsley Ave",
-      "city": "Round Rock",
-      "state": "TX",
-      "zip": null,
-      "addressHidden": false,
-      "sessions": [
-        {
-          "date": "2026-12-10",
-          "start": "13:00",
-          "end": null
-        }
-      ],
-      "sources": [
-        {
-          "name": "Craigslist Austin",
-          "url": "https://www.craigslist.org/view/d/round-rock-woodworkers-paradise-book/ay1qbPKKd43izRNHr3Y9ew"
-        }
-      ],
-      "categories": [
-        "books"
-      ],
-      "photoCount": 12,
-      "photoUrls": [
-        "https://images.craigslist.org/00B0B_9kRtqSe0bPY_0t20CI_600x450.jpg",
-        "https://images.craigslist.org/00Q0Q_ca8ucSyyald_0t20CI_600x450.jpg",
-        "https://images.craigslist.org/00H0H_hrXmaX7EAAJ_0t20CI_600x450.jpg",
-        "https://images.craigslist.org/00j0j_i5jFX9pRyP3_0CI0t2_600x450.jpg",
-        "https://images.craigslist.org/00f0f_kTnv3FlDd2f_0t20CI_600x450.jpg",
-        "https://images.craigslist.org/00e0e_lUiR4WFbUik_0t20CI_600x450.jpg",
-        "https://images.craigslist.org/00A0A_4zV777tLYAg_0CI0t2_600x450.jpg",
-        "https://images.craigslist.org/00101_fDNIBCyZu8F_0CI0t2_600x450.jpg",
-        "https://images.craigslist.org/00X0X_6PYkXQF3RsI_0t20CI_600x450.jpg",
-        "https://images.craigslist.org/00a0a_ePRVYhm7dHL_0t20CI_600x450.jpg",
-        "https://images.craigslist.org/01414_hbb9N39zyza_0CI0t2_600x450.jpg",
-        "https://images.craigslist.org/00U0U_4Y0DxroaayM_0t20CI_600x450.jpg"
-      ],
-      "digRating": "Worth a Look",
-      "ratingReasons": [
-        "12 photos",
-        "tools, furniture and books in the listing"
-      ],
-      "lat": 30.5692707,
-      "lng": -97.7450277,
-      "approximate": false,
-      "photoKeywords": [
-        "bookcases",
-        "books",
-        "sewing machine",
-        "wall clock",
-        "JET wood lathe",
-        "bench grinder"
-      ],
-      "contentsLine": "Bookcases hold rows of books beneath a wall clock. Workshop photos show a JET wood lathe and a bench grinder.",
-      "photoRead": true
-    },
-    {
       "id": "edc900ce07c20f80",
       "title": "Christmas Gift Hunt! Huge Book & Woodworking Tool Sale",
       "company": "Heirloom Harvesters",
-      "streetAddress": null,
+      "streetAddress": "4182 Kingsley Ave",
       "city": "Round Rock",
       "state": "TX",
       "zip": "78681",
-      "addressHidden": true,
+      "addressHidden": false,
       "sessions": [
         {
           "date": "2026-12-10",
@@ -804,6 +676,10 @@
         }
       ],
       "sources": [
+        {
+          "name": "Craigslist Austin",
+          "url": "https://www.craigslist.org/view/d/round-rock-woodworkers-paradise-book/ay1qbPKKd43izRNHr3Y9ew"
+        },
         {
           "name": "EstateSales.net",
           "url": "https://www.estatesales.net/TX/Round-Rock/78681/5182617"
@@ -836,22 +712,22 @@
         "tools, jewelry and collectibles in the listing",
         "runs 3 days"
       ],
-      "photoKeywords": [
-        "tools",
-        "jewelry",
-        "collectibles",
-        "kitchen",
-        "clothing",
-        "books",
-        "art",
-        "electronics",
-        "rugs",
-        "silver"
+      "lat": 30.5692707,
+      "lng": -97.7450277,
+      "approximate": false,
+      "aliases": [
+        "42552e4f174bbdfc"
       ],
-      "contentsLine": "Tools, jewelry, collectibles, kitchen and clothing.",
-      "lat": 30.5504457,
-      "lng": -97.7400302,
-      "approximate": true
+      "photoKeywords": [
+        "bookcases",
+        "books",
+        "sewing machine",
+        "wall clock",
+        "JET wood lathe",
+        "bench grinder"
+      ],
+      "contentsLine": "Bookcases hold rows of books beneath a wall clock. Workshop photos show a JET wood lathe and a bench grinder.",
+      "photoRead": true
     },
     {
       "id": "8278892a7249a0c0",
@@ -1040,9 +916,9 @@
       ],
       "contactPhone": "(512) 676-5834",
       "contactUrl": "https://www.bluemoonestatesales.com/austin",
-      "photoCount": 316,
+      "photoCount": 342,
       "photoUrls": [
-        "https://picturescdn.estatesales.net/5171454/1-1/5b14d687-3afc-4afb-81a5-808b45243c60.jpg",
+        "https://picturescdn.estatesales.net/5171454/1-1/deda6ae9-a5aa-4a63-bc24-d12eb512504a.jpg",
         "https://picturescdn.estatesales.net/5171454/1-1/b0cbf8e8-a740-47e7-b1a2-95ede25c458c.jpg",
         "https://picturescdn.estatesales.net/5171454/1-1/c0e9efc1-6f4f-4667-8030-c7251a400a84.jpg",
         "https://picturescdn.estatesales.net/5171454/1-1/21b7afe4-0b9a-467a-b250-7affc6ce3911.jpg",
@@ -1057,23 +933,23 @@
       ],
       "digRating": "Deep Dig",
       "ratingReasons": [
-        "316 photos",
-        "tools, furniture and jewelry in the listing",
+        "342 photos",
+        "tools, furniture and vinyl & records in the listing",
         "runs 3 days"
       ],
       "photoKeywords": [
         "tools",
         "furniture",
+        "vinyl & records",
         "jewelry",
         "collectibles",
         "kitchen",
         "clothing",
         "books",
         "art",
-        "electronics",
-        "antiques"
+        "electronics"
       ],
-      "contentsLine": "Tools, furniture, jewelry, collectibles and kitchen.",
+      "contentsLine": "Tools, furniture, vinyl & records, jewelry and collectibles.",
       "lat": 30.3467547,
       "lng": -97.7658512,
       "approximate": true
@@ -1568,23 +1444,24 @@
         }
       ],
       "categories": [],
-      "photoCount": 11,
+      "photoCount": 20,
       "photoUrls": [
         "https://eso-cdn.tlcdn.workers.dev/s-2477438-8mx1dndlxsf5hcan.jpg",
-        "https://eso-cdn.tlcdn.workers.dev/s-2477438-336hk0cvrrr95g2z.jpg",
-        "https://eso-cdn.tlcdn.workers.dev/s-2477438-l2knddjg5dr9kwbw.jpg",
-        "https://eso-cdn.tlcdn.workers.dev/s-2477438-i0dlc1jxkrgnbm1c.jpg",
-        "https://eso-cdn.tlcdn.workers.dev/s-2477438-3f4exda2zs5uv053.jpg",
-        "https://eso-cdn.tlcdn.workers.dev/s-2477438-heshp6j5ckvl6x2x.jpg",
-        "https://eso-cdn.tlcdn.workers.dev/s-2477438-9d0gso728wlrvemw.jpg",
-        "https://eso-cdn.tlcdn.workers.dev/s-2477438-0f6m2c2ke98nv47x.jpg",
-        "https://eso-cdn.tlcdn.workers.dev/s-2477438-9sykgtz30h6uirm2.jpg",
-        "https://eso-cdn.tlcdn.workers.dev/s-2477438-4uy48hfri4mmo4b9.jpg",
-        "https://eso-cdn.tlcdn.workers.dev/s-2477438-rzpx9kduvq4pxx89.jpg"
+        "https://eso-cdn.tlcdn.workers.dev/s-2477438-qb99adqvaeofs88f.jpg",
+        "https://eso-cdn.tlcdn.workers.dev/s-2477438-23r2jkzzegvzc628.jpg",
+        "https://eso-cdn.tlcdn.workers.dev/s-2477438-1hphda974es24x4c.jpg",
+        "https://eso-cdn.tlcdn.workers.dev/s-2477438-buf9i7hgofs2n7fo.jpg",
+        "https://eso-cdn.tlcdn.workers.dev/s-2477438-g5caxy0oy8549e9r.jpg",
+        "https://eso-cdn.tlcdn.workers.dev/s-2477438-5h705xhbw83eznjx.jpg",
+        "https://eso-cdn.tlcdn.workers.dev/s-2477438-ba5jrva46vucsz8j.jpg",
+        "https://eso-cdn.tlcdn.workers.dev/s-2477438-sd3u5pdn8ix5j97x.jpg",
+        "https://eso-cdn.tlcdn.workers.dev/s-2477438-ymy3z1gzp02c33qw.jpg",
+        "https://eso-cdn.tlcdn.workers.dev/s-2477438-z0o0j9paowpwyjif.jpg",
+        "https://eso-cdn.tlcdn.workers.dev/s-2477438-l2knddjg5dr9kwbw.jpg"
       ],
       "digRating": "Worth a Look",
       "ratingReasons": [
-        "11 photos",
+        "20 photos",
         "furniture, kitchen and clothing in the listing"
       ],
       "lat": 30.2681362,

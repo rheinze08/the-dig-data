@@ -1,6 +1,6 @@
 {
   "asOf": "2026-12-09",
-  "collectedAt": "2026-12-09T15:11:06.985Z",
+  "collectedAt": "2026-12-10T01:24:23.395Z",
   "window": {
     "start": "2026-12-09",
     "end": "2026-12-22",
@@ -15,18 +15,18 @@
     "EstateSales.net": {
       "status": "reached",
       "detail": "Read the public sale sitemap. Checked 43/43 local candidate details.",
-      "candidates": 19,
-      "included": 19
+      "candidates": 20,
+      "included": 20
     },
     "EstateSales.org": {
       "status": "reached",
-      "detail": "Read 19 Denver directory cards over 1 pages. Checked 6/6 in-person local candidate details.",
-      "candidates": 6,
-      "included": 6
+      "detail": "Read 21 Denver directory cards over 2 pages. Checked 8/8 in-person local candidate details.",
+      "candidates": 8,
+      "included": 8
     },
     "Craigslist Denver": {
       "status": "reached",
-      "detail": "10 directory listings discovered; 7 in-window estate listings before radius filtering",
+      "detail": "14 directory listings discovered; 7 in-window estate listings before radius filtering",
       "candidates": 7,
       "included": 5
     },
@@ -38,9 +38,9 @@
     }
   },
   "counts": {
-    "candidates": 32,
-    "listings": 30,
-    "sales": 24,
+    "candidates": 35,
+    "listings": 33,
+    "sales": 27,
     "duplicates": 6,
     "outsideRadius": 1,
     "unlocatedListings": 0
@@ -180,7 +180,7 @@
     },
     {
       "id": "b09e1f104bb3b810",
-      "title": "A Highlands Ranch Holiday Shopping Extravaganza!!",
+      "title": "25% Off Thursday - A Highlands Ranch Holiday Shopping Extravaganza!!",
       "company": "Amethyst Estate Services LLC",
       "streetAddress": "7206 Wiltshire Place",
       "city": "Highlands Ranch",
@@ -212,7 +212,7 @@
       "sources": [
         {
           "name": "EstateSales.org",
-          "url": "https://estatesales.org/estate-sales/co/littleton/80130/a-highlands-ranch-holiday-shopping-2476899"
+          "url": "https://estatesales.org/estate-sales/co/littleton/80130/25-off-thursday-a-highlands-2476899"
         },
         {
           "name": "EstateSales.net",
@@ -258,7 +258,11 @@
       "contentsLine": "Tools, furniture, jewelry, collectibles and kitchen.",
       "lat": 39.547594,
       "lng": -104.906058,
-      "approximate": false
+      "approximate": false,
+      "aliases": [
+        "72c47c641de5e49f",
+        "e54c4c7a0805a845"
+      ]
     },
     {
       "id": "0f68ac62e3bd71d2",
@@ -323,6 +327,9 @@
       "lat": 39.7460319,
       "lng": -105.0636428,
       "approximate": true,
+      "aliases": [
+        "4bb9e1b6bf3c60b0"
+      ],
       "photoKeywords": [
         "Marilyn Monroe poster",
         "framed portraits",
@@ -400,6 +407,9 @@
       "lat": 39.5836488,
       "lng": -104.9651044,
       "approximate": true,
+      "aliases": [
+        "226fcf7c12da8e20"
+      ],
       "photoKeywords": [
         "wristwatches",
         "belt buckles",
@@ -482,6 +492,68 @@
       ],
       "contentsLine": "A glass-top coffee table stands on a patterned rug in front of a brown sofa. A loveseat has green pillows.",
       "photoRead": true
+    },
+    {
+      "id": "290e3c59814f82a4",
+      "title": "Connie's Antiques & Treasures-In Store Shopping of Vintage, Antiques and Collectibles",
+      "company": "Connie's Antiques & Treasures",
+      "streetAddress": "6080 W 92nd Ave",
+      "city": "Westminster",
+      "state": "CO",
+      "zip": "80031",
+      "addressHidden": false,
+      "sessions": [
+        {
+          "date": "2026-12-10",
+          "start": "11:00",
+          "end": "17:00"
+        },
+        {
+          "date": "2026-12-11",
+          "start": "11:00",
+          "end": "17:00"
+        },
+        {
+          "date": "2026-12-12",
+          "start": "11:00",
+          "end": "17:00"
+        },
+        {
+          "date": "2026-12-13",
+          "start": "11:00",
+          "end": "17:00"
+        }
+      ],
+      "sources": [
+        {
+          "name": "EstateSales.org",
+          "url": "https://estatesales.org/estate-sales/co/westminster/80031/connies-antiques-treasuresin-store-shopping-2477689"
+        }
+      ],
+      "categories": [
+        "collectibles"
+      ],
+      "contactPhone": "(303) 514-2183",
+      "contactUrl": "https://estatesales.org/estate-sale-companies/connies-antiques-treasures-11465",
+      "photoCount": 1,
+      "photoUrls": [
+        "https://eso-cdn.tlcdn.workers.dev/s-2477689-jpw8h391szwk4nrg.webp"
+      ],
+      "digRating": "Slim Pickings",
+      "ratingReasons": [
+        "runs 4 days",
+        "only 1 photo",
+        "few details in the listing"
+      ],
+      "photoKeywords": [
+        "collectibles",
+        "antiques",
+        "christmas decor"
+      ],
+      "contentsLine": "Collectibles, antiques and christmas decor.",
+      "lat": 39.8632241,
+      "lng": -105.0644682,
+      "approximate": false
     },
     {
       "id": "f1709d6616ba95f5",
@@ -947,6 +1019,73 @@
       "approximate": true
     },
     {
+      "id": "55c5ec2b563f90a8",
+      "title": "All mile high estates",
+      "company": "All Mile High Estates",
+      "streetAddress": null,
+      "city": "Littleton",
+      "state": "CO",
+      "zip": "80127",
+      "addressHidden": true,
+      "sessions": [
+        {
+          "date": "2026-12-11",
+          "start": "11:00",
+          "end": "16:00"
+        },
+        {
+          "date": "2026-12-12",
+          "start": "11:00",
+          "end": "16:00"
+        },
+        {
+          "date": "2026-12-13",
+          "start": "10:00",
+          "end": "15:00"
+        }
+      ],
+      "sources": [
+        {
+          "name": "EstateSales.org",
+          "url": "https://estatesales.org/estate-sales/co/littleton-/80127/all-mile-high-estates-2477703"
+        }
+      ],
+      "categories": [],
+      "contactPhone": "(720) 703-4661",
+      "contactUrl": "https://estatesales.org/estate-sale-companies/all-mile-high-estates-24927",
+      "photoCount": 20,
+      "photoUrls": [
+        "https://eso-cdn.tlcdn.workers.dev/s-2477703-a7ozi0vpbi142pi6.jpg",
+        "https://eso-cdn.tlcdn.workers.dev/s-2477703-emdyjgv73wk8av2o.jpg",
+        "https://eso-cdn.tlcdn.workers.dev/s-2477703-jnkm01m7pt7kmwz5.jpg",
+        "https://eso-cdn.tlcdn.workers.dev/s-2477703-w6aivcs4vp0i915h.jpg",
+        "https://eso-cdn.tlcdn.workers.dev/s-2477703-2hdw3sols22s7jkb.jpg",
+        "https://eso-cdn.tlcdn.workers.dev/s-2477703-134lnv19cijz6vj8.jpg",
+        "https://eso-cdn.tlcdn.workers.dev/s-2477703-b3tblysf9bjhpsvv.jpg",
+        "https://eso-cdn.tlcdn.workers.dev/s-2477703-pel8vm0i7kigv94y.jpg",
+        "https://eso-cdn.tlcdn.workers.dev/s-2477703-9irhbvf3ac41qxi6.jpg",
+        "https://eso-cdn.tlcdn.workers.dev/s-2477703-kwgo5ekz772fi2o0.jpg",
+        "https://eso-cdn.tlcdn.workers.dev/s-2477703-aujvn16zkx2ph624.jpg",
+        "https://eso-cdn.tlcdn.workers.dev/s-2477703-1xoj1a7vbgjebqdh.jpg"
+      ],
+      "digRating": "Worth a Look",
+      "ratingReasons": [
+        "20 photos",
+        "collectibles, clothing and electronics in the listing",
+        "runs 3 days"
+      ],
+      "photoKeywords": [
+        "collectibles",
+        "clothing",
+        "electronics",
+        "christmas decor"
+      ],
+      "contentsLine": "Collectibles, clothing, electronics and christmas decor.",
+      "lat": 39.5936919,
+      "lng": -105.1267628,
+      "approximate": true
+    },
+    {
       "id": "3ce7bb2acc7a00f8",
       "title": "Aurora Estate Sale – HUGE Die-Cast & Hot Wheels Collection, Antiques, Tools & More! MORE PIC COMING",
       "company": "Estate Sale, Professionals Of Colorado LLC",
@@ -1022,7 +1161,10 @@
       "contentsLine": "Tools, furniture, collectibles, kitchen and toys & games.",
       "lat": 39.6724683,
       "lng": -104.780923,
-      "approximate": false
+      "approximate": false,
+      "aliases": [
+        "ed1974400def0790"
+      ]
     },
     {
       "id": "9cd7ee73b3374c60",
@@ -1087,6 +1229,9 @@
       "lat": 39.924616,
       "lng": -105.0608115,
       "approximate": true,
+      "aliases": [
+        "967037c0d189ac75"
+      ],
       "photoKeywords": [
         "record albums",
         "baseball caps",
@@ -1351,7 +1496,7 @@
         {
           "date": "2026-12-12",
           "start": "10:00",
-          "end": null
+          "end": "15:00"
         }
       ],
       "sources": [
@@ -1397,6 +1542,70 @@
       ],
       "contentsLine": "A Dyson upright vacuum, reindeer and star stocking holders, framed art and a four-drawer chest are pictured.",
       "photoRead": true
+    },
+    {
+      "id": "06aa760046528031",
+      "title": "Grasons of SE Aurora: Estate Sale – Vintage Electronics, Collectibles & Treasures in Hampden South",
+      "company": "Grasons Of Southeast Aurora, CO",
+      "streetAddress": null,
+      "city": "Denver",
+      "state": "CO",
+      "zip": "80237",
+      "addressHidden": true,
+      "sessions": [
+        {
+          "date": "2026-12-17",
+          "start": "09:00",
+          "end": "14:00"
+        },
+        {
+          "date": "2026-12-18",
+          "start": "09:00",
+          "end": "14:00"
+        },
+        {
+          "date": "2026-12-19",
+          "start": "09:00",
+          "end": "14:00"
+        }
+      ],
+      "sources": [
+        {
+          "name": "EstateSales.net",
+          "url": "https://www.estatesales.net/CO/Denver/80237/5187618"
+        }
+      ],
+      "categories": [
+        "collectibles",
+        "electronics"
+      ],
+      "contactPhone": "(720) 779-0279",
+      "contactUrl": "https://www.grasons.com/southeast-aurora/",
+      "photoCount": 1,
+      "photoUrls": [
+        "https://picturescdn.estatesales.net/5187618/1-1/0e35a160-d8fd-41c9-b5a6-f06f0b15f88a.jpg"
+      ],
+      "digRating": "Worth a Look",
+      "ratingReasons": [
+        "furniture, vinyl & records and jewelry in the listing",
+        "runs 3 days"
+      ],
+      "photoKeywords": [
+        "furniture",
+        "vinyl & records",
+        "jewelry",
+        "collectibles",
+        "kitchen",
+        "clothing",
+        "books",
+        "art",
+        "electronics",
+        "toys & games"
+      ],
+      "contentsLine": "Furniture, vinyl & records, jewelry, collectibles and kitchen.",
+      "lat": 39.6434931,
+      "lng": -104.89994,
+      "approximate": true
     },
     {
       "id": "c0a56929c735a029",
@@ -1604,6 +1813,9 @@
       "lat": 39.5499097,
       "lng": -105.0065973,
       "approximate": true,
+      "aliases": [
+        "926e4fcafa8c854b"
+      ],
       "photoKeywords": [
         "dining table",
         "ladder-back chairs",

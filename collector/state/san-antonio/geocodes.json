@@ -4,6 +4,9 @@
     "lng": -98.905306,
     "basis": "OpenStreetMap Nominatim"
   },
+  "city:lavernia": {
+    "retryAfter": 1797470369781
+  },
   "city:live oak": {
     "lat": 29.5628983,
     "lng": -98.3334411,
@@ -56,6 +59,9 @@
   "nominatim:street:162 marlena:78213": {
     "retryAfter": 1796328076807
   },
+  "nominatim:street:18206 emerald forest:78259": {
+    "retryAfter": 1797470365804
+  },
   "nominatim:street:200 chattington:78213": {
     "retryAfter": 1795828835091
   },
@@ -80,6 +86,9 @@
   "nominatim:street:2345 appellation:78132": {
     "retryAfter": 1795828855611
   },
+  "nominatim:street:2665 summit dr:78132": {
+    "retryAfter": 1797470367435
+  },
   "nominatim:street:27107 autumn spring:78006": {
     "retryAfter": 1797002580246
   },
@@ -100,6 +109,9 @@
   },
   "nominatim:street:304 mustang cir:78232": {
     "retryAfter": 1795828851658
+  },
+  "nominatim:street:304 tower dr:78232": {
+    "retryAfter": 1797470364606
   },
   "nominatim:street:30454 cloudview dr:78163": {
     "retryAfter": 1795828850483
@@ -128,6 +140,9 @@
   "nominatim:street:410 e bandera:78006": {
     "retryAfter": 1796221435005
   },
+  "nominatim:street:424 w elsmere pl san antonio tx:78212": {
+    "retryAfter": 1797470361382
+  },
   "nominatim:street:4913 sh 173n devine tx 78016:devine": {
     "retryAfter": 1795828871232
   },
@@ -148,6 +163,15 @@
   },
   "nominatim:street:6025 mike nesmith st:78238": {
     "retryAfter": 1795828839547
+  },
+  "nominatim:street:608 lake valley dr:78121": {
+    "retryAfter": 1797470366602
+  },
+  "nominatim:street:608 lake valley dr:lavernia": {
+    "retryAfter": 1797470368793
+  },
+  "nominatim:street:6114 robin forest:78239": {
+    "retryAfter": 1797470363246
   },
   "nominatim:street:6222 shady brook:78239": {
     "retryAfter": 1796877517860
@@ -246,6 +270,11 @@
     "lng": -98.3608918,
     "basis": "OpenStreetMap Nominatim"
   },
+  "street:18206 emerald forest:78259": {
+    "lat": 29.610838,
+    "lng": -98.426404,
+    "basis": "Public listing map: EstateSales.net"
+  },
   "street:1922 shadow park st:78232": {
     "lat": 29.5679689,
     "lng": -98.4542147,
@@ -326,6 +355,11 @@
     "lng": -98.4526863,
     "basis": "OpenStreetMap Nominatim"
   },
+  "street:2665 summit dr:78132": {
+    "lat": 29.837011,
+    "lng": -98.159643,
+    "basis": "Public listing map: EstateSales.net"
+  },
   "street:27107 autumn spring:78006": {
     "lat": 29.701033,
     "lng": -98.68511,
@@ -369,6 +403,11 @@
   "street:304 mustang cir:78232": {
     "lat": 29.601608,
     "lng": -98.481041,
+    "basis": "Public listing map: EstateSales.net"
+  },
+  "street:304 tower dr:78232": {
+    "lat": 29.587622,
+    "lng": -98.489034,
     "basis": "Public listing map: EstateSales.net"
   },
   "street:30454 cloudview dr:78163": {
@@ -441,6 +480,11 @@
     "lng": -98.723116,
     "basis": "Public listing map: EstateSales.net"
   },
+  "street:424 w elsmere pl san antonio tx:78212": {
+    "lat": 29.462155,
+    "lng": -98.500379,
+    "basis": "Public listing map: EstateSales.net"
+  },
   "street:424 w elsmere pl:78212": {
     "lat": 29.4622982,
     "lng": -98.4997949,
@@ -461,6 +505,11 @@
     "lng": -98.166222,
     "basis": "Public listing map: EstateSales.net"
   },
+  "street:5603 merkens dr:78240": {
+    "lat": 29.500427,
+    "lng": -98.5957026,
+    "basis": "OpenStreetMap Nominatim"
+  },
   "street:5742 cedar cove:78249": {
     "lat": 29.549812,
     "lng": -98.5966246,
@@ -474,6 +523,16 @@
   "street:6025 mike nesmith st:78238": {
     "lat": 29.491893,
     "lng": -98.604614,
+    "basis": "Public listing map: EstateSales.net"
+  },
+  "street:608 lake valley dr:78121": {
+    "lat": 29.349763,
+    "lng": -98.041136,
+    "basis": "Public listing map: EstateSales.net"
+  },
+  "street:6114 robin forest:78239": {
+    "lat": 29.510111,
+    "lng": -98.366858,
     "basis": "Public listing map: EstateSales.net"
   },
   "street:6222 shady brook:78239": {
@@ -644,6 +703,11 @@
   "zip:78209": {
     "lat": 29.4866772,
     "lng": -98.4583686,
+    "basis": "OpenStreetMap Nominatim"
+  },
+  "zip:78210": {
+    "lat": 29.3979478,
+    "lng": -98.4747073,
     "basis": "OpenStreetMap Nominatim"
   },
   "zip:78212": {
