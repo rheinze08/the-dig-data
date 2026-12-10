@@ -1,9 +1,9 @@
 {
-  "asOf": "2026-12-09",
-  "collectedAt": "2026-12-10T01:24:23.395Z",
+  "asOf": "2026-12-10",
+  "collectedAt": "2026-12-10T14:30:58.338Z",
   "window": {
-    "start": "2026-12-09",
-    "end": "2026-12-22",
+    "start": "2026-12-10",
+    "end": "2026-12-23",
     "timeZone": "America/Denver"
   },
   "area": {
@@ -15,20 +15,20 @@
     "EstateSales.net": {
       "status": "reached",
       "detail": "Read the public sale sitemap. Checked 43/43 local candidate details.",
-      "candidates": 20,
-      "included": 20
+      "candidates": 21,
+      "included": 21
     },
     "EstateSales.org": {
       "status": "reached",
-      "detail": "Read 21 Denver directory cards over 2 pages. Checked 8/8 in-person local candidate details.",
-      "candidates": 8,
-      "included": 8
+      "detail": "Read 24 Denver directory cards over 2 pages. Checked 9/9 in-person local candidate details.",
+      "candidates": 9,
+      "included": 9
     },
     "Craigslist Denver": {
       "status": "reached",
-      "detail": "14 directory listings discovered; 7 in-window estate listings before radius filtering",
-      "candidates": 7,
-      "included": 5
+      "detail": "16 directory listings discovered; 8 in-window estate listings before radius filtering",
+      "candidates": 8,
+      "included": 6
     },
     "GSALR.com": {
       "status": "partial",
@@ -38,15 +38,17 @@
     }
   },
   "counts": {
-    "candidates": 35,
-    "listings": 33,
-    "sales": 27,
-    "duplicates": 6,
+    "candidates": 38,
+    "listings": 36,
+    "sales": 28,
+    "duplicates": 8,
     "outsideRadius": 1,
     "unlocatedListings": 0
   },
   "unlocated": [],
-  "geocodingNotes": [],
+  "geocodingNotes": [
+    "Nominatim: The operation was aborted due to timeout"
+  ],
   "sales": [
     {
       "id": "5bf63cf0830ee5bb",
@@ -268,11 +270,11 @@
       "id": "0f68ac62e3bd71d2",
       "title": "Some of This - Some of That",
       "company": "A New Life Estate Sales",
-      "streetAddress": null,
+      "streetAddress": "6201 W 20th Ave",
       "city": "Edgewater",
       "state": "CO",
       "zip": "80214",
-      "addressHidden": true,
+      "addressHidden": false,
       "sessions": [
         {
           "date": "2026-12-10",
@@ -302,9 +304,10 @@
       ],
       "categories": [],
       "contactPhone": "(720) 333-6726",
-      "contactUrl": "http://www.anewlifesales.com",
+      "contactUrl": "https://estatesales.org/estate-sale-companies/a-new-life-23837",
       "photoCount": 330,
       "photoUrls": [
+        "https://eso-cdn.tlcdn.workers.dev/s-2476988-owdgm4xgb10hmbtz.webp",
         "https://picturescdn.estatesales.net/5183151/1-1/17997281-004e-4482-aa98-df2833783aba.jpg",
         "https://picturescdn.estatesales.net/5183151/1-1/387ee201-6ce1-40cb-a2da-d2ccb86c8055.jpg",
         "https://picturescdn.estatesales.net/5183151/1-1/20a79363-3cec-44cd-8e8f-f4024952da63.jpg",
@@ -315,8 +318,7 @@
         "https://picturescdn.estatesales.net/5183151/1-1/b7267585-caa1-4211-a41c-46706a633a32.jpg",
         "https://picturescdn.estatesales.net/5183151/1-1/1bd20f31-c0c7-471c-b55b-d03b9def1ef1.jpg",
         "https://picturescdn.estatesales.net/5183151/1-1/220ba8d2-413a-4bc1-984f-42b472f9a94b.jpg",
-        "https://picturescdn.estatesales.net/5183151/1-1/eb9badc1-700c-48a8-a4dd-0f4f132092ce.jpg",
-        "https://picturescdn.estatesales.net/5183151/1-1/625384cf-20a0-4f9c-81a7-772a75801081.jpg"
+        "https://picturescdn.estatesales.net/5183151/1-1/eb9badc1-700c-48a8-a4dd-0f4f132092ce.jpg"
       ],
       "digRating": "Deep Dig",
       "ratingReasons": [
@@ -324,9 +326,9 @@
         "tools, jewelry and collectibles in the listing",
         "runs 3 days"
       ],
-      "lat": 39.7460319,
-      "lng": -105.0636428,
-      "approximate": true,
+      "lat": 39.747858,
+      "lng": -105.0657833,
+      "approximate": false,
       "aliases": [
         "4bb9e1b6bf3c60b0"
       ],
@@ -345,11 +347,11 @@
       "id": "a3af9a0feff8388e",
       "title": "Centennial Mid Century, Tools and Collectibles!",
       "company": "Ck & Done",
-      "streetAddress": null,
+      "streetAddress": "1426 E Nichols Cir",
       "city": "Littleton",
       "state": "CO",
       "zip": "80122",
-      "addressHidden": true,
+      "addressHidden": false,
       "sessions": [
         {
           "date": "2026-12-10",
@@ -370,7 +372,7 @@
       "sources": [
         {
           "name": "EstateSales.org",
-          "url": "https://estatesales.org/estate-sales/co/centennial/80122/centennial-mid-century-tools-and-2477028"
+          "url": "https://estatesales.org/estate-sales/co/littleton/80122/centennial-mid-century-tools-and-2477028"
         },
         {
           "name": "EstateSales.net",
@@ -383,7 +385,7 @@
       ],
       "contactPhone": "(303) 898-5119",
       "contactUrl": "https://www.ckdone.com/",
-      "photoCount": 213,
+      "photoCount": 226,
       "photoUrls": [
         "https://picturescdn.estatesales.net/5183502/1-1/c794b8ed-264c-4ce1-8156-01bf1b86eccb.jpg",
         "https://picturescdn.estatesales.net/5183502/1-1/35937584-d390-43e3-8c80-4bd940a5f41a.jpg",
@@ -400,15 +402,16 @@
       ],
       "digRating": "Deep Dig",
       "ratingReasons": [
-        "213 photos",
-        "tools, jewelry and collectibles in the listing",
+        "226 photos",
+        "tools, furniture and jewelry in the listing",
         "runs 3 days"
       ],
-      "lat": 39.5836488,
-      "lng": -104.9651044,
-      "approximate": true,
+      "lat": 39.571838,
+      "lng": -104.971436,
+      "approximate": false,
       "aliases": [
-        "226fcf7c12da8e20"
+        "226fcf7c12da8e20",
+        "cb6e07595ad2d9cd"
       ],
       "photoKeywords": [
         "wristwatches",
@@ -427,11 +430,11 @@
       "id": "8d76474c61d6223b",
       "title": "Clean Contemporary Estate in Sloan’s Lake",
       "company": "Meadowlark Estate Services",
-      "streetAddress": null,
+      "streetAddress": "2420 N. Raleigh St",
       "city": "Denver",
       "state": "CO",
       "zip": "80212",
-      "addressHidden": true,
+      "addressHidden": false,
       "sessions": [
         {
           "date": "2026-12-10",
@@ -478,9 +481,9 @@
         "tools, furniture and kitchen in the listing",
         "runs 3 days"
       ],
-      "lat": 39.7702461,
-      "lng": -105.0454782,
-      "approximate": true,
+      "lat": 39.752534,
+      "lng": -105.041414,
+      "approximate": false,
       "photoKeywords": [
         "brown sofa",
         "loveseat",
@@ -545,15 +548,19 @@
         "only 1 photo",
         "few details in the listing"
       ],
-      "photoKeywords": [
-        "collectibles",
-        "antiques",
-        "christmas decor"
-      ],
-      "contentsLine": "Collectibles, antiques and christmas decor.",
       "lat": 39.8632241,
       "lng": -105.0644682,
-      "approximate": false
+      "approximate": false,
+      "photoKeywords": [
+        "Santa sleigh",
+        "reindeer figure",
+        "floral clock",
+        "glass-front cabinet",
+        "plates",
+        "mugs"
+      ],
+      "contentsLine": "A Santa sleigh and reindeer stand in front of a floral clock. The cabinet below holds plates and mugs.",
+      "photoRead": true
     },
     {
       "id": "f1709d6616ba95f5",
@@ -1021,7 +1028,7 @@
     {
       "id": "55c5ec2b563f90a8",
       "title": "All mile high estates",
-      "company": "All Mile High Estates",
+      "company": "All Mile High Estates LLC",
       "streetAddress": null,
       "city": "Littleton",
       "state": "CO",
@@ -1048,52 +1055,63 @@
         {
           "name": "EstateSales.org",
           "url": "https://estatesales.org/estate-sales/co/littleton-/80127/all-mile-high-estates-2477703"
+        },
+        {
+          "name": "EstateSales.net",
+          "url": "https://www.estatesales.net/CO/Littleton/80127/5188341"
         }
       ],
       "categories": [],
       "contactPhone": "(720) 703-4661",
-      "contactUrl": "https://estatesales.org/estate-sale-companies/all-mile-high-estates-24927",
-      "photoCount": 20,
+      "contactUrl": "https://allmilehighestatesllc.godaddysites.com/",
+      "photoCount": 204,
       "photoUrls": [
-        "https://eso-cdn.tlcdn.workers.dev/s-2477703-a7ozi0vpbi142pi6.jpg",
-        "https://eso-cdn.tlcdn.workers.dev/s-2477703-emdyjgv73wk8av2o.jpg",
-        "https://eso-cdn.tlcdn.workers.dev/s-2477703-jnkm01m7pt7kmwz5.jpg",
-        "https://eso-cdn.tlcdn.workers.dev/s-2477703-w6aivcs4vp0i915h.jpg",
-        "https://eso-cdn.tlcdn.workers.dev/s-2477703-2hdw3sols22s7jkb.jpg",
-        "https://eso-cdn.tlcdn.workers.dev/s-2477703-134lnv19cijz6vj8.jpg",
-        "https://eso-cdn.tlcdn.workers.dev/s-2477703-b3tblysf9bjhpsvv.jpg",
-        "https://eso-cdn.tlcdn.workers.dev/s-2477703-pel8vm0i7kigv94y.jpg",
-        "https://eso-cdn.tlcdn.workers.dev/s-2477703-9irhbvf3ac41qxi6.jpg",
-        "https://eso-cdn.tlcdn.workers.dev/s-2477703-kwgo5ekz772fi2o0.jpg",
-        "https://eso-cdn.tlcdn.workers.dev/s-2477703-aujvn16zkx2ph624.jpg",
-        "https://eso-cdn.tlcdn.workers.dev/s-2477703-1xoj1a7vbgjebqdh.jpg"
+        "https://picturescdn.estatesales.net/5188341/1-1/2eac25d1-2d77-44f6-aa79-a7ac779b68dd.jpg",
+        "https://picturescdn.estatesales.net/5188341/1-1/5751482a-9ea8-4f55-b09d-e251ebc275d3.jpg",
+        "https://picturescdn.estatesales.net/5188341/1-1/d9f83157-2661-4301-9d11-b0169fd9197c.jpg",
+        "https://picturescdn.estatesales.net/5188341/1-1/74623ce8-3fa9-4cd5-9de4-782f21d0ca61.jpg",
+        "https://picturescdn.estatesales.net/5188341/1-1/ffe21b07-9934-4524-b024-2d5b620b5e0c.jpg",
+        "https://picturescdn.estatesales.net/5188341/1-1/e90eafd8-fc6b-4354-a621-d0e916531c11.jpg",
+        "https://picturescdn.estatesales.net/5188341/1-1/2ae40b23-d9b8-4555-a43b-5e2a485720e7.jpg",
+        "https://picturescdn.estatesales.net/5188341/1-1/78dda6f8-7f6b-41b2-80a4-cbf51af2195f.jpg",
+        "https://picturescdn.estatesales.net/5188341/1-1/c2207cc1-21d4-44ad-b43c-bb3b420c1d26.jpg",
+        "https://picturescdn.estatesales.net/5188341/1-1/4b049547-0cb7-454c-9ea5-07c354e76c57.jpg",
+        "https://picturescdn.estatesales.net/5188341/1-1/ad8b6227-06fa-4085-bc65-95341c8e70ee.jpg",
+        "https://picturescdn.estatesales.net/5188341/1-1/cdef1e0d-0b3c-4156-acaf-d12d863ecb97.jpg"
       ],
-      "digRating": "Worth a Look",
+      "digRating": "Deep Dig",
       "ratingReasons": [
-        "20 photos",
-        "collectibles, clothing and electronics in the listing",
+        "204 photos",
+        "tools, furniture and vinyl & records in the listing",
         "runs 3 days"
       ],
-      "photoKeywords": [
-        "collectibles",
-        "clothing",
-        "electronics",
-        "christmas decor"
-      ],
-      "contentsLine": "Collectibles, clothing, electronics and christmas decor.",
       "lat": 39.5936919,
       "lng": -105.1267628,
-      "approximate": true
+      "approximate": true,
+      "aliases": [
+        "7d7edc27570c80a4"
+      ],
+      "photoKeywords": [
+        "upholstered footstool",
+        "area rug",
+        "books",
+        "clothes iron",
+        "Febreze air freshener",
+        "Woolite carpet foam",
+        "disinfecting wipes"
+      ],
+      "contentsLine": "An upholstered footstool sits in front of a patterned rug. A clothes iron shares a shelf with carpet foam and cleaners.",
+      "photoRead": true
     },
     {
       "id": "3ce7bb2acc7a00f8",
-      "title": "Aurora Estate Sale – HUGE Die-Cast & Hot Wheels Collection, Antiques, Tools & More! MORE PIC COMING",
+      "title": "Aurora 3-Day Estate Sale – Huge Die-Cast & Hot Wheels Collection, Antiques & More!",
       "company": "Estate Sale, Professionals Of Colorado LLC",
-      "streetAddress": "17542 E Caspian Place",
+      "streetAddress": null,
       "city": "Aurora",
       "state": "CO",
       "zip": "80013",
-      "addressHidden": false,
+      "addressHidden": true,
       "sessions": [
         {
           "date": "2026-12-11",
@@ -1114,7 +1132,7 @@
       "sources": [
         {
           "name": "EstateSales.org",
-          "url": "https://estatesales.org/estate-sales/co/aurora-/80013/aurora-estate-sale-huge-diecast-2477562"
+          "url": "https://estatesales.org/estate-sales/co/aurora/80013/huge-aurora-3day-estate-sale-2477562"
         },
         {
           "name": "EstateSales.net",
@@ -1122,14 +1140,14 @@
         }
       ],
       "categories": [
-        "tools",
         "collectibles",
         "toys & games"
       ],
       "contactPhone": "(303) 888-2092",
       "contactUrl": "https://estatesaleprofessionalsofcolorado.com/",
-      "photoCount": 293,
+      "photoCount": 523,
       "photoUrls": [
+        "https://picturescdn.estatesales.net/5187345/1-1/74f36353-1827-4176-811c-a307469c0a75.jpg",
         "https://picturescdn.estatesales.net/5187345/1-1/2e1cd7d7-b442-40c5-88d2-ee5dd26e3ec9.jpg",
         "https://picturescdn.estatesales.net/5187345/1-1/213e1caa-da13-4dd0-acb9-f570b207af97.jpg",
         "https://picturescdn.estatesales.net/5187345/1-1/ec910d3c-aa17-4da6-95e9-54011370b596.jpg",
@@ -1140,31 +1158,30 @@
         "https://picturescdn.estatesales.net/5187345/1-1/bde981c5-6dfb-4f34-84e6-5d39cfadaa6c.jpg",
         "https://picturescdn.estatesales.net/5187345/1-1/7e5fc702-2955-4d85-8117-7fa3fbc38837.jpg",
         "https://picturescdn.estatesales.net/5187345/1-1/3175c302-8bc6-4383-960f-59a6745dd744.jpg",
-        "https://picturescdn.estatesales.net/5187345/1-1/36799851-f116-4254-a52c-ba0f17843f7e.jpg",
-        "https://picturescdn.estatesales.net/5187345/1-1/749d09fd-02ae-49e3-9164-eaf4dd1807c4.jpg"
+        "https://picturescdn.estatesales.net/5187345/1-1/36799851-f116-4254-a52c-ba0f17843f7e.jpg"
       ],
       "digRating": "Deep Dig",
       "ratingReasons": [
-        "293 photos",
+        "523 photos",
         "tools, furniture and collectibles in the listing",
         "runs 3 days"
       ],
-      "photoKeywords": [
-        "tools",
-        "furniture",
-        "collectibles",
-        "kitchen",
-        "toys & games",
-        "antiques",
-        "christmas decor"
-      ],
-      "contentsLine": "Tools, furniture, collectibles, kitchen and toys & games.",
-      "lat": 39.6724683,
-      "lng": -104.780923,
-      "approximate": false,
+      "lat": 39.6578777,
+      "lng": -104.7772973,
+      "approximate": true,
       "aliases": [
+        "a3c707668a7f0122",
         "ed1974400def0790"
-      ]
+      ],
+      "photoKeywords": [
+        "bull wall hanging",
+        "matador wall hanging",
+        "nesting tables",
+        "painted birdhouse",
+        "floral sofa"
+      ],
+      "contentsLine": "Bull and matador wall hangings, three nesting tables with picture tops, and a painted birdhouse on a floral sofa.",
+      "photoRead": true
     },
     {
       "id": "9cd7ee73b3374c60",
@@ -1270,7 +1287,7 @@
       ],
       "contactPhone": "(303) 587-6975",
       "contactUrl": "http://www.BlueColoradoEstateSales.com",
-      "photoCount": 127,
+      "photoCount": 137,
       "photoUrls": [
         "https://picturescdn.estatesales.net/5185779/1-1/e918c018-f3a4-4476-ac4a-90e78394f2cc.jpg",
         "https://picturescdn.estatesales.net/5185779/1-1/5247bf51-54a1-4ba4-b22d-4b6438ac57b5.jpg",
@@ -1287,18 +1304,23 @@
       ],
       "digRating": "Worth a Look",
       "ratingReasons": [
-        "127 photos",
+        "137 photos",
         "furniture, vinyl & records and art in the listing"
       ],
-      "photoKeywords": [
-        "furniture",
-        "vinyl & records",
-        "art"
-      ],
-      "contentsLine": "Furniture, vinyl & records and art.",
       "lat": 39.7714273,
       "lng": -105.2314656,
-      "approximate": true
+      "approximate": true,
+      "photoKeywords": [
+        "wingback chair",
+        "sunflower upholstery",
+        "rolled-arm sofa",
+        "chaise lounge",
+        "throw pillows",
+        "round side tables",
+        "area rug"
+      ],
+      "contentsLine": "An orange sunflower wingback chair, coral sofa and brown chaise are shown with round side tables and throw pillows.",
+      "photoRead": true
     },
     {
       "id": "efb7ef716f2d19f0",
@@ -1330,10 +1352,10 @@
       "categories": [],
       "contactPhone": "(303) 321-2884",
       "contactUrl": "https://www.clearpathestatesales.com/",
-      "photoCount": 96,
+      "photoCount": 105,
       "photoUrls": [
-        "https://picturescdn.estatesales.net/5174253/1-1/e1203492-1afa-4977-9fbf-2d385ceee535.jpg",
-        "https://picturescdn.estatesales.net/5174253/1-1/77c64496-27dd-43c2-ab99-3c6149c84283.jpg",
+        "https://picturescdn.estatesales.net/5174253/1-1/c0cb1e8a-5b4a-40ac-8910-d02715d71332.jpg",
+        "https://picturescdn.estatesales.net/5174253/1-1/718d62fe-6a72-44a5-9f68-be150e4c0bbb.jpg",
         "https://picturescdn.estatesales.net/5174253/1-1/c9a8e731-3afa-4a6f-84a7-db179ae8a764.jpg",
         "https://picturescdn.estatesales.net/5174253/1-1/d162c89b-f1a1-4d82-b191-731869fc9ff2.jpg",
         "https://picturescdn.estatesales.net/5174253/1-1/9c1676c5-2c07-4a62-ab6a-4ca5d6fed1e6.jpg",
@@ -1341,13 +1363,13 @@
         "https://picturescdn.estatesales.net/5174253/1-1/237cecf3-c906-46ac-9954-2a106f0b3361.jpg",
         "https://picturescdn.estatesales.net/5174253/1-1/48ef18d8-0b35-4d67-91b3-2e06fc8ad5e0.jpg",
         "https://picturescdn.estatesales.net/5174253/1-1/977699bd-6e67-4110-94ff-128332604de0.jpg",
-        "https://picturescdn.estatesales.net/5174253/1-1/053dec63-6d4d-424d-93d1-04bdbbe5cdff.jpg",
-        "https://picturescdn.estatesales.net/5174253/1-1/16aa4ee4-1bf9-44b5-bb6f-7403f6349464.jpg",
-        "https://picturescdn.estatesales.net/5174253/1-1/a9a35592-70d6-4667-a2c6-dde5915525e6.jpg"
+        "https://picturescdn.estatesales.net/5174253/1-1/c04d205e-d2d1-4a44-8c62-9567b4913e85.jpg",
+        "https://picturescdn.estatesales.net/5174253/1-1/a3341d24-446d-4672-a7c5-e42a9ee4e46b.jpg",
+        "https://picturescdn.estatesales.net/5174253/1-1/b3adec2f-6c23-4657-bd73-4b0615bcbe25.jpg"
       ],
       "digRating": "Worth a Look",
       "ratingReasons": [
-        "96 photos",
+        "105 photos",
         "tools, furniture and jewelry in the listing"
       ],
       "photoKeywords": [
@@ -1544,6 +1566,52 @@
       "photoRead": true
     },
     {
+      "id": "7d62f021aa9b0d8a",
+      "title": "Moving Estate Sale! Everything has to go!",
+      "company": null,
+      "streetAddress": "1544 E Weldona Way",
+      "city": "Superior",
+      "state": "CO",
+      "zip": null,
+      "addressHidden": false,
+      "sessions": [
+        {
+          "date": "2026-12-13",
+          "start": "09:00",
+          "end": null
+        }
+      ],
+      "sources": [
+        {
+          "name": "Craigslist Denver",
+          "url": "https://www.craigslist.org/view/d/louisville-moving-estate-sale/i7N4dGBZXRLxubr1EyXrRb"
+        }
+      ],
+      "categories": [],
+      "photoCount": 4,
+      "photoUrls": [
+        "https://images.craigslist.org/00u0u_2G2oeV1VXSr_0CI0t2_600x450.jpg",
+        "https://images.craigslist.org/00k0k_3SnN40fgt5g_0CI0t2_600x450.jpg",
+        "https://images.craigslist.org/00404_2eOovxekCLZ_0CI0t2_600x450.jpg",
+        "https://images.craigslist.org/00404_28a6O0d9XMG_0CI0t2_600x450.jpg"
+      ],
+      "digRating": "Worth a Look",
+      "ratingReasons": [
+        "furniture, clothing and art in the listing"
+      ],
+      "photoKeywords": [
+        "furniture",
+        "clothing",
+        "art",
+        "rugs",
+        "lamps"
+      ],
+      "contentsLine": "Furniture, clothing, art, rugs and lamps.",
+      "lat": 39.9416938,
+      "lng": -105.1481646,
+      "approximate": false
+    },
+    {
       "id": "06aa760046528031",
       "title": "Grasons of SE Aurora: Estate Sale – Vintage Electronics, Collectibles & Treasures in Hampden South",
       "company": "Grasons Of Southeast Aurora, CO",
@@ -1571,6 +1639,10 @@
       ],
       "sources": [
         {
+          "name": "EstateSales.org",
+          "url": "https://estatesales.org/estate-sales/co/denver/80237/grasons-of-se-aurora-last-2477604"
+        },
+        {
           "name": "EstateSales.net",
           "url": "https://www.estatesales.net/CO/Denver/80237/5187618"
         }
@@ -1581,12 +1653,24 @@
       ],
       "contactPhone": "(720) 779-0279",
       "contactUrl": "https://www.grasons.com/southeast-aurora/",
-      "photoCount": 1,
+      "photoCount": 103,
       "photoUrls": [
-        "https://picturescdn.estatesales.net/5187618/1-1/0e35a160-d8fd-41c9-b5a6-f06f0b15f88a.jpg"
+        "https://picturescdn.estatesales.net/5187618/1-1/0e35a160-d8fd-41c9-b5a6-f06f0b15f88a.jpg",
+        "https://picturescdn.estatesales.net/5187618/1-1/e250a9c9-91cd-4999-bc8a-a73be451238d.jpg",
+        "https://picturescdn.estatesales.net/5187618/1-1/c9ddd8c6-068f-49c2-9b84-d9f2a26b243c.jpg",
+        "https://picturescdn.estatesales.net/5187618/1-1/1f80702d-65ff-47b7-8c15-56e3888e47c5.jpg",
+        "https://picturescdn.estatesales.net/5187618/1-1/2f587aa0-e02a-4808-9a4b-688939381241.jpg",
+        "https://picturescdn.estatesales.net/5187618/1-1/b88e970e-df98-4414-9023-e4311d416d1c.jpg",
+        "https://picturescdn.estatesales.net/5187618/1-1/bea04957-1f7d-4d02-bc0c-7f1621e03428.jpg",
+        "https://picturescdn.estatesales.net/5187618/1-1/a90e10a0-50f9-45f0-b428-0b4dd9ba5637.jpg",
+        "https://picturescdn.estatesales.net/5187618/1-1/62ef2f48-2f97-408c-8de6-f376c7230350.jpg",
+        "https://picturescdn.estatesales.net/5187618/1-1/37ccc2ae-58aa-456f-b99c-6b9f6c113eb4.jpg",
+        "https://picturescdn.estatesales.net/5187618/1-1/b838e1b5-4690-4e33-bce2-a964f8153fb7.jpg",
+        "https://picturescdn.estatesales.net/5187618/1-1/c0171b65-3eef-4711-a15c-250c68bdcf9c.jpg"
       ],
       "digRating": "Worth a Look",
       "ratingReasons": [
+        "103 photos",
         "furniture, vinyl & records and jewelry in the listing",
         "runs 3 days"
       ],
@@ -1605,7 +1689,10 @@
       "contentsLine": "Furniture, vinyl & records, jewelry, collectibles and kitchen.",
       "lat": 39.6434931,
       "lng": -104.89994,
-      "approximate": true
+      "approximate": true,
+      "aliases": [
+        "e2067328f31c12d0"
+      ]
     },
     {
       "id": "c0a56929c735a029",
