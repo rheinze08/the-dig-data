@@ -1,9 +1,9 @@
 {
-  "asOf": "2026-12-10",
-  "collectedAt": "2026-12-11T04:05:54.920Z",
+  "asOf": "2026-12-11",
+  "collectedAt": "2026-12-11T14:23:59.404Z",
   "window": {
-    "start": "2026-12-10",
-    "end": "2026-12-23",
+    "start": "2026-12-11",
+    "end": "2026-12-24",
     "timeZone": "America/Chicago"
   },
   "area": {
@@ -14,21 +14,21 @@
   "coverage": {
     "EstateSales.net": {
       "status": "reached",
-      "detail": "Read the public sale sitemap. Checked 50/50 local candidate details.",
+      "detail": "Read the public sale sitemap. Checked 52/52 local candidate details.",
       "candidates": 26,
       "included": 22
     },
     "EstateSales.org": {
       "status": "reached",
-      "detail": "Read 13 Austin directory cards over 1 pages. Checked 3/3 in-person local candidate details.",
+      "detail": "Read 14 Austin directory cards over 1 pages. Checked 3/3 in-person local candidate details.",
       "candidates": 3,
       "included": 1
     },
     "Craigslist Austin": {
       "status": "reached",
-      "detail": "18 directory listings discovered; 1 in-window estate listings before radius filtering",
-      "candidates": 1,
-      "included": 1
+      "detail": "24 directory listings discovered; 3 in-window estate listings before radius filtering",
+      "candidates": 3,
+      "included": 2
     },
     "GSALR.com": {
       "status": "partial",
@@ -38,11 +38,11 @@
     }
   },
   "counts": {
-    "candidates": 30,
-    "listings": 24,
-    "sales": 23,
+    "candidates": 32,
+    "listings": 25,
+    "sales": 24,
     "duplicates": 1,
-    "outsideRadius": 5,
+    "outsideRadius": 6,
     "unlocatedListings": 0
   },
   "unlocated": [],
@@ -650,7 +650,7 @@
     },
     {
       "id": "edc900ce07c20f80",
-      "title": "Christmas Gift Hunt! Huge Book & Woodworking Tool Sale",
+      "title": "25% off Friday ~ Christmas Gift Hunt! Huge Book & Woodworking Tool Sale",
       "company": "Heirloom Harvesters",
       "streetAddress": "4182 Kingsley Ave",
       "city": "Round Rock",
@@ -764,10 +764,10 @@
       "contactUrl": "https://simplyfelicia.com/",
       "photoCount": 239,
       "photoUrls": [
+        "https://picturescdn.estatesales.net/5174907/1-1/5fe0831a-156a-4b37-ad3a-2698a3521a01.jpg",
         "https://picturescdn.estatesales.net/5174907/1-1/d05c8425-08b7-4fc7-9ce3-b8e0adac1165.jpg",
         "https://picturescdn.estatesales.net/5174907/1-1/8019a3a5-3613-4e46-99f3-f76ad25dc991.jpg",
         "https://picturescdn.estatesales.net/5174907/1-1/d3309950-9ab0-4fdd-86a4-15dad039e5ee.jpg",
-        "https://picturescdn.estatesales.net/5174907/1-1/5fe0831a-156a-4b37-ad3a-2698a3521a01.jpg",
         "https://picturescdn.estatesales.net/5174907/1-1/1449002c-4e6d-4080-9e73-c26e91821779.jpg",
         "https://picturescdn.estatesales.net/5174907/1-1/1d5d2272-cf9d-4c0d-93c5-6a0867e2cff5.jpg",
         "https://picturescdn.estatesales.net/5174907/1-1/a3f7d74f-29f0-4cc7-aa80-c6b537835354.jpg",
@@ -875,11 +875,11 @@
       "id": "ee52146896a1d6ae",
       "title": "Blue Moon Estate Sale in Cat Mountain with jewelry, fashion, antiques, art, collectibles, and more!",
       "company": "Blue Moon Estate Sales",
-      "streetAddress": null,
+      "streetAddress": "6704 Ohenry Cove",
       "city": "Austin",
       "state": "TX",
       "zip": "78731",
-      "addressHidden": true,
+      "addressHidden": false,
       "sessions": [
         {
           "date": "2026-12-11",
@@ -945,9 +945,9 @@
         "electronics"
       ],
       "contentsLine": "Tools, furniture, vinyl & records, jewelry and collectibles.",
-      "lat": 30.3467547,
-      "lng": -97.7658512,
-      "approximate": true
+      "lat": 30.3635456,
+      "lng": -97.7811375,
+      "approximate": false
     },
     {
       "id": "7b0973f37d037bc7",
@@ -1457,17 +1457,19 @@
         "23 photos",
         "furniture, kitchen and clothing in the listing"
       ],
-      "photoKeywords": [
-        "furniture",
-        "kitchen",
-        "clothing",
-        "books",
-        "electronics"
-      ],
-      "contentsLine": "Furniture, kitchen, clothing, books and electronics.",
       "lat": 30.4500879,
       "lng": -97.9866625,
-      "approximate": true
+      "approximate": true,
+      "photoKeywords": [
+        "pedestal table",
+        "clothing racks",
+        "books",
+        "wire shelving",
+        "golf clubs",
+        "golf bag"
+      ],
+      "contentsLine": "Clothes hang on racks, books fill wire shelves, and a golf bag holds a mix of clubs.",
+      "photoRead": true
     },
     {
       "id": "d7e51905a9627388",
@@ -1514,6 +1516,63 @@
       "contentsLine": "Collectibles, clothing and christmas decor.",
       "lat": 30.3508343,
       "lng": -97.7266436,
+      "approximate": true
+    },
+    {
+      "id": "8eb0fe688611ebca",
+      "title": "Estate Sale, nice things per below",
+      "company": null,
+      "streetAddress": "2913 Shotgun Lane near Gatling Gun Lane",
+      "city": "Austin",
+      "state": "TX",
+      "zip": null,
+      "addressHidden": false,
+      "sessions": [
+        {
+          "date": "2026-12-12",
+          "start": "9am Saturday",
+          "end": null
+        }
+      ],
+      "sources": [
+        {
+          "name": "Craigslist Austin",
+          "url": "https://www.craigslist.org/view/d/manchaca-estate-sale-nice-things-per/qPsNupmPFoKVD1iep3zX8M"
+        }
+      ],
+      "categories": [],
+      "photoCount": 22,
+      "photoUrls": [
+        "https://images.craigslist.org/00V0V_1KxBBuNBAIv_0t20CI_600x450.jpg",
+        "https://images.craigslist.org/00B0B_7PM30OEBXZD_0t20CI_600x450.jpg",
+        "https://images.craigslist.org/01313_dwaQbdcc751_0p40t2_600x450.jpg",
+        "https://images.craigslist.org/00S0S_ORWL2NdNhP_0t20CI_600x450.jpg",
+        "https://images.craigslist.org/00T0T_bfirQtTu6pm_0pZ0t2_600x450.jpg",
+        "https://images.craigslist.org/00l0l_ir3BwDwWJC6_0xM0t2_600x450.jpg",
+        "https://images.craigslist.org/00n0n_9OZ4N0kqxJy_0CI0t2_600x450.jpg",
+        "https://images.craigslist.org/01111_6YcpzyXT4vq_0t20CI_600x450.jpg",
+        "https://images.craigslist.org/00x0x_g1yQDfS48se_0t20CI_600x450.jpg",
+        "https://images.craigslist.org/00p0p_iKRJGmFUWWS_0i70t2_600x450.jpg",
+        "https://images.craigslist.org/01111_kxfCsFFpy2o_0CI0t2_600x450.jpg",
+        "https://images.craigslist.org/00t0t_bkjyWjoq3Ei_0wV0t2_600x450.jpg"
+      ],
+      "digRating": "Worth a Look",
+      "ratingReasons": [
+        "22 photos",
+        "furniture, vinyl & records and clothing in the listing"
+      ],
+      "photoKeywords": [
+        "furniture",
+        "vinyl & records",
+        "clothing",
+        "art",
+        "electronics",
+        "mid-century",
+        "lamps"
+      ],
+      "contentsLine": "Furniture, vinyl & records, clothing, art and electronics.",
+      "lat": 30.2649261,
+      "lng": -97.7474086,
       "approximate": true
     },
     {

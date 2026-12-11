@@ -1,9 +1,9 @@
 {
-  "asOf": "2026-12-10",
-  "collectedAt": "2026-12-11T04:09:11.900Z",
+  "asOf": "2026-12-11",
+  "collectedAt": "2026-12-11T14:27:23.677Z",
   "window": {
-    "start": "2026-12-10",
-    "end": "2026-12-23",
+    "start": "2026-12-11",
+    "end": "2026-12-24",
     "timeZone": "America/Phoenix"
   },
   "area": {
@@ -14,21 +14,21 @@
   "coverage": {
     "EstateSales.net": {
       "status": "reached",
-      "detail": "Read the public sale sitemap. Checked 90/90 local candidate details.",
-      "candidates": 58,
-      "included": 54
+      "detail": "Read the public sale sitemap. Checked 92/92 local candidate details.",
+      "candidates": 59,
+      "included": 55
     },
     "EstateSales.org": {
       "status": "partial",
-      "detail": "Read 36 Phoenix directory cards over 2 pages. Checked 15/16 in-person local candidate details. https://estatesales.org/estate-sales/az/phoenix/85032/estate-sale-2476732 — Missing public event schema",
+      "detail": "Read 37 Phoenix directory cards over 2 pages. Checked 15/16 in-person local candidate details. https://estatesales.org/estate-sales/az/phoenix/85032/estate-sale-2476732 — Missing public event schema",
       "candidates": 13,
       "included": 12
     },
     "Craigslist Phoenix": {
       "status": "reached",
-      "detail": "85 directory listings discovered; 14 in-window estate listings before radius filtering",
-      "candidates": 14,
-      "included": 11
+      "detail": "91 directory listings discovered; 19 in-window estate listings before radius filtering",
+      "candidates": 19,
+      "included": 16
     },
     "GSALR.com": {
       "status": "partial",
@@ -38,10 +38,10 @@
     }
   },
   "counts": {
-    "candidates": 85,
-    "listings": 77,
-    "sales": 64,
-    "duplicates": 13,
+    "candidates": 91,
+    "listings": 83,
+    "sales": 68,
+    "duplicates": 15,
     "outsideRadius": 5,
     "unlocatedListings": 2
   },
@@ -53,7 +53,7 @@
   "sales": [
     {
       "id": "17a6ac79e55572e4",
-      "title": "25% Ultra Modern Furniture & Decor Mixed with Everyday Useable Household Items",
+      "title": "50% Ultra Modern Furniture & Decor Mixed with Everyday Useable Household Items",
       "company": "His & Hers Estate Sale Services",
       "streetAddress": "10356 W. Cameo Drive",
       "city": "Sun City",
@@ -106,7 +106,7 @@
         "https://picturescdn.estatesales.net/5183463/1-1/3b747553-8b0a-4ce2-aa50-b8e518a483ba.jpg",
         "https://picturescdn.estatesales.net/5183463/1-1/ed697aff-14e7-41f3-bb1e-6c5566c6dec2.jpg",
         "https://picturescdn.estatesales.net/5183463/1-1/0960f660-9c2e-4670-b92d-1e23eb7794a9.jpg",
-        "https://picturescdn.estatesales.net/5183463/1-1/93e13ef7-1da6-4e70-96bd-3bb3aee3d287.jpg"
+        "https://picturescdn.estatesales.net/5183463/1-1/069c3283-ce5f-4375-bff9-c974e86f7e1d.jpg"
       ],
       "digRating": "Worth a Look",
       "ratingReasons": [
@@ -331,10 +331,18 @@
         "322 photos",
         "runs 3 days"
       ],
-      "photoKeywords": [],
       "lat": 33.6521278,
       "lng": -112.2658433,
-      "approximate": false
+      "approximate": false,
+      "photoKeywords": [
+        "Christmas mugs",
+        "ball ornaments",
+        "star ornaments",
+        "stocking holders",
+        "pumpkin decorations"
+      ],
+      "contentsLine": "Mugs sit beside red ball ornaments, clear star ornaments and boxed stocking holders shaped like a deer and tree.",
+      "photoRead": true
     },
     {
       "id": "876afba2c704bcf0",
@@ -1815,14 +1823,140 @@
       "photoRead": true
     },
     {
+      "id": "6ffbc94cad0bc6f9",
+      "title": "******GINORMOUS ESTATE SALE******",
+      "company": null,
+      "streetAddress": "9052 N 13th Pl near Hatcher/12th St",
+      "city": "Phoenix",
+      "state": "AZ",
+      "zip": null,
+      "addressHidden": false,
+      "sessions": [
+        {
+          "date": "2026-12-11",
+          "start": "07:30",
+          "end": null
+        }
+      ],
+      "sources": [
+        {
+          "name": "Craigslist Phoenix",
+          "url": "https://www.craigslist.org/view/d/phoenix-ginormous-estate-sale/rQWosfgt5YyL62pwjJr7T8"
+        }
+      ],
+      "categories": [],
+      "photoCount": 11,
+      "photoUrls": [
+        "https://images.craigslist.org/00x0x_8bRXum1Qvd5_0t20CI_600x450.jpg",
+        "https://images.craigslist.org/00m0m_esw3QUyXWOX_0t20CI_600x450.jpg",
+        "https://images.craigslist.org/00q0q_HhQ3S4yxeL_0t20CI_600x450.jpg",
+        "https://images.craigslist.org/00o0o_lI5OElHLJKx_0t20CI_600x450.jpg",
+        "https://images.craigslist.org/00E0E_2VVjQaQyRqW_0t20CI_600x450.jpg",
+        "https://images.craigslist.org/00r0r_4gKzws7enZu_0t20CI_600x450.jpg",
+        "https://images.craigslist.org/00B0B_ZuowshBQiq_0t20CI_600x450.jpg",
+        "https://images.craigslist.org/00u0u_8gw4KLmQReS_0t20CI_600x450.jpg",
+        "https://images.craigslist.org/00909_eKhLHGuyzDM_0t20CI_600x450.jpg",
+        "https://images.craigslist.org/00J0J_atiTEDzYlG1_0t20CI_600x450.jpg",
+        "https://images.craigslist.org/00V0V_2OwGOrCejpB_0t20CI_600x450.jpg"
+      ],
+      "digRating": "Worth a Look",
+      "ratingReasons": [
+        "11 photos",
+        "tools, furniture and jewelry in the listing"
+      ],
+      "photoKeywords": [
+        "tools",
+        "furniture",
+        "jewelry",
+        "collectibles",
+        "vehicles",
+        "kitchen",
+        "art",
+        "christmas decor"
+      ],
+      "contentsLine": "Tools, furniture, jewelry, collectibles and vehicles.",
+      "lat": 33.4484367,
+      "lng": -112.074141,
+      "approximate": true
+    },
+    {
+      "id": "917cc217217d26fa",
+      "title": "*****MASSIVE Estate Sale*****",
+      "company": null,
+      "streetAddress": "9052 N 13th Pl near Dunlap/12th St",
+      "city": "Phoenix",
+      "state": "AZ",
+      "zip": null,
+      "addressHidden": false,
+      "sessions": [
+        {
+          "date": "2026-12-11",
+          "start": "07:30",
+          "end": null
+        }
+      ],
+      "sources": [
+        {
+          "name": "Craigslist Phoenix",
+          "url": "https://www.craigslist.org/view/d/phoenix-gigantic-estate-sale/qUVQNQ9NFCGHm4fkqomcK9"
+        },
+        {
+          "name": "Craigslist Phoenix",
+          "url": "https://www.craigslist.org/view/d/phoenix-huge-estate-sale/mEC7mA7o2eVLPCbkrjRYyD"
+        },
+        {
+          "name": "Craigslist Phoenix",
+          "url": "https://www.craigslist.org/view/d/phoenix-massive-estate-sale/oynbFZTne3VQNvkWg5pJXU"
+        }
+      ],
+      "categories": [],
+      "photoCount": 11,
+      "photoUrls": [
+        "https://images.craigslist.org/00m0m_esw3QUyXWOX_0t20CI_600x450.jpg",
+        "https://images.craigslist.org/00o0o_lI5OElHLJKx_0t20CI_600x450.jpg",
+        "https://images.craigslist.org/00u0u_8gw4KLmQReS_0t20CI_600x450.jpg",
+        "https://images.craigslist.org/00E0E_2VVjQaQyRqW_0t20CI_600x450.jpg",
+        "https://images.craigslist.org/00r0r_4gKzws7enZu_0t20CI_600x450.jpg",
+        "https://images.craigslist.org/00B0B_ZuowshBQiq_0t20CI_600x450.jpg",
+        "https://images.craigslist.org/00q0q_HhQ3S4yxeL_0t20CI_600x450.jpg",
+        "https://images.craigslist.org/00909_eKhLHGuyzDM_0t20CI_600x450.jpg",
+        "https://images.craigslist.org/00J0J_atiTEDzYlG1_0t20CI_600x450.jpg",
+        "https://images.craigslist.org/00V0V_2OwGOrCejpB_0t20CI_600x450.jpg",
+        "https://images.craigslist.org/00x0x_8bRXum1Qvd5_0t20CI_600x450.jpg"
+      ],
+      "digRating": "Worth a Look",
+      "ratingReasons": [
+        "11 photos",
+        "tools, furniture and jewelry in the listing"
+      ],
+      "photoKeywords": [
+        "tools",
+        "furniture",
+        "jewelry",
+        "collectibles",
+        "vehicles",
+        "kitchen",
+        "art",
+        "christmas decor"
+      ],
+      "contentsLine": "Tools, furniture, jewelry, collectibles and vehicles.",
+      "lat": 33.4484367,
+      "lng": -112.074141,
+      "approximate": true,
+      "aliases": [
+        "0581527250b05423",
+        "c4faa43a55949c31"
+      ]
+    },
+    {
       "id": "c3bd9bcc68a02b92",
       "title": "***SUN CITY WEST SOUTHWEST ESTATE SALE***",
       "company": "Anderson Family Estate Sales & Services, LLC",
-      "streetAddress": null,
+      "streetAddress": "12446 W Toreador Dr",
       "city": "Sun City West",
       "state": "AZ",
       "zip": "85375",
-      "addressHidden": true,
+      "addressHidden": false,
       "sessions": [
         {
           "date": "2026-12-11",
@@ -1867,9 +2001,9 @@
       "ratingReasons": [
         "365 photos"
       ],
-      "lat": 33.6709975,
-      "lng": -112.3552134,
-      "approximate": true,
+      "lat": 33.6754705,
+      "lng": -112.3332132,
+      "approximate": false,
       "aliases": [
         "4c2c130c3e67b5ce"
       ],
@@ -1962,7 +2096,7 @@
     },
     {
       "id": "3230b87f2318354a",
-      "title": "Huge Luxurious Estate Sale",
+      "title": "Huge Luxurious Estate Sale From Lily's Treasure",
       "company": "Lily's Treasure Estate Sales",
       "streetAddress": "12499 W Bajada rd",
       "city": "Peoria",
@@ -1994,8 +2128,9 @@
       ],
       "categories": [],
       "contactPhone": "(331) 231-0643",
-      "photoCount": 22,
+      "photoCount": 100,
       "photoUrls": [
+        "https://picturescdn.estatesales.net/5188971/1-1/fcc9da71-b5b4-44ac-bcf4-f558dd53c702.jpg",
         "https://picturescdn.estatesales.net/5188971/1-1/25c608db-767c-487f-a974-64b3cb6e9daf.jpg",
         "https://picturescdn.estatesales.net/5188971/1-1/7567c544-f5f1-4ce7-93db-c29a2061a446.jpg",
         "https://picturescdn.estatesales.net/5188971/1-1/1643b01f-3cd2-4b9b-b74c-dba0e51b6108.jpg",
@@ -2006,21 +2141,26 @@
         "https://picturescdn.estatesales.net/5188971/1-1/18808195-9401-4a23-ba8b-4e1ab3d975d1.jpg",
         "https://picturescdn.estatesales.net/5188971/1-1/9a4f1b3f-5f84-4d1c-8daf-7f3c59c9ec8b.jpg",
         "https://picturescdn.estatesales.net/5188971/1-1/7ceb8bfc-14b1-43dd-baf4-3e98b4a30be4.jpg",
-        "https://picturescdn.estatesales.net/5188971/1-1/dcd698bc-7388-47cb-96d8-0488557e9c8b.jpg",
-        "https://picturescdn.estatesales.net/5188971/1-1/16236f2c-09c7-4746-9407-851f76160f29.jpg"
+        "https://picturescdn.estatesales.net/5188971/1-1/dcd698bc-7388-47cb-96d8-0488557e9c8b.jpg"
       ],
       "digRating": "Worth a Look",
       "ratingReasons": [
-        "22 photos",
+        "100 photos",
         "runs 3 days"
       ],
-      "photoKeywords": [
-        "furniture"
-      ],
-      "contentsLine": "Furniture.",
       "lat": 33.728587,
       "lng": -112.3301283,
-      "approximate": false
+      "approximate": false,
+      "photoKeywords": [
+        "recliner",
+        "Shop-Vac",
+        "framed mirror",
+        "nightstand",
+        "table lamp",
+        "runner rug"
+      ],
+      "contentsLine": "A tan recliner and yellow Shop-Vac are pictured. A lamp sits on a three-drawer nightstand beside a patterned runner.",
+      "photoRead": true
     },
     {
       "id": "4f6d3e184bc3c206",
@@ -2171,7 +2311,7 @@
     },
     {
       "id": "6394f4fd77a0aa63",
-      "title": "Sun City 2 Day Sale",
+      "title": "Sun City 2-Day Sale",
       "company": "Magnolia Estate Sales LLC.",
       "streetAddress": "9811 W Mockingbird Dr",
       "city": "Sun City",
@@ -2219,24 +2359,30 @@
         "37 photos",
         "furniture and kitchen in the listing"
       ],
-      "photoKeywords": [
-        "furniture",
-        "kitchen"
-      ],
-      "contentsLine": "Furniture and kitchen.",
       "lat": 33.6415428,
       "lng": -112.2708962,
-      "approximate": false
+      "approximate": false,
+      "photoKeywords": [
+        "teacups and saucers",
+        "rose-shaped plates",
+        "divided serving dish",
+        "glass-top dining table",
+        "dining chairs",
+        "kitchen cart",
+        "stools"
+      ],
+      "contentsLine": "Pink-rimmed teacups sit on saucers beside rose-shaped plates and a three-section serving dish.",
+      "photoRead": true
     },
     {
       "id": "4603b84c92f6b1a5",
       "title": "Sun City Sale Estate Sale by Anchor Point Estates",
       "company": "Anchor Point Estates",
-      "streetAddress": null,
+      "streetAddress": "13439 N Emberwood Dr",
       "city": "Sun City",
       "state": "AZ",
       "zip": "85351",
-      "addressHidden": true,
+      "addressHidden": false,
       "sessions": [
         {
           "date": "2026-12-11",
@@ -2282,9 +2428,9 @@
         "96 photos",
         "furniture, jewelry and collectibles in the listing"
       ],
-      "lat": 33.6054313,
-      "lng": -112.2815411,
-      "approximate": true,
+      "lat": 33.6058036,
+      "lng": -112.2745086,
+      "approximate": false,
       "aliases": [
         "c9d74904c7b35cb0"
       ],
@@ -2376,7 +2522,7 @@
     },
     {
       "id": "22ef6c50e171ccba",
-      "title": "Mid-Century Drexel Furniture+Diecast Cars+Patio Furniture+Collectibles & Tools in Sun Lakes",
+      "title": "50% OFF Friday!!! Mid-Century Drexel Furniture+Diecast Cars+Patio Furniture & Tools in Palo Verde!!",
       "company": "The Selling Sisters Estate Experts",
       "streetAddress": "26628 S Nottingham Court",
       "city": "Sun Lakes",
@@ -2441,11 +2587,11 @@
       "id": "31cfbf7369573b6e",
       "title": "3 Day Chandler Grasons Estate Sale",
       "company": "Grasons Of Gilbert, AZ",
-      "streetAddress": null,
+      "streetAddress": "6836 S Tamarron Way",
       "city": "Chandler",
       "state": "AZ",
       "zip": "85249",
-      "addressHidden": true,
+      "addressHidden": false,
       "sessions": [
         {
           "date": "2026-12-11",
@@ -2497,9 +2643,9 @@
         "tools, furniture and collectibles in the listing",
         "runs 3 days"
       ],
-      "lat": 33.2232339,
-      "lng": -111.7981001,
-      "approximate": true,
+      "lat": 33.2067235,
+      "lng": -111.817039,
+      "approximate": false,
       "aliases": [
         "41816e1e6d35c603"
       ],
@@ -2682,7 +2828,7 @@
       "categories": [],
       "contactPhone": "(480) 363-4575",
       "contactUrl": "http://www.cluttersweepers.com",
-      "photoCount": 221,
+      "photoCount": 228,
       "photoUrls": [
         "https://picturescdn.estatesales.net/5185440/1-1/7dc84098-42a2-4dbb-a564-eae6fa145fe4.jpg",
         "https://picturescdn.estatesales.net/5185440/1-1/28008642-065f-4e22-b00f-e650096dd32f.jpg",
@@ -2699,7 +2845,7 @@
       ],
       "digRating": "Worth a Look",
       "ratingReasons": [
-        "221 photos",
+        "228 photos",
         "tools, furniture and collectibles in the listing"
       ],
       "lat": 33.2314864,
@@ -2799,7 +2945,7 @@
       "categories": [],
       "contactPhone": "(480) 720-7310",
       "contactUrl": "http://www.bluebarnestatesales.com",
-      "photoCount": 159,
+      "photoCount": 161,
       "photoUrls": [
         "https://picturescdn.estatesales.net/5142696/1-1/1a03a0ee-b8c3-48c1-8ff6-eb08503ed20f.jpg",
         "https://picturescdn.estatesales.net/5142696/1-1/7599a882-a185-4d10-82b0-a3a051eb67ff.jpg",
@@ -2816,7 +2962,7 @@
       ],
       "digRating": "Deep Dig",
       "ratingReasons": [
-        "159 photos",
+        "161 photos",
         "tools, furniture and vinyl & records in the listing",
         "runs 3 days"
       ],
@@ -2947,24 +3093,21 @@
         "24 photos",
         "collectibles, vehicles and kitchen in the listing"
       ],
-      "photoKeywords": [
-        "collectibles",
-        "vehicles",
-        "kitchen",
-        "toys & games",
-        "antiques",
-        "silver",
-        "coins",
-        "dolls",
-        "christmas decor"
-      ],
-      "contentsLine": "Collectibles, vehicles, kitchen, toys & games and antiques.",
       "lat": 33.3618814,
       "lng": -112.1533861,
       "approximate": true,
       "aliases": [
         "aa2abe2df498ca77"
-      ]
+      ],
+      "photoKeywords": [
+        "rings",
+        "pendant necklaces",
+        "blue bracelet",
+        "horse figurines",
+        "children’s bicycle"
+      ],
+      "contentsLine": "Rings, necklaces and a blue bracelet are laid out on cloth. A blue bicycle has pink rims and handlebar streamers.",
+      "photoRead": true
     },
     {
       "id": "634619a6f4ddd418",
@@ -3077,6 +3220,43 @@
       ],
       "contentsLine": "A framed sheep picture hangs above an angel figurine. Other photos show a hutch, a dark sideboard and stacked suitcases.",
       "photoRead": true
+    },
+    {
+      "id": "29844992af6863cb",
+      "title": "Estate sale",
+      "company": null,
+      "streetAddress": "10th ave near Northern",
+      "city": "Phoenix",
+      "state": "AZ",
+      "zip": null,
+      "addressHidden": false,
+      "sessions": [
+        {
+          "date": "2026-12-12",
+          "start": "08:00",
+          "end": null
+        }
+      ],
+      "sources": [
+        {
+          "name": "Craigslist Phoenix",
+          "url": "https://www.craigslist.org/view/d/phoenix-estate-sale/oYXanMRV32JU4PSLymMYsX"
+        }
+      ],
+      "categories": [],
+      "photoCount": 1,
+      "photoUrls": [
+        "https://images.craigslist.org/00w0w_7eUBHALSjJ4_0dx0t2_600x450.jpg"
+      ],
+      "digRating": "Slim Pickings",
+      "ratingReasons": [
+        "only 1 photo",
+        "few details in the listing"
+      ],
+      "photoKeywords": [],
+      "lat": 33.4484367,
+      "lng": -112.074141,
+      "approximate": true
     },
     {
       "id": "5770e2c1002af972",
@@ -3198,13 +3378,13 @@
     },
     {
       "id": "4c04ffe27bd64ac5",
-      "title": "Ft Hills 3 Million Dollar Home Estate Sale",
-      "company": "Fresh Start Estate Sales",
-      "streetAddress": null,
+      "title": "Fountain Hills 3 Million Dollar Home Estate Sale",
+      "company": "Fresh Start Estate Sales LLC",
+      "streetAddress": "14238 Territory Trail",
       "city": "Fountain Hills",
       "state": "AZ",
       "zip": "85268",
-      "addressHidden": true,
+      "addressHidden": false,
       "sessions": [
         {
           "date": "2026-12-12",
@@ -3229,21 +3409,21 @@
       ],
       "categories": [],
       "contactPhone": "(480) 486-0606",
-      "contactUrl": "http://www.freshstartestatesale.com",
+      "contactUrl": "https://estatesales.org/estate-sale-companies/fresh-start-estate-sales-llc-21003",
       "photoCount": 178,
       "photoUrls": [
-        "https://picturescdn.estatesales.net/5167479/1-1/a1ec24da-809d-4006-998d-92ba7480681b.jpg",
-        "https://picturescdn.estatesales.net/5167479/1-1/fe7819af-9522-48f9-94d9-4fff2d61db10.jpg",
-        "https://picturescdn.estatesales.net/5167479/1-1/58724dd0-2fc8-4cc3-b7ba-cd3766b862a7.jpg",
-        "https://picturescdn.estatesales.net/5167479/1-1/81b0c045-d062-4ab2-9490-857222fa05ea.jpg",
-        "https://picturescdn.estatesales.net/5167479/1-1/1dbd19eb-1d78-4db7-a462-ad6caacbcda6.jpg",
-        "https://picturescdn.estatesales.net/5167479/1-1/348a6040-1ef3-42fe-b36c-eeae659e6399.jpg",
-        "https://picturescdn.estatesales.net/5167479/1-1/6b90446c-ba25-4a3f-ac6c-5cf16d332531.jpg",
-        "https://picturescdn.estatesales.net/5167479/1-1/1819045b-117e-4ba8-9089-91c7b11755f2.jpg",
-        "https://picturescdn.estatesales.net/5167479/1-1/eb8b59ca-bbbb-489b-b313-46c419e3c9c9.jpg",
-        "https://picturescdn.estatesales.net/5167479/1-1/7b12462e-15cd-403a-9044-221325d4cefc.jpg",
-        "https://picturescdn.estatesales.net/5167479/1-1/8dbda793-bc49-4587-b4c8-217e0ffacc78.jpg",
-        "https://picturescdn.estatesales.net/5167479/1-1/b0d7f852-661e-4d21-b734-a4b6c8d630a6.jpg"
+        "https://eso-cdn.tlcdn.workers.dev/s-2476317-yx36iss32a06zlsh.jpg",
+        "https://eso-cdn.tlcdn.workers.dev/s-2476317-ruei01dq9d5g7m2q.jpg",
+        "https://eso-cdn.tlcdn.workers.dev/s-2476317-9zx2g4ruylf2aybn.jpg",
+        "https://eso-cdn.tlcdn.workers.dev/s-2476317-tko088fxt2ly48kx.jpg",
+        "https://eso-cdn.tlcdn.workers.dev/s-2476317-recyjhrd2lx0i43s.jpg",
+        "https://eso-cdn.tlcdn.workers.dev/s-2476317-so2fariieonyjj06.jpg",
+        "https://eso-cdn.tlcdn.workers.dev/s-2476317-hewi48jpyahf3ook.jpg",
+        "https://eso-cdn.tlcdn.workers.dev/s-2476317-bgwt7abw7bfp64xw.jpg",
+        "https://eso-cdn.tlcdn.workers.dev/s-2476317-bn5do9m29oq2mus8.jpg",
+        "https://eso-cdn.tlcdn.workers.dev/s-2476317-vcfwe379zgr1pwcl.jpg",
+        "https://eso-cdn.tlcdn.workers.dev/s-2476317-4txn7te4xh75ycm9.jpg",
+        "https://eso-cdn.tlcdn.workers.dev/s-2476317-ksrasbye9kavqbzv.jpg"
       ],
       "digRating": "Worth a Look",
       "ratingReasons": [
@@ -3375,17 +3555,20 @@
         "12 photos",
         "furniture, kitchen and art in the listing"
       ],
-      "photoKeywords": [
-        "furniture",
-        "kitchen",
-        "art",
-        "electronics",
-        "patio furniture"
-      ],
-      "contentsLine": "Furniture, kitchen, art, electronics and patio furniture.",
       "lat": 33.7320161,
       "lng": -112.0950107,
-      "approximate": false
+      "approximate": false,
+      "photoKeywords": [
+        "flat-screen TV",
+        "speakers",
+        "TV stand",
+        "tufted ottoman",
+        "bar stools",
+        "chaise lounge",
+        "dresser with mirror"
+      ],
+      "contentsLine": "A flat-screen TV hangs above speakers. Other photos show a tufted ottoman, bar stools and a dresser with a mirror.",
+      "photoRead": true
     },
     {
       "id": "f6af7eb8620f8488",
@@ -3430,20 +3613,20 @@
         "20 photos",
         "furniture, jewelry and collectibles in the listing"
       ],
-      "photoKeywords": [
-        "furniture",
-        "jewelry",
-        "collectibles",
-        "kitchen",
-        "clothing",
-        "books",
-        "crystal",
-        "antiques"
-      ],
-      "contentsLine": "Furniture, jewelry, collectibles, kitchen and clothing.",
       "lat": 33.5967034,
       "lng": -111.8910185,
-      "approximate": true
+      "approximate": true,
+      "photoKeywords": [
+        "dining table",
+        "spindle-back dining chairs",
+        "plate hutch",
+        "decorative plates",
+        "glass-front cabinet",
+        "upholstered armchair",
+        "sunburst mirror"
+      ],
+      "contentsLine": "A hutch displays patterned plates. Other pieces include a dining set, a yellow armchair and a round sunburst mirror.",
+      "photoRead": true
     },
     {
       "id": "6d11464686356fa2",
@@ -3591,22 +3774,19 @@
         "161 photos",
         "furniture, collectibles and kitchen in the listing"
       ],
-      "photoKeywords": [
-        "furniture",
-        "collectibles",
-        "kitchen",
-        "clothing",
-        "art",
-        "figurines",
-        "china",
-        "antiques",
-        "lamps",
-        "mirrors"
-      ],
-      "contentsLine": "Furniture, collectibles, kitchen, clothing and art.",
       "lat": 33.396321,
       "lng": -111.9353092,
-      "approximate": true
+      "approximate": true,
+      "photoKeywords": [
+        "casserole dishes",
+        "cups and saucers",
+        "pitchers",
+        "ice cream scoop",
+        "dinner plates",
+        "floral globe lamp"
+      ],
+      "contentsLine": "Blue cups and saucers sit beside white casserole dishes. Other photos show pitchers, plates and a floral globe lamp.",
+      "photoRead": true
     },
     {
       "id": "1ef989d603e39a95",
@@ -3663,9 +3843,85 @@
         "20 photos",
         "runs 3 days"
       ],
-      "photoKeywords": [],
       "lat": 33.6709975,
       "lng": -112.3552134,
+      "approximate": true,
+      "photoKeywords": [
+        "red sofa",
+        "floral throw pillows",
+        "end tables",
+        "table lamps",
+        "glass-front cabinets"
+      ],
+      "contentsLine": "Floral throw pillows sit on a red sofa between end tables with lamps. Tall glass-front cabinets have rows of shelves.",
+      "photoRead": true
+    },
+    {
+      "id": "3a5e7c5a3cbdc453",
+      "title": "HUGE Craft, Organizing , HSN Trilogy Sale by Under the Sun",
+      "company": "All Under The Sun Estate Sales",
+      "streetAddress": null,
+      "city": "Peoria",
+      "state": "AZ",
+      "zip": "85383",
+      "addressHidden": true,
+      "sessions": [
+        {
+          "date": "2026-12-17",
+          "start": "07:00",
+          "end": "12:00"
+        },
+        {
+          "date": "2026-12-18",
+          "start": "07:00",
+          "end": "12:00"
+        },
+        {
+          "date": "2026-12-19",
+          "start": "07:00",
+          "end": "12:00"
+        }
+      ],
+      "sources": [
+        {
+          "name": "EstateSales.net",
+          "url": "https://www.estatesales.net/AZ/Peoria/85383/5189643"
+        }
+      ],
+      "categories": [],
+      "contactPhone": "(623) 213-4856",
+      "contactUrl": "http://allunderthesunestates.com/",
+      "photoCount": 334,
+      "photoUrls": [
+        "https://picturescdn.estatesales.net/5189643/1-1/b032d3c7-9289-4565-9c4a-36b9afe17809.jpg",
+        "https://picturescdn.estatesales.net/5189643/1-1/d744a88f-dc50-41d2-b6c2-7334cc0e54df.jpg",
+        "https://picturescdn.estatesales.net/5189643/1-1/29510cf5-d106-4da3-8476-da6ba274ebbb.jpg",
+        "https://picturescdn.estatesales.net/5189643/1-1/bf46acdf-4715-4497-8f10-a3ed0e7a79b4.jpg",
+        "https://picturescdn.estatesales.net/5189643/1-1/36a00f99-66be-400d-ad0d-7d5d320bdc7e.jpg",
+        "https://picturescdn.estatesales.net/5189643/1-1/64475080-335c-4d88-a38f-7aad5650ca15.jpg",
+        "https://picturescdn.estatesales.net/5189643/1-1/69d02fad-ed14-4a41-910c-b60b9ac508f0.jpg",
+        "https://picturescdn.estatesales.net/5189643/1-1/f5746f4b-b564-4be6-ba67-b3bddae6b4d1.jpg",
+        "https://picturescdn.estatesales.net/5189643/1-1/c4835c71-ba66-45ec-b53e-8f458ccecd94.jpg",
+        "https://picturescdn.estatesales.net/5189643/1-1/eba54863-1b36-4c06-9d9d-ce74720fccc4.jpg",
+        "https://picturescdn.estatesales.net/5189643/1-1/cd5912e7-d33e-4345-9556-89359b101b4e.jpg",
+        "https://picturescdn.estatesales.net/5189643/1-1/9c586e96-f2ac-477c-8811-48cd3b600177.jpg"
+      ],
+      "digRating": "Deep Dig",
+      "ratingReasons": [
+        "334 photos",
+        "furniture, jewelry and clothing in the listing",
+        "runs 3 days"
+      ],
+      "photoKeywords": [
+        "furniture",
+        "jewelry",
+        "clothing",
+        "books",
+        "china"
+      ],
+      "contentsLine": "Furniture, jewelry, clothing, books and china.",
+      "lat": 33.7303726,
+      "lng": -112.294304,
       "approximate": true
     },
     {
@@ -3905,14 +4161,18 @@
         "furniture and toys & games in the listing",
         "runs 3 days"
       ],
-      "photoKeywords": [
-        "furniture",
-        "toys & games"
-      ],
-      "contentsLine": "Furniture and toys & games.",
       "lat": 33.6250647,
       "lng": -111.7155204,
-      "approximate": false
+      "approximate": false,
+      "photoKeywords": [
+        "pool table",
+        "billiard balls",
+        "pool cues",
+        "dartboard",
+        "black spindle-back chairs"
+      ],
+      "contentsLine": "A pool table holds racked balls. Pool cues flank a dartboard above a row of black chairs.",
+      "photoRead": true
     },
     {
       "id": "fcab5abd81940871",

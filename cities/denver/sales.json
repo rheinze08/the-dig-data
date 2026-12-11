@@ -1,9 +1,9 @@
 {
-  "asOf": "2026-12-10",
-  "collectedAt": "2026-12-11T04:12:13.083Z",
+  "asOf": "2026-12-11",
+  "collectedAt": "2026-12-11T14:30:29.780Z",
   "window": {
-    "start": "2026-12-10",
-    "end": "2026-12-23",
+    "start": "2026-12-11",
+    "end": "2026-12-24",
     "timeZone": "America/Denver"
   },
   "area": {
@@ -14,21 +14,21 @@
   "coverage": {
     "EstateSales.net": {
       "status": "reached",
-      "detail": "Read the public sale sitemap. Checked 42/42 local candidate details.",
+      "detail": "Read the public sale sitemap. Checked 40/40 local candidate details.",
       "candidates": 23,
       "included": 23
     },
     "EstateSales.org": {
       "status": "reached",
-      "detail": "Read 24 Denver directory cards over 2 pages. Checked 9/9 in-person local candidate details.",
+      "detail": "Read 22 Denver directory cards over 2 pages. Checked 9/9 in-person local candidate details.",
       "candidates": 9,
       "included": 9
     },
     "Craigslist Denver": {
       "status": "reached",
-      "detail": "19 directory listings discovered; 8 in-window estate listings before radius filtering",
-      "candidates": 8,
-      "included": 6
+      "detail": "20 directory listings discovered; 9 in-window estate listings before radius filtering",
+      "candidates": 9,
+      "included": 7
     },
     "GSALR.com": {
       "status": "partial",
@@ -38,9 +38,9 @@
     }
   },
   "counts": {
-    "candidates": 40,
-    "listings": 38,
-    "sales": 30,
+    "candidates": 41,
+    "listings": 39,
+    "sales": 31,
     "duplicates": 8,
     "outsideRadius": 1,
     "unlocatedListings": 0
@@ -551,11 +551,11 @@
       "id": "8028246df06dacad",
       "title": "Aurora Just in Time for the Holidays Blue Moon Estate Sale",
       "company": "Blue Moon Estate Sales",
-      "streetAddress": null,
+      "streetAddress": "7121 S Versailles St",
       "city": "Aurora",
       "state": "CO",
       "zip": "80016",
-      "addressHidden": true,
+      "addressHidden": false,
       "sessions": [
         {
           "date": "2026-12-11",
@@ -610,9 +610,9 @@
         "mid-century"
       ],
       "contentsLine": "Furniture, collectibles, kitchen, clothing and art.",
-      "lat": 39.5904609,
-      "lng": -104.721906,
-      "approximate": true
+      "lat": 39.5875149,
+      "lng": -104.7239023,
+      "approximate": false
     },
     {
       "id": "37eeda9228f044f3",
@@ -710,7 +710,7 @@
       "sources": [
         {
           "name": "EstateSales.net",
-          "url": "https://www.estatesales.net/CO/Commerce-City/80640/5189511"
+          "url": "https://www.estatesales.net/CO/Henderson/80640/5189511"
         }
       ],
       "categories": [],
@@ -736,17 +736,22 @@
         "furniture, clothing and art in the listing",
         "runs 3 days"
       ],
-      "photoKeywords": [
-        "furniture",
-        "clothing",
-        "art",
-        "antiques",
-        "christmas decor"
-      ],
-      "contentsLine": "Furniture, clothing, art, antiques and christmas decor.",
       "lat": 39.8960194,
       "lng": -104.8526323,
-      "approximate": false
+      "approximate": false,
+      "aliases": [
+        "c34099668b097b0d"
+      ],
+      "photoKeywords": [
+        "graphic T-shirts",
+        "hooded jerseys",
+        "sofa",
+        "coffee table",
+        "console table",
+        "flower vases"
+      ],
+      "contentsLine": "Graphic T-shirts and hooded jerseys are laid out in rows. A vase of flowers sits on the coffee table by a gray sofa.",
+      "photoRead": true
     },
     {
       "id": "61df3df9ffbfd175",
@@ -787,16 +792,16 @@
       "photoUrls": [
         "https://picturescdn.estatesales.net/5189271/1-1/6aed1606-610a-4497-9bca-554a8a725885.jpg",
         "https://picturescdn.estatesales.net/5189271/2-1/f2dbde1f-ba39-4696-bf32-ead8ac1c289b.jpg",
-        "https://picturescdn.estatesales.net/5189271/1-1/cb989fd5-ea78-4a5c-afc5-8724e18e6c2c.jpg",
-        "https://picturescdn.estatesales.net/5189271/1-1/c3c9b795-4bd8-4c9d-bbaf-bf056c755cfa.jpg",
         "https://picturescdn.estatesales.net/5189271/2-1/9b057f51-823d-404e-91c9-d8f0e0155129.jpg",
-        "https://picturescdn.estatesales.net/5189271/2-1/447f6337-0caa-41b8-81c8-34bd8a395f29.jpg",
         "https://picturescdn.estatesales.net/5189271/2-1/2e74bde6-143f-4866-bf33-c23fe2123adc.jpg",
         "https://picturescdn.estatesales.net/5189271/2-1/13740ce8-3df6-4da5-ae04-8272a451bf0d.jpg",
-        "https://picturescdn.estatesales.net/5189271/1-1/fb18b1ee-74e7-4d28-a06d-da1826d2d4bd.jpg",
         "https://picturescdn.estatesales.net/5189271/2-1/e4e97914-5870-43c3-a99d-4421421c8d39.jpg",
-        "https://picturescdn.estatesales.net/5189271/2-1/8006df02-1e8e-4d6a-8244-f03a7008571b.jpg",
-        "https://picturescdn.estatesales.net/5189271/2-1/5993ce53-56f8-4053-8375-7954b5d912c7.jpg"
+        "https://picturescdn.estatesales.net/5189271/2-1/5993ce53-56f8-4053-8375-7954b5d912c7.jpg",
+        "https://picturescdn.estatesales.net/5189271/1-1/e23e97b1-43f6-433b-92c2-41f0b520b93d.jpg",
+        "https://picturescdn.estatesales.net/5189271/1-1/071311b0-7e73-49fa-8038-501c69d14b01.jpg",
+        "https://picturescdn.estatesales.net/5189271/1-1/7af4e4bb-3479-4aea-954e-965deda42bdc.jpg",
+        "https://picturescdn.estatesales.net/5189271/1-1/b9f61916-6b10-431c-b7c2-5ef844743e9d.jpg",
+        "https://picturescdn.estatesales.net/5189271/1-1/8cb7ef12-b728-44dc-b373-b793b443cfea.jpg"
       ],
       "digRating": "Worth a Look",
       "ratingReasons": [
@@ -804,27 +809,29 @@
         "furniture, vinyl & records and clothing in the listing",
         "runs 3 days"
       ],
-      "photoKeywords": [
-        "furniture",
-        "vinyl & records",
-        "clothing",
-        "books",
-        "art"
-      ],
-      "contentsLine": "Furniture, vinyl & records, clothing, books and art.",
       "lat": 39.7186885,
       "lng": -104.9603857,
-      "approximate": false
+      "approximate": false,
+      "photoKeywords": [
+        "ornate wall mirrors",
+        "table lamps",
+        "glass-front cabinet",
+        "decorative bust",
+        "figurine with tray",
+        "display pedestal"
+      ],
+      "contentsLine": "Two ornate mirrors hang over a cabinet with matching lamps and a white bust. A figure holds a tray atop a pedestal.",
+      "photoRead": true
     },
     {
       "id": "891eafbf4012c7dd",
       "title": "AMERICAN ESTATE SALES @ WYNDHAM PARK",
       "company": "American Estate Sales",
-      "streetAddress": null,
+      "streetAddress": "6353 Deframe Way",
       "city": "Arvada",
       "state": "CO",
       "zip": "80004",
-      "addressHidden": true,
+      "addressHidden": false,
       "sessions": [
         {
           "date": "2026-12-11",
@@ -882,9 +889,9 @@
         "electronics"
       ],
       "contentsLine": "Tools, furniture, collectibles, kitchen and clothing.",
-      "lat": 39.8116585,
-      "lng": -105.1087251,
-      "approximate": true
+      "lat": 39.8106576,
+      "lng": -105.1538799,
+      "approximate": false
     },
     {
       "id": "a89e96b3ca5398f1",
@@ -1028,11 +1035,11 @@
       "id": "e24bb02171bfce74",
       "title": "Lots of Gifts and Goodies in Northglenn",
       "company": "Meadowlark Estate Services",
-      "streetAddress": null,
+      "streetAddress": "3192 E 108th Dr",
       "city": "Northglenn",
       "state": "CO",
       "zip": "80233",
-      "addressHidden": true,
+      "addressHidden": false,
       "sessions": [
         {
           "date": "2026-12-11",
@@ -1086,8 +1093,75 @@
         "toys & games"
       ],
       "contentsLine": "Tools, furniture, vinyl & records, jewelry and collectibles.",
-      "lat": 39.904145,
-      "lng": -104.9720807,
+      "lat": 39.8935858,
+      "lng": -104.9503891,
+      "approximate": false
+    },
+    {
+      "id": "5b655d6fe84274c5",
+      "title": "Estate Sale 2355 S Lowell Blvd",
+      "company": null,
+      "streetAddress": "2355 S Lowell",
+      "city": "Denver",
+      "state": "CO",
+      "zip": null,
+      "addressHidden": false,
+      "sessions": [
+        {
+          "date": "2026-12-11",
+          "start": "10:00 (AM/PM unspecified)",
+          "end": null
+        },
+        {
+          "date": "2026-12-12",
+          "start": "10:00 (AM/PM unspecified)",
+          "end": null
+        },
+        {
+          "date": "2026-12-13",
+          "start": "10:00 (AM/PM unspecified)",
+          "end": null
+        }
+      ],
+      "sources": [
+        {
+          "name": "Craigslist Denver",
+          "url": "https://www.craigslist.org/view/d/denver-estate-sale-2355-lowell-blvd/6AUvJUgbhaP52gzza114LR"
+        }
+      ],
+      "categories": [],
+      "photoCount": 21,
+      "photoUrls": [
+        "https://images.craigslist.org/00j0j_wLvN4PiATS_1320MM_600x450.jpg",
+        "https://images.craigslist.org/00U0U_7x2YCxQeaZD_1320MM_600x450.jpg",
+        "https://images.craigslist.org/00d0d_1NJ7ZR3Lroz_1320MM_600x450.jpg",
+        "https://images.craigslist.org/00H0H_kkq2lkJo7pS_1320MM_600x450.jpg",
+        "https://images.craigslist.org/00606_21yJ338GW7o_1320MM_600x450.jpg",
+        "https://images.craigslist.org/00505_a9hVRlNq74a_1320MM_600x450.jpg",
+        "https://images.craigslist.org/01010_7yRO3MUuFde_1320MM_600x450.jpg",
+        "https://images.craigslist.org/01414_7YrBEe3mBTa_1320MM_600x450.jpg",
+        "https://images.craigslist.org/00b0b_9pJtuFds4QS_1320MM_600x450.jpg",
+        "https://images.craigslist.org/00a0a_ivkVqUoGdRx_1320MM_600x450.jpg",
+        "https://images.craigslist.org/00b0b_5ncivV0SQRp_1320MM_600x450.jpg",
+        "https://images.craigslist.org/00A0A_emXkV5Elxbl_1320MM_600x450.jpg"
+      ],
+      "digRating": "Worth a Look",
+      "ratingReasons": [
+        "21 photos",
+        "furniture, kitchen and clothing in the listing",
+        "runs 3 days"
+      ],
+      "photoKeywords": [
+        "furniture",
+        "kitchen",
+        "clothing",
+        "art",
+        "antiques",
+        "mid-century"
+      ],
+      "contentsLine": "Furniture, kitchen, clothing, art and antiques.",
+      "lat": 39.7392364,
+      "lng": -104.984862,
       "approximate": true
     },
     {
@@ -1172,11 +1246,11 @@
       "id": "3ce7bb2acc7a00f8",
       "title": "Aurora 3-Day Estate Sale – Huge Die-Cast & Hot Wheels Collection, Antiques & More!",
       "company": "Estate Sale, Professionals Of Colorado LLC",
-      "streetAddress": null,
+      "streetAddress": "17542 E Caspian Place",
       "city": "Aurora",
       "state": "CO",
       "zip": "80013",
-      "addressHidden": true,
+      "addressHidden": false,
       "sessions": [
         {
           "date": "2026-12-11",
@@ -1231,9 +1305,9 @@
         "tools, furniture and collectibles in the listing",
         "runs 3 days"
       ],
-      "lat": 39.6578777,
-      "lng": -104.7772973,
-      "approximate": true,
+      "lat": 39.6724683,
+      "lng": -104.780923,
+      "approximate": false,
       "aliases": [
         "a3c707668a7f0122",
         "ed1974400def0790"
@@ -1430,22 +1504,20 @@
         "17 photos",
         "tools, furniture and vinyl & records in the listing"
       ],
-      "photoKeywords": [
-        "tools",
-        "furniture",
-        "vinyl & records",
-        "jewelry",
-        "books",
-        "art",
-        "toys & games",
-        "china",
-        "crystal",
-        "lamps"
-      ],
-      "contentsLine": "Tools, furniture, vinyl & records, jewelry and books.",
       "lat": 39.613321,
       "lng": -105.016649,
-      "approximate": true
+      "approximate": true,
+      "photoKeywords": [
+        "china cabinets",
+        "cabinet phonograph",
+        "records",
+        "striped armchairs",
+        "storage trunk",
+        "floral armchair",
+        "ottoman"
+      ],
+      "contentsLine": "A cabinet phonograph holds records below its turntable. Other photos show china cabinets, armchairs and an open trunk.",
+      "photoRead": true
     },
     {
       "id": "efb7ef716f2d19f0",
@@ -1477,24 +1549,24 @@
       "categories": [],
       "contactPhone": "(303) 321-2884",
       "contactUrl": "https://www.clearpathestatesales.com/",
-      "photoCount": 105,
+      "photoCount": 116,
       "photoUrls": [
         "https://picturescdn.estatesales.net/5174253/1-1/c0cb1e8a-5b4a-40ac-8910-d02715d71332.jpg",
         "https://picturescdn.estatesales.net/5174253/1-1/718d62fe-6a72-44a5-9f68-be150e4c0bbb.jpg",
         "https://picturescdn.estatesales.net/5174253/1-1/c9a8e731-3afa-4a6f-84a7-db179ae8a764.jpg",
         "https://picturescdn.estatesales.net/5174253/1-1/d162c89b-f1a1-4d82-b191-731869fc9ff2.jpg",
+        "https://picturescdn.estatesales.net/5174253/1-1/a7f5a9ef-7209-4cc5-88c5-30e6cd6db2b0.jpg",
+        "https://picturescdn.estatesales.net/5174253/1-1/911ee596-e01d-44dd-b0a4-76fd98082c71.jpg",
+        "https://picturescdn.estatesales.net/5174253/1-1/ebdaa8e4-e96a-457e-8304-778f5c1bdefc.jpg",
         "https://picturescdn.estatesales.net/5174253/1-1/9c1676c5-2c07-4a62-ab6a-4ca5d6fed1e6.jpg",
         "https://picturescdn.estatesales.net/5174253/1-1/174ec8ab-f86c-4eb9-9674-69747e9dbafd.jpg",
-        "https://picturescdn.estatesales.net/5174253/1-1/237cecf3-c906-46ac-9954-2a106f0b3361.jpg",
-        "https://picturescdn.estatesales.net/5174253/1-1/48ef18d8-0b35-4d67-91b3-2e06fc8ad5e0.jpg",
-        "https://picturescdn.estatesales.net/5174253/1-1/977699bd-6e67-4110-94ff-128332604de0.jpg",
-        "https://picturescdn.estatesales.net/5174253/1-1/c04d205e-d2d1-4a44-8c62-9567b4913e85.jpg",
-        "https://picturescdn.estatesales.net/5174253/1-1/a3341d24-446d-4672-a7c5-e42a9ee4e46b.jpg",
-        "https://picturescdn.estatesales.net/5174253/1-1/b3adec2f-6c23-4657-bd73-4b0615bcbe25.jpg"
+        "https://picturescdn.estatesales.net/5174253/1-1/a7217042-c374-46c4-ae8b-0558386e483f.jpg",
+        "https://picturescdn.estatesales.net/5174253/1-1/c03c094f-ac5b-4330-9d13-dc1226c33f32.jpg",
+        "https://picturescdn.estatesales.net/5174253/1-1/ef869e80-7a0f-44f2-996a-a8f73f82511b.jpg"
       ],
       "digRating": "Worth a Look",
       "ratingReasons": [
-        "105 photos",
+        "116 photos",
         "tools, furniture and jewelry in the listing"
       ],
       "photoKeywords": [
@@ -1724,17 +1796,17 @@
       "ratingReasons": [
         "furniture, clothing and art in the listing"
       ],
-      "photoKeywords": [
-        "furniture",
-        "clothing",
-        "art",
-        "rugs",
-        "lamps"
-      ],
-      "contentsLine": "Furniture, clothing, art, rugs and lamps.",
       "lat": 39.9416938,
       "lng": -105.1481646,
-      "approximate": false
+      "approximate": false,
+      "photoKeywords": [
+        "brown loveseat",
+        "cushioned counter stools",
+        "patterned area rug",
+        "table lamp"
+      ],
+      "contentsLine": "A brown two-cushion loveseat sits on a patterned rug. Two black counter stools have pale seat cushions.",
+      "photoRead": true
     },
     {
       "id": "06aa760046528031",
@@ -1799,25 +1871,21 @@
         "furniture, vinyl & records and jewelry in the listing",
         "runs 3 days"
       ],
-      "photoKeywords": [
-        "furniture",
-        "vinyl & records",
-        "jewelry",
-        "collectibles",
-        "kitchen",
-        "clothing",
-        "books",
-        "art",
-        "electronics",
-        "toys & games"
-      ],
-      "contentsLine": "Furniture, vinyl & records, jewelry, collectibles and kitchen.",
       "lat": 39.6434931,
       "lng": -104.89994,
       "approximate": true,
       "aliases": [
         "e2067328f31c12d0"
-      ]
+      ],
+      "photoKeywords": [
+        "display dolls",
+        "mountain landscape art",
+        "framed sailboat art",
+        "brown belt",
+        "truck belt buckle"
+      ],
+      "contentsLine": "Two robed dolls sit in a glass case. A coiled brown belt has a rectangular buckle with a truck on it.",
+      "photoRead": true
     },
     {
       "id": "c0a56929c735a029",
