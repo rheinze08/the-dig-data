@@ -1,9 +1,9 @@
 {
-  "asOf": "2026-12-11",
-  "collectedAt": "2026-12-12T04:04:38.832Z",
+  "asOf": "2026-12-12",
+  "collectedAt": "2026-12-12T14:31:31.198Z",
   "window": {
-    "start": "2026-12-11",
-    "end": "2026-12-24",
+    "start": "2026-12-12",
+    "end": "2026-12-25",
     "timeZone": "America/Denver"
   },
   "area": {
@@ -14,19 +14,19 @@
   "coverage": {
     "EstateSales.net": {
       "status": "reached",
-      "detail": "Read the public sale sitemap. Checked 43/43 local candidate details.",
-      "candidates": 25,
-      "included": 25
+      "detail": "Read the public sale sitemap. Checked 44/44 local candidate details.",
+      "candidates": 27,
+      "included": 27
     },
     "EstateSales.org": {
       "status": "reached",
-      "detail": "Read 25 Denver directory cards over 2 pages. Checked 9/9 in-person local candidate details.",
-      "candidates": 9,
-      "included": 9
+      "detail": "Read 27 Denver directory cards over 2 pages. Checked 10/10 in-person local candidate details.",
+      "candidates": 10,
+      "included": 10
     },
     "Craigslist Denver": {
       "status": "reached",
-      "detail": "17 directory listings discovered; 10 in-window estate listings before radius filtering",
+      "detail": "18 directory listings discovered; 10 in-window estate listings before radius filtering",
       "candidates": 10,
       "included": 8
     },
@@ -38,10 +38,10 @@
     }
   },
   "counts": {
-    "candidates": 44,
-    "listings": 42,
-    "sales": 34,
-    "duplicates": 8,
+    "candidates": 47,
+    "listings": 45,
+    "sales": 36,
+    "duplicates": 9,
     "outsideRadius": 1,
     "unlocatedListings": 0
   },
@@ -1091,18 +1091,21 @@
         "furniture, kitchen and clothing in the listing",
         "runs 3 days"
       ],
-      "photoKeywords": [
-        "furniture",
-        "kitchen",
-        "clothing",
-        "art",
-        "antiques",
-        "mid-century"
-      ],
-      "contentsLine": "Furniture, kitchen, clothing, art and antiques.",
       "lat": 39.7392364,
       "lng": -104.984862,
-      "approximate": true
+      "approximate": true,
+      "photoKeywords": [
+        "sofa",
+        "framed art",
+        "blender",
+        "mixing bowls",
+        "two-slice toaster",
+        "fish platter",
+        "candlesticks",
+        "glass jars"
+      ],
+      "contentsLine": "Tables hold a two-slice toaster, a fish-shaped platter, a blender, mixing bowls and jars.",
+      "photoRead": true
     },
     {
       "id": "9cd7ee73b3374c60",
@@ -1388,22 +1391,19 @@
         "45 photos",
         "tools, furniture and vinyl & records in the listing"
       ],
-      "photoKeywords": [
-        "tools",
-        "furniture",
-        "vinyl & records",
-        "clothing",
-        "books",
-        "art",
-        "electronics",
-        "crystal",
-        "antiques",
-        "christmas decor"
-      ],
-      "contentsLine": "Tools, furniture, vinyl & records, clothing and books.",
       "lat": 39.760977,
       "lng": -105.13016,
-      "approximate": false
+      "approximate": false,
+      "photoKeywords": [
+        "Yard King snow blower",
+        "vanity with mirror",
+        "bed frame",
+        "fabric scraps",
+        "clothes irons",
+        "baseball cards"
+      ],
+      "contentsLine": "An orange Yard King snow blower, a vanity with a mirror, stacks of fabric and rows of baseball cards are visible.",
+      "photoRead": true
     },
     {
       "id": "15a9be2a60029e5c",
@@ -1450,19 +1450,21 @@
         "85 photos",
         "tools, vinyl & records and jewelry in the listing"
       ],
-      "photoKeywords": [
-        "tools",
-        "vinyl & records",
-        "jewelry",
-        "clothing",
-        "books",
-        "electronics",
-        "pianos"
-      ],
-      "contentsLine": "Tools, vinyl & records, jewelry, clothing and books.",
       "lat": 39.8760323,
       "lng": -105.0379073,
-      "approximate": true
+      "approximate": true,
+      "photoKeywords": [
+        "bookcases",
+        "hardcover books",
+        "Harry Potter paperback",
+        "stereo speakers",
+        "entertainment center",
+        "rocking chair",
+        "coffee table",
+        "boots"
+      ],
+      "contentsLine": "Books fill tall shelves and cover a coffee table near a cushioned rocking chair and a stereo cabinet.",
+      "photoRead": true
     },
     {
       "id": "93953c505c028438",
@@ -1523,6 +1525,71 @@
       "photoRead": true
     },
     {
+      "id": "5d43120042a800ae",
+      "title": "Finish your Christmas shopping this weekend!",
+      "company": null,
+      "streetAddress": "1863 West Center Avenue",
+      "city": "Denver",
+      "state": "CO",
+      "zip": "80223",
+      "addressHidden": false,
+      "sessions": [
+        {
+          "date": "2026-12-12",
+          "start": "09:00",
+          "end": "15:00"
+        },
+        {
+          "date": "2026-12-13",
+          "start": "09:00",
+          "end": "15:00"
+        }
+      ],
+      "sources": [
+        {
+          "name": "EstateSales.net",
+          "url": "https://www.estatesales.net/CO/Denver/80223/5190318"
+        }
+      ],
+      "categories": [],
+      "photoCount": 62,
+      "photoUrls": [
+        "https://picturescdn.estatesales.net/5190318/1-1/0690f2ab-f7e2-435a-bc35-dafb37045b86.jpg",
+        "https://picturescdn.estatesales.net/5190318/1-1/a922838d-c862-439d-92d3-63b11bbf7ff1.jpg",
+        "https://picturescdn.estatesales.net/5190318/1-1/a5c1b6da-a6a1-4ce7-88ce-c264011ce2c6.jpg",
+        "https://picturescdn.estatesales.net/5190318/1-1/ddddd0b7-fbeb-4076-8312-25c495e818a5.jpg",
+        "https://picturescdn.estatesales.net/5190318/1-1/28ed22fd-0037-4660-8c1c-3885e8a2fc80.jpg",
+        "https://picturescdn.estatesales.net/5190318/1-1/51101b9f-3c73-4301-a97d-0f8325148007.jpg",
+        "https://picturescdn.estatesales.net/5190318/1-1/f2309af0-a756-487e-93e5-f111601800e3.jpg",
+        "https://picturescdn.estatesales.net/5190318/1-1/903dba62-9009-43fc-b879-13ba1c9ae67d.jpg",
+        "https://picturescdn.estatesales.net/5190318/1-1/2c4d03ae-b437-4d1d-b21e-21938d5d5543.jpg",
+        "https://picturescdn.estatesales.net/5190318/1-1/5c1a15b6-4310-49ea-bbd1-a861524ea9cd.jpg",
+        "https://picturescdn.estatesales.net/5190318/1-1/df24918e-bc4c-428a-b13c-d83f9eb4e8a7.jpg",
+        "https://picturescdn.estatesales.net/5190318/1-1/0f0f4569-82f0-46c2-8ad6-5dd78841188a.jpg"
+      ],
+      "digRating": "Worth a Look",
+      "ratingReasons": [
+        "62 photos",
+        "tools, furniture and jewelry in the listing"
+      ],
+      "photoKeywords": [
+        "tools",
+        "furniture",
+        "jewelry",
+        "collectibles",
+        "kitchen",
+        "clothing",
+        "electronics",
+        "toys & games",
+        "figurines",
+        "china"
+      ],
+      "contentsLine": "Tools, furniture, jewelry, collectibles and kitchen.",
+      "lat": 39.7062777,
+      "lng": -105.0089975,
+      "approximate": false
+    },
+    {
       "id": "efb7ef716f2d19f0",
       "title": "Holiday Treasures & Fabulous Finds – A Five-Consignor Estate Sale in One Location!",
       "company": "Clearpath Estate Sales, LLC",
@@ -1552,7 +1619,7 @@
       "categories": [],
       "contactPhone": "(303) 321-2884",
       "contactUrl": "https://www.clearpathestatesales.com/",
-      "photoCount": 116,
+      "photoCount": 122,
       "photoUrls": [
         "https://picturescdn.estatesales.net/5174253/1-1/c0cb1e8a-5b4a-40ac-8910-d02715d71332.jpg",
         "https://picturescdn.estatesales.net/5174253/1-1/718d62fe-6a72-44a5-9f68-be150e4c0bbb.jpg",
@@ -1569,7 +1636,7 @@
       ],
       "digRating": "Worth a Look",
       "ratingReasons": [
-        "116 photos",
+        "122 photos",
         "tools, furniture and jewelry in the listing"
       ],
       "photoKeywords": [
@@ -1751,26 +1818,27 @@
         "14 photos",
         "jewelry, collectibles and books in the listing"
       ],
-      "photoKeywords": [
-        "jewelry",
-        "collectibles",
-        "books",
-        "art"
-      ],
-      "contentsLine": "Jewelry, collectibles, books and art.",
       "lat": 40.0149856,
       "lng": -105.270545,
-      "approximate": true
+      "approximate": true,
+      "photoKeywords": [
+        "dolls",
+        "carved busts",
+        "graphic design books",
+        "folding screen"
+      ],
+      "contentsLine": "The photos show small dolls, two carved busts, design books and a four-panel folding screen.",
+      "photoRead": true
     },
     {
       "id": "2ef371505827b1fb",
       "title": "A Little Something Fun in Lakewood - One Day Only",
       "company": "Aardvark Estate Services And Appraisals",
-      "streetAddress": null,
+      "streetAddress": "13954 W Atlantic Ave",
       "city": "Lakewood",
       "state": "CO",
       "zip": "80228",
-      "addressHidden": true,
+      "addressHidden": false,
       "sessions": [
         {
           "date": "2026-12-12",
@@ -1807,9 +1875,9 @@
         "68 photos",
         "tools, furniture and books in the listing"
       ],
-      "lat": 39.7032209,
-      "lng": -105.1407228,
-      "approximate": true,
+      "lat": 39.6807283,
+      "lng": -105.1588123,
+      "approximate": false,
       "photoKeywords": [
         "Dyson upright vacuum",
         "stocking holders",
@@ -1821,6 +1889,79 @@
       ],
       "contentsLine": "A Dyson upright vacuum, reindeer and star stocking holders, framed art and a four-drawer chest are pictured.",
       "photoRead": true
+    },
+    {
+      "id": "ea3c3fead9652293",
+      "title": "Electronics Galore! An Audiophile's Paradise & Outdoor Enthusiast's Dream!",
+      "company": "Caring Transitions of Northwest Denver",
+      "streetAddress": "901 Sage Ct.",
+      "city": "Lafayette",
+      "state": "CO",
+      "zip": "80026",
+      "addressHidden": false,
+      "sessions": [
+        {
+          "date": "2026-12-12",
+          "start": "10:00",
+          "end": "16:00"
+        },
+        {
+          "date": "2026-12-13",
+          "start": "10:00",
+          "end": "16:00"
+        }
+      ],
+      "sources": [
+        {
+          "name": "EstateSales.org",
+          "url": "https://estatesales.org/estate-sales/co/lafayette/80026/electronics-galore-an-audiophiles-paradise-2478069"
+        },
+        {
+          "name": "EstateSales.net",
+          "url": "https://www.estatesales.net/CO/Lafayette/80026/5190333"
+        }
+      ],
+      "categories": [
+        "electronics"
+      ],
+      "contactPhone": "(720) 253-6911",
+      "contactUrl": "http://www.caringtransitionsnwdenver.com/",
+      "photoCount": 153,
+      "photoUrls": [
+        "https://picturescdn.estatesales.net/5190333/1-1/0d48b832-8a8b-4b71-b9ad-4e4097b24a19.jpg",
+        "https://picturescdn.estatesales.net/5190333/1-1/68bca516-787b-4e95-b202-41b4eece9a02.jpg",
+        "https://picturescdn.estatesales.net/5190333/1-1/aa356360-2b06-47fc-86f1-2f7ac116b17d.jpg",
+        "https://picturescdn.estatesales.net/5190333/1-1/3368b5fe-1941-4d46-b221-283d2ed2726a.jpg",
+        "https://picturescdn.estatesales.net/5190333/1-1/8c5a168e-d526-421f-8fdf-425abf3f1bb3.jpg",
+        "https://picturescdn.estatesales.net/5190333/1-1/cfefacf1-3ea2-4396-a182-75fa7c8f352c.jpg",
+        "https://picturescdn.estatesales.net/5190333/1-1/f31a7280-e816-4821-b887-6b5af8af6004.jpg",
+        "https://picturescdn.estatesales.net/5190333/1-1/6fe98fbe-5735-496d-a1df-a0ab72bff627.jpg",
+        "https://picturescdn.estatesales.net/5190333/1-1/eb5e0976-8004-4644-8ec3-ecd74edd598e.jpg",
+        "https://picturescdn.estatesales.net/5190333/1-1/e87e2de6-5ac9-414d-ada7-a0fb0dd0be8e.jpg",
+        "https://picturescdn.estatesales.net/5190333/1-1/b5af742e-65b7-4b2c-835b-1b007cc35d34.jpg",
+        "https://picturescdn.estatesales.net/5190333/1-1/f79455fc-776a-49ee-b1ee-4b30741710f9.jpg"
+      ],
+      "digRating": "Worth a Look",
+      "ratingReasons": [
+        "153 photos",
+        "tools, furniture and vehicles in the listing"
+      ],
+      "photoKeywords": [
+        "tools",
+        "furniture",
+        "vehicles",
+        "clothing",
+        "electronics",
+        "toys & games",
+        "christmas decor"
+      ],
+      "contentsLine": "Tools, furniture, vehicles, clothing and electronics.",
+      "lat": 39.9898501,
+      "lng": -105.1184072,
+      "approximate": false,
+      "aliases": [
+        "1bead3947fc7c78e"
+      ]
     },
     {
       "id": "7d62f021aa9b0d8a",
@@ -1918,21 +2059,21 @@
         "50 photos",
         "furniture, collectibles and vehicles in the listing"
       ],
-      "photoKeywords": [
-        "furniture",
-        "collectibles",
-        "vehicles",
-        "art",
-        "electronics",
-        "antiques",
-        "mid-century",
-        "lamps",
-        "cameras"
-      ],
-      "contentsLine": "Furniture, collectibles, vehicles, art and electronics.",
       "lat": 39.6879325,
       "lng": -105.0746742,
-      "approximate": true
+      "approximate": true,
+      "photoKeywords": [
+        "blue and white plates",
+        "serving platters",
+        "gravy boat",
+        "teacups",
+        "women's hats",
+        "Dr Pepper bottles",
+        "wire puzzles",
+        "decorative tins"
+      ],
+      "contentsLine": "Blue and white dishes, a gravy boat, five hats, four Dr Pepper bottles and wire puzzles are on display.",
+      "photoRead": true
     },
     {
       "id": "06aa760046528031",
@@ -2345,10 +2486,21 @@
       "ratingReasons": [
         "15 photos"
       ],
-      "photoKeywords": [],
       "lat": 39.983721,
       "lng": -104.8110775,
-      "approximate": true
+      "approximate": true,
+      "photoKeywords": [
+        "pool table",
+        "pool balls",
+        "pool cues",
+        "cue rack",
+        "dartboard",
+        "exercise bike",
+        "Pilates reformer",
+        "exercise mats"
+      ],
+      "contentsLine": "A red pool table, wall rack of cues and dartboard are shown along with an exercise bike and Pilates reformer.",
+      "photoRead": true
     }
   ]
 }

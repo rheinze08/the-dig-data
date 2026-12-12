@@ -1,9 +1,9 @@
 {
-  "asOf": "2026-12-11",
-  "collectedAt": "2026-12-12T03:59:22.987Z",
+  "asOf": "2026-12-12",
+  "collectedAt": "2026-12-12T14:26:11.875Z",
   "window": {
-    "start": "2026-12-11",
-    "end": "2026-12-24",
+    "start": "2026-12-12",
+    "end": "2026-12-25",
     "timeZone": "America/Chicago"
   },
   "area": {
@@ -20,15 +20,15 @@
     },
     "EstateSales.org": {
       "status": "reached",
-      "detail": "Read 16 San Antonio directory cards over 1 pages. Checked 6/6 in-person local candidate details.",
-      "candidates": 6,
-      "included": 4
+      "detail": "Read 18 San Antonio directory cards over 1 pages. Checked 7/7 in-person local candidate details.",
+      "candidates": 7,
+      "included": 5
     },
     "Craigslist San Antonio": {
       "status": "reached",
-      "detail": "37 directory listings discovered; 5 in-window estate listings before radius filtering",
-      "candidates": 5,
-      "included": 2
+      "detail": "40 directory listings discovered; 6 in-window estate listings before radius filtering",
+      "candidates": 6,
+      "included": 3
     },
     "GSALR.com": {
       "status": "partial",
@@ -38,9 +38,9 @@
     }
   },
   "counts": {
-    "candidates": 50,
-    "listings": 35,
-    "sales": 33,
+    "candidates": 52,
+    "listings": 37,
+    "sales": 35,
     "duplicates": 2,
     "outsideRadius": 12,
     "unlocatedListings": 1
@@ -267,7 +267,7 @@
     },
     {
       "id": "77fffa50f17d5208",
-      "title": "25% OFF - A Time Capsule in Leon Valley presented by Soulshine",
+      "title": "50% OFF - A Time Capsule in Leon Valley presented by Soulshine",
       "company": "Soulshine Estate Sale Company",
       "streetAddress": "5603 Merkens Dr.",
       "city": "San Antonio",
@@ -788,18 +788,20 @@
       "ratingReasons": [
         "tools, furniture and vehicles in the listing"
       ],
-      "photoKeywords": [
-        "tools",
-        "furniture",
-        "vehicles",
-        "kitchen",
-        "books",
-        "electronics"
-      ],
-      "contentsLine": "Tools, furniture, vehicles, kitchen and books.",
       "lat": 29.521979,
       "lng": -98.299325,
-      "approximate": false
+      "approximate": false,
+      "photoKeywords": [
+        "DeWalt miter saw",
+        "punching bag",
+        "floor fan",
+        "extension cords",
+        "storage shelves",
+        "table lamps",
+        "plates"
+      ],
+      "contentsLine": "The garage holds a DeWalt miter saw, a hanging punching bag, a floor fan and coiled extension cords.",
+      "photoRead": true
     },
     {
       "id": "c49073f5e49df9c5",
@@ -1327,6 +1329,46 @@
       "approximate": false
     },
     {
+      "id": "b5b0696e16515a8b",
+      "title": "Multi-Family Estate sale",
+      "company": null,
+      "streetAddress": "1300 Oak St",
+      "city": "Schertz",
+      "state": "TX",
+      "zip": "78154",
+      "addressHidden": false,
+      "sessions": [
+        {
+          "date": "2026-12-12",
+          "start": "08:00",
+          "end": "03:00"
+        }
+      ],
+      "sources": [
+        {
+          "name": "EstateSales.org",
+          "url": "https://estatesales.org/estate-sales/tx/schertz/78154/multifamily-estate-sale-2478061"
+        }
+      ],
+      "categories": [],
+      "digRating": "Worth a Look",
+      "ratingReasons": [
+        "tools, furniture and kitchen in the listing"
+      ],
+      "photoKeywords": [
+        "tools",
+        "furniture",
+        "kitchen",
+        "clothing",
+        "books",
+        "toys & games"
+      ],
+      "contentsLine": "Tools, furniture, kitchen, clothing and books.",
+      "lat": 29.559449,
+      "lng": -98.280916,
+      "approximate": false
+    },
+    {
       "id": "8ec912e6079f4db5",
       "title": "30 YEARS OF TREASURES — ESTATE SALE!",
       "company": null,
@@ -1493,6 +1535,54 @@
       "contentsLine": "Furniture, collectibles, vehicles, kitchen and clothing.",
       "lat": 29.4614984,
       "lng": -98.5014758,
+      "approximate": false
+    },
+    {
+      "id": "90a19fbeef28db31",
+      "title": "Estate Sale Dec 12-13th",
+      "company": null,
+      "streetAddress": "126 Ashland Dr",
+      "city": "San Antonio",
+      "state": "TX",
+      "zip": null,
+      "addressHidden": false,
+      "sessions": [
+        {
+          "date": "2026-12-12",
+          "start": "09:00",
+          "end": null
+        },
+        {
+          "date": "2026-12-13",
+          "start": "09:00",
+          "end": null
+        }
+      ],
+      "sources": [
+        {
+          "name": "Craigslist San Antonio",
+          "url": "https://www.craigslist.org/view/d/san-antonio-estate-sale-dec-12-13th/7qHRLbWEVA7NNKtzQhpDYN"
+        }
+      ],
+      "categories": [],
+      "photoCount": 3,
+      "photoUrls": [
+        "https://images.craigslist.org/00u0u_90T1FEW1GWy_0CI0t2_600x450.jpg",
+        "https://images.craigslist.org/00v0v_hs2vQaelcWE_0CI0t2_600x450.jpg",
+        "https://images.craigslist.org/00D0D_5iZCYekeXXt_0CI0t2_600x450.jpg"
+      ],
+      "digRating": "Slim Pickings",
+      "ratingReasons": [
+        "only 3 photos",
+        "few details in the listing"
+      ],
+      "photoKeywords": [
+        "clothing",
+        "christmas decor"
+      ],
+      "contentsLine": "Clothing and christmas decor.",
+      "lat": 29.5047666,
+      "lng": -98.4111171,
       "approximate": false
     },
     {
@@ -1742,22 +1832,19 @@
         "tools, furniture and vinyl & records in the listing",
         "runs 3 days"
       ],
-      "photoKeywords": [
-        "tools",
-        "furniture",
-        "vinyl & records",
-        "collectibles",
-        "kitchen",
-        "clothing",
-        "art",
-        "toys & games",
-        "figurines",
-        "china"
-      ],
-      "contentsLine": "Tools, furniture, vinyl & records, collectibles and kitchen.",
       "lat": 29.4234132,
       "lng": -98.6323276,
-      "approximate": true
+      "approximate": true,
+      "photoKeywords": [
+        "Pearl Beer sign",
+        "Schlitz wall clock",
+        "Michelob mirror",
+        "Coors hanging light",
+        "box fans",
+        "tea kettle"
+      ],
+      "contentsLine": "A Pearl Beer sign, Schlitz clock, ship's wheel mirror and double Coors light are on display.",
+      "photoRead": true
     },
     {
       "id": "8a40e719bd24a15a",
@@ -1807,16 +1894,21 @@
         "20 photos",
         "tools, furniture and collectibles in the listing"
       ],
-      "photoKeywords": [
-        "tools",
-        "furniture",
-        "collectibles",
-        "kitchen"
-      ],
-      "contentsLine": "Tools, furniture, collectibles and kitchen.",
       "lat": 29.5929976,
       "lng": -98.7057463,
-      "approximate": true
+      "approximate": true,
+      "photoKeywords": [
+        "round dining tables",
+        "upholstered dining chairs",
+        "tufted chairs",
+        "beige sofa",
+        "floral rugs",
+        "console table",
+        "wall mirror",
+        "table lamps"
+      ],
+      "contentsLine": "Round dining tables with upholstered chairs, a beige sofa with dark pillows, floral rugs and a wall mirror.",
+      "photoRead": true
     },
     {
       "id": "fcc2befb11ebcc79",
