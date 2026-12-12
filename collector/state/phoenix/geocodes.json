@@ -1,4 +1,9 @@
 {
+  "city:anthem": {
+    "lat": 33.8600714,
+    "lng": -112.1276627,
+    "basis": "OpenStreetMap Nominatim"
+  },
   "city:buckeye": {
     "lat": 33.3942062,
     "lng": -112.626199,
@@ -38,7 +43,7 @@
     "basis": "OpenStreetMap Nominatim"
   },
   "city:phoenix.": {
-    "retryAfter": 1797002759627
+    "retryAfter": 1797652900269
   },
   "city:scottsdale": {
     "lat": 33.5967034,
@@ -58,6 +63,11 @@
   "city:sun lakes": {
     "lat": 33.2111623,
     "lng": -111.875416,
+    "basis": "OpenStreetMap Nominatim"
+  },
+  "city:surprise": {
+    "lat": 33.629247,
+    "lng": -112.3681428,
     "basis": "OpenStreetMap Nominatim"
   },
   "city:tempe": {
@@ -82,6 +92,9 @@
   },
   "nominatim:street:11521 e monterey:85209": {
     "retryAfter": 1797002739274
+  },
+  "nominatim:street:12499 w bajada:surprise": {
+    "retryAfter": 1797652896929
   },
   "nominatim:street:130 palm croft dr near broadway palm croft:85282": {
     "retryAfter": 1795962958507
@@ -128,8 +141,14 @@
   "nominatim:street:23801 n 21st pl near deer valley and cave creek:phoenix": {
     "retryAfter": 1797086142641
   },
+  "nominatim:street:39610 n prairie ln:anthem": {
+    "retryAfter": 1797652894487
+  },
   "nominatim:street:4117 w hearn rd:phoenix.": {
-    "retryAfter": 1797002754606
+    "retryAfter": 1797652899063
+  },
+  "nominatim:street:4213 e nisbet rd near 42nd st and greenway:phoenix": {
+    "retryAfter": 1797652901311
   },
   "nominatim:street:4548 e madre del oro dr:85331": {
     "retryAfter": 1797002740542
@@ -285,6 +304,11 @@
     "lng": -111.863922,
     "basis": "OpenStreetMap Nominatim"
   },
+  "street:1230 e windsor ave:85006": {
+    "lat": 33.4785441,
+    "lng": -112.0551221,
+    "basis": "OpenStreetMap Nominatim"
+  },
   "street:12446 w toreador dr:85375": {
     "lat": 33.6754705,
     "lng": -112.3332132,
@@ -373,6 +397,11 @@
   "street:1412 s revere:85210": {
     "lat": 33.389207,
     "lng": -111.8482172,
+    "basis": "OpenStreetMap Nominatim"
+  },
+  "street:14238 n territory trail:85268": {
+    "lat": 33.615671,
+    "lng": -111.77244,
     "basis": "OpenStreetMap Nominatim"
   },
   "street:14240 n 103rd ave:85351": {
@@ -610,6 +639,11 @@
     "lng": -112.0950107,
     "basis": "OpenStreetMap Nominatim"
   },
+  "street:2927 s country club way:85282": {
+    "lat": 33.3976653,
+    "lng": -111.90044,
+    "basis": "OpenStreetMap Nominatim"
+  },
   "street:32007 n 23rd ave:85085": {
     "lat": 33.7752601,
     "lng": -112.1076626,
@@ -758,6 +792,11 @@
   "street:718 w jade dr:85248": {
     "lat": 33.2538033,
     "lng": -111.8548949,
+    "basis": "OpenStreetMap Nominatim"
+  },
+  "street:723 s 3rd st:85004": {
+    "lat": 33.4404441,
+    "lng": -112.0698114,
     "basis": "OpenStreetMap Nominatim"
   },
   "street:7258 e garfield st:85257": {
@@ -958,6 +997,11 @@
   "zip:85209": {
     "lat": 33.3760093,
     "lng": -111.6398113,
+    "basis": "OpenStreetMap Nominatim"
+  },
+  "zip:85210": {
+    "lat": 33.3786614,
+    "lng": -111.8470184,
     "basis": "OpenStreetMap Nominatim"
   },
   "zip:85212": {
