@@ -1,9 +1,9 @@
 {
-  "asOf": "2026-12-12",
-  "collectedAt": "2026-12-13T02:38:54.397Z",
+  "asOf": "2026-12-13",
+  "collectedAt": "2026-12-13T14:28:34.437Z",
   "window": {
-    "start": "2026-12-12",
-    "end": "2026-12-25",
+    "start": "2026-12-13",
+    "end": "2026-12-26",
     "timeZone": "America/Denver"
   },
   "area": {
@@ -14,21 +14,21 @@
   "coverage": {
     "EstateSales.net": {
       "status": "reached",
-      "detail": "Read the public sale sitemap. Checked 37/37 local candidate details.",
-      "candidates": 20,
-      "included": 20
+      "detail": "Read the public sale sitemap. Checked 38/38 local candidate details.",
+      "candidates": 21,
+      "included": 21
     },
     "EstateSales.org": {
       "status": "reached",
-      "detail": "Read 23 Denver directory cards over 2 pages. Checked 8/8 in-person local candidate details.",
+      "detail": "Read 22 Denver directory cards over 2 pages. Checked 8/8 in-person local candidate details.",
       "candidates": 8,
       "included": 8
     },
     "Craigslist Denver": {
       "status": "reached",
-      "detail": "7 directory listings discovered; 4 in-window estate listings before radius filtering",
-      "candidates": 4,
-      "included": 4
+      "detail": "9 directory listings discovered; 5 in-window estate listings before radius filtering",
+      "candidates": 5,
+      "included": 5
     },
     "GSALR.com": {
       "status": "partial",
@@ -38,9 +38,9 @@
     }
   },
   "counts": {
-    "candidates": 32,
-    "listings": 32,
-    "sales": 25,
+    "candidates": 34,
+    "listings": 34,
+    "sales": 27,
     "duplicates": 7,
     "outsideRadius": 0,
     "unlocatedListings": 0
@@ -258,7 +258,7 @@
     },
     {
       "id": "891eafbf4012c7dd",
-      "title": "25% off-AMERICAN ESTATE SALES @ WYNDHAM PARK",
+      "title": "50% off-AMERICAN ESTATE SALES @ WYNDHAM PARK",
       "company": "American Estate Sales",
       "streetAddress": "6353 Deframe Way",
       "city": "Arvada",
@@ -630,7 +630,7 @@
     },
     {
       "id": "55c5ec2b563f90a8",
-      "title": "All mile high estates sat 25% off",
+      "title": "All mile high estates Sunday 50% off",
       "company": "All Mile High Estates LLC",
       "streetAddress": "4336 s quail st",
       "city": "Littleton",
@@ -817,22 +817,21 @@
         "62 photos",
         "tools, furniture and jewelry in the listing"
       ],
-      "photoKeywords": [
-        "tools",
-        "furniture",
-        "jewelry",
-        "collectibles",
-        "kitchen",
-        "clothing",
-        "electronics",
-        "toys & games",
-        "figurines",
-        "china"
-      ],
-      "contentsLine": "Tools, furniture, jewelry, collectibles and kitchen.",
       "lat": 39.7062777,
       "lng": -105.0089975,
-      "approximate": false
+      "approximate": false,
+      "photoKeywords": [
+        "wristwatches",
+        "floral plates",
+        "teacups and saucers",
+        "serving trays",
+        "pedestal bowl",
+        "pitcher",
+        "squirrel figurine",
+        "leaf-shaped dish"
+      ],
+      "contentsLine": "Floral plates, teacups, serving trays and a white pedestal bowl appear alongside wristwatches and small figurines.",
+      "photoRead": true
     },
     {
       "id": "efb7ef716f2d19f0",
@@ -1073,22 +1072,70 @@
         "153 photos",
         "tools, furniture and vehicles in the listing"
       ],
-      "photoKeywords": [
-        "tools",
-        "furniture",
-        "vehicles",
-        "clothing",
-        "electronics",
-        "toys & games",
-        "christmas decor"
-      ],
-      "contentsLine": "Tools, furniture, vehicles, clothing and electronics.",
       "lat": 39.9898501,
       "lng": -105.1184072,
       "approximate": false,
       "aliases": [
         "1bead3947fc7c78e"
-      ]
+      ],
+      "photoKeywords": [
+        "sectional sofa",
+        "flat-screen TV",
+        "projection screen",
+        "speakers",
+        "electric guitar",
+        "road bike",
+        "bike trainer",
+        "Adirondack chairs"
+      ],
+      "contentsLine": "Photos show a red road bike on a trainer, a white electric guitar, speakers, a TV and a sectional sofa.",
+      "photoRead": true
+    },
+    {
+      "id": "fe5fb26e1954d015",
+      "title": "HUGE ESTATE SALE! everything must go!",
+      "company": null,
+      "streetAddress": "11358 W 85th place unit H near W 86th parkway",
+      "city": "Arvada",
+      "state": "CO",
+      "zip": null,
+      "addressHidden": false,
+      "sessions": [
+        {
+          "date": "2026-12-13",
+          "start": "09:00",
+          "end": null
+        }
+      ],
+      "sources": [
+        {
+          "name": "Craigslist Denver",
+          "url": "https://www.craigslist.org/view/d/arvada-huge-estate-sale-everything-must/iFE7n9hJbpnTaouEYySQHL"
+        }
+      ],
+      "categories": [],
+      "photoCount": 5,
+      "photoUrls": [
+        "https://images.craigslist.org/00M0M_4Ur6SsqxClC_0CI0t2_600x450.jpg",
+        "https://images.craigslist.org/00M0M_9rrEHKXmYxo_0t20CI_600x450.jpg",
+        "https://images.craigslist.org/00c0c_1VF7SEJQCqH_0t20CI_600x450.jpg",
+        "https://images.craigslist.org/00a0a_cah4VUrhzhV_0CI0t2_600x450.jpg",
+        "https://images.craigslist.org/00B0B_kNHwUwnwcso_0CI0t2_600x450.jpg"
+      ],
+      "digRating": "Worth a Look",
+      "ratingReasons": [
+        "5 photos",
+        "furniture and electronics in the listing"
+      ],
+      "photoKeywords": [
+        "furniture",
+        "electronics",
+        "christmas decor"
+      ],
+      "contentsLine": "Furniture, electronics and christmas decor.",
+      "lat": 39.8005505,
+      "lng": -105.0811573,
+      "approximate": true
     },
     {
       "id": "7d62f021aa9b0d8a",
@@ -1259,22 +1306,20 @@
         "tools, furniture and jewelry in the listing",
         "runs 3 days"
       ],
-      "photoKeywords": [
-        "tools",
-        "furniture",
-        "jewelry",
-        "collectibles",
-        "vehicles",
-        "clothing",
-        "books",
-        "electronics",
-        "toys & games",
-        "watches"
-      ],
-      "contentsLine": "Tools, furniture, jewelry, collectibles and vehicles.",
       "lat": 39.8116585,
       "lng": -105.1087251,
-      "approximate": true
+      "approximate": true,
+      "photoKeywords": [
+        "massage chair",
+        "reclining loveseat",
+        "pocket trumpet",
+        "flugelhorn",
+        "instrument cases",
+        "mouthpieces",
+        "abstract wall art"
+      ],
+      "contentsLine": "Photos show a massage chair, a reclining loveseat with cup holders and three brass instruments in open cases.",
+      "photoRead": true
     },
     {
       "id": "06aa760046528031",
@@ -1490,19 +1535,24 @@
         "tools, furniture and jewelry in the listing",
         "runs 3 days"
       ],
-      "photoKeywords": [
-        "tools",
-        "furniture",
-        "jewelry",
-        "art"
-      ],
-      "contentsLine": "Tools, furniture, jewelry and art.",
       "lat": 39.6101948,
       "lng": -104.8826796,
       "approximate": true,
       "aliases": [
         "467fa0aa3ca5f725"
-      ]
+      ],
+      "photoKeywords": [
+        "loveseat",
+        "end tables",
+        "framed portrait",
+        "folding screen",
+        "area rug",
+        "wall mirror",
+        "seated woman statue",
+        "coffee table"
+      ],
+      "contentsLine": "A beige loveseat sits between end tables near a statue of a woman in a green dress with a lyre.",
+      "photoRead": true
     },
     {
       "id": "e8da60c1c4fbeb59",
@@ -1719,6 +1769,70 @@
       "contentsLine": "Tools, furniture, collectibles, vehicles and kitchen.",
       "lat": 39.4672939,
       "lng": -104.8860917,
+      "approximate": true
+    },
+    {
+      "id": "a15abe946506c5c7",
+      "title": "SANTA'S COMING to our vintage lantern,tools & collectibles estate sale",
+      "company": "Front Porch Estate Sales",
+      "streetAddress": null,
+      "city": "Denver",
+      "state": "CO",
+      "zip": "80231",
+      "addressHidden": true,
+      "sessions": [
+        {
+          "date": "2026-12-18",
+          "start": "09:00",
+          "end": "15:00"
+        },
+        {
+          "date": "2026-12-19",
+          "start": "09:00",
+          "end": "14:00"
+        }
+      ],
+      "sources": [
+        {
+          "name": "EstateSales.net",
+          "url": "https://www.estatesales.net/CO/Denver/80231/5190969"
+        }
+      ],
+      "categories": [
+        "tools",
+        "collectibles"
+      ],
+      "contactPhone": "(720) 440-3571",
+      "contactUrl": "http://Www.Frontporchestatesales.com",
+      "photoCount": 101,
+      "photoUrls": [
+        "https://picturescdn.estatesales.net/5190969/1-1/145294e8-45bf-472c-a069-a29cf827b5b9.jpg",
+        "https://picturescdn.estatesales.net/5190969/1-1/e70f330a-88e4-429a-856f-430d3b0ac902.jpg",
+        "https://picturescdn.estatesales.net/5190969/1-1/931620e6-0901-4a0c-964b-04f768e7bb45.jpg",
+        "https://picturescdn.estatesales.net/5190969/1-1/2431cfaa-2ea9-40a5-9287-d9acc356e536.jpg",
+        "https://picturescdn.estatesales.net/5190969/1-1/6934c7bc-d1cc-4638-922b-d2bbcb1b1baf.jpg",
+        "https://picturescdn.estatesales.net/5190969/1-1/58e6b952-708e-421a-a9ce-302e30cfaa67.jpg",
+        "https://picturescdn.estatesales.net/5190969/1-1/b3591968-9d2f-4421-bd93-c2c7fca83ff5.jpg",
+        "https://picturescdn.estatesales.net/5190969/1-1/c5bec126-df97-4dae-b3af-d346a87d6dd8.jpg",
+        "https://picturescdn.estatesales.net/5190969/1-1/d3134139-d6c1-439c-81e2-70e14c6baa9c.jpg",
+        "https://picturescdn.estatesales.net/5190969/1-1/047ac804-7824-4c92-8dce-258aee6e59b0.jpg",
+        "https://picturescdn.estatesales.net/5190969/1-1/5a2da4d3-b724-4ded-8cfa-254124635713.jpg",
+        "https://picturescdn.estatesales.net/5190969/1-1/4d0514c2-be32-4a98-a8ea-914e49db3a04.jpg"
+      ],
+      "digRating": "Worth a Look",
+      "ratingReasons": [
+        "101 photos",
+        "tools and collectibles in the listing"
+      ],
+      "photoKeywords": [
+        "tools",
+        "collectibles",
+        "antiques",
+        "christmas decor"
+      ],
+      "contentsLine": "Tools, collectibles, antiques and christmas decor.",
+      "lat": 39.6667656,
+      "lng": -104.8889257,
       "approximate": true
     },
     {
