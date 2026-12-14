@@ -1,9 +1,9 @@
 {
-  "asOf": "2026-12-13",
-  "collectedAt": "2026-12-14T02:23:19.673Z",
+  "asOf": "2026-12-14",
+  "collectedAt": "2026-12-14T16:24:44.046Z",
   "window": {
-    "start": "2026-12-13",
-    "end": "2026-12-26",
+    "start": "2026-12-14",
+    "end": "2026-12-27",
     "timeZone": "America/Denver"
   },
   "area": {
@@ -14,15 +14,15 @@
   "coverage": {
     "EstateSales.net": {
       "status": "reached",
-      "detail": "Read the public sale sitemap. Checked 26/26 local candidate details.",
-      "candidates": 10,
-      "included": 10
+      "detail": "Read the public sale sitemap. Checked 28/28 local candidate details.",
+      "candidates": 13,
+      "included": 13
     },
     "EstateSales.org": {
       "status": "reached",
-      "detail": "Read 14 Denver directory cards over 1 pages. Checked 3/3 in-person local candidate details.",
-      "candidates": 3,
-      "included": 3
+      "detail": "Read 14 Denver directory cards over 1 pages. Checked 4/4 in-person local candidate details.",
+      "candidates": 4,
+      "included": 4
     },
     "Craigslist Denver": {
       "status": "reached",
@@ -38,10 +38,10 @@
     }
   },
   "counts": {
-    "candidates": 15,
-    "listings": 15,
-    "sales": 12,
-    "duplicates": 3,
+    "candidates": 19,
+    "listings": 19,
+    "sales": 15,
+    "duplicates": 4,
     "outsideRadius": 0,
     "unlocatedListings": 0
   },
@@ -151,25 +151,29 @@
         "furniture, kitchen and clothing in the listing",
         "runs 4 days"
       ],
-      "photoKeywords": [
-        "furniture",
-        "kitchen",
-        "clothing"
-      ],
-      "contentsLine": "Furniture, kitchen and clothing.",
       "lat": 39.619696,
       "lng": -104.819385,
-      "approximate": false
+      "approximate": false,
+      "photoKeywords": [
+        "beige sofa",
+        "floral chair",
+        "mattress",
+        "two-door cabinet",
+        "plant stand",
+        "storage bins"
+      ],
+      "contentsLine": "A beige sofa stands on end near a plant stand, a small two-door cabinet and a floral chair.",
+      "photoRead": true
     },
     {
       "id": "e953deb2ccbbc404",
       "title": "Mid-Century Modern, Vintage Audio/Camera & Eclectic Home Decor Estate Auction",
       "company": null,
-      "streetAddress": null,
+      "streetAddress": "1410 S Wadsworth Blvd",
       "city": "Lakewood",
       "state": "CO",
       "zip": "80232",
-      "addressHidden": true,
+      "addressHidden": false,
       "sessions": [
         {
           "date": "2026-12-15",
@@ -211,9 +215,9 @@
         "50 photos",
         "furniture, collectibles and vehicles in the listing"
       ],
-      "lat": 39.6879325,
-      "lng": -105.0746742,
-      "approximate": true,
+      "lat": 39.6912033,
+      "lng": -105.0814263,
+      "approximate": false,
       "photoKeywords": [
         "blue and white plates",
         "serving platters",
@@ -732,21 +736,88 @@
         "356 photos",
         "tools, furniture and collectibles in the listing"
       ],
+      "lat": 39.4672939,
+      "lng": -104.8860917,
+      "approximate": true,
+      "photoKeywords": [
+        "framed seascape",
+        "framed weaving scene",
+        "leaf cutout pot",
+        "Alewine Pottery"
+      ],
+      "contentsLine": "Two framed pictures show a beach and a weaving scene. A round blue pot has orange leaves and cutouts.",
+      "photoRead": true
+    },
+    {
+      "id": "66ea01d7e4a6e947",
+      "title": "INCREDIBLY UNIQUE ESTATE SALE",
+      "company": "PS Estate Liquidators",
+      "streetAddress": null,
+      "city": "Parker",
+      "state": "CO",
+      "zip": "80138",
+      "addressHidden": true,
+      "sessions": [
+        {
+          "date": "2026-12-18",
+          "start": "09:00",
+          "end": "16:00"
+        },
+        {
+          "date": "2026-12-19",
+          "start": "09:00",
+          "end": "16:00"
+        },
+        {
+          "date": "2026-12-20",
+          "start": "10:00",
+          "end": "15:00"
+        }
+      ],
+      "sources": [
+        {
+          "name": "EstateSales.net",
+          "url": "https://www.estatesales.net/CO/Parker/80138/5190495"
+        }
+      ],
+      "categories": [],
+      "contactPhone": "(303) 913-9193",
+      "photoCount": 89,
+      "photoUrls": [
+        "https://picturescdn.estatesales.net/5190495/1-1/35944f74-daab-474c-aee2-8296a8cb8a56.jpg",
+        "https://picturescdn.estatesales.net/5190495/1-1/8a3df350-05bd-4d55-b97d-9cd57938d43c.jpg",
+        "https://picturescdn.estatesales.net/5190495/1-1/34230036-309c-4a8c-812a-bfe8e10ea161.jpg",
+        "https://picturescdn.estatesales.net/5190495/1-1/70caa90c-3ebc-471a-bcf9-011762713f82.jpg",
+        "https://picturescdn.estatesales.net/5190495/1-1/a753ac94-2117-47d3-8e1c-fe19a878f593.jpg",
+        "https://picturescdn.estatesales.net/5190495/1-1/02195241-e59f-4b9f-ba9c-53ccc727d8ae.jpg",
+        "https://picturescdn.estatesales.net/5190495/1-1/07b29488-2537-477f-b5bb-c49e08a1efd4.jpg",
+        "https://picturescdn.estatesales.net/5190495/1-1/16f31893-a9ef-498d-8526-66699addbfef.jpg",
+        "https://picturescdn.estatesales.net/5190495/1-1/e0dbf9f6-6aea-4d73-a14b-c26f78013afa.jpg",
+        "https://picturescdn.estatesales.net/5190495/1-1/f1d9249d-a150-49e4-97b3-bbb40d466c1b.jpg",
+        "https://picturescdn.estatesales.net/5190495/1-1/8481bf67-d9e8-4cc6-84df-0d6b8f1d8619.jpg",
+        "https://picturescdn.estatesales.net/5190495/1-1/b5e01546-25f7-4320-8b55-c82ce4588f9c.jpg"
+      ],
+      "digRating": "Worth a Look",
+      "ratingReasons": [
+        "89 photos",
+        "tools, furniture and vinyl & records in the listing",
+        "runs 3 days"
+      ],
       "photoKeywords": [
         "tools",
         "furniture",
+        "vinyl & records",
+        "jewelry",
         "collectibles",
         "vehicles",
         "kitchen",
         "clothing",
         "books",
-        "art",
-        "electronics",
-        "toys & games"
+        "art"
       ],
-      "contentsLine": "Tools, furniture, collectibles, vehicles and kitchen.",
-      "lat": 39.4672939,
-      "lng": -104.8860917,
+      "contentsLine": "Tools, furniture, vinyl & records, jewelry and collectibles.",
+      "lat": 39.5369877,
+      "lng": -104.7428288,
       "approximate": true
     },
     {
@@ -802,16 +873,19 @@
         "101 photos",
         "tools and collectibles in the listing"
       ],
-      "photoKeywords": [
-        "tools",
-        "collectibles",
-        "antiques",
-        "christmas decor"
-      ],
-      "contentsLine": "Tools, collectibles, antiques and christmas decor.",
       "lat": 39.6667656,
       "lng": -104.8889257,
-      "approximate": true
+      "approximate": true,
+      "photoKeywords": [
+        "Hot Wheels car",
+        "toy tractor",
+        "Nebraska Cornhuskers license plate",
+        "Nebraska Centennial bottle",
+        "candlestick telephone",
+        "Dammit Doll"
+      ],
+      "contentsLine": "Photos show a Hot Wheels car, a red toy tractor, a Cornhuskers license plate and a candlestick phone.",
+      "photoRead": true
     },
     {
       "id": "b019820b98b03a27",
@@ -870,6 +944,136 @@
       ],
       "contentsLine": "A red pool table, wall rack of cues and dartboard are shown along with an exercise bike and Pilates reformer.",
       "photoRead": true
+    },
+    {
+      "id": "8b39774ee2585a5b",
+      "title": "Final Days of Pre Christmas Sale",
+      "company": "Caring Transitions Of North Aurora",
+      "streetAddress": null,
+      "city": "Aurora",
+      "state": "CO",
+      "zip": "80010",
+      "addressHidden": true,
+      "sessions": [
+        {
+          "date": "2026-12-19",
+          "start": "10:00",
+          "end": "16:00"
+        },
+        {
+          "date": "2026-12-20",
+          "start": "10:00",
+          "end": "15:00"
+        }
+      ],
+      "sources": [
+        {
+          "name": "EstateSales.org",
+          "url": "https://estatesales.org/estate-sales/co/aurora/80010/final-days-of-pre-christmas-2478245"
+        },
+        {
+          "name": "EstateSales.net",
+          "url": "https://www.estatesales.net/CO/Aurora/80010/5191527"
+        }
+      ],
+      "categories": [],
+      "contactPhone": "(720) 642-1416",
+      "contactUrl": "https://CaringTransitionsOfNorthAuroraCO.com",
+      "photoCount": 92,
+      "photoUrls": [
+        "https://picturescdn.estatesales.net/5191527/1-1/4c775459-fe7a-4522-879c-5237584d7a84.jpg",
+        "https://picturescdn.estatesales.net/5191527/1-1/53b3865d-1242-4562-81a1-dc3780b115eb.jpg",
+        "https://picturescdn.estatesales.net/5191527/1-1/139bd15e-de5a-4410-b9e0-95188298dc94.jpg",
+        "https://picturescdn.estatesales.net/5191527/1-1/2675497d-df82-4eaa-a59d-bc7460515603.jpg",
+        "https://picturescdn.estatesales.net/5191527/1-1/18cba552-93c6-458b-bbf5-569a2487ac92.jpg",
+        "https://picturescdn.estatesales.net/5191527/1-1/8a789e68-f125-45ab-876f-987ea342d42d.jpg",
+        "https://picturescdn.estatesales.net/5191527/1-1/b9e2dc5c-8a60-427f-a43d-080597939de8.jpg",
+        "https://picturescdn.estatesales.net/5191527/1-1/c4eff5fa-c71d-45c5-8785-94c605a72c8b.jpg",
+        "https://picturescdn.estatesales.net/5191527/1-1/5dfa9c82-1a43-4600-8ede-39da701d8c43.jpg",
+        "https://picturescdn.estatesales.net/5191527/1-1/c9c3662e-0cff-45c5-9452-f3f79197401d.jpg",
+        "https://picturescdn.estatesales.net/5191527/1-1/9528fb78-cb06-450b-8a34-e4e4ce143ff6.jpg",
+        "https://picturescdn.estatesales.net/5191527/1-1/102aaab1-52a3-4f7c-b279-1198790968c0.jpg"
+      ],
+      "digRating": "Worth a Look",
+      "ratingReasons": [
+        "92 photos",
+        "tools, furniture and toys & games in the listing"
+      ],
+      "photoKeywords": [
+        "tools",
+        "furniture",
+        "toys & games",
+        "christmas decor"
+      ],
+      "contentsLine": "Tools, furniture, toys & games and christmas decor.",
+      "lat": 39.7393612,
+      "lng": -104.8648676,
+      "approximate": true,
+      "aliases": [
+        "699d03027b6c29ff"
+      ]
+    },
+    {
+      "id": "85377c9f59e79058",
+      "title": "GIANT ONE DAY ONLY ESTATE SALE, 25% OFF EVERYTHING! BEDS, FURNITURE, JEWELRY & MORE!",
+      "company": null,
+      "streetAddress": null,
+      "city": "Aurora",
+      "state": "CO",
+      "zip": "80018",
+      "addressHidden": true,
+      "sessions": [
+        {
+          "date": "2026-12-19",
+          "start": "10:00",
+          "end": "14:00"
+        }
+      ],
+      "sources": [
+        {
+          "name": "EstateSales.net",
+          "url": "https://www.estatesales.net/CO/Aurora/80018/5191407"
+        }
+      ],
+      "categories": [
+        "furniture",
+        "jewelry"
+      ],
+      "photoCount": 43,
+      "photoUrls": [
+        "https://picturescdn.estatesales.net/5191407/1-1/6613edc3-e4ab-42d2-9918-e30e6503b874.jpg",
+        "https://picturescdn.estatesales.net/5191407/1-1/76d6c244-4c40-446e-98a7-f485a88af8d5.jpg",
+        "https://picturescdn.estatesales.net/5191407/1-1/f7c0fa34-dc16-4088-b68a-d0e4aafb09a5.jpg",
+        "https://picturescdn.estatesales.net/5191407/1-1/93b93b3e-3d9b-4007-9edd-a896577d75be.jpg",
+        "https://picturescdn.estatesales.net/5191407/1-1/4d539cd8-d3d1-41e7-9b59-c12935139ef1.jpg",
+        "https://picturescdn.estatesales.net/5191407/1-1/9ca512e9-7efd-46a7-b2fe-abcaaee0f242.jpg",
+        "https://picturescdn.estatesales.net/5191407/1-1/a9bbfa39-b4f7-4b6e-b000-971e5b34e07e.jpg",
+        "https://picturescdn.estatesales.net/5191407/1-1/1bf0b374-f704-4dd7-a583-9c261eb50c9c.jpg",
+        "https://picturescdn.estatesales.net/5191407/1-1/db593b89-38f8-4553-aa18-e0fbc4ef3661.jpg",
+        "https://picturescdn.estatesales.net/5191407/1-1/f6f74cc4-57fc-47a7-98da-35fdb30960b5.jpg",
+        "https://picturescdn.estatesales.net/5191407/1-1/80b27c80-7882-44d6-a628-50322d2f626f.jpg",
+        "https://picturescdn.estatesales.net/5191407/1-1/b129fbaa-6f51-4d00-9b36-a09097ec8f59.jpg"
+      ],
+      "digRating": "Worth a Look",
+      "ratingReasons": [
+        "43 photos",
+        "tools, furniture and jewelry in the listing"
+      ],
+      "photoKeywords": [
+        "tools",
+        "furniture",
+        "jewelry",
+        "clothing",
+        "art",
+        "electronics",
+        "antiques",
+        "lamps",
+        "christmas decor"
+      ],
+      "contentsLine": "Tools, furniture, jewelry, clothing and art.",
+      "lat": 39.6962822,
+      "lng": -104.7002893,
+      "approximate": true
     }
   ]
 }

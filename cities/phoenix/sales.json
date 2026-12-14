@@ -1,9 +1,9 @@
 {
-  "asOf": "2026-12-13",
-  "collectedAt": "2026-12-14T02:21:44.464Z",
+  "asOf": "2026-12-14",
+  "collectedAt": "2026-12-14T16:23:05.763Z",
   "window": {
-    "start": "2026-12-13",
-    "end": "2026-12-26",
+    "start": "2026-12-14",
+    "end": "2026-12-27",
     "timeZone": "America/Phoenix"
   },
   "area": {
@@ -14,21 +14,21 @@
   "coverage": {
     "EstateSales.net": {
       "status": "reached",
-      "detail": "Read the public sale sitemap. Checked 56/56 local candidate details.",
+      "detail": "Read the public sale sitemap. Checked 55/55 local candidate details.",
       "candidates": 18,
       "included": 17
     },
     "EstateSales.org": {
       "status": "reached",
-      "detail": "Read 23 Phoenix directory cards over 2 pages. Checked 7/7 in-person local candidate details.",
+      "detail": "Read 25 Phoenix directory cards over 2 pages. Checked 7/7 in-person local candidate details.",
       "candidates": 3,
       "included": 2
     },
     "Craigslist Phoenix": {
       "status": "reached",
-      "detail": "11 directory listings discovered; 3 in-window estate listings before radius filtering",
-      "candidates": 3,
-      "included": 2
+      "detail": "12 directory listings discovered; 4 in-window estate listings before radius filtering",
+      "candidates": 4,
+      "included": 3
     },
     "GSALR.com": {
       "status": "partial",
@@ -38,9 +38,9 @@
     }
   },
   "counts": {
-    "candidates": 24,
-    "listings": 21,
-    "sales": 19,
+    "candidates": 25,
+    "listings": 22,
+    "sales": 20,
     "duplicates": 2,
     "outsideRadius": 2,
     "unlocatedListings": 0
@@ -239,17 +239,77 @@
         "kitchen, clothing and art in the listing",
         "runs 3 days"
       ],
-      "photoKeywords": [
-        "kitchen",
-        "clothing",
-        "art",
-        "electronics",
-        "toys & games",
-        "christmas decor"
-      ],
-      "contentsLine": "Kitchen, clothing, art, electronics and toys & games.",
       "lat": 33.4255117,
       "lng": -111.940016,
+      "approximate": true,
+      "photoKeywords": [
+        "Christmas ornaments",
+        "Santa figurines",
+        "snowman decorations",
+        "Christmas stockings",
+        "framed artwork",
+        "RC truck"
+      ],
+      "contentsLine": "Boxes of colorful ornaments sit below a table of Christmas decorations. Other photos show framed art and an RC truck.",
+      "photoRead": true
+    },
+    {
+      "id": "d962063c862adefa",
+      "title": "Estate sale 61 yrs 50% off december 14th .8 to 6 make offers",
+      "company": null,
+      "streetAddress": "51st ave. . near Komatke lane",
+      "city": "Laveen",
+      "state": "AZ",
+      "zip": null,
+      "addressHidden": false,
+      "sessions": [
+        {
+          "date": "2026-12-14",
+          "start": "08:00",
+          "end": "18:00"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Craigslist Phoenix",
+          "url": "https://www.craigslist.org/view/d/laveen-estate-sale-61-yrs-50-off/nMkJymcHKeF3iPFGS2USYG"
+        }
+      ],
+      "categories": [],
+      "photoCount": 24,
+      "photoUrls": [
+        "https://images.craigslist.org/00n0n_jLwc8GQ4PIT_0CI0t2_600x450.jpg",
+        "https://images.craigslist.org/00303_aoExRBO3nKl_0CI0t2_600x450.jpg",
+        "https://images.craigslist.org/00L0L_j5MMqQEwkMU_13O0Nm_600x450.jpg",
+        "https://images.craigslist.org/00202_dZexOBVE0HV_0Nm13O_600x450.jpg",
+        "https://images.craigslist.org/00O0O_5YjoHU1WMj1_0CI0t2_600x450.jpg",
+        "https://images.craigslist.org/00808_cBbHpbyg0VW_0CI0t2_600x450.jpg",
+        "https://images.craigslist.org/00F0F_6gASe69j8PJ_13O0Nm_600x450.jpg",
+        "https://images.craigslist.org/00g0g_7afE11XFgEk_0Nm13O_600x450.jpg",
+        "https://images.craigslist.org/00D0D_geSklITD8SV_13O0Nm_600x450.jpg",
+        "https://images.craigslist.org/00X0X_5qZWxkymUWL_0CI0t2_600x450.jpg",
+        "https://images.craigslist.org/00m0m_ly96iHhWYA6_0Nm13O_600x450.jpg",
+        "https://images.craigslist.org/00y0y_j6AC5OPP16L_0Nm13O_600x450.jpg"
+      ],
+      "digRating": "Worth a Look",
+      "ratingReasons": [
+        "24 photos",
+        "collectibles, vehicles and kitchen in the listing"
+      ],
+      "photoKeywords": [
+        "collectibles",
+        "vehicles",
+        "kitchen",
+        "toys & games",
+        "antiques",
+        "silver",
+        "coins",
+        "dolls",
+        "christmas decor"
+      ],
+      "contentsLine": "Collectibles, vehicles, kitchen, toys & games and antiques.",
+      "lat": 33.3618814,
+      "lng": -112.1533861,
       "approximate": true
     },
     {
@@ -355,8 +415,12 @@
       "categories": [],
       "contactPhone": "(623) 213-4856",
       "contactUrl": "http://allunderthesunestates.com/",
-      "photoCount": 332,
+      "photoCount": 361,
       "photoUrls": [
+        "https://picturescdn.estatesales.net/5189643/1-1/3f75bcd2-9c16-46b5-b693-829680ba1dca.jpg",
+        "https://picturescdn.estatesales.net/5189643/1-1/d20612d8-e7d7-46c0-99cb-c1c72d141fea.jpg",
+        "https://picturescdn.estatesales.net/5189643/1-1/2ff2338f-2b28-4f24-82ba-41860e306fab.jpg",
+        "https://picturescdn.estatesales.net/5189643/1-1/28f52aa3-5759-4618-b47b-540eab3408b7.jpg",
         "https://picturescdn.estatesales.net/5189643/1-1/b032d3c7-9289-4565-9c4a-36b9afe17809.jpg",
         "https://picturescdn.estatesales.net/5189643/1-1/d744a88f-dc50-41d2-b6c2-7334cc0e54df.jpg",
         "https://picturescdn.estatesales.net/5189643/1-1/b12f9ff8-2db4-4021-8c00-f689c7adea9e.jpg",
@@ -364,16 +428,12 @@
         "https://picturescdn.estatesales.net/5189643/1-1/bf46acdf-4715-4497-8f10-a3ed0e7a79b4.jpg",
         "https://picturescdn.estatesales.net/5189643/1-1/36a00f99-66be-400d-ad0d-7d5d320bdc7e.jpg",
         "https://picturescdn.estatesales.net/5189643/1-1/64475080-335c-4d88-a38f-7aad5650ca15.jpg",
-        "https://picturescdn.estatesales.net/5189643/1-1/69d02fad-ed14-4a41-910c-b60b9ac508f0.jpg",
-        "https://picturescdn.estatesales.net/5189643/1-1/f5746f4b-b564-4be6-ba67-b3bddae6b4d1.jpg",
-        "https://picturescdn.estatesales.net/5189643/1-1/64d44059-2a76-4c71-81a1-9426c7f39213.jpg",
-        "https://picturescdn.estatesales.net/5189643/1-1/c4835c71-ba66-45ec-b53e-8f458ccecd94.jpg",
-        "https://picturescdn.estatesales.net/5189643/1-1/c97d15a1-766f-4224-bd56-9bf7baf3bfd3.jpg"
+        "https://picturescdn.estatesales.net/5189643/1-1/69d02fad-ed14-4a41-910c-b60b9ac508f0.jpg"
       ],
       "digRating": "Deep Dig",
       "ratingReasons": [
-        "332 photos",
-        "furniture, jewelry and collectibles in the listing",
+        "361 photos",
+        "tools, furniture and jewelry in the listing",
         "runs 3 days"
       ],
       "lat": 33.7303726,
@@ -569,7 +629,7 @@
       "categories": [],
       "contactPhone": "6232622870",
       "contactUrl": "http://www.morinestates.com",
-      "photoCount": 42,
+      "photoCount": 50,
       "photoUrls": [
         "https://picturescdn.estatesales.net/5191329/1-1/9d888a3f-87b9-457d-b83d-13134f9d4d8c.jpg",
         "https://picturescdn.estatesales.net/5191329/1-1/24039636-a72e-40d9-a7db-ef4f0af7808d.jpg",
@@ -586,22 +646,23 @@
       ],
       "digRating": "Worth a Look",
       "ratingReasons": [
-        "42 photos",
-        "furniture, collectibles and kitchen in the listing"
+        "50 photos",
+        "furniture, jewelry and collectibles in the listing"
       ],
-      "photoKeywords": [
-        "furniture",
-        "collectibles",
-        "kitchen",
-        "clothing",
-        "figurines",
-        "mid-century",
-        "christmas decor"
-      ],
-      "contentsLine": "Furniture, collectibles, kitchen, clothing and figurines.",
       "lat": 33.6709975,
       "lng": -112.3552134,
-      "approximate": true
+      "approximate": true,
+      "photoKeywords": [
+        "headboard",
+        "nightstands",
+        "floral table lamps",
+        "dresser",
+        "mirror",
+        "red bedspread",
+        "upholstered armchair"
+      ],
+      "contentsLine": "A bed with a geometric headboard and red bedspread sits between matching nightstands with floral lamps.",
+      "photoRead": true
     },
     {
       "id": "128b092744703193",
@@ -1031,22 +1092,18 @@
         "339 photos",
         "tools, furniture and vinyl & records in the listing"
       ],
-      "photoKeywords": [
-        "tools",
-        "furniture",
-        "vinyl & records",
-        "jewelry",
-        "collectibles",
-        "vehicles",
-        "kitchen",
-        "art",
-        "electronics",
-        "toys & games"
-      ],
-      "contentsLine": "Tools, furniture, vinyl & records, jewelry and collectibles.",
       "lat": 33.3984949,
       "lng": -111.7048811,
-      "approximate": true
+      "approximate": true,
+      "photoKeywords": [
+        "garden windmill",
+        "mounted fish",
+        "Arizona relief map",
+        "framed pictures",
+        "flower market scene"
+      ],
+      "contentsLine": "A mounted fish hangs over a framed Arizona relief map. An outdoor windmill has red-tipped blades.",
+      "photoRead": true
     },
     {
       "id": "6961b15757299cb2",
@@ -1093,22 +1150,18 @@
         "209 photos",
         "tools, furniture and jewelry in the listing"
       ],
-      "photoKeywords": [
-        "tools",
-        "furniture",
-        "jewelry",
-        "kitchen",
-        "clothing",
-        "art",
-        "antiques",
-        "mid-century",
-        "rugs",
-        "mirrors"
-      ],
-      "contentsLine": "Tools, furniture, jewelry, kitchen and clothing.",
       "lat": 33.4683926,
       "lng": -111.9179676,
-      "approximate": true
+      "approximate": true,
+      "photoKeywords": [
+        "Blenko glass",
+        "flared vases",
+        "martini glass",
+        "yellow bowl",
+        "colored stemware"
+      ],
+      "contentsLine": "A red glass with a Blenko label sits among flared vases, a yellow bowl and a striped martini glass.",
+      "photoRead": true
     },
     {
       "id": "caa5f861a009d9d4",
@@ -1163,14 +1216,17 @@
         "47 photos",
         "furniture and kitchen in the listing"
       ],
-      "photoKeywords": [
-        "furniture",
-        "kitchen"
-      ],
-      "contentsLine": "Furniture and kitchen.",
       "lat": 33.2277467,
       "lng": -111.8663096,
-      "approximate": true
+      "approximate": true,
+      "photoKeywords": [
+        "rectangular dining table",
+        "dining chairs",
+        "upholstered armchairs",
+        "blue seat cushions"
+      ],
+      "contentsLine": "Four chairs with blue seat cushions and two upholstered armchairs surround a rectangular dining table.",
+      "photoRead": true
     },
     {
       "id": "ba1e0126a5735dff",

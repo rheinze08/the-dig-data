@@ -1,9 +1,9 @@
 {
-  "asOf": "2026-12-13",
-  "collectedAt": "2026-12-14T02:19:23.545Z",
+  "asOf": "2026-12-14",
+  "collectedAt": "2026-12-14T16:20:41.821Z",
   "window": {
-    "start": "2026-12-13",
-    "end": "2026-12-26",
+    "start": "2026-12-14",
+    "end": "2026-12-27",
     "timeZone": "America/Chicago"
   },
   "area": {
@@ -13,10 +13,10 @@
   },
   "coverage": {
     "EstateSales.net": {
-      "status": "partial",
-      "detail": "Read the public sale sitemap. Checked 90/91 local candidate details. https://www.estatesales.net/TX/Dallas/75228/86653 — Sale detail is missing",
-      "candidates": 47,
-      "included": 38
+      "status": "reached",
+      "detail": "Read the public sale sitemap. Checked 90/90 local candidate details.",
+      "candidates": 49,
+      "included": 40
     },
     "EstateSales.org": {
       "status": "reached",
@@ -26,7 +26,7 @@
     },
     "Craigslist Dallas / Fort Worth": {
       "status": "reached",
-      "detail": "7 directory listings discovered; 2 in-window estate listings before radius filtering",
+      "detail": "8 directory listings discovered; 2 in-window estate listings before radius filtering",
       "candidates": 2,
       "included": 2
     },
@@ -38,9 +38,9 @@
     }
   },
   "counts": {
-    "candidates": 54,
-    "listings": 44,
-    "sales": 40,
+    "candidates": 56,
+    "listings": 46,
+    "sales": 42,
     "duplicates": 4,
     "outsideRadius": 9,
     "unlocatedListings": 0
@@ -211,7 +211,7 @@
     },
     {
       "id": "08a990610970f39b",
-      "title": "Kates Greats Ho Ho Ho come see santa at our sale and get your picture made for $5...and50% off sun",
+      "title": "Kates Greats..75% OFF MON, FIESTAWARE, BOOKSHELFS, BEDS, PLASTIC DRAWERS, BOOKS,",
       "company": "Kate's Greats",
       "streetAddress": "1325 Karla Dr",
       "city": "Hurst",
@@ -241,7 +241,11 @@
           "url": "https://www.estatesales.net/TX/Hurst/76053/5183454"
         }
       ],
-      "categories": [],
+      "categories": [
+        "furniture",
+        "kitchen",
+        "books"
+      ],
       "contactPhone": "(682) 477-9679",
       "contactUrl": "https://www.estatesales.net/companies/TX/Euless/76039/160067",
       "photoCount": 129,
@@ -265,29 +269,31 @@
         "furniture, kitchen and clothing in the listing",
         "runs 3 days"
       ],
-      "photoKeywords": [
-        "furniture",
-        "kitchen",
-        "clothing",
-        "books",
-        "art",
-        "china",
-        "christmas decor"
-      ],
-      "contentsLine": "Furniture, kitchen, clothing, books and art.",
       "lat": 32.83459,
       "lng": -97.1780521,
-      "approximate": false
+      "approximate": false,
+      "photoKeywords": [
+        "white bookcases",
+        "books",
+        "framed art",
+        "table lamps",
+        "red sideboard",
+        "teacup and saucer",
+        "Buddha head",
+        "round clock"
+      ],
+      "contentsLine": "Four table lamps and a Buddha head sit on a red sideboard. White bookcases hold books and framed art.",
+      "photoRead": true
     },
     {
       "id": "e5c779c4e1484089",
       "title": "75% off ESTATE SALE",
       "company": "Help Margaret Sale",
-      "streetAddress": null,
+      "streetAddress": "2001 deepdale dr",
       "city": "Fort Worth",
       "state": "TX",
       "zip": "76107",
-      "addressHidden": true,
+      "addressHidden": false,
       "sessions": [
         {
           "date": "2026-12-14",
@@ -323,18 +329,21 @@
         "51 photos",
         "furniture, jewelry and kitchen in the listing"
       ],
+      "lat": 32.741145,
+      "lng": -97.416328,
+      "approximate": false,
       "photoKeywords": [
-        "furniture",
-        "jewelry",
-        "kitchen",
-        "books",
-        "art",
-        "christmas decor"
+        "dining table",
+        "dining chairs",
+        "red area rug",
+        "blue goblets",
+        "wine glasses",
+        "serving bowls",
+        "green table lamps",
+        "teacups"
       ],
-      "contentsLine": "Furniture, jewelry, kitchen, books and art.",
-      "lat": 32.7393726,
-      "lng": -97.3792404,
-      "approximate": true
+      "contentsLine": "A dining table sits on a patterned red rug. Rows of blue goblets stand below shelves of clear stemware.",
+      "photoRead": true
     },
     {
       "id": "3060254255c29cb9",
@@ -641,18 +650,19 @@
         "furniture, vehicles and kitchen in the listing",
         "runs 3 days"
       ],
-      "photoKeywords": [
-        "furniture",
-        "vehicles",
-        "kitchen",
-        "clothing",
-        "antiques",
-        "mid-century"
-      ],
-      "contentsLine": "Furniture, vehicles, kitchen, clothing and antiques.",
       "lat": 33.1404442,
       "lng": -97.1695557,
-      "approximate": true
+      "approximate": true,
+      "photoKeywords": [
+        "Cargo Craft enclosed trailer",
+        "John Deere riding mower",
+        "white SUV",
+        "tufted armchair",
+        "coffee table",
+        "end tables"
+      ],
+      "contentsLine": "Photos show a red enclosed trailer, a John Deere riding mower, a white SUV, armchairs and a white coffee table.",
+      "photoRead": true
     },
     {
       "id": "757a81fedf7aa376",
@@ -710,15 +720,21 @@
         "furniture, kitchen and art in the listing",
         "runs 3 days"
       ],
-      "photoKeywords": [
-        "furniture",
-        "kitchen",
-        "art"
-      ],
-      "contentsLine": "Furniture, kitchen and art.",
       "lat": 32.6630829,
       "lng": -97.1614206,
-      "approximate": true
+      "approximate": true,
+      "photoKeywords": [
+        "armchair",
+        "ottoman",
+        "bookcase",
+        "history books",
+        "bookends",
+        "football",
+        "model car",
+        "drinking glasses"
+      ],
+      "contentsLine": "A cushioned armchair has a matching ottoman. A tall bookcase holds history books, a football and a model car.",
+      "photoRead": true
     },
     {
       "id": "bcb5e8934f51fb5e",
@@ -774,22 +790,20 @@
         "furniture, vinyl & records and jewelry in the listing",
         "runs 3 days"
       ],
-      "photoKeywords": [
-        "furniture",
-        "vinyl & records",
-        "jewelry",
-        "collectibles",
-        "clothing",
-        "books",
-        "art",
-        "electronics",
-        "toys & games",
-        "figurines"
-      ],
-      "contentsLine": "Furniture, vinyl & records, jewelry, collectibles and clothing.",
       "lat": 32.7762719,
       "lng": -96.7968559,
-      "approximate": true
+      "approximate": true,
+      "photoKeywords": [
+        "patio table",
+        "patio chairs",
+        "garden bench",
+        "wedge sandals",
+        "sneakers",
+        "peep-toe heels",
+        "wire reindeer"
+      ],
+      "contentsLine": "A white patio table has matching chairs and a bench. Other photos show wedge sandals, sneakers and a wire reindeer.",
+      "photoRead": true
     },
     {
       "id": "0ef2fb2503db5856",
@@ -834,7 +848,7 @@
       ],
       "contactPhone": "(817) 891-1173",
       "contactUrl": "https://www.facebook.com/share/1BbcD8urHL/?mibextid=wwXIfr",
-      "photoCount": 85,
+      "photoCount": 89,
       "photoUrls": [
         "https://picturescdn.estatesales.net/5180538/1-1/1fa047b4-ec11-411d-b876-2bfe8979bea2.jpg",
         "https://picturescdn.estatesales.net/5180538/1-1/3390bc99-0ca7-4338-b776-253c29707465.jpg",
@@ -851,7 +865,7 @@
       ],
       "digRating": "Worth a Look",
       "ratingReasons": [
-        "85 photos",
+        "89 photos",
         "jewelry, collectibles and books in the listing",
         "runs 4 days"
       ],
@@ -976,7 +990,7 @@
       "categories": [],
       "contactPhone": "8174803102",
       "contactUrl": "https://www.estatesales.net/companies/TX/Burleson/76028/136805",
-      "photoCount": 170,
+      "photoCount": 278,
       "photoUrls": [
         "https://picturescdn.estatesales.net/5186430/1-1/44f39081-2026-4b7a-9d83-dd31a7a18171.jpg",
         "https://picturescdn.estatesales.net/5186430/1-1/31f54088-f2ff-4e4a-9051-b1b15092b3ba.jpg",
@@ -993,7 +1007,7 @@
       ],
       "digRating": "Deep Dig",
       "ratingReasons": [
-        "170 photos",
+        "278 photos",
         "tools, furniture and jewelry in the listing",
         "runs 3 days"
       ],
@@ -1085,6 +1099,84 @@
       "photoRead": true
     },
     {
+      "id": "df5e0d8046d8bdbd",
+      "title": "The Chicken Crossed The Road For This Sale!",
+      "company": "L & L Estate Liquidation Dfw",
+      "streetAddress": null,
+      "city": "Bedford",
+      "state": "TX",
+      "zip": "76021",
+      "addressHidden": true,
+      "sessions": [
+        {
+          "date": "2026-12-17",
+          "start": "09:00",
+          "end": "14:00"
+        },
+        {
+          "date": "2026-12-18",
+          "start": "09:00",
+          "end": "14:00"
+        },
+        {
+          "date": "2026-12-19",
+          "start": "09:00",
+          "end": "16:00"
+        },
+        {
+          "date": "2026-12-20",
+          "start": "09:00",
+          "end": "16:00"
+        }
+      ],
+      "sources": [
+        {
+          "name": "EstateSales.net",
+          "url": "https://www.estatesales.net/TX/Bedford/76021/5191530"
+        }
+      ],
+      "categories": [],
+      "contactPhone": "(682) 233-2015",
+      "contactUrl": "http://www.lleldfw.com",
+      "photoCount": 126,
+      "photoUrls": [
+        "https://picturescdn.estatesales.net/5191530/1-1/db62e6e2-81a9-4f8d-8712-36b74336c223.jpg",
+        "https://picturescdn.estatesales.net/5191530/1-1/8820524d-738c-4ca9-a8da-db2a9af33ecb.jpg",
+        "https://picturescdn.estatesales.net/5191530/1-1/99c48216-0b5a-4a63-ae1d-5fcd9a77a295.jpg",
+        "https://picturescdn.estatesales.net/5191530/1-1/3907aaed-9515-4108-b9fd-732355c1b06a.jpg",
+        "https://picturescdn.estatesales.net/5191530/1-1/b6432a00-3015-4f56-a952-5e48e3b55dd3.jpg",
+        "https://picturescdn.estatesales.net/5191530/1-1/76423d90-765e-45b6-9a80-0b3fd4a38476.jpg",
+        "https://picturescdn.estatesales.net/5191530/1-1/897addcd-7ab4-432e-aba5-6efa4592a9f9.jpg",
+        "https://picturescdn.estatesales.net/5191530/1-1/17b25003-35af-4d9b-9401-d20c03c43c7e.jpg",
+        "https://picturescdn.estatesales.net/5191530/1-1/7f9cda5a-7be1-4db0-a9d4-9a9c949258ff.jpg",
+        "https://picturescdn.estatesales.net/5191530/1-1/7a55498a-ae15-4178-9bff-2caf50a19292.jpg",
+        "https://picturescdn.estatesales.net/5191530/1-1/419f0c23-f07a-4085-88e9-747d7788aaea.jpg",
+        "https://picturescdn.estatesales.net/5191530/1-1/84064c10-b2a6-4e7f-a35f-179e7fd2df2c.jpg"
+      ],
+      "digRating": "Worth a Look",
+      "ratingReasons": [
+        "126 photos",
+        "furniture, collectibles and kitchen in the listing",
+        "runs 4 days"
+      ],
+      "photoKeywords": [
+        "furniture",
+        "collectibles",
+        "kitchen",
+        "clothing",
+        "books",
+        "art",
+        "electronics",
+        "toys & games",
+        "figurines",
+        "china"
+      ],
+      "contentsLine": "Furniture, collectibles, kitchen, clothing and books.",
+      "lat": 32.8526788,
+      "lng": -97.1327616,
+      "approximate": true
+    },
+    {
       "id": "6c32c9b9a2c064b1",
       "title": "Vintage and New Holiday Extravaganza in Plano",
       "company": "Treasures Once More, LLC",
@@ -1128,7 +1220,7 @@
       "categories": [],
       "contactPhone": "(626) 926-6354",
       "contactUrl": "http://www.treasuresoncemore.com",
-      "photoCount": 334,
+      "photoCount": 355,
       "photoUrls": [
         "https://picturescdn.estatesales.net/5176830/1-1/bcb2f5b9-b954-4f41-a928-a17b1bd7640d.jpg",
         "https://picturescdn.estatesales.net/5176830/1-1/1f498b94-d7cb-4b19-bfd2-a2ac6488d481.jpg",
@@ -1145,7 +1237,7 @@
       ],
       "digRating": "Deep Dig",
       "ratingReasons": [
-        "334 photos",
+        "355 photos",
         "tools, furniture and vinyl & records in the listing",
         "runs 4 days"
       ],
@@ -1606,6 +1698,82 @@
       "contentsLine": "Books.",
       "lat": 33.0064187,
       "lng": -96.8981365,
+      "approximate": true
+    },
+    {
+      "id": "401dd1dfa83c461a",
+      "title": "Luxury Meets Nostalgia",
+      "company": "C&c Vintage Vibes",
+      "streetAddress": null,
+      "city": "Fort Worth",
+      "state": "TX",
+      "zip": "76109",
+      "addressHidden": true,
+      "sessions": [
+        {
+          "date": "2026-12-17",
+          "start": "10:00",
+          "end": "15:00"
+        },
+        {
+          "date": "2026-12-18",
+          "start": "10:00",
+          "end": "15:00"
+        },
+        {
+          "date": "2026-12-19",
+          "start": "09:00",
+          "end": "16:00"
+        },
+        {
+          "date": "2026-12-20",
+          "start": "09:00",
+          "end": "16:00"
+        }
+      ],
+      "sources": [
+        {
+          "name": "EstateSales.net",
+          "url": "https://www.estatesales.net/TX/Fort-Worth/76109/5191467"
+        }
+      ],
+      "categories": [],
+      "contactPhone": "8177763749",
+      "contactUrl": "https://www.estatesales.net/companies/TX/Fort-Worth/76132/173924",
+      "photoCount": 72,
+      "photoUrls": [
+        "https://picturescdn.estatesales.net/5191467/1-1/38b923f2-aec4-4529-9ade-28d5654a1a24.jpg",
+        "https://picturescdn.estatesales.net/5191467/1-1/07ef2270-21c7-4cff-8235-5ee8cfc0310f.jpg",
+        "https://picturescdn.estatesales.net/5191467/1-1/059513bf-a7dc-4cf2-803e-ca8d770db043.jpg",
+        "https://picturescdn.estatesales.net/5191467/1-1/1feac65a-4e58-4c1c-a2ca-65ed51137fb2.jpg",
+        "https://picturescdn.estatesales.net/5191467/1-1/3ebd3733-50b2-4779-b634-624f32f6091e.jpg",
+        "https://picturescdn.estatesales.net/5191467/1-1/dcfc7e22-b16b-479a-a857-fc3848f516c3.jpg",
+        "https://picturescdn.estatesales.net/5191467/1-1/d9047e97-21b9-44c2-bb3a-a9f8c7355859.jpg",
+        "https://picturescdn.estatesales.net/5191467/1-1/a93d28b9-d3c6-4ce4-9e11-d42e30a56364.jpg",
+        "https://picturescdn.estatesales.net/5191467/1-1/e53efb67-2911-45d0-87f8-6b8a90d84e1f.jpg",
+        "https://picturescdn.estatesales.net/5191467/1-1/8b1c7e77-0129-4a8c-ba91-9dd312a17fa5.jpg",
+        "https://picturescdn.estatesales.net/5191467/1-1/417d2696-373c-4659-8651-1436dbf4e074.jpg",
+        "https://picturescdn.estatesales.net/5191467/1-1/f53e8e23-6b11-4a76-ac0c-78f3a53b8e2f.jpg"
+      ],
+      "digRating": "Worth a Look",
+      "ratingReasons": [
+        "72 photos",
+        "furniture, collectibles and clothing in the listing",
+        "runs 4 days"
+      ],
+      "photoKeywords": [
+        "furniture",
+        "collectibles",
+        "clothing",
+        "electronics",
+        "toys & games",
+        "mid-century",
+        "dolls",
+        "christmas decor"
+      ],
+      "contentsLine": "Furniture, collectibles, clothing, electronics and toys & games.",
+      "lat": 32.7025269,
+      "lng": -97.3809922,
       "approximate": true
     },
     {
@@ -2201,18 +2369,24 @@
       "categories": [],
       "contactPhone": "(682) 297-9565",
       "contactUrl": "https://www.cowtownliquidation.com/",
-      "photoCount": 5,
+      "photoCount": 64,
       "photoUrls": [
         "https://picturescdn.estatesales.net/5160654/1-1/08dbe5f8-c808-4fc3-891e-e209778c1d5b.jpg",
         "https://picturescdn.estatesales.net/5160654/1-1/e6b614fe-21fe-4aa2-97d0-36911f076f3e.jpg",
         "https://picturescdn.estatesales.net/5160654/1-1/1db3038a-5213-4d91-b312-5a1b08767253.jpg",
         "https://picturescdn.estatesales.net/5160654/1-1/5a1ad983-c01a-430e-92d2-e7952963bb4e.jpg",
-        "https://picturescdn.estatesales.net/5160654/1-1/22ed6ef7-7128-4156-a3ba-2fcf14d639ee.jpg"
+        "https://picturescdn.estatesales.net/5160654/1-1/ea436b4e-a82d-483c-b215-ccafa375a26d.jpg",
+        "https://picturescdn.estatesales.net/5160654/1-1/29b36980-a186-4442-9c9c-e3f2daf4dc80.jpg",
+        "https://picturescdn.estatesales.net/5160654/1-1/9773654a-65ba-4f67-b30d-3e79b622b8a9.jpg",
+        "https://picturescdn.estatesales.net/5160654/1-1/c7069511-7d4c-43d0-846b-c45c79802cc3.jpg",
+        "https://picturescdn.estatesales.net/5160654/1-1/faf06d52-a196-4c7f-ab3a-2d9705d6d3f0.jpg",
+        "https://picturescdn.estatesales.net/5160654/1-1/0f78c3f8-8642-4cba-ba37-52d504b888ad.jpg",
+        "https://picturescdn.estatesales.net/5160654/1-1/f3d4ebcc-2b78-4b75-926b-2415eec0d6d2.jpg",
+        "https://picturescdn.estatesales.net/5160654/1-1/c4c61e06-5ad6-479a-bd32-d85fa69102bd.jpg"
       ],
-      "digRating": "Slim Pickings",
+      "digRating": "Worth a Look",
       "ratingReasons": [
-        "5 photos",
-        "few details in the listing"
+        "64 photos"
       ],
       "photoKeywords": [],
       "lat": 32.8255844,
@@ -2258,13 +2432,16 @@
         "only 2 photos",
         "few details in the listing"
       ],
-      "photoKeywords": [
-        "pianos"
-      ],
-      "contentsLine": "Pianos.",
       "lat": 32.8747932,
       "lng": -96.741485,
-      "approximate": true
+      "approximate": true,
+      "photoKeywords": [
+        "grand piano",
+        "tufted piano bench",
+        "framed portrait"
+      ],
+      "contentsLine": "A tufted bench sits at a brown grand piano with its lid open. A framed portrait hangs beside it.",
+      "photoRead": true
     },
     {
       "id": "0393cc6c0235fad8",
@@ -2503,20 +2680,19 @@
         "20 photos",
         "furniture, clothing and books in the listing"
       ],
-      "photoKeywords": [
-        "furniture",
-        "clothing",
-        "books",
-        "art",
-        "china",
-        "crystal",
-        "antiques",
-        "christmas decor"
-      ],
-      "contentsLine": "Furniture, clothing, books, art and china.",
       "lat": 32.9731163,
       "lng": -96.7407763,
-      "approximate": true
+      "approximate": true,
+      "photoKeywords": [
+        "Jane Austen books",
+        "decorative pots",
+        "red and white teapot",
+        "creamer",
+        "sugar bowl",
+        "pitcher"
+      ],
+      "contentsLine": "Jane Austen novels have patterned covers. A teapot, creamer and sugar bowl feature red and white scenes.",
+      "photoRead": true
     },
     {
       "id": "b9f49f7710c33592",
@@ -2568,22 +2744,19 @@
         "41 photos",
         "tools, furniture and vinyl & records in the listing"
       ],
-      "photoKeywords": [
-        "tools",
-        "furniture",
-        "vinyl & records",
-        "collectibles",
-        "kitchen",
-        "books",
-        "art",
-        "toys & games",
-        "comics",
-        "christmas decor"
-      ],
-      "contentsLine": "Tools, furniture, vinyl & records, collectibles and kitchen.",
       "lat": 33.0841257,
       "lng": -96.8835103,
-      "approximate": true
+      "approximate": true,
+      "photoKeywords": [
+        "Swatch wristwatch",
+        "U2 Under a Blood Red Sky",
+        "Jerry Jeff Walker albums",
+        "West Side Story soundtrack",
+        "Hank Williams Jr. album",
+        "Neil Young album"
+      ],
+      "contentsLine": "Photos show a colorful Swatch wristwatch and album covers for U2, Jerry Jeff Walker, Hank Williams Jr. and Neil Young.",
+      "photoRead": true
     },
     {
       "id": "26613e4915169891",
@@ -2610,7 +2783,7 @@
       "categories": [],
       "contactPhone": "(817) 917-2400",
       "contactUrl": "https://www.estatesales.net/companies/TX/Keller/76248/143054",
-      "photoCount": 188,
+      "photoCount": 192,
       "photoUrls": [
         "https://picturescdn.estatesales.net/5167911/1-1/06df9b6b-feee-4a69-8f6a-be36dbf09512.jpg",
         "https://picturescdn.estatesales.net/5167911/1-1/56acecf9-d3dc-47ad-9103-3f841a71e5d2.jpg",
@@ -2627,7 +2800,7 @@
       ],
       "digRating": "Worth a Look",
       "ratingReasons": [
-        "188 photos",
+        "192 photos",
         "furniture, jewelry and collectibles in the listing"
       ],
       "lat": 32.943547,
