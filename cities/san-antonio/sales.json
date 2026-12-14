@@ -1,6 +1,6 @@
 {
   "asOf": "2026-12-13",
-  "collectedAt": "2026-12-13T14:24:53.954Z",
+  "collectedAt": "2026-12-14T02:20:39.247Z",
   "window": {
     "start": "2026-12-13",
     "end": "2026-12-26",
@@ -14,21 +14,21 @@
   "coverage": {
     "EstateSales.net": {
       "status": "reached",
-      "detail": "Read the public sale sitemap. Checked 56/56 local candidate details.",
-      "candidates": 33,
-      "included": 24
+      "detail": "Read the public sale sitemap. Checked 40/40 local candidate details.",
+      "candidates": 18,
+      "included": 15
     },
     "EstateSales.org": {
       "status": "reached",
-      "detail": "Read 15 San Antonio directory cards over 1 pages. Checked 4/4 in-person local candidate details.",
-      "candidates": 3,
-      "included": 1
+      "detail": "Read 9 San Antonio directory cards over 1 pages. Checked 2/2 in-person local candidate details.",
+      "candidates": 1,
+      "included": 0
     },
     "Craigslist San Antonio": {
       "status": "reached",
-      "detail": "18 directory listings discovered; 1 in-window estate listings before radius filtering",
-      "candidates": 1,
-      "included": 1
+      "detail": "10 directory listings discovered; 0 in-window estate listings before radius filtering",
+      "candidates": 0,
+      "included": 0
     },
     "GSALR.com": {
       "status": "partial",
@@ -38,282 +38,16 @@
     }
   },
   "counts": {
-    "candidates": 37,
-    "listings": 26,
-    "sales": 25,
-    "duplicates": 1,
-    "outsideRadius": 9,
+    "candidates": 19,
+    "listings": 15,
+    "sales": 15,
+    "duplicates": 0,
+    "outsideRadius": 3,
     "unlocatedListings": 0
   },
   "unlocated": [],
   "geocodingNotes": [],
   "sales": [
-    {
-      "id": "87ebe9821da79a49",
-      "title": "BOX DAY Sunday $20 Fill A Box Sale",
-      "company": "Alamo City Mercantale",
-      "streetAddress": "3903 Eisenhauer",
-      "city": "San Antonio",
-      "state": "TX",
-      "zip": "78218",
-      "addressHidden": false,
-      "sessions": [
-        {
-          "date": "2026-12-10",
-          "start": "09:00",
-          "end": "16:00"
-        },
-        {
-          "date": "2026-12-11",
-          "start": "09:00",
-          "end": "16:00"
-        },
-        {
-          "date": "2026-12-12",
-          "start": "09:00",
-          "end": "16:00"
-        },
-        {
-          "date": "2026-12-13",
-          "start": "09:00",
-          "end": "16:00"
-        }
-      ],
-      "sources": [
-        {
-          "name": "EstateSales.net",
-          "url": "https://www.estatesales.net/TX/San-Antonio/78218/5182008"
-        }
-      ],
-      "categories": [],
-      "contactUrl": "https://www.estatesales.net/companies/TX/San-Antonio/78259/158639",
-      "photoCount": 355,
-      "photoUrls": [
-        "https://picturescdn.estatesales.net/5182008/1-1/4db93327-ba36-44db-b4a7-345cf4bba5ad.jpg",
-        "https://picturescdn.estatesales.net/5182008/1-1/776b40a2-a78c-4b8b-9f02-b2238a00c29d.jpg",
-        "https://picturescdn.estatesales.net/5182008/1-1/d952b9fb-4605-45ca-91e0-808d41ec9a50.jpg",
-        "https://picturescdn.estatesales.net/5182008/1-1/59c3ef57-09f7-4278-a6e9-ac3fb383113d.jpg",
-        "https://picturescdn.estatesales.net/5182008/1-1/62a3e987-1c53-478e-b310-bd4148e46515.jpg",
-        "https://picturescdn.estatesales.net/5182008/1-1/df10c752-1237-4696-9d3e-4934ed4f081a.jpg",
-        "https://picturescdn.estatesales.net/5182008/1-1/fff92645-f239-4ecc-a962-9552c816d7fb.jpg",
-        "https://picturescdn.estatesales.net/5182008/1-1/4508033d-b80c-46a4-bd7b-03c42c0e199c.jpg",
-        "https://picturescdn.estatesales.net/5182008/1-1/b9d57e0e-7443-4490-81ce-96d6b8ef0dff.jpg",
-        "https://picturescdn.estatesales.net/5182008/1-1/a6dabbc5-239e-4c5f-8c22-1b2461e415c0.jpg",
-        "https://picturescdn.estatesales.net/5182008/1-1/62281ce2-7d4b-4732-a6b3-a1afb74da1e7.jpg",
-        "https://picturescdn.estatesales.net/5182008/1-1/0ee20791-85b6-4de9-a3ca-ca1cdca88d09.jpg"
-      ],
-      "digRating": "Deep Dig",
-      "ratingReasons": [
-        "355 photos",
-        "tools, vinyl & records and collectibles in the listing",
-        "runs 4 days"
-      ],
-      "photoKeywords": [
-        "tools",
-        "vinyl & records",
-        "collectibles",
-        "toys & games",
-        "antiques",
-        "christmas decor"
-      ],
-      "contentsLine": "Tools, vinyl & records, collectibles, toys & games and antiques.",
-      "lat": 29.497409,
-      "lng": -98.419527,
-      "approximate": false
-    },
-    {
-      "id": "c0420bbe0c6f9d01",
-      "title": "sale! 50% OFF",
-      "company": "1dandelion LLC",
-      "streetAddress": "351 Culebra",
-      "city": "San Antonio",
-      "state": "TX",
-      "zip": "78201",
-      "addressHidden": false,
-      "sessions": [
-        {
-          "date": "2026-12-10",
-          "start": "10:30",
-          "end": "15:00"
-        },
-        {
-          "date": "2026-12-11",
-          "start": "10:30",
-          "end": "16:00"
-        },
-        {
-          "date": "2026-12-12",
-          "start": "10:30",
-          "end": "16:00"
-        },
-        {
-          "date": "2026-12-13",
-          "start": "12:00",
-          "end": "16:00"
-        }
-      ],
-      "sources": [
-        {
-          "name": "EstateSales.net",
-          "url": "https://www.estatesales.net/TX/San-Antonio/78201/5158845"
-        }
-      ],
-      "categories": [],
-      "contactPhone": "(210) 835-7962",
-      "contactUrl": "https://www.estatesales.net/companies/TX/San-Antonio/78217/139760",
-      "photoCount": 104,
-      "photoUrls": [
-        "https://picturescdn.estatesales.net/5158845/1-1/cbdd93d5-9413-4f0a-b4d0-74776c82534b.jpg",
-        "https://picturescdn.estatesales.net/5158845/1-1/bc61495c-9282-455b-aadd-33a0415bbd70.jpg",
-        "https://picturescdn.estatesales.net/5158845/1-1/ef5eaeaa-9c66-4d22-9e28-cb17816dc9ea.jpg",
-        "https://picturescdn.estatesales.net/5158845/1-1/a262183e-ca48-44b1-8326-0888b7af8182.jpg",
-        "https://picturescdn.estatesales.net/5158845/1-1/3cc66bc4-746a-417b-98f4-525ee09e60eb.jpg",
-        "https://picturescdn.estatesales.net/5158845/1-1/71324f68-16c5-46b3-b472-bebbcb8105f6.jpg",
-        "https://picturescdn.estatesales.net/5158845/1-1/6df4f042-8830-4130-8cf5-18db387aba9b.jpg",
-        "https://picturescdn.estatesales.net/5158845/1-1/c9bc16d8-6015-4794-aaa4-967c8e80c63d.jpg",
-        "https://picturescdn.estatesales.net/5158845/1-1/02709502-514f-4129-bd05-8bc0fc43049a.jpg",
-        "https://picturescdn.estatesales.net/5158845/1-1/6eac38dd-05df-4741-bbba-a7968ca8de91.jpg",
-        "https://picturescdn.estatesales.net/5158845/1-1/888857dc-9b94-40cd-b1d8-9e83d1f1b68d.jpg",
-        "https://picturescdn.estatesales.net/5158845/1-1/d8d0baf8-2b55-499f-83b6-dca5603439b8.jpg"
-      ],
-      "digRating": "Worth a Look",
-      "ratingReasons": [
-        "104 photos",
-        "runs 4 days"
-      ],
-      "photoKeywords": [],
-      "lat": 29.443835,
-      "lng": -98.508732,
-      "approximate": false
-    },
-    {
-      "id": "2331985b607bb400",
-      "title": "Timberwood Park Estate Sale",
-      "company": null,
-      "streetAddress": "26410 Adonis Dr",
-      "city": "San Antonio",
-      "state": "TX",
-      "zip": "78260",
-      "addressHidden": false,
-      "sessions": [
-        {
-          "date": "2026-12-11",
-          "start": "08:00",
-          "end": "15:00"
-        },
-        {
-          "date": "2026-12-12",
-          "start": "08:00",
-          "end": "14:00"
-        },
-        {
-          "date": "2026-12-13",
-          "start": "08:00",
-          "end": "14:00"
-        }
-      ],
-      "sources": [
-        {
-          "name": "EstateSales.net",
-          "url": "https://www.estatesales.net/TX/San-Antonio/78260/5187801"
-        }
-      ],
-      "categories": [],
-      "photoCount": 50,
-      "photoUrls": [
-        "https://picturescdn.estatesales.net/5187801/1-1/008d86af-ef31-45b3-a5ed-e2c5c2e6776a.jpg",
-        "https://picturescdn.estatesales.net/5187801/1-1/dd6b42b9-19a3-48c3-a0c3-a22d7badaa36.jpg",
-        "https://picturescdn.estatesales.net/5187801/1-1/1c242f9f-331b-49e7-915f-574ea577a8e4.jpg",
-        "https://picturescdn.estatesales.net/5187801/1-1/de22ef83-0cba-4419-a5e7-3fdd3122008e.jpg",
-        "https://picturescdn.estatesales.net/5187801/1-1/ad5df280-efc4-426c-95ba-85ab548d5e97.jpg",
-        "https://picturescdn.estatesales.net/5187801/1-1/2d724f26-c113-490d-8331-1a2962d5c38b.jpg",
-        "https://picturescdn.estatesales.net/5187801/1-1/959108d6-cce5-4857-908f-87505be4fb0d.jpg",
-        "https://picturescdn.estatesales.net/5187801/1-1/e27f4fd4-7cf1-4167-a405-dbe90cc049ff.jpg",
-        "https://picturescdn.estatesales.net/5187801/1-1/fce67115-d69b-48e0-a3f2-d7149d277cd5.jpg",
-        "https://picturescdn.estatesales.net/5187801/1-1/4da34f6d-c204-4f5f-acb7-1b1b5aaffc2e.jpg",
-        "https://picturescdn.estatesales.net/5187801/1-1/efa6894f-690d-458a-8ca5-7d733ff8ea03.jpg",
-        "https://picturescdn.estatesales.net/5187801/1-1/a0a372b7-b059-41c4-a4e6-f78fadd89edd.jpg"
-      ],
-      "digRating": "Worth a Look",
-      "ratingReasons": [
-        "50 photos",
-        "tools, furniture and jewelry in the listing",
-        "runs 3 days"
-      ],
-      "lat": 29.69372,
-      "lng": -98.501028,
-      "approximate": false,
-      "photoKeywords": [
-        "paperback novels",
-        "Rudolph character figures",
-        "holiday gift bags",
-        "elliptical trainer",
-        "treadmill",
-        "cable exercise machine"
-      ],
-      "contentsLine": "Stacks of novels cover two tables. Packaged Rudolph figures and holiday gift bags share a blue bin.",
-      "photoRead": true
-    },
-    {
-      "id": "990b83236464028a",
-      "title": "50% off Boerne #5713 gate code",
-      "company": "Southern Charm Estate Sales",
-      "streetAddress": "113 Kendall Ridge",
-      "city": "Boerne",
-      "state": "TX",
-      "zip": "78015",
-      "addressHidden": false,
-      "sessions": [
-        {
-          "date": "2026-12-11",
-          "start": "09:00",
-          "end": "15:00"
-        },
-        {
-          "date": "2026-12-12",
-          "start": "09:00",
-          "end": "15:00"
-        },
-        {
-          "date": "2026-12-13",
-          "start": "09:00",
-          "end": "15:00"
-        }
-      ],
-      "sources": [
-        {
-          "name": "EstateSales.net",
-          "url": "https://www.estatesales.net/TX/Boerne/78015/5147292"
-        }
-      ],
-      "categories": [],
-      "contactPhone": "(210) 237-2278",
-      "contactUrl": "http://www.southerncharmestatesale.com",
-      "photoCount": 183,
-      "photoUrls": [
-        "https://picturescdn.estatesales.net/5147292/1-1/9a449f4e-6b61-4fdb-ae75-284c3c29d304.jpg",
-        "https://picturescdn.estatesales.net/5147292/1-1/92b327ba-eed6-45c2-90e2-57b3b1407b96.jpg",
-        "https://picturescdn.estatesales.net/5147292/1-1/85c74d7c-a0c8-4412-9213-3cefbeab9f77.jpg",
-        "https://picturescdn.estatesales.net/5147292/1-1/70dc1137-4254-4401-9f06-65dc5cda0b7a.jpg",
-        "https://picturescdn.estatesales.net/5147292/1-1/a29dd797-25ff-4801-8f67-91e14ab6142a.jpg",
-        "https://picturescdn.estatesales.net/5147292/1-1/d247a2ee-16cd-455f-a3ad-d6522b0365a5.jpg",
-        "https://picturescdn.estatesales.net/5147292/1-1/a1d80c68-ae81-4124-b879-b00f056b8280.jpg",
-        "https://picturescdn.estatesales.net/5147292/1-1/6bc9c350-fa05-491b-8a19-d7298a16368a.jpg",
-        "https://picturescdn.estatesales.net/5147292/1-1/80674f7c-17e2-4a52-aaaa-9df6758c40e7.jpg",
-        "https://picturescdn.estatesales.net/5147292/1-1/b809842c-e2d0-4fb5-939e-eeec50e1a26b.jpg",
-        "https://picturescdn.estatesales.net/5147292/1-1/856a8d44-32dc-475b-9a08-81204fa6b81d.jpg",
-        "https://picturescdn.estatesales.net/5147292/1-1/b594d11e-4475-48b1-b0ee-7968223d3020.jpg"
-      ],
-      "digRating": "Worth a Look",
-      "ratingReasons": [
-        "183 photos",
-        "runs 3 days"
-      ],
-      "photoKeywords": [],
-      "lat": 29.746994,
-      "lng": -98.665159,
-      "approximate": false
-    },
     {
       "id": "94b5f8674d05f1e0",
       "title": "Bargains & treasures",
@@ -389,539 +123,6 @@
       "photoRead": true
     },
     {
-      "id": "c49073f5e49df9c5",
-      "title": "GRANDMA'S ATTIC & MORE !!! 1/2PRICE SUNDAY !!!!!!",
-      "company": "From Trash To Treasure",
-      "streetAddress": "27107 AUTUMN SPRING",
-      "city": "Boerne",
-      "state": "TX",
-      "zip": "78006",
-      "addressHidden": false,
-      "sessions": [
-        {
-          "date": "2026-12-11",
-          "start": "09:00",
-          "end": "16:00"
-        },
-        {
-          "date": "2026-12-12",
-          "start": "09:00",
-          "end": "16:00"
-        },
-        {
-          "date": "2026-12-13",
-          "start": "09:00",
-          "end": "16:00"
-        }
-      ],
-      "sources": [
-        {
-          "name": "EstateSales.net",
-          "url": "https://www.estatesales.net/TX/Boerne/78006/5189226"
-        }
-      ],
-      "categories": [],
-      "contactPhone": "(210) 409-1139",
-      "contactUrl": "http://trashtotreasureestatesales.com",
-      "photoCount": 100,
-      "photoUrls": [
-        "https://picturescdn.estatesales.net/5189226/1-1/b26ffb83-01fe-4cc9-b4af-36dfefbb2267.jpg",
-        "https://picturescdn.estatesales.net/5189226/1-1/5b1cbbe8-cc8e-4caf-996c-b82b72ed994f.jpg",
-        "https://picturescdn.estatesales.net/5189226/1-1/9028aed1-6fb9-4c44-a81d-f6139ef0919c.jpg",
-        "https://picturescdn.estatesales.net/5189226/1-1/c2223a8a-00f9-464d-9450-b9cb4e4decda.jpg",
-        "https://picturescdn.estatesales.net/5189226/1-1/dd753590-98cc-4fa1-8bbd-af3351ede2be.jpg",
-        "https://picturescdn.estatesales.net/5189226/1-1/4a7d3ffa-81f5-46ab-ae20-0800365fd9f8.jpg",
-        "https://picturescdn.estatesales.net/5189226/1-1/d987db51-edf1-4001-8e69-2c74eaa7e462.jpg",
-        "https://picturescdn.estatesales.net/5189226/1-1/fbc9d367-c1e3-4bad-b2c4-8c91d9265dbe.jpg",
-        "https://picturescdn.estatesales.net/5189226/1-1/bcd29d97-2b6b-4dc8-bf38-3178c26e59e3.jpg",
-        "https://picturescdn.estatesales.net/5189226/1-1/9a3f51dd-474b-4b30-b261-d25bf8fbb019.jpg",
-        "https://picturescdn.estatesales.net/5189226/1-1/ad761bea-cb0c-4f4d-a36f-fc8d2256d5c1.jpg",
-        "https://picturescdn.estatesales.net/5189226/1-1/c76c398a-729b-40f9-bb85-35f136f9f549.jpg"
-      ],
-      "digRating": "Worth a Look",
-      "ratingReasons": [
-        "100 photos",
-        "runs 3 days"
-      ],
-      "lat": 29.701033,
-      "lng": -98.68511,
-      "approximate": false,
-      "photoKeywords": [
-        "fishing reels",
-        "fishing lures",
-        "baseball caps",
-        "wristwatch",
-        "Motor Trend magazine",
-        "decorative mask"
-      ],
-      "contentsLine": "Fishing reels lie beside bins of lures. Other tables hold caps, a blue wristwatch, a mask and a Motor Trend magazine.",
-      "photoRead": true
-    },
-    {
-      "id": "b0f14a3ab4c11bc8",
-      "title": "San Antonio Home for the Holidays Estate Sale- Christmas, Clothes, Collectibles & More!",
-      "company": "Odell Estate Sales & liquidation",
-      "streetAddress": "12914 Cedar Fly",
-      "city": "San Antonio",
-      "state": "TX",
-      "zip": "78253",
-      "addressHidden": false,
-      "sessions": [
-        {
-          "date": "2026-12-11",
-          "start": "09:00",
-          "end": "15:00"
-        },
-        {
-          "date": "2026-12-12",
-          "start": "09:00",
-          "end": "15:00"
-        },
-        {
-          "date": "2026-12-13",
-          "start": "09:00",
-          "end": "15:00"
-        }
-      ],
-      "sources": [
-        {
-          "name": "EstateSales.org",
-          "url": "https://estatesales.org/estate-sales/tx/san-antonio/78253/san-antonio-home-for-the-2477095"
-        },
-        {
-          "name": "EstateSales.net",
-          "url": "https://www.estatesales.net/TX/San-Antonio/78253/5183448"
-        }
-      ],
-      "categories": [
-        "collectibles",
-        "clothing"
-      ],
-      "contactPhone": "(830) 914-0134",
-      "contactUrl": "https://estatesales.org/estate-sale-companies/odell-estate-sales-liquidation-27053",
-      "photoCount": 133,
-      "photoUrls": [
-        "https://eso-cdn.tlcdn.workers.dev/s-2477095-09kgn5ud833sfb3s.webp",
-        "https://picturescdn.estatesales.net/5183448/1-1/c56e848a-8245-4a8e-98b3-0ffd07676307.jpg",
-        "https://picturescdn.estatesales.net/5183448/1-1/e2093dc3-ea95-4b85-85cc-3f8a06f7b590.jpg",
-        "https://picturescdn.estatesales.net/5183448/1-1/6c82836c-5c5e-407a-9240-e74f107c94b7.jpg",
-        "https://picturescdn.estatesales.net/5183448/1-1/5e7629e3-f0c4-47e4-b235-1ccca76201cd.jpg",
-        "https://picturescdn.estatesales.net/5183448/1-1/06119241-6949-4247-bdd5-4fcba7160d8b.jpg",
-        "https://picturescdn.estatesales.net/5183448/1-1/d31acb9d-ec7c-4fc1-8ab3-b3e938fbf55e.jpg",
-        "https://picturescdn.estatesales.net/5183448/1-1/41aa37d2-c970-4684-96e0-a77095c05e39.jpg",
-        "https://picturescdn.estatesales.net/5183448/1-1/71fb3d46-718d-4b8c-8a8b-219912fa632d.jpg",
-        "https://picturescdn.estatesales.net/5183448/1-1/211c75bc-48f3-4d47-aea5-4a6d130aeb87.jpg",
-        "https://picturescdn.estatesales.net/5183448/1-1/6d762367-f7e5-44a5-9430-d10a8a9bfb1f.jpg",
-        "https://picturescdn.estatesales.net/5183448/1-1/2be8196b-1c7f-4873-83ed-629585f29c09.jpg"
-      ],
-      "digRating": "Worth a Look",
-      "ratingReasons": [
-        "133 photos",
-        "furniture, collectibles and kitchen in the listing",
-        "runs 3 days"
-      ],
-      "lat": 29.4450272,
-      "lng": -98.7391042,
-      "approximate": true,
-      "aliases": [
-        "5cb6acce76831bdf"
-      ],
-      "photoKeywords": [
-        "Christmas quilt",
-        "display cabinet",
-        "potted plant",
-        "books",
-        "wire shelving",
-        "lidded pots",
-        "frying pans"
-      ],
-      "contentsLine": "A Christmas quilt hangs over a cabinet topped with books and a potted plant. Wire shelves hold pots and pans.",
-      "photoRead": true
-    },
-    {
-      "id": "b025ed493882698a",
-      "title": "50% Off The Greastest of All Part 1 @ Olmos Park",
-      "company": "Estates By Emilee LLC",
-      "streetAddress": "601 Thelma",
-      "city": "San Antonio",
-      "state": "TX",
-      "zip": "78212",
-      "addressHidden": false,
-      "sessions": [
-        {
-          "date": "2026-12-11",
-          "start": "10:00",
-          "end": "16:00"
-        },
-        {
-          "date": "2026-12-12",
-          "start": "10:00",
-          "end": "16:00"
-        },
-        {
-          "date": "2026-12-13",
-          "start": "10:00",
-          "end": "15:00"
-        }
-      ],
-      "sources": [
-        {
-          "name": "EstateSales.net",
-          "url": "https://www.estatesales.net/TX/San-Antonio/78212/5158005"
-        }
-      ],
-      "categories": [],
-      "contactPhone": "(210) 313-2722",
-      "contactUrl": "https://estatesalesbyemilee.com",
-      "photoCount": 317,
-      "photoUrls": [
-        "https://picturescdn.estatesales.net/5158005/1-1/bd6963cb-b006-4745-b950-afab7c6aa032.jpg",
-        "https://picturescdn.estatesales.net/5158005/1-1/0a6a0b05-a9e1-496b-aad9-5936f2fc81b3.jpg",
-        "https://picturescdn.estatesales.net/5158005/1-1/6dc3bf7b-94a2-496f-ab7f-b33f810935fc.jpg",
-        "https://picturescdn.estatesales.net/5158005/1-1/57d55bd0-3de6-400b-8eab-3000aeabe0c2.jpg",
-        "https://picturescdn.estatesales.net/5158005/1-1/1f4bae28-c194-4adb-b281-38b4f3e0ce06.jpg",
-        "https://picturescdn.estatesales.net/5158005/1-1/d14ba5cd-52ba-4204-a8cf-0990fe40ac1d.jpg",
-        "https://picturescdn.estatesales.net/5158005/1-1/3603862a-feca-46f1-a2d7-6ae2eafe4dc9.jpg",
-        "https://picturescdn.estatesales.net/5158005/1-1/975c7c45-ec0c-4797-9426-6b70d454b569.jpg",
-        "https://picturescdn.estatesales.net/5158005/1-1/2973a580-b989-480f-84f1-25a5c0054b15.jpg",
-        "https://picturescdn.estatesales.net/5158005/1-1/1374f753-0ad5-4b14-a4c0-b860ff558064.jpg",
-        "https://picturescdn.estatesales.net/5158005/1-1/c1b5fa84-4cd8-4f2e-b2f1-87d8edf35f1b.jpg",
-        "https://picturescdn.estatesales.net/5158005/1-1/8cd5a2b6-12db-4a12-82b1-7ffdb41c1e0b.jpg"
-      ],
-      "digRating": "Deep Dig",
-      "ratingReasons": [
-        "317 photos",
-        "tools, furniture and collectibles in the listing",
-        "runs 3 days"
-      ],
-      "photoKeywords": [
-        "tools",
-        "furniture",
-        "collectibles",
-        "vehicles",
-        "kitchen",
-        "clothing",
-        "electronics",
-        "toys & games",
-        "figurines",
-        "model trains"
-      ],
-      "contentsLine": "Tools, furniture, collectibles, vehicles and kitchen.",
-      "lat": 29.470183,
-      "lng": -98.490745,
-      "approximate": false
-    },
-    {
-      "id": "949f76638e78aaf2",
-      "title": "50% Off-Bulverde Estate Sale *Gate Code #4553",
-      "company": "The Elite Group Estate Sales, LLC",
-      "streetAddress": "29075 Verde Mountain Trail",
-      "city": "San Antonio",
-      "state": "TX",
-      "zip": "78261",
-      "addressHidden": false,
-      "sessions": [
-        {
-          "date": "2026-12-11",
-          "start": "10:00",
-          "end": "15:00"
-        },
-        {
-          "date": "2026-12-12",
-          "start": "10:00",
-          "end": "16:00"
-        },
-        {
-          "date": "2026-12-13",
-          "start": "10:00",
-          "end": "16:00"
-        }
-      ],
-      "sources": [
-        {
-          "name": "EstateSales.net",
-          "url": "https://www.estatesales.net/TX/San-Antonio/78261/5157930"
-        }
-      ],
-      "categories": [],
-      "contactPhone": "2107094401",
-      "contactUrl": "https://www.estatesales.net/companies/TX/San-Antonio/78245/148898",
-      "photoCount": 227,
-      "photoUrls": [
-        "https://picturescdn.estatesales.net/5157930/1-1/0e48b806-fd81-460b-93fa-c118eed96e99.jpg",
-        "https://picturescdn.estatesales.net/5157930/1-1/b17990fe-ef1d-4072-8617-aa76c3b602ee.jpg",
-        "https://picturescdn.estatesales.net/5157930/1-1/207f4657-3225-46f2-a110-120710e1cadf.jpg",
-        "https://picturescdn.estatesales.net/5157930/1-1/8c20606a-134b-44a8-aab1-76bc84ca1093.jpg",
-        "https://picturescdn.estatesales.net/5157930/1-1/80342de2-4444-413c-a632-008112df9f67.jpg",
-        "https://picturescdn.estatesales.net/5157930/1-1/27f903f6-b892-47e6-9beb-9882883b75a1.jpg",
-        "https://picturescdn.estatesales.net/5157930/1-1/3e3ac2cd-7eb3-4f1e-8899-3018e6cd7b1b.jpg",
-        "https://picturescdn.estatesales.net/5157930/1-1/103e2deb-4d9b-4899-bd97-c50a65a9f699.jpg",
-        "https://picturescdn.estatesales.net/5157930/1-1/83444b44-9ddf-4086-a992-874614c5907d.jpg",
-        "https://picturescdn.estatesales.net/5157930/1-1/31da110a-b794-4eea-aae9-f5ff5a6cfeb0.jpg",
-        "https://picturescdn.estatesales.net/5157930/1-1/d8448724-7544-453e-ac24-1f273b95421b.jpg",
-        "https://picturescdn.estatesales.net/5157930/1-1/3f7ca11e-4b44-47f5-a8db-1829ce5e6430.jpg"
-      ],
-      "digRating": "Deep Dig",
-      "ratingReasons": [
-        "227 photos",
-        "tools, furniture and vinyl & records in the listing",
-        "runs 3 days"
-      ],
-      "photoKeywords": [
-        "tools",
-        "furniture",
-        "vinyl & records",
-        "jewelry",
-        "kitchen",
-        "clothing",
-        "art",
-        "electronics",
-        "toys & games",
-        "china"
-      ],
-      "contentsLine": "Tools, furniture, vinyl & records, jewelry and kitchen.",
-      "lat": 29.72289,
-      "lng": -98.408633,
-      "approximate": false
-    },
-    {
-      "id": "90a19fbeef28db31",
-      "title": "Estate Sale Dec 12-13th",
-      "company": null,
-      "streetAddress": "126 Ashland Dr",
-      "city": "San Antonio",
-      "state": "TX",
-      "zip": null,
-      "addressHidden": false,
-      "sessions": [
-        {
-          "date": "2026-12-12",
-          "start": "09:00",
-          "end": null
-        },
-        {
-          "date": "2026-12-13",
-          "start": "09:00",
-          "end": null
-        }
-      ],
-      "sources": [
-        {
-          "name": "Craigslist San Antonio",
-          "url": "https://www.craigslist.org/view/d/san-antonio-estate-sale-dec-12-13th/7qHRLbWEVA7NNKtzQhpDYN"
-        }
-      ],
-      "categories": [],
-      "photoCount": 3,
-      "photoUrls": [
-        "https://images.craigslist.org/00u0u_90T1FEW1GWy_0CI0t2_600x450.jpg",
-        "https://images.craigslist.org/00v0v_hs2vQaelcWE_0CI0t2_600x450.jpg",
-        "https://images.craigslist.org/00D0D_5iZCYekeXXt_0CI0t2_600x450.jpg"
-      ],
-      "digRating": "Slim Pickings",
-      "ratingReasons": [
-        "only 3 photos",
-        "few details in the listing"
-      ],
-      "photoKeywords": [
-        "clothing",
-        "christmas decor"
-      ],
-      "contentsLine": "Clothing and christmas decor.",
-      "lat": 29.5047666,
-      "lng": -98.4111171,
-      "approximate": false
-    },
-    {
-      "id": "19df1414d111e83b",
-      "title": "Santa’s Secret Stash",
-      "company": "Carousel of Life Estate Sales and Service",
-      "streetAddress": "914 Persian Garden",
-      "city": "San Antonio",
-      "state": "TX",
-      "zip": "78260",
-      "addressHidden": false,
-      "sessions": [
-        {
-          "date": "2026-12-12",
-          "start": "09:00",
-          "end": "16:00"
-        },
-        {
-          "date": "2026-12-13",
-          "start": "10:00",
-          "end": "17:00"
-        }
-      ],
-      "sources": [
-        {
-          "name": "EstateSales.net",
-          "url": "https://www.estatesales.net/TX/San-Antonio/78260/5185311"
-        }
-      ],
-      "categories": [],
-      "contactPhone": "(210) 920-5881",
-      "contactUrl": "http://carouseloflifeestatesales.net/",
-      "photoCount": 370,
-      "photoUrls": [
-        "https://picturescdn.estatesales.net/5171421/1-1/e4a0a710-953c-4dbc-8712-cc98bae1f27e.jpg",
-        "https://picturescdn.estatesales.net/5171421/1-1/fe411197-dcd3-44e9-96a6-391a43caffaa.jpg",
-        "https://picturescdn.estatesales.net/5171421/1-1/446e0ef5-33ad-4864-94c4-a3b5303a0e2b.jpg",
-        "https://picturescdn.estatesales.net/5171421/1-1/b1737aad-0389-403d-8385-2dd82b47a751.jpg",
-        "https://picturescdn.estatesales.net/5171421/1-1/486ca025-eb7f-47ac-9425-6087a5cca255.jpg",
-        "https://picturescdn.estatesales.net/5171421/1-1/1ee359a7-279e-468d-8968-af6bd20a33db.jpg",
-        "https://picturescdn.estatesales.net/5171421/1-1/954a9ed5-3417-4ef1-b5a2-cb89eb21b397.jpg",
-        "https://picturescdn.estatesales.net/5171421/1-1/2945ba64-1832-46a8-80f5-78595ecfa3df.jpg",
-        "https://picturescdn.estatesales.net/5171421/1-1/b3807eda-9929-4a81-8123-b87235829137.jpg",
-        "https://picturescdn.estatesales.net/5171421/1-1/2b454376-864a-4e4f-894e-3bbf601234fb.jpg",
-        "https://picturescdn.estatesales.net/5171421/1-1/cecd7648-fc7c-452f-9f8b-045899b5c427.jpg",
-        "https://picturescdn.estatesales.net/5171421/1-1/bc678b49-f3d4-4626-abbf-d4691532ad1b.jpg"
-      ],
-      "digRating": "Worth a Look",
-      "ratingReasons": [
-        "370 photos"
-      ],
-      "lat": 29.653677,
-      "lng": -98.5131779,
-      "approximate": false,
-      "photoKeywords": [
-        "floral armchair",
-        "hat rack",
-        "baseball caps",
-        "framed street scene",
-        "lidded glass dish",
-        "decorative egg"
-      ],
-      "contentsLine": "A floral armchair sits by a hat rack. Other photos show a framed street scene, a lidded glass dish and a decorative egg.",
-      "photoRead": true
-    },
-    {
-      "id": "6f8a52e55015de03",
-      "title": "Tis The Season For Last Minute Holiday Shopping - 2 DAYS ONLY!",
-      "company": "Dragonflies Vintage Items And Estate Sales, LLC",
-      "streetAddress": "6830 Spring Hurst Dr",
-      "city": "San Antonio",
-      "state": "TX",
-      "zip": "78249",
-      "addressHidden": false,
-      "sessions": [
-        {
-          "date": "2026-12-12",
-          "start": "09:00",
-          "end": "16:00"
-        },
-        {
-          "date": "2026-12-13",
-          "start": "09:00",
-          "end": "15:00"
-        }
-      ],
-      "sources": [
-        {
-          "name": "EstateSales.net",
-          "url": "https://www.estatesales.net/TX/San-Antonio/78249/5186859"
-        }
-      ],
-      "categories": [],
-      "contactPhone": "(210) 850-7372",
-      "contactUrl": "https://dragonfliesvintage.com",
-      "photoCount": 439,
-      "photoUrls": [
-        "https://picturescdn.estatesales.net/5186859/1-1/89813107-fd09-4c8b-83d5-47e2a14636d5.jpg",
-        "https://picturescdn.estatesales.net/5186859/1-1/8d274d82-cce9-4f08-af48-d2dc5a599520.jpg",
-        "https://picturescdn.estatesales.net/5186859/1-1/5f42d5a8-d580-441c-a78c-5c238317223f.jpg",
-        "https://picturescdn.estatesales.net/5186859/1-1/1f2ce926-6d19-48a4-98d3-7576d159e3df.jpg",
-        "https://picturescdn.estatesales.net/5186859/1-1/e1f407f6-9504-44f9-ac2c-7351bee582d2.jpg",
-        "https://picturescdn.estatesales.net/5186859/1-1/85b4a3d2-f5e9-4810-ac61-33f133f29635.jpg",
-        "https://picturescdn.estatesales.net/5186859/1-1/16f964c2-f463-4100-a171-6f47a07d4f71.jpg",
-        "https://picturescdn.estatesales.net/5186859/1-1/1e5d83ea-7948-4400-8a89-01dd154a9fbd.jpg",
-        "https://picturescdn.estatesales.net/5186859/1-1/b6902b46-d8b1-450c-a735-da4a7b6a8eb4.jpg",
-        "https://picturescdn.estatesales.net/5186859/1-1/a8bf8aa1-4000-4b34-ab8c-9cfc9c163816.jpg",
-        "https://picturescdn.estatesales.net/5186859/1-1/c9acbb26-ddca-4c17-9a97-6b083f12119f.jpg",
-        "https://picturescdn.estatesales.net/5186859/1-1/52858676-da87-4bb4-b641-e962827c36a5.jpg"
-      ],
-      "digRating": "Deep Dig",
-      "ratingReasons": [
-        "439 photos",
-        "furniture, jewelry and kitchen in the listing"
-      ],
-      "lat": 29.549118,
-      "lng": -98.624641,
-      "approximate": false,
-      "photoKeywords": [
-        "low bookcase",
-        "ladder-back chair",
-        "three-drawer nightstand",
-        "upholstered bar stools"
-      ],
-      "contentsLine": "A low bookcase, a ladder-back chair, a gray three-drawer nightstand and four upholstered bar stools are pictured.",
-      "photoRead": true
-    },
-    {
-      "id": "c04ffa27a2ba5122",
-      "title": "Vintage in Roosevelt Park 50% OFF SUNDAY",
-      "company": null,
-      "streetAddress": "220 berkshire ave.",
-      "city": "San Antonio",
-      "state": "TX",
-      "zip": "78210",
-      "addressHidden": false,
-      "sessions": [
-        {
-          "date": "2026-12-12",
-          "start": "09:00",
-          "end": "16:00"
-        },
-        {
-          "date": "2026-12-13",
-          "start": "09:00",
-          "end": "16:00"
-        }
-      ],
-      "sources": [
-        {
-          "name": "EstateSales.net",
-          "url": "https://www.estatesales.net/TX/San-Antonio/78210/5187744"
-        }
-      ],
-      "categories": [],
-      "contactPhone": "5124842093",
-      "photoCount": 50,
-      "photoUrls": [
-        "https://picturescdn.estatesales.net/5187744/1-1/cc9c171c-f461-442a-81ff-958c3d924c23.jpg",
-        "https://picturescdn.estatesales.net/5187744/1-1/3fe17d17-3ef1-48db-ac6b-7b22e430fc4e.jpg",
-        "https://picturescdn.estatesales.net/5187744/1-1/1f72b90a-18d4-4afd-abcd-0b621b3587b2.jpg",
-        "https://picturescdn.estatesales.net/5187744/1-1/a837e22e-ed71-48db-aba4-75af54e9bafc.jpg",
-        "https://picturescdn.estatesales.net/5187744/1-1/0bd2af91-e22f-4b8d-b4e9-beb6c388d196.jpg",
-        "https://picturescdn.estatesales.net/5187744/1-1/048616ea-33cf-4eef-a31b-cb8b64da0e3e.jpg",
-        "https://picturescdn.estatesales.net/5187744/1-1/57a36e62-7878-4480-a735-7c61bc6f6d6b.jpg",
-        "https://picturescdn.estatesales.net/5187744/1-1/69233fdc-4749-477d-ad04-015623037311.jpg",
-        "https://picturescdn.estatesales.net/5187744/1-1/b255d61b-c729-40d4-ba0f-60010ea4281c.jpg",
-        "https://picturescdn.estatesales.net/5187744/1-1/f8753ba8-bbe6-4f24-b13a-f53523cd347a.jpg",
-        "https://picturescdn.estatesales.net/5187744/1-1/1fa754f7-23b8-44ea-bfbd-7b883462a36e.jpg",
-        "https://picturescdn.estatesales.net/5187744/1-1/e1f19c7d-6ea0-4f3c-9723-b26923bf4c9d.jpg"
-      ],
-      "digRating": "Worth a Look",
-      "ratingReasons": [
-        "50 photos",
-        "furniture, jewelry and collectibles in the listing"
-      ],
-      "lat": 29.3978801,
-      "lng": -98.4809452,
-      "approximate": false,
-      "photoKeywords": [
-        "framed winter street scene",
-        "stand mixer",
-        "round cake pans",
-        "muffin tins",
-        "cake carriers",
-        "trifle bowls",
-        "cookbooks"
-      ],
-      "contentsLine": "A snowy street scene fills an ornate frame. Kitchen shelves and counters hold cake pans, trifle bowls and a stand mixer.",
-      "photoRead": true
-    },
-    {
       "id": "5006059f31eb9ed8",
       "title": "Alta Vista Estate Sale",
       "company": null,
@@ -983,6 +184,71 @@
       ],
       "contentsLine": "Chairs surround a pedestal table with carved feet. Other photos show a framed floral picture, brushes and paint tubes.",
       "photoRead": true
+    },
+    {
+      "id": "c0420bbe0c6f9d01",
+      "title": "sale! 50% OFF",
+      "company": "1dandelion LLC",
+      "streetAddress": "351 Culebra",
+      "city": "San Antonio",
+      "state": "TX",
+      "zip": "78201",
+      "addressHidden": false,
+      "sessions": [
+        {
+          "date": "2026-12-13",
+          "start": "12:00",
+          "end": "16:00"
+        },
+        {
+          "date": "2026-12-14",
+          "start": "10:30",
+          "end": "16:00"
+        },
+        {
+          "date": "2026-12-15",
+          "start": "10:30",
+          "end": "16:00"
+        },
+        {
+          "date": "2026-12-16",
+          "start": "10:30",
+          "end": "16:00"
+        }
+      ],
+      "sources": [
+        {
+          "name": "EstateSales.net",
+          "url": "https://www.estatesales.net/TX/San-Antonio/78201/5158845"
+        }
+      ],
+      "categories": [],
+      "contactPhone": "(210) 835-7962",
+      "contactUrl": "https://www.estatesales.net/companies/TX/San-Antonio/78217/139760",
+      "photoCount": 104,
+      "photoUrls": [
+        "https://picturescdn.estatesales.net/5158845/1-1/cbdd93d5-9413-4f0a-b4d0-74776c82534b.jpg",
+        "https://picturescdn.estatesales.net/5158845/1-1/bc61495c-9282-455b-aadd-33a0415bbd70.jpg",
+        "https://picturescdn.estatesales.net/5158845/1-1/ef5eaeaa-9c66-4d22-9e28-cb17816dc9ea.jpg",
+        "https://picturescdn.estatesales.net/5158845/1-1/a262183e-ca48-44b1-8326-0888b7af8182.jpg",
+        "https://picturescdn.estatesales.net/5158845/1-1/3cc66bc4-746a-417b-98f4-525ee09e60eb.jpg",
+        "https://picturescdn.estatesales.net/5158845/1-1/71324f68-16c5-46b3-b472-bebbcb8105f6.jpg",
+        "https://picturescdn.estatesales.net/5158845/1-1/6df4f042-8830-4130-8cf5-18db387aba9b.jpg",
+        "https://picturescdn.estatesales.net/5158845/1-1/c9bc16d8-6015-4794-aaa4-967c8e80c63d.jpg",
+        "https://picturescdn.estatesales.net/5158845/1-1/02709502-514f-4129-bd05-8bc0fc43049a.jpg",
+        "https://picturescdn.estatesales.net/5158845/1-1/6eac38dd-05df-4741-bbba-a7968ca8de91.jpg",
+        "https://picturescdn.estatesales.net/5158845/1-1/888857dc-9b94-40cd-b1d8-9e83d1f1b68d.jpg",
+        "https://picturescdn.estatesales.net/5158845/1-1/d8d0baf8-2b55-499f-83b6-dca5603439b8.jpg"
+      ],
+      "digRating": "Worth a Look",
+      "ratingReasons": [
+        "104 photos",
+        "runs 4 days"
+      ],
+      "photoKeywords": [],
+      "lat": 29.443835,
+      "lng": -98.508732,
+      "approximate": false
     },
     {
       "id": "7fb4787cb6fba6c6",
@@ -1186,6 +452,62 @@
       "photoRead": true
     },
     {
+      "id": "5158631f1ca41567",
+      "title": "Tis The Season For A Last Chance 75% OFF Sale",
+      "company": "Dragonflies Vintage Items And Estate Sales, LLC",
+      "streetAddress": null,
+      "city": "San Antonio",
+      "state": "TX",
+      "zip": "78249",
+      "addressHidden": true,
+      "sessions": [
+        {
+          "date": "2026-12-17",
+          "start": "09:00",
+          "end": "15:00"
+        }
+      ],
+      "sources": [
+        {
+          "name": "EstateSales.net",
+          "url": "https://www.estatesales.net/TX/San-Antonio/78249/5191296"
+        }
+      ],
+      "categories": [],
+      "contactPhone": "(210) 850-7372",
+      "contactUrl": "https://dragonfliesvintage.com",
+      "photoCount": 86,
+      "photoUrls": [
+        "https://picturescdn.estatesales.net/5191296/1-1/83a08608-2ceb-4d4b-b8de-beef1dff24fc.jpg",
+        "https://picturescdn.estatesales.net/5191296/1-1/5da0f89e-7b95-4b87-89e9-a4bb263ba807.jpg",
+        "https://picturescdn.estatesales.net/5191296/1-1/8bee40b5-6d3f-43f9-bc58-3abb618dc7fd.jpg",
+        "https://picturescdn.estatesales.net/5191296/1-1/048837da-0f08-4090-af6a-830e63e47fde.jpg",
+        "https://picturescdn.estatesales.net/5191296/1-1/42deb7b7-24e5-4378-85ce-d91d7b2d61a3.jpg",
+        "https://picturescdn.estatesales.net/5191296/1-1/85f1c0ff-0b70-4664-9f1e-f4b9a967a235.jpg",
+        "https://picturescdn.estatesales.net/5191296/1-1/bfc4d0ae-67fe-4453-ba74-eb7a28c730c9.jpg",
+        "https://picturescdn.estatesales.net/5191296/1-1/cb753b94-a6a7-4f73-af96-e2390ec1357e.jpg",
+        "https://picturescdn.estatesales.net/5191296/1-1/e6b32d2a-ed4d-4675-a614-2061eb9a62f9.jpg",
+        "https://picturescdn.estatesales.net/5191296/1-1/b35d1e49-eeb6-4195-987f-a11cd15ba936.jpg",
+        "https://picturescdn.estatesales.net/5191296/1-1/b002e4b1-a1cc-45d4-a5eb-d2e30ff0df52.jpg",
+        "https://picturescdn.estatesales.net/5191296/1-1/0e1311fb-0e3b-405f-accb-702f473fc01d.jpg"
+      ],
+      "digRating": "Worth a Look",
+      "ratingReasons": [
+        "86 photos",
+        "furniture and collectibles in the listing"
+      ],
+      "photoKeywords": [
+        "furniture",
+        "collectibles",
+        "figurines",
+        "christmas decor"
+      ],
+      "contentsLine": "Furniture, collectibles, figurines and christmas decor.",
+      "lat": 29.5638506,
+      "lng": -98.6155369,
+      "approximate": true
+    },
+    {
       "id": "fcc2befb11ebcc79",
       "title": "ALL IS MERRY AND BRIGHT IN WINDCREST !! READ -AD AMAZING SALE",
       "company": "Always Remembered",
@@ -1220,7 +542,7 @@
       "categories": [],
       "contactPhone": "(210) 363-6603",
       "contactUrl": "https://www.estatesales.net/companies/TX/San-Antonio/78248/50918",
-      "photoCount": 86,
+      "photoCount": 161,
       "photoUrls": [
         "https://picturescdn.estatesales.net/5187498/1-1/ddd6465f-37cf-4142-8fde-c0ee7dab3c4d.jpg",
         "https://picturescdn.estatesales.net/5187498/1-1/0d7e3399-d1a8-410f-89ba-15a9c16c1278.jpg",
@@ -1235,9 +557,9 @@
         "https://picturescdn.estatesales.net/5187498/1-1/fd1f4b60-881f-4c2a-adcc-2794b86e1cf3.jpg",
         "https://picturescdn.estatesales.net/5187498/1-1/163d98cf-90b5-4b84-9a2b-8bfc0f70bde9.jpg"
       ],
-      "digRating": "Worth a Look",
+      "digRating": "Deep Dig",
       "ratingReasons": [
-        "86 photos",
+        "161 photos",
         "tools, furniture and vinyl & records in the listing",
         "runs 3 days"
       ],
@@ -1608,7 +930,7 @@
       "categories": [],
       "contactPhone": "(210) 313-2722",
       "contactUrl": "https://estatesalesbyemilee.com",
-      "photoCount": 28,
+      "photoCount": 76,
       "photoUrls": [
         "https://picturescdn.estatesales.net/5158008/1-1/89b20ba9-402b-4a8d-a9ba-f3b08289d2dc.jpg",
         "https://picturescdn.estatesales.net/5158008/1-1/9829995d-2f4f-4d00-a878-d293e7395460.jpg",
@@ -1625,7 +947,7 @@
       ],
       "digRating": "Worth a Look",
       "ratingReasons": [
-        "28 photos",
+        "76 photos",
         "furniture, kitchen and clothing in the listing",
         "runs 3 days"
       ],

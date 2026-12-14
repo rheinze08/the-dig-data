@@ -1,6 +1,6 @@
 {
   "asOf": "2026-12-13",
-  "collectedAt": "2026-12-13T14:20:40.503Z",
+  "collectedAt": "2026-12-14T02:17:41.549Z",
   "window": {
     "start": "2026-12-13",
     "end": "2026-12-26",
@@ -14,15 +14,15 @@
   "coverage": {
     "EstateSales.net": {
       "status": "reached",
-      "detail": "Read the public sale sitemap. Checked 45/45 local candidate details.",
-      "candidates": 30,
-      "included": 23
+      "detail": "Read the public sale sitemap. Checked 31/31 local candidate details.",
+      "candidates": 16,
+      "included": 12
     },
     "EstateSales.org": {
       "status": "reached",
-      "detail": "Read 24 Houston directory cards over 2 pages. Checked 3/3 in-person local candidate details.",
-      "candidates": 2,
-      "included": 1
+      "detail": "Read 22 Houston directory cards over 2 pages. Checked 2/2 in-person local candidate details.",
+      "candidates": 1,
+      "included": 0
     },
     "EstateSale.com": {
       "status": "blocked",
@@ -32,8 +32,8 @@
     },
     "Craigslist Houston": {
       "status": "reached",
-      "detail": "5 directory listings discovered; 2 in-window estate listings before radius filtering",
-      "candidates": 2,
+      "detail": "2 directory listings discovered; 0 in-window estate listings before radius filtering",
+      "candidates": 0,
       "included": 0
     },
     "GSALR.com": {
@@ -44,606 +44,16 @@
     }
   },
   "counts": {
-    "candidates": 34,
-    "listings": 24,
-    "sales": 23,
-    "duplicates": 1,
-    "outsideRadius": 9,
+    "candidates": 17,
+    "listings": 12,
+    "sales": 12,
+    "duplicates": 0,
+    "outsideRadius": 5,
     "unlocatedListings": 0
   },
   "unlocated": [],
   "geocodingNotes": [],
   "sales": [
-    {
-      "id": "e3ea30770bccfb59",
-      "title": "Amazing Estate Sale in Clear Lake!",
-      "company": "J&a Findings",
-      "streetAddress": "3911 Park Circle Way",
-      "city": "Houston",
-      "state": "TX",
-      "zip": "77059",
-      "addressHidden": false,
-      "sessions": [
-        {
-          "date": "2026-12-10",
-          "start": "10:00",
-          "end": "16:00"
-        },
-        {
-          "date": "2026-12-11",
-          "start": "10:00",
-          "end": "16:00"
-        },
-        {
-          "date": "2026-12-12",
-          "start": "10:00",
-          "end": "16:00"
-        },
-        {
-          "date": "2026-12-13",
-          "start": "10:00",
-          "end": "16:00"
-        }
-      ],
-      "sources": [
-        {
-          "name": "EstateSales.net",
-          "url": "https://www.estatesales.net/TX/Houston/77059/5188161"
-        }
-      ],
-      "categories": [],
-      "contactPhone": "(832) 899-0081",
-      "contactUrl": "https://www.estatesales.net/companies/TX/Houston/77034/160097",
-      "photoCount": 189,
-      "photoUrls": [
-        "https://picturescdn.estatesales.net/5188161/1-1/96b68f1b-7adc-4d30-8e26-63233d37fee3.jpg",
-        "https://picturescdn.estatesales.net/5188161/1-1/0915cde8-3956-4a85-ad5f-5c3f5d028230.jpg",
-        "https://picturescdn.estatesales.net/5188161/1-1/e9a82885-6e60-41fd-8085-40194f8fcdac.jpg",
-        "https://picturescdn.estatesales.net/5188161/1-1/18f9530e-5568-4321-acc3-3e96fb9090d6.jpg",
-        "https://picturescdn.estatesales.net/5188161/1-1/29623825-1767-49e8-aa8c-05cad202f254.jpg",
-        "https://picturescdn.estatesales.net/5188161/1-1/cec9eecc-25d2-423b-b371-fe266c4cc2fa.jpg",
-        "https://picturescdn.estatesales.net/5188161/1-1/22eae109-2669-426d-8b54-835e58aa7169.jpg",
-        "https://picturescdn.estatesales.net/5188161/1-1/4a11b302-f58b-431e-b33f-fda09b583098.jpg",
-        "https://picturescdn.estatesales.net/5188161/1-1/97662b0a-ae50-4ef2-95b0-9f76ddfd2bf1.jpg",
-        "https://picturescdn.estatesales.net/5188161/1-1/0ae813ce-d47e-407a-ad33-9a8751a510db.jpg",
-        "https://picturescdn.estatesales.net/5188161/1-1/64762df1-53bb-41de-81ea-b5d33744a7ef.jpg",
-        "https://picturescdn.estatesales.net/5188161/1-1/330ac063-285a-412c-bcd0-1c1b80d6adda.jpg"
-      ],
-      "digRating": "Deep Dig",
-      "ratingReasons": [
-        "189 photos",
-        "tools, furniture and clothing in the listing",
-        "runs 4 days"
-      ],
-      "lat": 29.6058126,
-      "lng": -95.1166902,
-      "approximate": false,
-      "aliases": [
-        "de33b53047cf855a"
-      ],
-      "photoKeywords": [
-        "stand mixer",
-        "blender",
-        "toaster",
-        "cake stands",
-        "lidded casserole dishes",
-        "floral teacups",
-        "goblets",
-        "glass canisters"
-      ],
-      "contentsLine": "Kitchen counters hold a red stand mixer, domed cake stands, covered casserole dishes, floral teacups and goblets.",
-      "photoRead": true
-    },
-    {
-      "id": "4a752f512efefa13",
-      "title": "Estate Sale by Family Tree Estates",
-      "company": "Family Tree Estate Sales",
-      "streetAddress": "701 Genoa St.",
-      "city": "South Houston",
-      "state": "TX",
-      "zip": "77587",
-      "addressHidden": false,
-      "sessions": [
-        {
-          "date": "2026-12-10",
-          "start": "10:00",
-          "end": "15:00"
-        },
-        {
-          "date": "2026-12-11",
-          "start": "10:00",
-          "end": "16:00"
-        },
-        {
-          "date": "2026-12-12",
-          "start": "10:00",
-          "end": "15:00"
-        },
-        {
-          "date": "2026-12-13",
-          "start": "10:00",
-          "end": "15:00"
-        }
-      ],
-      "sources": [
-        {
-          "name": "EstateSales.net",
-          "url": "https://www.estatesales.net/TX/South-Houston/77587/5165838"
-        }
-      ],
-      "categories": [],
-      "contactPhone": "8322676961",
-      "contactUrl": "https://www.estatesales.net/companies/TX/Kemah/77565/135479",
-      "photoCount": 214,
-      "photoUrls": [
-        "https://picturescdn.estatesales.net/5165838/1-1/d67d4e37-2c18-419c-9e50-013333f0d945.jpg",
-        "https://picturescdn.estatesales.net/5165838/1-1/6e2c37bf-9d90-4494-bb07-70d8fae8fdc4.jpg",
-        "https://picturescdn.estatesales.net/5165838/1-1/727b646e-fb99-4517-b86e-a0aecb863f66.jpg",
-        "https://picturescdn.estatesales.net/5165838/1-1/730fd33b-6e51-46ab-8bc2-f453ade57258.jpg",
-        "https://picturescdn.estatesales.net/5165838/1-1/419fca88-8cd9-412b-a515-d033f67e08b3.jpg",
-        "https://picturescdn.estatesales.net/5165838/1-1/cfea6d9d-50dd-432a-a000-0c59f13defd2.jpg",
-        "https://picturescdn.estatesales.net/5165838/1-1/58543458-a208-4d44-bef0-2dade87d8d2e.jpg",
-        "https://picturescdn.estatesales.net/5165838/1-1/1f5a1081-5518-4cf6-9043-e8a5b51979b7.jpg",
-        "https://picturescdn.estatesales.net/5165838/1-1/f282bb17-5db7-4527-b337-6af5f605bfe0.jpg",
-        "https://picturescdn.estatesales.net/5165838/1-1/a018f085-34d2-4e09-a74e-725ba1c6b443.jpg",
-        "https://picturescdn.estatesales.net/5165838/1-1/6aa05b5b-a74e-4c8d-a783-889463e00f87.jpg",
-        "https://picturescdn.estatesales.net/5165838/1-1/2f1741ec-ec7f-4a9a-aef0-848eb176c0ec.jpg"
-      ],
-      "digRating": "Deep Dig",
-      "ratingReasons": [
-        "214 photos",
-        "tools, furniture and vinyl & records in the listing",
-        "runs 4 days"
-      ],
-      "lat": 29.6527878,
-      "lng": -95.2377681,
-      "approximate": false,
-      "photoKeywords": [
-        "motorcycles",
-        "black two-door car",
-        "Gottlieb Bank-A-Ball pinball machine",
-        "Bally Joust pinball machine"
-      ],
-      "contentsLine": "Photos show motorcycles, a black two-door car and two pinball machines marked Bank-A-Ball and Joust.",
-      "photoRead": true
-    },
-    {
-      "id": "8908f974e2c43159",
-      "title": "WHEEL & DEAL SUNDAY!! MAKE AN OFFER – EVERYTHING MUST GO! Final Day • Bundle & Save",
-      "company": "Soussan Estates",
-      "streetAddress": "6147 Carew St",
-      "city": "Houston",
-      "state": "TX",
-      "zip": "77074",
-      "addressHidden": false,
-      "sessions": [
-        {
-          "date": "2026-12-10",
-          "start": "12:00",
-          "end": "16:00"
-        },
-        {
-          "date": "2026-12-11",
-          "start": "10:00",
-          "end": "16:00"
-        },
-        {
-          "date": "2026-12-12",
-          "start": "11:00",
-          "end": "16:00"
-        },
-        {
-          "date": "2026-12-13",
-          "start": "11:00",
-          "end": "16:00"
-        }
-      ],
-      "sources": [
-        {
-          "name": "EstateSales.net",
-          "url": "https://www.estatesales.net/TX/Houston/77074/5183799"
-        }
-      ],
-      "categories": [],
-      "contactPhone": "(832) 250-5444",
-      "contactUrl": "https://www.estatesales.net/companies/TX/Houston/77074/173072",
-      "photoCount": 110,
-      "photoUrls": [
-        "https://picturescdn.estatesales.net/5183799/1-1/445d17b5-9825-4bbb-8f80-ec3a3da1e8ff.jpg",
-        "https://picturescdn.estatesales.net/5183799/1-1/35a2314b-8415-4474-92dc-a71d05ac45b7.jpg",
-        "https://picturescdn.estatesales.net/5183799/1-1/f807c1f3-57b9-455f-90ff-3ce0229ddd69.jpg",
-        "https://picturescdn.estatesales.net/5183799/1-1/cb45045f-b34a-4ac5-bdcb-e52030a329e9.jpg",
-        "https://picturescdn.estatesales.net/5183799/1-1/e0157b92-c2e5-4783-99aa-a7dbf680cfca.jpg",
-        "https://picturescdn.estatesales.net/5183799/1-1/fef2dea7-edb1-418d-992d-6cb48ae67c66.jpg",
-        "https://picturescdn.estatesales.net/5183799/1-1/e4b85ab6-0827-4697-8a5e-2ea004b217a5.jpg",
-        "https://picturescdn.estatesales.net/5183799/1-1/99d4efdb-977e-46c8-b9d8-4eefdcd3f3a1.jpg",
-        "https://picturescdn.estatesales.net/5183799/1-1/5e4224f6-c9c2-433b-ba6b-11f9752cc9e8.jpg",
-        "https://picturescdn.estatesales.net/5183799/1-1/fcf68919-f4a1-4164-9ee5-7aac2a6861f2.jpg",
-        "https://picturescdn.estatesales.net/5183799/1-1/5d1ae117-4438-493b-a9fa-9c4eeddd2430.jpg",
-        "https://picturescdn.estatesales.net/5183799/1-1/62093c34-5980-43ad-bab0-fecf9dfc3b0c.jpg"
-      ],
-      "digRating": "Worth a Look",
-      "ratingReasons": [
-        "110 photos",
-        "furniture, jewelry and collectibles in the listing",
-        "runs 4 days"
-      ],
-      "photoKeywords": [
-        "furniture",
-        "jewelry",
-        "collectibles",
-        "kitchen",
-        "clothing",
-        "art",
-        "china",
-        "crystal",
-        "mirrors",
-        "christmas decor"
-      ],
-      "contentsLine": "Furniture, jewelry, collectibles, kitchen and clothing.",
-      "lat": 29.6872923,
-      "lng": -95.4996875,
-      "approximate": false
-    },
-    {
-      "id": "66ff7d3560127b19",
-      "title": "75% OFF GALVESTON ESTATE SALE SUN",
-      "company": "K & D Estate Sales",
-      "streetAddress": "7714 PRUITT",
-      "city": "Galveston",
-      "state": "TX",
-      "zip": "77554",
-      "addressHidden": false,
-      "sessions": [
-        {
-          "date": "2026-12-11",
-          "start": "08:00",
-          "end": "16:00"
-        },
-        {
-          "date": "2026-12-12",
-          "start": "08:00",
-          "end": "16:00"
-        },
-        {
-          "date": "2026-12-13",
-          "start": "10:00",
-          "end": "14:00"
-        }
-      ],
-      "sources": [
-        {
-          "name": "EstateSales.net",
-          "url": "https://www.estatesales.net/TX/Galveston/77554/5184723"
-        }
-      ],
-      "categories": [],
-      "contactPhone": "(409) 789-7047",
-      "contactUrl": "https://www.estatesales.net/companies/TX/Galveston/77550/10619",
-      "photoCount": 124,
-      "photoUrls": [
-        "https://picturescdn.estatesales.net/5184723/1-1/32ebf8ee-b0ad-4fa3-9d14-96088e521257.jpg",
-        "https://picturescdn.estatesales.net/5184723/1-1/02307bdc-1f27-40a6-9b93-ac8dcf436dd7.jpg",
-        "https://picturescdn.estatesales.net/5184723/1-1/7c61d347-2469-4e49-805c-ddca2677a79b.jpg",
-        "https://picturescdn.estatesales.net/5184723/1-1/386e9e43-8511-4337-9a9a-f01369a484cf.jpg",
-        "https://picturescdn.estatesales.net/5184723/1-1/2758a88e-18e2-40b9-86b0-8d2b46d66df0.jpg",
-        "https://picturescdn.estatesales.net/5184723/1-1/4c24b8c3-2c79-4f07-aa2f-d086e3d0bb00.jpg",
-        "https://picturescdn.estatesales.net/5184723/1-1/98d306d3-3a31-47b3-9a4c-405bc3794108.jpg",
-        "https://picturescdn.estatesales.net/5184723/1-1/a133a57f-eea8-4235-ad61-7b7ee7d01c3a.jpg",
-        "https://picturescdn.estatesales.net/5184723/1-1/eaec901b-c9fd-4b91-a893-4d69bcb293da.jpg",
-        "https://picturescdn.estatesales.net/5184723/1-1/1d1e540a-4e0d-4ac5-abdb-b950b98fbacd.jpg",
-        "https://picturescdn.estatesales.net/5184723/1-1/891bc866-8f31-48f2-9ef3-5be11db21cd4.jpg",
-        "https://picturescdn.estatesales.net/5184723/1-1/4310acf7-92e8-48eb-a742-325b5cb32000.jpg"
-      ],
-      "digRating": "Worth a Look",
-      "ratingReasons": [
-        "124 photos",
-        "furniture, jewelry and kitchen in the listing",
-        "runs 3 days"
-      ],
-      "lat": 29.293803,
-      "lng": -94.861277,
-      "approximate": false,
-      "photoKeywords": [
-        "drop-leaf tea cart",
-        "Lane chest",
-        "floral tapestry",
-        "serving platters",
-        "pitcher",
-        "candlesticks",
-        "decorative plates",
-        "Christmas tree"
-      ],
-      "contentsLine": "A drop-leaf tea cart has large spoked wheels, and a Lane chest has a patterned cushion on top.",
-      "photoRead": true
-    },
-    {
-      "id": "87103c573d0a68f3",
-      "title": "Vintage, Vintage, Fun! Three Estates featured in One!",
-      "company": "Town and Country Estate Sales",
-      "streetAddress": "7700 Renwick Drive",
-      "city": "Houston",
-      "state": "TX",
-      "zip": "77081",
-      "addressHidden": false,
-      "sessions": [
-        {
-          "date": "2026-12-11",
-          "start": "08:00",
-          "end": "16:00"
-        },
-        {
-          "date": "2026-12-12",
-          "start": "08:00",
-          "end": "16:00"
-        },
-        {
-          "date": "2026-12-13",
-          "start": "11:00",
-          "end": "16:00"
-        }
-      ],
-      "sources": [
-        {
-          "name": "EstateSales.net",
-          "url": "https://www.estatesales.net/TX/Houston/77081/5183244"
-        }
-      ],
-      "categories": [],
-      "contactPhone": "(713) 666-0970",
-      "contactUrl": "http://www.houstonestatesales.com",
-      "photoCount": 50,
-      "photoUrls": [
-        "https://picturescdn.estatesales.net/5183244/1-1/9613395b-baf1-48e5-b277-f04b75baeb52.jpg",
-        "https://picturescdn.estatesales.net/5183244/1-1/ae6aacde-3c9a-4eec-9b67-5106ca1a2851.jpg",
-        "https://picturescdn.estatesales.net/5183244/1-1/22393bac-e623-4597-94bb-615ea7dbd67e.jpg",
-        "https://picturescdn.estatesales.net/5183244/1-1/0a641dc6-3ad5-4c6e-9ca3-2f0182296628.jpg",
-        "https://picturescdn.estatesales.net/5183244/1-1/a87e364d-e22f-4473-929d-c2a8d4482246.jpg",
-        "https://picturescdn.estatesales.net/5183244/1-1/a924410f-eb3d-4c3b-aa34-b30d5e4215e2.jpg",
-        "https://picturescdn.estatesales.net/5183244/1-1/00280b31-8c00-4b56-8284-0572dac43261.jpg",
-        "https://picturescdn.estatesales.net/5183244/1-1/26e27b19-b5a9-4dba-859d-eb8c17443346.jpg",
-        "https://picturescdn.estatesales.net/5183244/1-1/3ba13032-7eff-44bc-884b-c4965656a2a6.jpg",
-        "https://picturescdn.estatesales.net/5183244/1-1/9a5a4f31-1e81-4e09-ad23-dc8860fa309c.jpg",
-        "https://picturescdn.estatesales.net/5183244/1-1/5423e462-da61-4509-8d20-60149b125d76.jpg",
-        "https://picturescdn.estatesales.net/5183244/1-1/0ba33416-dc60-488c-85fe-39c98bd37afa.jpg"
-      ],
-      "digRating": "Worth a Look",
-      "ratingReasons": [
-        "50 photos",
-        "furniture, jewelry and collectibles in the listing",
-        "runs 3 days"
-      ],
-      "lat": 29.695975,
-      "lng": -95.484606,
-      "approximate": false,
-      "photoKeywords": [
-        "barber sign",
-        "Dr Pepper thermometers",
-        "advertising signs",
-        "license plate",
-        "decorative bowls",
-        "pear sculpture",
-        "display cabinets",
-        "helmet"
-      ],
-      "contentsLine": "A round barber sign with arrows, Dr Pepper wall thermometers, a decorative pear and patterned bowls are on display.",
-      "photoRead": true
-    },
-    {
-      "id": "7a43ed36f932295a",
-      "title": "***50% OFF SUNDAY*** El Lago (Seabrook) Estate Sale",
-      "company": "Yolanda's Estate Sales",
-      "streetAddress": "414 Tallowood Dr.",
-      "city": "Seabrook",
-      "state": "TX",
-      "zip": "77586",
-      "addressHidden": false,
-      "sessions": [
-        {
-          "date": "2026-12-11",
-          "start": "09:00",
-          "end": "18:00"
-        },
-        {
-          "date": "2026-12-12",
-          "start": "09:00",
-          "end": "18:00"
-        },
-        {
-          "date": "2026-12-13",
-          "start": "09:00",
-          "end": "17:00"
-        }
-      ],
-      "sources": [
-        {
-          "name": "EstateSales.net",
-          "url": "https://www.estatesales.net/TX/Seabrook/77586/5181171"
-        }
-      ],
-      "categories": [],
-      "contactPhone": "(281) 788-4110",
-      "contactUrl": "https://www.estatesales.net/companies/TX/La-Porte/77571/143945",
-      "photoCount": 133,
-      "photoUrls": [
-        "https://picturescdn.estatesales.net/5181171/1-1/6da976d9-8872-43ad-a3aa-a4425405a63f.jpg",
-        "https://picturescdn.estatesales.net/5181171/1-1/2262c62b-8239-4b1f-9d68-370ac3cb9c44.jpg",
-        "https://picturescdn.estatesales.net/5181171/1-1/c9abd422-2c1e-4b77-8018-be4e874654e3.jpg",
-        "https://picturescdn.estatesales.net/5181171/1-1/520c205f-1aa2-41ce-8d7f-7795960cb931.jpg",
-        "https://picturescdn.estatesales.net/5181171/1-1/a74d254c-dbf1-4d66-9055-90f06f760879.jpg",
-        "https://picturescdn.estatesales.net/5181171/1-1/4e9ca5fa-7b32-4d44-b071-b3e1ff7b7d5a.jpg",
-        "https://picturescdn.estatesales.net/5181171/1-1/fb5fe443-38ef-45c5-81b6-e8e0055bc5a8.jpg",
-        "https://picturescdn.estatesales.net/5181171/1-1/91bdb05a-60a7-4644-b11f-652cb1836e8a.jpg",
-        "https://picturescdn.estatesales.net/5181171/1-1/669ec35d-06b6-4168-87e1-9dc1ac75a8be.jpg",
-        "https://picturescdn.estatesales.net/5181171/1-1/dd8f5163-bac2-4afa-879d-947aafe41130.jpg",
-        "https://picturescdn.estatesales.net/5181171/1-1/621f5599-210f-4c70-93e6-ff1f9549c12a.jpg",
-        "https://picturescdn.estatesales.net/5181171/1-1/4361d90a-aa60-4e7f-b0eb-138cd5c56f9e.jpg"
-      ],
-      "digRating": "Worth a Look",
-      "ratingReasons": [
-        "133 photos",
-        "tools, furniture and collectibles in the listing",
-        "runs 3 days"
-      ],
-      "lat": 29.573092,
-      "lng": -95.042052,
-      "approximate": false,
-      "photoKeywords": [
-        "Mikasa Peony Rose dinnerware",
-        "teacups",
-        "dinner plates",
-        "upholstered dining chairs",
-        "china cabinet",
-        "Christmas tree ornaments"
-      ],
-      "contentsLine": "Mikasa Peony Rose plates and teacups cover a dining table with burgundy chairs beside a glass-front china cabinet.",
-      "photoRead": true
-    },
-    {
-      "id": "34b356e8e50bcf27",
-      "title": "Baytown Estate Sale | Silver, Sparkle & Surprises up to 75% OFF",
-      "company": "R.f.a. Estate Sales & Liquidations",
-      "streetAddress": null,
-      "city": "Baytown",
-      "state": "TX",
-      "zip": "77521",
-      "addressHidden": true,
-      "sessions": [
-        {
-          "date": "2026-12-11",
-          "start": "09:00",
-          "end": "16:00"
-        },
-        {
-          "date": "2026-12-12",
-          "start": "09:00",
-          "end": "16:00"
-        },
-        {
-          "date": "2026-12-13",
-          "start": "09:00",
-          "end": "16:00"
-        }
-      ],
-      "sources": [
-        {
-          "name": "EstateSales.net",
-          "url": "https://www.estatesales.net/TX/Baytown/77521/5185896"
-        }
-      ],
-      "categories": [],
-      "contactPhone": "(832) 514-5970",
-      "contactUrl": "https://www.estatesales.net/companies/TX/Baytown/77523/176459",
-      "photoCount": 99,
-      "photoUrls": [
-        "https://picturescdn.estatesales.net/5185896/1-1/9b59517b-88cb-4c86-a890-106a6c01a8c5.jpg",
-        "https://picturescdn.estatesales.net/5185896/1-1/da797c13-f7eb-462a-a25e-9fd412e2998d.jpg",
-        "https://picturescdn.estatesales.net/5185896/1-1/4d6d1c25-47db-4aed-a3bf-a288f0133668.jpg",
-        "https://picturescdn.estatesales.net/5185896/1-1/2880b27d-5fa8-41a7-8080-3e7af7df3c06.jpg",
-        "https://picturescdn.estatesales.net/5185896/1-1/47fd39cf-f20b-4b2f-b50e-8a806cf16c9b.jpg",
-        "https://picturescdn.estatesales.net/5185896/1-1/26d9b199-2374-4c1f-8151-ee92445c73cf.jpg",
-        "https://picturescdn.estatesales.net/5185896/1-1/a3d48e11-9796-4b30-a78e-0010ddc0c9a3.jpg",
-        "https://picturescdn.estatesales.net/5185896/1-1/bd6cc809-a23b-4dda-87c4-04701cce6d2a.jpg",
-        "https://picturescdn.estatesales.net/5185896/1-1/67a87fd2-4903-4535-9f2c-612c1694a94d.jpg",
-        "https://picturescdn.estatesales.net/5185896/1-1/f060e88c-9ef5-4cb5-b9f4-98a427cd7424.jpg",
-        "https://picturescdn.estatesales.net/5185896/1-1/f90ed366-12ec-461a-84f1-9e9bc175c92d.jpg",
-        "https://picturescdn.estatesales.net/5185896/1-1/f0a6744c-0fc8-4bd7-acfc-ae598fb6e665.jpg"
-      ],
-      "digRating": "Worth a Look",
-      "ratingReasons": [
-        "99 photos",
-        "tools, furniture and jewelry in the listing",
-        "runs 3 days"
-      ],
-      "lat": 29.7899305,
-      "lng": -94.9812266,
-      "approximate": true,
-      "photoKeywords": [
-        "Darin Bill cuff bracelet",
-        "beaded necklaces",
-        "bangles",
-        "scrollwork ring",
-        "chain necklaces"
-      ],
-      "contentsLine": "A patterned cuff marked Darin Bill, a scrollwork ring, bangles and strands of colorful beads are shown.",
-      "photoRead": true
-    },
-    {
-      "id": "492839f927b3da83",
-      "title": "Hitchcock Estate Sale",
-      "company": "Patrice's Estate Sales",
-      "streetAddress": "7009 West Hunter Drive",
-      "city": "Hitchcock",
-      "state": "TX",
-      "zip": "77563",
-      "addressHidden": false,
-      "sessions": [
-        {
-          "date": "2026-12-11",
-          "start": "10:00",
-          "end": "16:00"
-        },
-        {
-          "date": "2026-12-12",
-          "start": "10:00",
-          "end": "16:00"
-        },
-        {
-          "date": "2026-12-13",
-          "start": "11:00",
-          "end": "15:00"
-        }
-      ],
-      "sources": [
-        {
-          "name": "EstateSales.org",
-          "url": "https://estatesales.org/estate-sales/tx/hitchcock/77563/hitchcock-estate-sale-2477153"
-        },
-        {
-          "name": "EstateSales.net",
-          "url": "https://www.estatesales.net/TX/Hitchcock/77563/5184303"
-        }
-      ],
-      "categories": [],
-      "contactPhone": "(713) 384-8361",
-      "contactUrl": "https://www.estatesales.net/companies/TX/Galveston/77550/10769",
-      "photoCount": 142,
-      "photoUrls": [
-        "https://picturescdn.estatesales.net/5184303/1-1/58886bf7-56c5-4afe-ab84-0cc1deddd91b.jpg",
-        "https://picturescdn.estatesales.net/5184303/1-1/38bc4cba-15db-4f30-b015-11602d43049b.jpg",
-        "https://picturescdn.estatesales.net/5184303/1-1/9e16032f-9826-43dc-9e6e-cce70722d07e.jpg",
-        "https://picturescdn.estatesales.net/5184303/1-1/d7592ee9-4f5f-454f-a60d-afd159f64e94.jpg",
-        "https://picturescdn.estatesales.net/5184303/1-1/dc022b7e-9a4c-4e50-bdbc-c2af10912129.jpg",
-        "https://picturescdn.estatesales.net/5184303/1-1/4bf3e6d3-53a3-4c54-9fac-ccaa5ccf9bdd.jpg",
-        "https://picturescdn.estatesales.net/5184303/1-1/28fbae11-1b46-435b-8cfd-ab25b9478b84.jpg",
-        "https://picturescdn.estatesales.net/5184303/1-1/66edd831-80be-43e1-9a85-674b14e835cf.jpg",
-        "https://picturescdn.estatesales.net/5184303/1-1/492ecd63-73c1-456b-9ada-cdfa88763771.jpg",
-        "https://picturescdn.estatesales.net/5184303/1-1/df95d431-a2b3-4c9c-979d-0f50b9a2811e.jpg",
-        "https://picturescdn.estatesales.net/5184303/1-1/b9b5102c-fc05-4c5a-b81e-5da1fcf947fe.jpg",
-        "https://picturescdn.estatesales.net/5184303/1-1/8919bb0f-eee2-43ec-9b3a-0c082b06ff0d.jpg"
-      ],
-      "digRating": "Worth a Look",
-      "ratingReasons": [
-        "142 photos",
-        "furniture, collectibles and kitchen in the listing",
-        "runs 3 days"
-      ],
-      "lat": 29.335725,
-      "lng": -94.950228,
-      "approximate": false,
-      "aliases": [
-        "68a4c9d97f2180a0"
-      ],
-      "photoKeywords": [
-        "1955 World Series print",
-        "The Gambler poster",
-        "cowboy boots",
-        "decorative masks",
-        "framed portrait"
-      ],
-      "contentsLine": "Photos show a framed 1955 Dodgers and Yankees World Series print, cowboy boots and a mask with red fringe.",
-      "photoRead": true
-    },
     {
       "id": "cd5c0d6592847875",
       "title": "Meadows of Clear Creek.. Lil River Oaks Sale . Part 2",
@@ -720,266 +130,53 @@
       "photoRead": true
     },
     {
-      "id": "ab5b6da460258a58",
-      "title": "Old School Estate Sale - Packed with Vintage",
-      "company": "Lyn Huck Estate & Appraisal Services",
-      "streetAddress": null,
+      "id": "39b438b8adcbe580",
+      "title": "75 % OFF BLOWOUT SALE!!!!!",
+      "company": "J&a Findings",
+      "streetAddress": "3911 Park Circle Way",
       "city": "Houston",
       "state": "TX",
-      "zip": "77025",
-      "addressHidden": true,
-      "sessions": [
-        {
-          "date": "2026-12-11",
-          "start": "10:00",
-          "end": "15:00"
-        },
-        {
-          "date": "2026-12-12",
-          "start": "10:00",
-          "end": "15:00"
-        },
-        {
-          "date": "2026-12-13",
-          "start": "12:00",
-          "end": "17:00"
-        }
-      ],
-      "sources": [
-        {
-          "name": "EstateSales.net",
-          "url": "https://www.estatesales.net/TX/Houston/77025/5174841"
-        }
-      ],
-      "categories": [],
-      "contactUrl": "http://www.lynhuck.com/",
-      "photoCount": 141,
-      "photoUrls": [
-        "https://picturescdn.estatesales.net/5174841/1-1/26f95c81-6b77-4215-a5b0-2b3b1e108510.jpg",
-        "https://picturescdn.estatesales.net/5174841/1-1/97751c70-2a36-410f-b9f1-1a9dff8d4c38.jpg",
-        "https://picturescdn.estatesales.net/5174841/1-1/790f9e8b-4374-4ea1-8602-8835870f664b.jpg",
-        "https://picturescdn.estatesales.net/5174841/1-1/578e5928-42a0-4a3b-8962-65a680cf86de.jpg",
-        "https://picturescdn.estatesales.net/5174841/1-1/5c442fd9-95be-4809-a2df-4223dce6f78c.jpg",
-        "https://picturescdn.estatesales.net/5174841/1-1/7be390fd-0c0a-4847-9074-74c6b7f6b127.jpg",
-        "https://picturescdn.estatesales.net/5174841/1-1/6361333c-9551-4e60-88ba-f157c5e50c6d.jpg",
-        "https://picturescdn.estatesales.net/5174841/1-1/3c751f83-9ac9-4090-90a6-393266707449.jpg",
-        "https://picturescdn.estatesales.net/5174841/1-1/3287b26d-70db-469d-bd98-0bc4a04696e8.jpg",
-        "https://picturescdn.estatesales.net/5174841/1-1/8efcaec1-9cb9-49cf-8a42-2fbc5e781310.jpg",
-        "https://picturescdn.estatesales.net/5174841/1-1/84aca87a-2bdb-42ae-b827-9e2cbd4b03c8.jpg",
-        "https://picturescdn.estatesales.net/5174841/1-1/e23da13c-a991-4bd3-b66f-ebaf044738c3.jpg"
-      ],
-      "digRating": "Worth a Look",
-      "ratingReasons": [
-        "141 photos",
-        "furniture, jewelry and collectibles in the listing",
-        "runs 3 days"
-      ],
-      "photoKeywords": [
-        "furniture",
-        "jewelry",
-        "collectibles",
-        "kitchen",
-        "clothing",
-        "books",
-        "art",
-        "electronics",
-        "toys & games",
-        "china"
-      ],
-      "contentsLine": "Furniture, jewelry, collectibles, kitchen and clothing.",
-      "lat": 29.6884618,
-      "lng": -95.4297609,
-      "approximate": true
-    },
-    {
-      "id": "a114a44d3d47be28",
-      "title": "50% off Sunday. Missouri City Estate Sale",
-      "company": "Exclusive Estate Sales",
-      "streetAddress": "6211 McKeever Rd.",
-      "city": "Missouri City",
-      "state": "TX",
-      "zip": "77459",
+      "zip": "77059",
       "addressHidden": false,
       "sessions": [
         {
-          "date": "2026-12-12",
-          "start": "08:00",
-          "end": "16:00"
-        },
-        {
-          "date": "2026-12-13",
-          "start": "09:00",
-          "end": "16:00"
-        }
-      ],
-      "sources": [
-        {
-          "name": "EstateSales.net",
-          "url": "https://www.estatesales.net/TX/Missouri-City/77459/5189040"
-        }
-      ],
-      "categories": [],
-      "contactPhone": "(281) 753-7658",
-      "contactUrl": "https://exclusive-estate-sales.com",
-      "photoCount": 103,
-      "photoUrls": [
-        "https://picturescdn.estatesales.net/5189040/1-1/7033bd5c-b994-47e2-919f-73eb5cb689a2.jpg",
-        "https://picturescdn.estatesales.net/5189040/1-1/652d8633-71ee-4ff6-af20-f1fdc2786779.jpg",
-        "https://picturescdn.estatesales.net/5189040/1-1/f7906e52-7c18-448a-b504-b8bed6b39b82.jpg",
-        "https://picturescdn.estatesales.net/5189040/1-1/7b529c07-9774-4d3d-b09b-b5711f94cc22.jpg",
-        "https://picturescdn.estatesales.net/5189040/1-1/ad0416b4-ef83-4477-b91a-443d4d00bcea.jpg",
-        "https://picturescdn.estatesales.net/5189040/1-1/bd4c899c-f672-4bde-bde4-ea217a068604.jpg",
-        "https://picturescdn.estatesales.net/5189040/1-1/a43fe6db-1a3a-410c-99c1-44675f848b69.jpg",
-        "https://picturescdn.estatesales.net/5189040/1-1/c6434aa5-a88c-4126-83a4-02dd9f392752.jpg",
-        "https://picturescdn.estatesales.net/5189040/1-1/2a805751-135d-4072-8586-4b1afd7f3309.jpg",
-        "https://picturescdn.estatesales.net/5189040/1-1/c4004920-fc08-4cb5-8a31-38773b450028.jpg",
-        "https://picturescdn.estatesales.net/5189040/1-1/a29ad281-48ba-483b-b198-e2ed417355e9.jpg",
-        "https://picturescdn.estatesales.net/5189040/1-1/a04cde7d-51f1-4a1a-a1c9-ba89de03ed41.jpg"
-      ],
-      "digRating": "Worth a Look",
-      "ratingReasons": [
-        "103 photos",
-        "tools, furniture and vehicles in the listing"
-      ],
-      "lat": 29.5360126,
-      "lng": -95.5400666,
-      "approximate": false,
-      "photoKeywords": [
-        "Home Comfort cookstove",
-        "wall telephone",
-        "potbelly stove",
-        "sink cabinet",
-        "glass-front cabinet",
-        "green sofa",
-        "throw pillows"
-      ],
-      "contentsLine": "A Home Comfort cookstove and a wall telephone are pictured, along with a sink cabinet and a green sofa with pillows.",
-      "photoRead": true
-    },
-    {
-      "id": "bb260817a4f0b99d",
-      "title": "Diva & Dude—Fondren SW Estate Sale–50% off most items!",
-      "company": "Diva & Dude",
-      "streetAddress": "6118 Rollingbrook Dr.",
-      "city": "Houston",
-      "state": "TX",
-      "zip": "77096",
-      "addressHidden": false,
-      "sessions": [
-        {
-          "date": "2026-12-12",
-          "start": "09:00",
-          "end": "15:00"
-        },
-        {
-          "date": "2026-12-13",
+          "date": "2026-12-14",
           "start": "10:00",
-          "end": "15:00"
-        }
-      ],
-      "sources": [
-        {
-          "name": "EstateSales.net",
-          "url": "https://www.estatesales.net/TX/Houston/77096/5186493"
-        }
-      ],
-      "categories": [],
-      "contactUrl": "https://www.estatesales.net/companies/TX/Houston/77096/176885",
-      "photoCount": 113,
-      "photoUrls": [
-        "https://picturescdn.estatesales.net/5178150/1-1/d00d7899-7ad8-494a-9fb7-1594f3565a81.jpg",
-        "https://picturescdn.estatesales.net/5178150/1-1/4de68faf-6fa8-49b6-a9c0-621597185cd8.jpg",
-        "https://picturescdn.estatesales.net/5178150/1-1/e9cb1c45-69c7-4388-8977-7ee95fd0a262.jpg",
-        "https://picturescdn.estatesales.net/5178150/1-1/2c5120a1-2822-4dbe-8d47-bf91ef683e60.jpg",
-        "https://picturescdn.estatesales.net/5178150/1-1/f641df40-dbac-4df3-ae68-660f0123e4a3.jpg",
-        "https://picturescdn.estatesales.net/5178150/1-1/21e47688-bcb6-43aa-aa3b-02d508fe863d.jpg",
-        "https://picturescdn.estatesales.net/5178150/1-1/cabd45da-3536-4ce4-a64e-81d52cc0e514.jpg",
-        "https://picturescdn.estatesales.net/5178150/1-1/ead8019e-18f1-4dfc-b5d2-22e72c8a81a5.jpg",
-        "https://picturescdn.estatesales.net/5178150/1-1/a72c7b40-44a3-4696-8672-de31801ac01d.jpg",
-        "https://picturescdn.estatesales.net/5178150/1-1/0d75eab3-52f6-4b0c-bdc1-155eb29b7b07.jpg",
-        "https://picturescdn.estatesales.net/5178150/1-1/68352a35-82b9-40d5-a593-3d9fcb1f484a.jpg",
-        "https://picturescdn.estatesales.net/5178150/1-1/7479fad5-9505-4273-a55e-5437cc449891.jpg"
-      ],
-      "digRating": "Worth a Look",
-      "ratingReasons": [
-        "113 photos",
-        "furniture, vinyl & records and kitchen in the listing"
-      ],
-      "lat": 29.6640073,
-      "lng": -95.4984342,
-      "approximate": false,
-      "photoKeywords": [
-        "French-door refrigerator",
-        "road bike",
-        "barrel chairs",
-        "sofa",
-        "framed art",
-        "books",
-        "flatware"
-      ],
-      "contentsLine": "A French-door refrigerator and drop-bar road bike are pictured, along with blue barrel chairs and an orange sofa.",
-      "photoRead": true
-    },
-    {
-      "id": "f5edd16c83afaf36",
-      "title": "Estate Sale at A-Rocket Moving & Storage - Sunday 30%- 50%",
-      "company": "Ambassador Estate Sales By D&W",
-      "streetAddress": "3401 Corder St",
-      "city": "Houston",
-      "state": "TX",
-      "zip": "77021",
-      "addressHidden": false,
-      "sessions": [
-        {
-          "date": "2026-12-12",
-          "start": "09:00",
-          "end": "16:00"
-        },
-        {
-          "date": "2026-12-13",
-          "start": "09:00",
           "end": "16:00"
         }
       ],
       "sources": [
         {
           "name": "EstateSales.net",
-          "url": "https://www.estatesales.net/TX/Houston/77021/5183595"
+          "url": "https://www.estatesales.net/TX/Houston/77059/5191335"
         }
       ],
       "categories": [],
-      "contactPhone": "(650) 474-1250",
-      "photoCount": 96,
+      "contactPhone": "(832) 899-0081",
+      "contactUrl": "https://www.estatesales.net/companies/TX/Houston/77034/160097",
+      "photoCount": 59,
       "photoUrls": [
-        "https://picturescdn.estatesales.net/5183595/1-1/5d6e8208-b2b9-4413-bac6-696cbe293905.jpg",
-        "https://picturescdn.estatesales.net/5183595/1-1/e90737d3-620b-44a3-8ce2-b46e4df32e6d.jpg",
-        "https://picturescdn.estatesales.net/5183595/1-1/496694b6-1475-46bc-835a-75346b9a213e.jpg",
-        "https://picturescdn.estatesales.net/5183595/1-1/d74e0b94-6a1d-4e83-a3a3-61f30f1f6d61.jpg",
-        "https://picturescdn.estatesales.net/5183595/1-1/1aebce04-599a-493c-9ceb-94b62af4f4f0.jpg",
-        "https://picturescdn.estatesales.net/5183595/1-1/67feadd9-b305-4325-8829-07139fb19b01.jpg",
-        "https://picturescdn.estatesales.net/5183595/1-1/585f0554-9a47-4d47-a4d2-594188214a94.jpg",
-        "https://picturescdn.estatesales.net/5183595/1-1/b28961bf-130b-43c7-8c5b-d6b31a632a98.jpg",
-        "https://picturescdn.estatesales.net/5183595/1-1/1532c115-8c33-433e-8892-e7f3d8db453d.jpg",
-        "https://picturescdn.estatesales.net/5183595/1-1/fdbca6ed-6a28-425a-9419-5b0388095366.jpg",
-        "https://picturescdn.estatesales.net/5183595/1-1/2e2f89dc-6661-48b2-ab06-780be156cb5e.jpg",
-        "https://picturescdn.estatesales.net/5183595/1-1/e416b56b-dc0b-47cd-8314-b09062ca5641.jpg"
+        "https://picturescdn.estatesales.net/5191335/1-1/80196fb8-b5d0-40ad-b6c2-fab4617abe5c.jpg",
+        "https://picturescdn.estatesales.net/5191335/1-1/01c9e5da-a3db-4ba9-ae86-44fc0f7bfe3d.jpg",
+        "https://picturescdn.estatesales.net/5191335/1-1/5b4d75e1-9070-41a6-86fd-7f2dc2c70b6b.jpg",
+        "https://picturescdn.estatesales.net/5191335/1-1/a6ac3f0b-a671-4e01-ae04-872077cc76e2.jpg",
+        "https://picturescdn.estatesales.net/5191335/1-1/af90f9e7-464a-445e-aa30-391e14ae66fe.jpg",
+        "https://picturescdn.estatesales.net/5191335/1-1/3c6a7f48-9b74-44d1-90b6-d841a7368e5c.jpg",
+        "https://picturescdn.estatesales.net/5191335/1-1/330e1d31-7b6a-4a89-ae96-55a7d6e3debb.jpg",
+        "https://picturescdn.estatesales.net/5191335/1-1/2610a510-1dfc-48da-b286-1d700cda6c63.jpg",
+        "https://picturescdn.estatesales.net/5191335/1-1/8558a447-e5b5-49f2-97e9-30a966e1fb2c.jpg",
+        "https://picturescdn.estatesales.net/5191335/1-1/4832b3dc-e65e-46c9-b6ec-be70377ca7dd.jpg",
+        "https://picturescdn.estatesales.net/5191335/1-1/c55b5bd4-5c55-4a3e-b2b3-3545efce6b96.jpg",
+        "https://picturescdn.estatesales.net/5191335/1-1/7b8b495e-5ffc-4c12-86ac-b28553e491e2.jpg"
       ],
       "digRating": "Worth a Look",
       "ratingReasons": [
-        "96 photos"
+        "59 photos"
       ],
-      "lat": 29.690447,
-      "lng": -95.377364,
-      "approximate": false,
-      "photoKeywords": [
-        "Kenmore sewing machines",
-        "Coca-Cola bottles",
-        "slat-back chair",
-        "side table",
-        "Christmas ornaments"
-      ],
-      "contentsLine": "Two Kenmore sewing machines, four Coca-Cola bottles, a slat-back chair, a side table and pink ornaments are shown.",
-      "photoRead": true
+      "photoKeywords": [],
+      "lat": 29.6058126,
+      "lng": -95.1166902,
+      "approximate": false
     },
     {
       "id": "884f7fb074216c2f",
@@ -1191,7 +388,7 @@
     },
     {
       "id": "697ed0a9dc3a90ce",
-      "title": "River Oaks Luxury & Couture Estate Sale",
+      "title": "River Oaks Luxury & Couture Estate Sale (Asian Decor and accessories)",
       "company": "HTX Estate Sales",
       "streetAddress": null,
       "city": "Houston",
@@ -1224,7 +421,7 @@
       "categories": [],
       "contactPhone": "(713) 836-0448",
       "contactUrl": "https://www.htxestatesales.com/",
-      "photoCount": 184,
+      "photoCount": 222,
       "photoUrls": [
         "https://picturescdn.estatesales.net/5147016/1-1/b06604e5-4d74-4690-a6aa-8b9b6a76b54a.jpg",
         "https://picturescdn.estatesales.net/5147016/1-1/7519a499-e403-4ad1-97a6-249072bf3572.jpg",
@@ -1241,7 +438,7 @@
       ],
       "digRating": "Deep Dig",
       "ratingReasons": [
-        "184 photos",
+        "222 photos",
         "furniture, jewelry and collectibles in the listing",
         "runs 3 days"
       ],
@@ -1371,7 +568,7 @@
       ],
       "contactPhone": "(713) 248-0608",
       "contactUrl": "https://www.riveroaksestatessales.com",
-      "photoCount": 222,
+      "photoCount": 221,
       "photoUrls": [
         "https://picturescdn.estatesales.net/5167158/1-1/b4c7d3f2-a4d9-42ae-bb37-ee5fdac33085.jpg",
         "https://picturescdn.estatesales.net/5167158/1-1/41d1e0bd-b34d-46d0-9bff-f914f384aee9.jpg",
@@ -1388,7 +585,7 @@
       ],
       "digRating": "Deep Dig",
       "ratingReasons": [
-        "222 photos",
+        "221 photos",
         "tools, jewelry and collectibles in the listing",
         "runs 3 days"
       ],
