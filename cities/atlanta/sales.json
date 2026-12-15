@@ -1,6 +1,6 @@
 {
   "asOf": "2026-12-15",
-  "collectedAt": "2026-12-15T08:16:54.794Z",
+  "collectedAt": "2026-12-15T16:26:08.233Z",
   "window": {
     "start": "2026-12-15",
     "end": "2026-12-28",
@@ -13,8 +13,8 @@
   },
   "coverage": {
     "EstateSales.net": {
-      "status": "partial",
-      "detail": "Read the public sale sitemap. Checked 61/63 local candidate details. https://www.estatesales.net/GA/Atlanta/30326/5186022 — The operation was aborted due to timeout | https://www.estatesales.net/GA/Kennesaw/30152/5188998 — The operation was aborted due to timeout",
+      "status": "reached",
+      "detail": "Read the public sale sitemap. Checked 64/64 local candidate details.",
       "candidates": 24,
       "included": 21
     },
@@ -26,7 +26,7 @@
     },
     "Craigslist Atlanta": {
       "status": "reached",
-      "detail": "8 directory listings discovered; 1 in-window estate listings before radius filtering",
+      "detail": "9 directory listings discovered; 1 in-window estate listings before radius filtering",
       "candidates": 1,
       "included": 1
     },
@@ -311,6 +311,8 @@
       "contactUrl": "Https://www.dunwoodyestatetreasures.com ",
       "photoCount": 158,
       "photoUrls": [
+        "https://picturescdn.estatesales.net/5170545/1-1/e9103d56-473f-4c61-8ed1-aa811088664f.jpg",
+        "https://picturescdn.estatesales.net/5170545/1-1/caa214a7-ed8d-4141-8111-b2e9f0a4616f.jpg",
         "https://picturescdn.estatesales.net/5170545/1-1/02134c0f-87bc-4e0e-b741-be63f73d11cc.jpg",
         "https://picturescdn.estatesales.net/5170545/1-1/4cb2f701-503d-4ee2-9c56-aa8d6e4d515f.jpg",
         "https://picturescdn.estatesales.net/5170545/1-1/5a241649-a829-4820-adc6-8e92afdf7e15.jpg",
@@ -319,10 +321,8 @@
         "https://picturescdn.estatesales.net/5170545/1-1/6746d957-f179-4043-b15f-b781e75e6c8d.jpg",
         "https://picturescdn.estatesales.net/5170545/1-1/9f667380-af11-4c69-8ea2-ca2100b8f76d.jpg",
         "https://picturescdn.estatesales.net/5170545/1-1/afe193e5-3138-4bea-8ec9-7409e74f92d9.jpg",
-        "https://picturescdn.estatesales.net/5170545/1-1/e9103d56-473f-4c61-8ed1-aa811088664f.jpg",
         "https://picturescdn.estatesales.net/5170545/1-1/116d103e-fb16-44ff-82e4-5c0f30b3313f.jpg",
-        "https://picturescdn.estatesales.net/5170545/1-1/38fcb277-1b9c-43ca-ae31-570043c33c88.jpg",
-        "https://picturescdn.estatesales.net/5170545/1-1/bb1bcdfb-91ff-486c-93db-402342813b3d.jpg"
+        "https://picturescdn.estatesales.net/5170545/1-1/38fcb277-1b9c-43ca-ae31-570043c33c88.jpg"
       ],
       "digRating": "Deep Dig",
       "ratingReasons": [
@@ -357,12 +357,12 @@
       "sessions": [
         {
           "date": "2026-12-15",
-          "start": "11:00",
+          "start": "11:15",
           "end": "16:00"
         },
         {
           "date": "2026-12-16",
-          "start": "11:00",
+          "start": "09:00",
           "end": "16:00"
         }
       ],
@@ -417,11 +417,11 @@
       "id": "1b9ee0ae3c313fae",
       "title": "60% off- Final Day Buckhead Multi Estate Sale!!!",
       "company": "Peachtree Battle Estate Sales",
-      "streetAddress": null,
+      "streetAddress": "700 Miami Circle",
       "city": "Atlanta",
       "state": "GA",
       "zip": "30324",
-      "addressHidden": true,
+      "addressHidden": false,
       "sessions": [
         {
           "date": "2026-12-16",
@@ -438,7 +438,7 @@
       "categories": [],
       "contactPhone": "6785965473",
       "contactUrl": "http://www.atlantaestatesales.com",
-      "photoCount": 63,
+      "photoCount": 86,
       "photoUrls": [
         "https://picturescdn.estatesales.net/5192361/1-1/d6e48bda-fe26-4b33-aceb-e6fef436b9ab.jpg",
         "https://picturescdn.estatesales.net/5192361/1-1/5657a56b-68d9-4b6e-a19f-2af9beb7a942.jpg",
@@ -455,22 +455,33 @@
       ],
       "digRating": "Worth a Look",
       "ratingReasons": [
-        "63 photos"
+        "86 photos"
       ],
-      "photoKeywords": [],
-      "lat": 33.8147146,
-      "lng": -84.3584602,
-      "approximate": true
+      "lat": 33.830253,
+      "lng": -84.364107,
+      "approximate": false,
+      "photoKeywords": [
+        "sectional sofas",
+        "armchairs",
+        "dining table",
+        "china cabinet",
+        "chandeliers",
+        "abstract art",
+        "dresses",
+        "table lamps"
+      ],
+      "contentsLine": "Brown and blue sectionals, a dining table and chairs, a china cabinet, framed art and racks of dresses.",
+      "photoRead": true
     },
     {
       "id": "7b54bb47126cd3c7",
       "title": "Buckhead Luxury Outerwear Liquidation-Leather & Fur for Women, Men and Kids!",
       "company": "Peachtree Battle Estate Sales",
-      "streetAddress": null,
+      "streetAddress": "800 Miami Circle #210",
       "city": "Atlanta",
       "state": "GA",
       "zip": "30324",
-      "addressHidden": true,
+      "addressHidden": false,
       "sessions": [
         {
           "date": "2026-12-16",
@@ -519,9 +530,9 @@
         "281 photos",
         "runs 3 days"
       ],
-      "lat": 33.8147146,
-      "lng": -84.3584602,
-      "approximate": true,
+      "lat": 33.830986,
+      "lng": -84.363297,
+      "approximate": false,
       "photoKeywords": [
         "long coats",
         "leopard print jackets",
@@ -590,15 +601,16 @@
         "furniture and jewelry in the listing",
         "runs 3 days"
       ],
-      "photoKeywords": [
-        "furniture",
-        "jewelry",
-        "rugs"
-      ],
-      "contentsLine": "Furniture, jewelry and rugs.",
       "lat": 33.9246119,
       "lng": -84.065582,
-      "approximate": true
+      "approximate": true,
+      "photoKeywords": [
+        "white bear rug",
+        "horned animal mounts",
+        "fringed area rug"
+      ],
+      "contentsLine": "A white bear rug lies over a red and blue fringed rug. Two horned animal heads hang on a wall.",
+      "photoRead": true
     },
     {
       "id": "c780c6249f289e5a",
@@ -1007,20 +1019,21 @@
         "furniture, books and art in the listing",
         "runs 3 days"
       ],
-      "photoKeywords": [
-        "furniture",
-        "books",
-        "art",
-        "china",
-        "crystal",
-        "antiques",
-        "lamps",
-        "patio furniture"
-      ],
-      "contentsLine": "Furniture, books, art, china and crystal.",
       "lat": 33.8787605,
       "lng": -84.3744932,
-      "approximate": true
+      "approximate": true,
+      "photoKeywords": [
+        "dog figurines",
+        "books",
+        "floral chairs",
+        "pedestal table",
+        "table lamp",
+        "andirons",
+        "oval wall mirror",
+        "drop-leaf table"
+      ],
+      "contentsLine": "Spotted dog figurines stand in front of books. Two matching floral chairs flank a pedestal table.",
+      "photoRead": true
     },
     {
       "id": "7e990cadd2e530cd",
@@ -1052,14 +1065,24 @@
       "categories": [],
       "contactPhone": "(404) 450-1593",
       "contactUrl": "https://www.lottstreasures.com",
-      "photoCount": 1,
+      "photoCount": 59,
       "photoUrls": [
-        "https://picturescdn.estatesales.net/5189436/1-1/a138a848-ca08-4238-8eb1-17cdbf4978f9.jpg"
+        "https://picturescdn.estatesales.net/5189436/1-1/a138a848-ca08-4238-8eb1-17cdbf4978f9.jpg",
+        "https://picturescdn.estatesales.net/5189436/1-1/a5ddad8d-6a53-41ac-94d7-e2332a65408e.jpg",
+        "https://picturescdn.estatesales.net/5189436/1-1/1648cd1a-c7a2-4a27-b217-deb2d9a13edf.jpg",
+        "https://picturescdn.estatesales.net/5189436/1-1/65dcd385-ceea-4a05-869e-907a1e37ba8b.jpg",
+        "https://picturescdn.estatesales.net/5189436/1-1/d842ee7d-3102-4ce2-b21c-5df0f879709f.jpg",
+        "https://picturescdn.estatesales.net/5189436/1-1/3bf463cc-ef17-4e0f-8ad4-404e7498de4b.jpg",
+        "https://picturescdn.estatesales.net/5189436/1-1/f533dba2-6ede-4aed-8b28-525617e923ee.jpg",
+        "https://picturescdn.estatesales.net/5189436/1-1/f9c1cc7e-b75c-471d-879a-821d27ea463c.jpg",
+        "https://picturescdn.estatesales.net/5189436/1-1/ffe8ab2c-334e-4493-a8a7-59587d17b208.jpg",
+        "https://picturescdn.estatesales.net/5189436/1-1/e0fe17b9-8d5d-45ba-8ba3-5168f95c3b87.jpg",
+        "https://picturescdn.estatesales.net/5189436/1-1/a925275d-40cf-404c-9af4-c228322da0d5.jpg",
+        "https://picturescdn.estatesales.net/5189436/1-1/68c165ab-495f-4c77-8b28-3c253c63fdaa.jpg"
       ],
-      "digRating": "Slim Pickings",
+      "digRating": "Worth a Look",
       "ratingReasons": [
-        "only 1 photo",
-        "few details in the listing"
+        "59 photos"
       ],
       "photoKeywords": [],
       "lat": 33.7742855,
@@ -1116,17 +1139,20 @@
         "73 photos",
         "furniture and collectibles in the listing"
       ],
-      "photoKeywords": [
-        "furniture",
-        "collectibles",
-        "silver",
-        "coins",
-        "christmas decor"
-      ],
-      "contentsLine": "Furniture, collectibles, silver, coins and christmas decor.",
       "lat": 33.8141204,
       "lng": -84.2706033,
-      "approximate": true
+      "approximate": true,
+      "photoKeywords": [
+        "teaspoons",
+        "serving spoons",
+        "dinner forks",
+        "serving forks",
+        "oval bowl",
+        "creamer",
+        "sugar bowl"
+      ],
+      "contentsLine": "Forks and spoons with patterned handles, a shallow oval bowl, a creamer and a two-handled sugar bowl.",
+      "photoRead": true
     },
     {
       "id": "256dc3e035383e57",
@@ -1339,13 +1365,21 @@
       "ratingReasons": [
         "28 photos"
       ],
-      "photoKeywords": [
-        "furniture"
-      ],
-      "contentsLine": "Furniture.",
       "lat": 33.940102,
       "lng": -84.607778,
-      "approximate": true
+      "approximate": true,
+      "photoKeywords": [
+        "Coca-Cola bottles",
+        "Pepsi cups",
+        "white pitcher",
+        "china cabinet",
+        "table lamps",
+        "framed flower pictures",
+        "dinner plates",
+        "serving tray"
+      ],
+      "contentsLine": "Coca-Cola bottles and Pepsi cups line the counter. A china cabinet holds stacks of dishes.",
+      "photoRead": true
     },
     {
       "id": "7bab4c9ddc156d4e",
@@ -1450,13 +1484,19 @@
         "only 1 photo",
         "few details in the listing"
       ],
-      "photoKeywords": [
-        "furniture"
-      ],
-      "contentsLine": "Furniture.",
       "lat": 33.9683579,
       "lng": -84.5458203,
-      "approximate": false
+      "approximate": false,
+      "photoKeywords": [
+        "curio cabinet",
+        "drinking glasses",
+        "stemware",
+        "cups and saucers",
+        "oval platters",
+        "butter dish"
+      ],
+      "contentsLine": "An ornate curio cabinet holds rows of glasses, cups and saucers, oval platters and a covered butter dish.",
+      "photoRead": true
     },
     {
       "id": "814a77dc82825538",
@@ -1506,13 +1546,23 @@
       "ratingReasons": [
         "22 photos"
       ],
-      "photoKeywords": [],
       "lat": 33.8098256,
       "lng": -84.1292972,
       "approximate": true,
       "aliases": [
         "91119b1907a4cc8c"
-      ]
+      ],
+      "photoKeywords": [
+        "china hutch",
+        "display cabinet",
+        "dining chairs",
+        "round pink vase",
+        "dining table",
+        "cat tower",
+        "mixing bowls"
+      ],
+      "contentsLine": "A round pink vase sits on the dining table near a hutch with diamond-patterned doors and a smaller display cabinet.",
+      "photoRead": true
     }
   ]
 }

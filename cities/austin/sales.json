@@ -1,6 +1,6 @@
 {
   "asOf": "2026-12-15",
-  "collectedAt": "2026-12-15T08:12:52.102Z",
+  "collectedAt": "2026-12-15T16:22:51.464Z",
   "window": {
     "start": "2026-12-15",
     "end": "2026-12-28",
@@ -14,7 +14,7 @@
   "coverage": {
     "EstateSales.net": {
       "status": "reached",
-      "detail": "Read the public sale sitemap. Checked 30/30 local candidate details.",
+      "detail": "Read the public sale sitemap. Checked 31/31 local candidate details.",
       "candidates": 14,
       "included": 8
     },
@@ -26,9 +26,9 @@
     },
     "Craigslist Austin": {
       "status": "reached",
-      "detail": "7 directory listings discovered; 0 in-window estate listings before radius filtering",
-      "candidates": 0,
-      "included": 0
+      "detail": "8 directory listings discovered; 1 in-window estate listings before radius filtering",
+      "candidates": 1,
+      "included": 1
     },
     "GSALR.com": {
       "status": "partial",
@@ -38,9 +38,9 @@
     }
   },
   "counts": {
-    "candidates": 15,
-    "listings": 8,
-    "sales": 8,
+    "candidates": 16,
+    "listings": 9,
+    "sales": 9,
     "duplicates": 0,
     "outsideRadius": 6,
     "unlocatedListings": 0
@@ -118,6 +118,68 @@
       ],
       "contentsLine": "A tall chest has floral detailing, and a brown sofa and armchair both have extended footrests.",
       "photoRead": true
+    },
+    {
+      "id": "7ab7d77515f9b6d9",
+      "title": "Estate sale (fully furnished Airbnb—beds, chairs, linens, bbq)",
+      "company": null,
+      "streetAddress": "12901 Wire Road, Leander TX 78641 near Off 1431 just west of Anderson Mill",
+      "city": "Leander",
+      "state": "TX",
+      "zip": null,
+      "addressHidden": false,
+      "sessions": [
+        {
+          "date": "2026-12-16",
+          "start": "08:00",
+          "end": "17:00"
+        },
+        {
+          "date": "2026-12-17",
+          "start": "08:00",
+          "end": "17:00"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Craigslist Austin",
+          "url": "https://www.craigslist.org/view/d/leander-estate-sale-fully-furnished/rB4tWgQAi9N8RAE6GU44Um"
+        }
+      ],
+      "categories": [
+        "furniture"
+      ],
+      "photoCount": 13,
+      "photoUrls": [
+        "https://images.craigslist.org/00X0X_8sZWcuNkbX0_0CI0t2_600x450.jpg",
+        "https://images.craigslist.org/00Z0Z_kK1cAclhDIG_0CI0t2_600x450.jpg",
+        "https://images.craigslist.org/00101_inpQK10N5rG_0CI0t2_600x450.jpg",
+        "https://images.craigslist.org/00p0p_gdflBhJWI2c_0CI0t2_600x450.jpg",
+        "https://images.craigslist.org/00U0U_7rROqPFs0aC_0CI0t2_600x450.jpg",
+        "https://images.craigslist.org/00X0X_6EbSr3RJxuU_0CI0t2_600x450.jpg",
+        "https://images.craigslist.org/00Y0Y_lGGWUzMZZNW_0CI0t2_600x450.jpg",
+        "https://images.craigslist.org/00V0V_6M5jP8YAH2i_0CI0t2_600x450.jpg",
+        "https://images.craigslist.org/00u0u_lPr8hjv2p9e_0CI0t2_600x450.jpg",
+        "https://images.craigslist.org/00v0v_aYXhCaFpL8V_0CI0t2_600x450.jpg",
+        "https://images.craigslist.org/00Y0Y_2sLwtGjzhcw_0CI0t2_600x450.jpg",
+        "https://images.craigslist.org/00u0u_iuGeJNruGwJ_0t20CI_600x450.jpg"
+      ],
+      "digRating": "Worth a Look",
+      "ratingReasons": [
+        "13 photos",
+        "tools, furniture and kitchen in the listing"
+      ],
+      "photoKeywords": [
+        "tools",
+        "furniture",
+        "kitchen",
+        "electronics",
+        "rugs"
+      ],
+      "contentsLine": "Tools, furniture, kitchen, electronics and rugs.",
+      "lat": 30.5736134,
+      "lng": -97.8567339,
+      "approximate": true
     },
     {
       "id": "3c7e8b78388ef6ba",
@@ -420,13 +482,21 @@
       "ratingReasons": [
         "74 photos"
       ],
-      "photoKeywords": [
-        "collectibles"
-      ],
-      "contentsLine": "Collectibles.",
       "lat": 30.4500879,
       "lng": -97.9866625,
-      "approximate": true
+      "approximate": true,
+      "photoKeywords": [
+        "Sceptre TV",
+        "Pioneer receiver",
+        "entertainment center",
+        "elephant side table",
+        "dresser",
+        "wall mirror",
+        "stemware",
+        "covered serving bowl"
+      ],
+      "contentsLine": "An entertainment center holds a Sceptre TV, a Pioneer receiver and rows of stemware behind side doors.",
+      "photoRead": true
     },
     {
       "id": "ab18109a9203acaf",
@@ -509,8 +579,11 @@
         "art"
       ],
       "contactPhone": "4077079911",
-      "photoCount": 82,
+      "photoCount": 86,
       "photoUrls": [
+        "https://picturescdn.estatesales.net/5192247/1-1/fb9d33a5-071f-45c0-9f0e-fd2d5999d91c.jpg",
+        "https://picturescdn.estatesales.net/5192247/1-1/87df6714-3b15-4e20-9718-ff9ae01cb2bb.jpg",
+        "https://picturescdn.estatesales.net/5192247/1-1/04cc111f-3ab7-4bbb-93cf-b5b82e63c377.jpg",
         "https://picturescdn.estatesales.net/5192247/1-1/0822dfad-69cd-41ae-89ce-7928ea1c203b.jpg",
         "https://picturescdn.estatesales.net/5192247/1-1/61ce2e95-8158-4ec6-b95d-cb1ff9030fbe.jpg",
         "https://picturescdn.estatesales.net/5192247/1-1/01c3502b-e7ef-45d9-9583-3f04e29a9db2.jpg",
@@ -519,27 +592,26 @@
         "https://picturescdn.estatesales.net/5192247/1-1/c7e533bc-1f2b-4975-b1f3-11524dcb361a.jpg",
         "https://picturescdn.estatesales.net/5192247/1-1/c5d7b1d9-f791-4c34-bd92-74762d139d97.jpg",
         "https://picturescdn.estatesales.net/5192247/1-1/e1234635-3d94-474e-9b6a-25a635018c9d.jpg",
-        "https://picturescdn.estatesales.net/5192247/1-1/a46cf508-b720-4cf7-877f-d503c41dcf99.jpg",
-        "https://picturescdn.estatesales.net/5192247/1-1/748c274c-cdf4-4796-8937-ed85239b9e19.jpg",
-        "https://picturescdn.estatesales.net/5192247/1-1/2e0f5892-f1e8-49ff-a808-f66dd2d87536.jpg",
-        "https://picturescdn.estatesales.net/5192247/1-1/d200f484-2984-40d1-9a6a-1faecf29f42e.jpg"
+        "https://picturescdn.estatesales.net/5192247/1-1/a46cf508-b720-4cf7-877f-d503c41dcf99.jpg"
       ],
       "digRating": "Worth a Look",
       "ratingReasons": [
-        "82 photos",
+        "86 photos",
         "furniture, vehicles and art in the listing"
       ],
-      "photoKeywords": [
-        "furniture",
-        "vehicles",
-        "art",
-        "antiques",
-        "mirrors"
-      ],
-      "contentsLine": "Furniture, vehicles, art, antiques and mirrors.",
       "lat": 30.390891,
       "lng": -97.8374552,
-      "approximate": false
+      "approximate": false,
+      "photoKeywords": [
+        "sideboard",
+        "framed still life",
+        "ornate mirrors",
+        "console table",
+        "upholstered chairs",
+        "decorative sphere"
+      ],
+      "contentsLine": "A four-door sideboard stands below a framed fruit still life. Ornate mirrors rise behind upholstered chairs.",
+      "photoRead": true
     }
   ]
 }

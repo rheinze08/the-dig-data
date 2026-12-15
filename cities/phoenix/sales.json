@@ -1,6 +1,6 @@
 {
   "asOf": "2026-12-15",
-  "collectedAt": "2026-12-15T08:14:52.995Z",
+  "collectedAt": "2026-12-15T16:24:53.811Z",
   "window": {
     "start": "2026-12-15",
     "end": "2026-12-28",
@@ -14,19 +14,19 @@
   "coverage": {
     "EstateSales.net": {
       "status": "reached",
-      "detail": "Read the public sale sitemap. Checked 60/60 local candidate details.",
-      "candidates": 24,
-      "included": 23
+      "detail": "Read the public sale sitemap. Checked 63/63 local candidate details.",
+      "candidates": 26,
+      "included": 25
     },
     "EstateSales.org": {
       "status": "reached",
-      "detail": "Read 22 Phoenix directory cards over 2 pages. Checked 8/8 in-person local candidate details.",
-      "candidates": 4,
-      "included": 3
+      "detail": "Read 24 Phoenix directory cards over 2 pages. Checked 9/9 in-person local candidate details.",
+      "candidates": 5,
+      "included": 4
     },
     "Craigslist Phoenix": {
       "status": "reached",
-      "detail": "11 directory listings discovered; 2 in-window estate listings before radius filtering",
+      "detail": "12 directory listings discovered; 2 in-window estate listings before radius filtering",
       "candidates": 2,
       "included": 1
     },
@@ -38,10 +38,10 @@
     }
   },
   "counts": {
-    "candidates": 30,
-    "listings": 27,
-    "sales": 24,
-    "duplicates": 3,
+    "candidates": 33,
+    "listings": 30,
+    "sales": 26,
+    "duplicates": 4,
     "outsideRadius": 2,
     "unlocatedListings": 0
   },
@@ -115,6 +115,81 @@
       ],
       "contentsLine": "Boxes of colorful ornaments sit below a table of Christmas decorations. Other photos show framed art and an RC truck.",
       "photoRead": true
+    },
+    {
+      "id": "184d2ec32c1203e0",
+      "title": "Ginger Estate Sale by JANET",
+      "company": "Ginger's Estate Sales By Janet",
+      "streetAddress": "22605 N Viva Drive",
+      "city": "Sun City West",
+      "state": "AZ",
+      "zip": "85375",
+      "addressHidden": false,
+      "sessions": [
+        {
+          "date": "2026-12-16",
+          "start": "08:00",
+          "end": "13:30"
+        },
+        {
+          "date": "2026-12-17",
+          "start": "08:00",
+          "end": "13:30"
+        },
+        {
+          "date": "2026-12-18",
+          "start": "08:00",
+          "end": "13:00"
+        },
+        {
+          "date": "2026-12-19",
+          "start": "08:00",
+          "end": "13:30"
+        }
+      ],
+      "sources": [
+        {
+          "name": "EstateSales.net",
+          "url": "https://www.estatesales.net/AZ/Sun-City-West/85375/5192817"
+        }
+      ],
+      "categories": [],
+      "contactPhone": "(623) 670-4432",
+      "contactUrl": "https://www.estatesales.net/companies/AZ/Surprise/85374/142181",
+      "photoCount": 83,
+      "photoUrls": [
+        "https://picturescdn.estatesales.net/5192817/1-1/a4c22b8e-cfbe-4bc9-9473-3f819badd4e6.jpg",
+        "https://picturescdn.estatesales.net/5192817/1-1/5305e32f-03d8-425f-9e24-12bd2346ffac.jpg",
+        "https://picturescdn.estatesales.net/5192817/1-1/85c56e96-283e-46af-98cf-33f600d4685c.jpg",
+        "https://picturescdn.estatesales.net/5192817/1-1/ed706d2a-2b9d-4255-85a4-985757f22512.jpg",
+        "https://picturescdn.estatesales.net/5192817/1-1/29bd40aa-491e-4bac-a36a-041eeaebbfc7.jpg",
+        "https://picturescdn.estatesales.net/5192817/1-1/8108d135-1bc2-44e2-a0a6-84896789f819.jpg",
+        "https://picturescdn.estatesales.net/5192817/1-1/544bbda9-055e-40f6-ab31-a8b427f9d5dd.jpg",
+        "https://picturescdn.estatesales.net/5192817/1-1/831a1a6f-87ca-443a-a403-542ab4182a5d.jpg",
+        "https://picturescdn.estatesales.net/5192817/1-1/438375fe-7b54-4303-9c05-0c51ef647a77.jpg",
+        "https://picturescdn.estatesales.net/5192817/1-1/eafe1c37-1445-46df-a24a-5cd133852250.jpg",
+        "https://picturescdn.estatesales.net/5192817/1-1/7b59145d-f696-400a-ba55-85452902fd8b.jpg",
+        "https://picturescdn.estatesales.net/5192817/1-1/d6290165-94d0-4923-9dd2-693f9ba831c6.jpg"
+      ],
+      "digRating": "Worth a Look",
+      "ratingReasons": [
+        "83 photos",
+        "tools, furniture and collectibles in the listing",
+        "runs 4 days"
+      ],
+      "photoKeywords": [
+        "tools",
+        "furniture",
+        "collectibles",
+        "kitchen",
+        "china",
+        "lamps",
+        "christmas decor"
+      ],
+      "contentsLine": "Tools, furniture, collectibles, kitchen and china.",
+      "lat": 33.6896905,
+      "lng": -112.3705236,
+      "approximate": false
     },
     {
       "id": "1ef989d603e39a95",
@@ -234,17 +309,16 @@
         "117 photos",
         "furniture, collectibles and kitchen in the listing"
       ],
-      "photoKeywords": [
-        "furniture",
-        "collectibles",
-        "kitchen",
-        "books",
-        "christmas decor"
-      ],
-      "contentsLine": "Furniture, collectibles, kitchen, books and christmas decor.",
       "lat": 33.6709975,
       "lng": -112.3552134,
-      "approximate": true
+      "approximate": true,
+      "photoKeywords": [
+        "cushioned armchairs",
+        "console table",
+        "framed art"
+      ],
+      "contentsLine": "Two white cushioned armchairs flank a curved-leg console table holding three framed pictures.",
+      "photoRead": true
     },
     {
       "id": "3a5e7c5a3cbdc453",
@@ -281,7 +355,7 @@
       "categories": [],
       "contactPhone": "(623) 213-4856",
       "contactUrl": "http://allunderthesunestates.com/",
-      "photoCount": 359,
+      "photoCount": 358,
       "photoUrls": [
         "https://picturescdn.estatesales.net/5189643/1-1/3f75bcd2-9c16-46b5-b693-829680ba1dca.jpg",
         "https://picturescdn.estatesales.net/5189643/1-1/d20612d8-e7d7-46c0-99cb-c1c72d141fea.jpg",
@@ -298,7 +372,7 @@
       ],
       "digRating": "Deep Dig",
       "ratingReasons": [
-        "359 photos",
+        "358 photos",
         "tools, furniture and jewelry in the listing",
         "runs 3 days"
       ],
@@ -366,6 +440,88 @@
       "lat": 33.5978768,
       "lng": -112.1222953,
       "approximate": true
+    },
+    {
+      "id": "3bbb7f697b0edcee",
+      "title": "3 STORY HOME FULL OF COLLECTABLES PLUS HUGE GARAGE OF TOOLS IN FOUNTAIN HILLS!",
+      "company": "Trinity Sales Of Az",
+      "streetAddress": null,
+      "city": "Fountain Hills",
+      "state": "AZ",
+      "zip": "85268",
+      "addressHidden": true,
+      "sessions": [
+        {
+          "date": "2026-12-17",
+          "start": "08:00",
+          "end": "11:30"
+        },
+        {
+          "date": "2026-12-18",
+          "start": "08:00",
+          "end": "11:30"
+        },
+        {
+          "date": "2026-12-19",
+          "start": "08:00",
+          "end": "11:30"
+        }
+      ],
+      "sources": [
+        {
+          "name": "EstateSales.org",
+          "url": "https://estatesales.org/estate-sales/az/fountain-hills-/85268/3-story-home-full-of-2478430"
+        },
+        {
+          "name": "EstateSales.net",
+          "url": "https://www.estatesales.net/AZ/Fountain-Hills/85268/5192967"
+        }
+      ],
+      "categories": [
+        "tools",
+        "collectibles"
+      ],
+      "contactPhone": "(480) 604-9546",
+      "contactUrl": "https://trinityaz.net",
+      "photoCount": 157,
+      "photoUrls": [
+        "https://picturescdn.estatesales.net/5192967/1-1/8bafe126-577a-46c0-88f2-b46ba3ef430a.jpg",
+        "https://picturescdn.estatesales.net/5192967/1-1/b4390913-8a0f-405d-a8a1-eae41d68b77d.jpg",
+        "https://picturescdn.estatesales.net/5192967/1-1/70b0f1e1-474e-41ad-b33c-0bc924d72dad.jpg",
+        "https://picturescdn.estatesales.net/5192967/1-1/a83f2868-58d0-4f8a-a847-1bb6e92d3b65.jpg",
+        "https://picturescdn.estatesales.net/5192967/1-1/b4694b41-01b3-4f92-ba6a-c4215d232736.jpg",
+        "https://picturescdn.estatesales.net/5192967/1-1/e7803483-8366-4deb-9b8d-2026f1799121.jpg",
+        "https://picturescdn.estatesales.net/5192967/1-1/292528c8-57d5-4419-a0e6-7f2d759ade91.jpg",
+        "https://picturescdn.estatesales.net/5192967/1-1/e6b6dfe1-2ecc-4767-ae50-3dadedd8b2aa.jpg",
+        "https://picturescdn.estatesales.net/5192967/1-1/5ce31ed3-8f13-4969-ba69-cbd7af8b8b62.jpg",
+        "https://picturescdn.estatesales.net/5192967/1-1/d577fcbb-1024-4d37-8c05-7ae536a5b4de.jpg",
+        "https://picturescdn.estatesales.net/5192967/1-1/d321d83e-399f-48d3-a2b8-971e6d88d797.jpg",
+        "https://picturescdn.estatesales.net/5192967/1-1/4b2bd772-d3a5-42a1-a161-812c7a024ab1.jpg"
+      ],
+      "digRating": "Deep Dig",
+      "ratingReasons": [
+        "157 photos",
+        "tools, furniture and collectibles in the listing",
+        "runs 3 days"
+      ],
+      "photoKeywords": [
+        "tools",
+        "furniture",
+        "collectibles",
+        "kitchen",
+        "electronics",
+        "china",
+        "antiques",
+        "mid-century",
+        "christmas decor"
+      ],
+      "contentsLine": "Tools, furniture, collectibles, kitchen and electronics.",
+      "lat": 33.5836697,
+      "lng": -111.7327338,
+      "approximate": true,
+      "aliases": [
+        "1c0ac101409f09f3"
+      ]
     },
     {
       "id": "83d52ee15cf3d7ad",
@@ -545,7 +701,7 @@
       "categories": [],
       "contactPhone": "6232622870",
       "contactUrl": "http://www.morinestates.com",
-      "photoCount": 58,
+      "photoCount": 83,
       "photoUrls": [
         "https://picturescdn.estatesales.net/5191329/1-1/9d888a3f-87b9-457d-b83d-13134f9d4d8c.jpg",
         "https://picturescdn.estatesales.net/5191329/1-1/24039636-a72e-40d9-a7db-ef4f0af7808d.jpg",
@@ -562,7 +718,7 @@
       ],
       "digRating": "Worth a Look",
       "ratingReasons": [
-        "58 photos",
+        "83 photos",
         "furniture, jewelry and collectibles in the listing"
       ],
       "lat": 33.6709975,
@@ -743,18 +899,21 @@
         "furniture, jewelry and kitchen in the listing",
         "runs 3 days"
       ],
-      "photoKeywords": [
-        "furniture",
-        "jewelry",
-        "kitchen",
-        "electronics",
-        "toys & games",
-        "christmas decor"
-      ],
-      "contentsLine": "Furniture, jewelry, kitchen, electronics and toys & games.",
       "lat": 33.662917,
       "lng": -112.2783082,
-      "approximate": false
+      "approximate": false,
+      "photoKeywords": [
+        "chest freezer",
+        "wristwatches",
+        "beaded necklaces",
+        "bracelets",
+        "pendants",
+        "computer desk",
+        "monitor",
+        "printer"
+      ],
+      "contentsLine": "A white chest freezer, wristwatches, beaded necklaces and a desk with a hutch, monitor and printer.",
+      "photoRead": true
     },
     {
       "id": "205ff0074795c62a",
@@ -948,22 +1107,18 @@
         "196 photos",
         "furniture, collectibles and kitchen in the listing"
       ],
-      "photoKeywords": [
-        "furniture",
-        "collectibles",
-        "kitchen",
-        "books",
-        "art",
-        "electronics",
-        "toys & games",
-        "lamps",
-        "dolls",
-        "christmas decor"
-      ],
-      "contentsLine": "Furniture, collectibles, kitchen, books and art.",
       "lat": 33.6298781,
       "lng": -112.1317311,
-      "approximate": true
+      "approximate": true,
+      "photoKeywords": [
+        "rolled-arm sofa",
+        "throw pillows",
+        "end tables",
+        "console table",
+        "picture frames"
+      ],
+      "contentsLine": "A blue and white patterned sofa sits between two end tables, with a two-drawer console table behind it.",
+      "photoRead": true
     },
     {
       "id": "fcab5abd81940871",
@@ -999,11 +1154,10 @@
       ],
       "categories": [],
       "contactPhone": "4807764466",
-      "photoCount": 46,
+      "photoCount": 41,
       "photoUrls": [
         "https://picturescdn.estatesales.net/5183952/1-1/b19a39ef-80ab-4f78-a922-b67d502f5b65.jpg",
         "https://picturescdn.estatesales.net/5183952/1-1/6bb29ebd-c7c9-4ac5-b5a5-0da853b37d58.jpg",
-        "https://picturescdn.estatesales.net/5183952/1-1/cb365a9d-b2da-441b-84a3-a8939b1e80cd.jpg",
         "https://picturescdn.estatesales.net/5183952/1-1/dfb9aafc-91bd-4132-a7a7-08b305182f41.jpg",
         "https://picturescdn.estatesales.net/5183952/1-1/37486e88-6f84-477d-8466-7106a413ef2a.jpg",
         "https://picturescdn.estatesales.net/5183952/1-1/8b9f7f9e-9b1f-425c-8386-12bd8b3c986c.jpg",
@@ -1012,11 +1166,12 @@
         "https://picturescdn.estatesales.net/5183952/1-1/5be8599f-ed76-4cf9-8747-671838b3d52a.jpg",
         "https://picturescdn.estatesales.net/5183952/1-1/0a595bcb-2c3d-4d9b-be52-21d0d625b817.jpg",
         "https://picturescdn.estatesales.net/5183952/1-1/693f0d91-65b4-4f04-828f-d1735a022dfc.jpg",
-        "https://picturescdn.estatesales.net/5183952/1-1/a644a59e-2b6b-4cfc-b69f-d96af337e93f.jpg"
+        "https://picturescdn.estatesales.net/5183952/1-1/a644a59e-2b6b-4cfc-b69f-d96af337e93f.jpg",
+        "https://picturescdn.estatesales.net/5183952/1-1/474fef3d-c75c-493f-acf8-b2f27a0a68eb.jpg"
       ],
       "digRating": "Worth a Look",
       "ratingReasons": [
-        "46 photos",
+        "41 photos",
         "furniture, jewelry and collectibles in the listing",
         "runs 3 days"
       ],
@@ -1035,74 +1190,6 @@
       ],
       "contentsLine": "A live-edge coffee table sits between two armchairs in front of a sofa with geometric pillows.",
       "photoRead": true
-    },
-    {
-      "id": "4fcd6d514ec8745e",
-      "title": "Beautiful Scottsdale Estate Sale - Loaded with Furniture, Decor, Kitchen, Garage, Patio & Much More!",
-      "company": "Full House Estate Sales",
-      "streetAddress": null,
-      "city": "Scottsdale",
-      "state": "AZ",
-      "zip": "85254",
-      "addressHidden": true,
-      "sessions": [
-        {
-          "date": "2026-12-18",
-          "start": "08:00",
-          "end": "14:00"
-        },
-        {
-          "date": "2026-12-19",
-          "start": "08:00",
-          "end": "14:00"
-        }
-      ],
-      "sources": [
-        {
-          "name": "EstateSales.net",
-          "url": "https://www.estatesales.net/AZ/Scottsdale/85254/5163165"
-        }
-      ],
-      "categories": [
-        "furniture",
-        "kitchen"
-      ],
-      "contactPhone": "(623) 628-4987",
-      "contactUrl": "http://www.fullhouseestatesales.net",
-      "photoCount": 164,
-      "photoUrls": [
-        "https://picturescdn.estatesales.net/5163165/1-1/3c7b3173-771d-4985-935f-955cc57c725e.jpg",
-        "https://picturescdn.estatesales.net/5163165/1-1/3225f687-71b9-4044-b6c2-22961f1b13aa.jpg",
-        "https://picturescdn.estatesales.net/5163165/1-1/a5a05e14-bdbe-4cd7-9c01-cf629900757a.jpg",
-        "https://picturescdn.estatesales.net/5163165/1-1/30ef4f78-2f2d-40fb-926d-b726f0d1f187.jpg",
-        "https://picturescdn.estatesales.net/5163165/1-1/bd6e1f71-4c14-4206-8ca8-698b2960ba0a.jpg",
-        "https://picturescdn.estatesales.net/5163165/1-1/b3ffdf81-fffc-44be-b08e-48e1a75b9d9f.jpg",
-        "https://picturescdn.estatesales.net/5163165/1-1/ebf8aa36-7c5f-4082-9b97-3a31870696f5.jpg",
-        "https://picturescdn.estatesales.net/5163165/1-1/eb0014cc-9ac7-4684-a633-e462ee2c9fd7.jpg",
-        "https://picturescdn.estatesales.net/5163165/1-1/26722678-46c4-4cc4-99af-569111069844.jpg",
-        "https://picturescdn.estatesales.net/5163165/1-1/93729ea9-99d0-4794-8816-9081fe019de8.jpg",
-        "https://picturescdn.estatesales.net/5163165/1-1/841d00e8-0f10-42e0-9a56-7301d67df83b.jpg",
-        "https://picturescdn.estatesales.net/5163165/1-1/944a826f-8882-4754-9965-b38a1cb27eab.jpg"
-      ],
-      "digRating": "Worth a Look",
-      "ratingReasons": [
-        "164 photos",
-        "furniture, vinyl & records and jewelry in the listing"
-      ],
-      "photoKeywords": [
-        "furniture",
-        "vinyl & records",
-        "jewelry",
-        "collectibles",
-        "kitchen",
-        "books",
-        "antiques",
-        "pianos"
-      ],
-      "contentsLine": "Furniture, vinyl & records, jewelry, collectibles and kitchen.",
-      "lat": 33.6190495,
-      "lng": -111.9551044,
-      "approximate": true
     },
     {
       "id": "6961b15757299cb2",
@@ -1236,6 +1323,77 @@
       "photoRead": true
     },
     {
+      "id": "4fcd6d514ec8745e",
+      "title": "Scottsdale Estate Sale - Furniture, Collectibles, Antiques, MCM, Decor, Kitchen, Garage & Much More!",
+      "company": "Full House Estate Sales",
+      "streetAddress": null,
+      "city": "Scottsdale",
+      "state": "AZ",
+      "zip": "85254",
+      "addressHidden": true,
+      "sessions": [
+        {
+          "date": "2026-12-18",
+          "start": "08:00",
+          "end": "14:00"
+        },
+        {
+          "date": "2026-12-19",
+          "start": "08:00",
+          "end": "14:00"
+        }
+      ],
+      "sources": [
+        {
+          "name": "EstateSales.net",
+          "url": "https://www.estatesales.net/AZ/Scottsdale/85254/5163165"
+        }
+      ],
+      "categories": [
+        "furniture",
+        "collectibles",
+        "kitchen"
+      ],
+      "contactPhone": "(623) 628-4987",
+      "contactUrl": "http://www.fullhouseestatesales.net",
+      "photoCount": 164,
+      "photoUrls": [
+        "https://picturescdn.estatesales.net/5163165/1-1/3c7b3173-771d-4985-935f-955cc57c725e.jpg",
+        "https://picturescdn.estatesales.net/5163165/1-1/3225f687-71b9-4044-b6c2-22961f1b13aa.jpg",
+        "https://picturescdn.estatesales.net/5163165/1-1/a5a05e14-bdbe-4cd7-9c01-cf629900757a.jpg",
+        "https://picturescdn.estatesales.net/5163165/1-1/30ef4f78-2f2d-40fb-926d-b726f0d1f187.jpg",
+        "https://picturescdn.estatesales.net/5163165/1-1/bd6e1f71-4c14-4206-8ca8-698b2960ba0a.jpg",
+        "https://picturescdn.estatesales.net/5163165/1-1/b3ffdf81-fffc-44be-b08e-48e1a75b9d9f.jpg",
+        "https://picturescdn.estatesales.net/5163165/1-1/ebf8aa36-7c5f-4082-9b97-3a31870696f5.jpg",
+        "https://picturescdn.estatesales.net/5163165/1-1/eb0014cc-9ac7-4684-a633-e462ee2c9fd7.jpg",
+        "https://picturescdn.estatesales.net/5163165/1-1/26722678-46c4-4cc4-99af-569111069844.jpg",
+        "https://picturescdn.estatesales.net/5163165/1-1/93729ea9-99d0-4794-8816-9081fe019de8.jpg",
+        "https://picturescdn.estatesales.net/5163165/1-1/841d00e8-0f10-42e0-9a56-7301d67df83b.jpg",
+        "https://picturescdn.estatesales.net/5163165/1-1/944a826f-8882-4754-9965-b38a1cb27eab.jpg"
+      ],
+      "digRating": "Worth a Look",
+      "ratingReasons": [
+        "164 photos",
+        "furniture, vinyl & records and jewelry in the listing"
+      ],
+      "photoKeywords": [
+        "furniture",
+        "vinyl & records",
+        "jewelry",
+        "collectibles",
+        "kitchen",
+        "clothing",
+        "books",
+        "electronics",
+        "china",
+        "antiques"
+      ],
+      "contentsLine": "Furniture, vinyl & records, jewelry, collectibles and kitchen.",
+      "lat": 33.6190495,
+      "lng": -111.9551044,
+      "approximate": true
+    },
+    {
       "id": "a64148d196e0cd25",
       "title": "Unique Finds, Christmas Treasures & Gifts Galore – Scottsdale Estate Sale by Radiant Estate Sales",
       "company": "Radiant Estate Sales",
@@ -1285,22 +1443,20 @@
         "369 photos",
         "tools, furniture and kitchen in the listing"
       ],
-      "photoKeywords": [
-        "tools",
-        "furniture",
-        "kitchen",
-        "clothing",
-        "books",
-        "art",
-        "electronics",
-        "antiques",
-        "lamps",
-        "christmas decor"
-      ],
-      "contentsLine": "Tools, furniture, kitchen, clothing and books.",
       "lat": 33.5244116,
       "lng": -111.9000702,
-      "approximate": true
+      "approximate": true,
+      "photoKeywords": [
+        "console table",
+        "patchwork pouf",
+        "runner rug",
+        "backgammon board",
+        "decorative chests",
+        "table lamps",
+        "abstract wall art"
+      ],
+      "contentsLine": "A patchwork pouf sits under a console table by a red geometric runner. An open backgammon board rests on a chest.",
+      "photoRead": true
     },
     {
       "id": "caa5f861a009d9d4",
@@ -1545,17 +1701,21 @@
         "429 photos",
         "furniture, kitchen and clothing in the listing"
       ],
-      "photoKeywords": [
-        "furniture",
-        "kitchen",
-        "clothing",
-        "art",
-        "lamps"
-      ],
-      "contentsLine": "Furniture, kitchen, clothing, art and lamps.",
       "lat": 33.483369,
       "lng": -112.3940798,
-      "approximate": true
+      "approximate": true,
+      "photoKeywords": [
+        "dining table",
+        "upholstered chairs",
+        "framed portraits",
+        "feather wall hanging",
+        "drum",
+        "dolls",
+        "table lamps",
+        "display shelves"
+      ],
+      "contentsLine": "A dining table is set with red plates. Other photos show framed portraits, a feather wall hanging and a laced drum.",
+      "photoRead": true
     },
     {
       "id": "f2880beee37d16e6",
@@ -1607,22 +1767,20 @@
         "160 photos",
         "tools, furniture and vinyl & records in the listing"
       ],
-      "photoKeywords": [
-        "tools",
-        "furniture",
-        "vinyl & records",
-        "jewelry",
-        "collectibles",
-        "kitchen",
-        "clothing",
-        "books",
-        "art",
-        "electronics"
-      ],
-      "contentsLine": "Tools, furniture, vinyl & records, jewelry and collectibles.",
       "lat": 33.3255635,
       "lng": -111.875376,
-      "approximate": true
+      "approximate": true,
+      "photoKeywords": [
+        "floral casserole dishes",
+        "mixing bowl",
+        "table lamp",
+        "drum shade",
+        "patterned armchair",
+        "footstool",
+        "cat artwork"
+      ],
+      "contentsLine": "A patterned armchair has a matching footstool. A lamp with a wavy drum shade and a cat picture are also shown.",
+      "photoRead": true
     }
   ]
 }
