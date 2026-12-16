@@ -1,4 +1,9 @@
 {
+  "city:allen": {
+    "lat": 33.1031744,
+    "lng": -96.6705503,
+    "basis": "OpenStreetMap Nominatim"
+  },
   "city:arlington": {
     "lat": 32.7355816,
     "lng": -97.1071186,
@@ -65,6 +70,9 @@
   "nominatim:street:102 cumberland dr:75154": {
     "retryAfter": 1797002342028
   },
+  "nominatim:street:1049 creek hollow ln:76131": {
+    "retryAfter": 1798001826589
+  },
   "nominatim:street:107 kay ln:76114": {
     "retryAfter": 1796583697842
   },
@@ -109,6 +117,9 @@
   },
   "nominatim:street:1301 custer rd unit 706 directly behind the tee time bar:75075": {
     "retryAfter": 1795888482234
+  },
+  "nominatim:street:1301 custer unit 706 directly behind the tee time bar plano:75075": {
+    "retryAfter": 1798001825728
   },
   "nominatim:street:1301 custer unit 706 directly behind the tee time bar:75075": {
     "retryAfter": 1797372817932
@@ -289,6 +300,9 @@
   },
   "nominatim:street:8116 salado springs:75025": {
     "retryAfter": 1795828561005
+  },
+  "nominatim:street:812 clearlake dr allen tx 75002 near ridgemont:allen": {
+    "retryAfter": 1798001827891
   },
   "nominatim:street:8213 silver creek rd:76108": {
     "retryAfter": 1795828580924
@@ -495,6 +509,11 @@
     "basis": "Public listing map: EstateSales.net"
   },
   "street:1301 custer rd unit 706 directly behind the tee time bar:75075": {
+    "lat": 33.018423,
+    "lng": -96.735494,
+    "basis": "Public listing map: EstateSales.net"
+  },
+  "street:1301 custer unit 706 directly behind the tee time bar plano:75075": {
     "lat": 33.018423,
     "lng": -96.735494,
     "basis": "Public listing map: EstateSales.net"
@@ -2207,6 +2226,11 @@
   "zip:76179": {
     "lat": 32.8651367,
     "lng": -97.4128225,
+    "basis": "OpenStreetMap Nominatim"
+  },
+  "zip:76180": {
+    "lat": 32.8461381,
+    "lng": -97.2213078,
     "basis": "OpenStreetMap Nominatim"
   },
   "zip:76207": {
