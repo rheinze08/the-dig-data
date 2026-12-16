@@ -1,6 +1,6 @@
 {
   "asOf": "2026-12-16",
-  "collectedAt": "2026-12-16T16:24:55.633Z",
+  "collectedAt": "2026-12-16T20:10:38.341Z",
   "window": {
     "start": "2026-12-16",
     "end": "2026-12-29",
@@ -14,9 +14,9 @@
   "coverage": {
     "EstateSales.net": {
       "status": "reached",
-      "detail": "Read the public sale sitemap. Checked 44/44 local candidate details.",
-      "candidates": 26,
-      "included": 20
+      "detail": "Read the public sale sitemap. Checked 46/46 local candidate details.",
+      "candidates": 28,
+      "included": 22
     },
     "EstateSales.org": {
       "status": "reached",
@@ -26,7 +26,7 @@
     },
     "Craigslist San Antonio": {
       "status": "reached",
-      "detail": "11 directory listings discovered; 1 in-window estate listings before radius filtering",
+      "detail": "12 directory listings discovered; 1 in-window estate listings before radius filtering",
       "candidates": 1,
       "included": 0
     },
@@ -38,17 +38,15 @@
     }
   },
   "counts": {
-    "candidates": 28,
-    "listings": 20,
-    "sales": 20,
+    "candidates": 30,
+    "listings": 22,
+    "sales": 22,
     "duplicates": 0,
     "outsideRadius": 7,
     "unlocatedListings": 0
   },
   "unlocated": [],
-  "geocodingNotes": [
-    "Nominatim: The operation was aborted due to timeout"
-  ],
+  "geocodingNotes": [],
   "sales": [
     {
       "id": "c0420bbe0c6f9d01",
@@ -113,6 +111,83 @@
       "photoKeywords": [],
       "lat": 29.443835,
       "lng": -98.508732,
+      "approximate": false
+    },
+    {
+      "id": "d407a9a93e1458cb",
+      "title": "Stone Oak Moving Sale | Antiques, Vintage & Unique Finds",
+      "company": "Yardsale Management",
+      "streetAddress": "10 Impala Way, San Antonio, TX 78258",
+      "city": "San Antonio",
+      "state": "TX",
+      "zip": "78258",
+      "addressHidden": false,
+      "sessions": [
+        {
+          "date": "2026-12-17",
+          "start": "08:00",
+          "end": "17:00"
+        },
+        {
+          "date": "2026-12-18",
+          "start": "08:00",
+          "end": "17:00"
+        },
+        {
+          "date": "2026-12-19",
+          "start": "08:00",
+          "end": "17:00"
+        },
+        {
+          "date": "2026-12-20",
+          "start": "08:00",
+          "end": "17:00"
+        }
+      ],
+      "sources": [
+        {
+          "name": "EstateSales.net",
+          "url": "https://www.estatesales.net/TX/San-Antonio/78258/5193978"
+        }
+      ],
+      "categories": [],
+      "contactUrl": "https://www.estatesales.net/companies/TX/San-Antonio/78239/177152",
+      "photoCount": 54,
+      "photoUrls": [
+        "https://picturescdn.estatesales.net/5193978/1-1/9aced02e-1be4-4be3-97b8-eb027f96d154.jpg",
+        "https://picturescdn.estatesales.net/5193978/1-1/e52d8a4d-b770-4816-a78a-1209a822b0fe.jpg",
+        "https://picturescdn.estatesales.net/5193978/1-1/66892c9f-45d8-4bdc-b389-d2df9f1aa8c8.jpg",
+        "https://picturescdn.estatesales.net/5193978/1-1/5f895e90-075f-4b30-bdfa-025c16c1350f.jpg",
+        "https://picturescdn.estatesales.net/5193978/1-1/e656bef9-f642-43cc-9310-05c2dd2ac5e5.jpg",
+        "https://picturescdn.estatesales.net/5193978/1-1/44c2cb09-354a-4410-8c3b-e898f54997b0.jpg",
+        "https://picturescdn.estatesales.net/5193978/1-1/e2293638-95ff-420a-bc54-7f673043af14.jpg",
+        "https://picturescdn.estatesales.net/5193978/1-1/09bd5d09-41e2-4337-bb51-14b21fb18803.jpg",
+        "https://picturescdn.estatesales.net/5193978/1-1/ace61395-0086-4954-89af-278f5f24a865.jpg",
+        "https://picturescdn.estatesales.net/5193978/1-1/2f3994e5-e6f6-4889-a362-c8ab48ddd3c9.jpg",
+        "https://picturescdn.estatesales.net/5193978/1-1/a373b8c3-af33-45b3-8f2b-0d35c9f2dee4.jpg",
+        "https://picturescdn.estatesales.net/5193978/1-1/75ef6a2f-5396-4780-9f8f-dd413faf230d.jpg"
+      ],
+      "digRating": "Worth a Look",
+      "ratingReasons": [
+        "54 photos",
+        "tools, furniture and jewelry in the listing",
+        "runs 4 days"
+      ],
+      "photoKeywords": [
+        "tools",
+        "furniture",
+        "jewelry",
+        "collectibles",
+        "kitchen",
+        "clothing",
+        "books",
+        "electronics",
+        "toys & games",
+        "antiques"
+      ],
+      "contentsLine": "Tools, furniture, jewelry, collectibles and kitchen.",
+      "lat": 29.659666,
+      "lng": -98.48991,
       "approximate": false
     },
     {
@@ -543,6 +618,78 @@
       "photoRead": true
     },
     {
+      "id": "5f6c281662bcc958",
+      "title": "COOL CHRISTMAS SALE",
+      "company": "Riklin Estate Services LLC.",
+      "streetAddress": "315 W. HATHAWAY",
+      "city": "San Antonio",
+      "state": "TX",
+      "zip": "78209",
+      "addressHidden": false,
+      "sessions": [
+        {
+          "date": "2026-12-18",
+          "start": "08:00",
+          "end": "15:00"
+        },
+        {
+          "date": "2026-12-19",
+          "start": "08:00",
+          "end": "15:00"
+        },
+        {
+          "date": "2026-12-20",
+          "start": "08:00",
+          "end": null
+        }
+      ],
+      "sources": [
+        {
+          "name": "EstateSales.net",
+          "url": "https://www.estatesales.net/TX/San-Antonio/78209/5194053"
+        }
+      ],
+      "categories": [],
+      "contactUrl": "https://www.riklinestateservices.com/",
+      "photoCount": 54,
+      "photoUrls": [
+        "https://picturescdn.estatesales.net/5194053/1-1/f4d484f1-2004-4fa2-9055-178351ef3eed.jpg",
+        "https://picturescdn.estatesales.net/5194053/1-1/f3a54bc6-1039-4f86-a574-ffd0ef7351c0.jpg",
+        "https://picturescdn.estatesales.net/5194053/1-1/062be7d0-0142-4212-a914-96273ba2dd99.jpg",
+        "https://picturescdn.estatesales.net/5194053/1-1/f6ff97ae-af9c-4a32-87dd-8fabd7e5a65d.jpg",
+        "https://picturescdn.estatesales.net/5194053/1-1/cba496f4-f001-4021-96cf-b234637bec90.jpg",
+        "https://picturescdn.estatesales.net/5194053/1-1/7a2b6fc3-faa0-4271-adc6-b95a7efe6eab.jpg",
+        "https://picturescdn.estatesales.net/5194053/1-1/f0d05384-8d76-4ee1-83b9-dac168ffee94.jpg",
+        "https://picturescdn.estatesales.net/5194053/1-1/8bfe7366-80cf-40d3-aa07-ac4f39a248a2.jpg",
+        "https://picturescdn.estatesales.net/5194053/1-1/0567b4ea-c6cc-40c9-b745-45ac858881bc.jpg",
+        "https://picturescdn.estatesales.net/5194053/1-1/1a5475dc-9a68-49fa-9264-f06b7eeed2af.jpg",
+        "https://picturescdn.estatesales.net/5194053/1-1/9bc42fd6-206d-43fd-ba4b-eec7643244ea.jpg",
+        "https://picturescdn.estatesales.net/5194053/1-1/4c3ba1a4-6a09-48a2-b5d8-657845c8705f.jpg"
+      ],
+      "digRating": "Worth a Look",
+      "ratingReasons": [
+        "54 photos",
+        "furniture, jewelry and collectibles in the listing",
+        "runs 3 days"
+      ],
+      "photoKeywords": [
+        "furniture",
+        "jewelry",
+        "collectibles",
+        "kitchen",
+        "clothing",
+        "art",
+        "toys & games",
+        "china",
+        "crystal",
+        "mid-century"
+      ],
+      "contentsLine": "Furniture, jewelry, collectibles, kitchen and clothing.",
+      "lat": 29.467009,
+      "lng": -98.446844,
+      "approximate": false
+    },
+    {
       "id": "cf7aae66ba3515ad",
       "title": "Boerne",
       "company": "Southern Charm Estate Sales",
@@ -641,24 +788,24 @@
       "categories": [],
       "contactPhone": "(210) 350-4309",
       "contactUrl": "https://estatesalesbyKandD.com",
-      "photoCount": 156,
+      "photoCount": 150,
       "photoUrls": [
         "https://picturescdn.estatesales.net/5113734/1-1/ab9cf49f-1928-4e2c-a5d0-10ca662a8fbc.jpg",
         "https://picturescdn.estatesales.net/5113734/1-1/c1f0688e-6fa0-485a-82bb-9fcb8b03ef3b.jpg",
-        "https://picturescdn.estatesales.net/5113734/1-1/9fbcbd4f-130b-419a-be4e-b75c391538db.jpg",
-        "https://picturescdn.estatesales.net/5113734/1-1/4c516986-077f-464a-a09a-17bcd3d365ee.jpg",
-        "https://picturescdn.estatesales.net/5113734/1-1/dfd86195-ee6e-4d06-8f74-7bcb044eaadb.jpg",
-        "https://picturescdn.estatesales.net/5113734/1-1/2bf92995-2895-4559-aa6e-183dd0df6ee9.jpg",
-        "https://picturescdn.estatesales.net/5113734/1-1/54070137-0f6e-4b4f-8e73-06741446ea47.jpg",
-        "https://picturescdn.estatesales.net/5113734/1-1/57b9f434-b070-49c8-ac5f-671ef9d4b953.jpg",
-        "https://picturescdn.estatesales.net/5113734/1-1/8e259bde-589a-4361-9c12-5e8440409dc2.jpg",
-        "https://picturescdn.estatesales.net/5113734/1-1/630a0617-372a-45e0-b713-daaa6b3e2eb2.jpg",
-        "https://picturescdn.estatesales.net/5113734/1-1/0987da05-3b2f-4295-a7ac-2b4e562a8015.jpg",
-        "https://picturescdn.estatesales.net/5113734/1-1/dffc778d-1497-417d-8ace-45c34a63e028.jpg"
+        "https://picturescdn.estatesales.net/5113734/1-1/456c446f-120b-481a-a9e7-99d605a84b08.jpg",
+        "https://picturescdn.estatesales.net/5113734/2-1/3dc1a4be-d877-446b-8147-b592402af8bd.jpg",
+        "https://picturescdn.estatesales.net/5113734/2-1/2c5a7230-f84f-4a2c-a785-feb9242928d0.jpg",
+        "https://picturescdn.estatesales.net/5113734/1-1/5dd57d70-0b50-46d6-a1c5-fd31d0403696.jpg",
+        "https://picturescdn.estatesales.net/5113734/5-1/ea98ec0a-2ddb-4d5b-840d-266c1ee8d843.jpg",
+        "https://picturescdn.estatesales.net/5113734/1-1/e9318527-3712-4de9-84ae-73f391d47e4a.jpg",
+        "https://picturescdn.estatesales.net/5113734/2-1/92766421-c3f0-4b2a-9919-8187f5c0cfb8.jpg",
+        "https://picturescdn.estatesales.net/5113734/1-1/ef550ed6-5965-40de-8415-3c3cae7c280b.jpg",
+        "https://picturescdn.estatesales.net/5113734/1-1/bad8eb51-3bbf-4988-914d-d830e6e7cdaa.jpg",
+        "https://picturescdn.estatesales.net/5113734/4-1/ff9c91ea-e64b-44c7-a6bc-bbc4a050bf0c.jpg"
       ],
       "digRating": "Worth a Look",
       "ratingReasons": [
-        "156 photos",
+        "150 photos",
         "tools, furniture and kitchen in the listing"
       ],
       "photoKeywords": [
