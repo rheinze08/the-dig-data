@@ -1,9 +1,9 @@
 {
-  "asOf": "2026-12-15",
-  "collectedAt": "2026-12-16T04:58:34.412Z",
+  "asOf": "2026-12-16",
+  "collectedAt": "2026-12-16T16:24:55.633Z",
   "window": {
-    "start": "2026-12-15",
-    "end": "2026-12-28",
+    "start": "2026-12-16",
+    "end": "2026-12-29",
     "timeZone": "America/Chicago"
   },
   "area": {
@@ -14,9 +14,9 @@
   "coverage": {
     "EstateSales.net": {
       "status": "reached",
-      "detail": "Read the public sale sitemap. Checked 42/42 local candidate details.",
-      "candidates": 24,
-      "included": 18
+      "detail": "Read the public sale sitemap. Checked 44/44 local candidate details.",
+      "candidates": 26,
+      "included": 20
     },
     "EstateSales.org": {
       "status": "reached",
@@ -38,15 +38,17 @@
     }
   },
   "counts": {
-    "candidates": 26,
-    "listings": 18,
-    "sales": 18,
+    "candidates": 28,
+    "listings": 20,
+    "sales": 20,
     "duplicates": 0,
     "outsideRadius": 7,
     "unlocatedListings": 0
   },
   "unlocated": [],
-  "geocodingNotes": [],
+  "geocodingNotes": [
+    "Nominatim: The operation was aborted due to timeout"
+  ],
   "sales": [
     {
       "id": "c0420bbe0c6f9d01",
@@ -178,30 +180,30 @@
         "tools, furniture and jewelry in the listing",
         "runs 4 days"
       ],
-      "photoKeywords": [
-        "tools",
-        "furniture",
-        "jewelry",
-        "collectibles",
-        "kitchen",
-        "clothing",
-        "watches",
-        "comics"
-      ],
-      "contentsLine": "Tools, furniture, jewelry, collectibles and kitchen.",
       "lat": 29.497409,
       "lng": -98.419527,
-      "approximate": false
+      "approximate": false,
+      "photoKeywords": [
+        "comic books",
+        "Funko Pop figures",
+        "Teenage Mutant Ninja Turtles action figures",
+        "baseball caps",
+        "handbags",
+        "sports jerseys",
+        "backpacks"
+      ],
+      "contentsLine": "Display cases hold comic books and boxed Funko Pop figures, with Ninja Turtles action figures on top.",
+      "photoRead": true
     },
     {
       "id": "0179f52b598faf5a",
       "title": "Liberace - Granny Galore - Bear Signs - Pear l- Jax - Pyrex - German",
       "company": "About Face Estate Sales Service LLC",
-      "streetAddress": null,
+      "streetAddress": "8806 Angel Valley",
       "city": "San Antonio",
       "state": "TX",
       "zip": "78227",
-      "addressHidden": true,
+      "addressHidden": false,
       "sessions": [
         {
           "date": "2026-12-17",
@@ -251,9 +253,9 @@
         "tools, furniture and vinyl & records in the listing",
         "runs 3 days"
       ],
-      "lat": 29.4234132,
-      "lng": -98.6323276,
-      "approximate": true,
+      "lat": 29.415364,
+      "lng": -98.659084,
+      "approximate": false,
       "photoKeywords": [
         "Pearl Beer sign",
         "Schlitz wall clock",
@@ -269,11 +271,11 @@
       "id": "8a40e719bd24a15a",
       "title": "Moving Out of State Sal",
       "company": null,
-      "streetAddress": null,
+      "streetAddress": "9423 Camino Venado",
       "city": "Helotes",
       "state": "TX",
       "zip": "78023",
-      "addressHidden": true,
+      "addressHidden": false,
       "sessions": [
         {
           "date": "2026-12-17",
@@ -313,9 +315,9 @@
         "31 photos",
         "tools, furniture and collectibles in the listing"
       ],
-      "lat": 29.5929976,
-      "lng": -98.7057463,
-      "approximate": true,
+      "lat": 29.5617454,
+      "lng": -98.6719198,
+      "approximate": false,
       "photoKeywords": [
         "round dining tables",
         "upholstered dining chairs",
@@ -364,7 +366,7 @@
       "categories": [],
       "contactPhone": "(210) 363-6603",
       "contactUrl": "https://www.estatesales.net/companies/TX/San-Antonio/78248/50918",
-      "photoCount": 208,
+      "photoCount": 258,
       "photoUrls": [
         "https://picturescdn.estatesales.net/5187498/1-1/ddd6465f-37cf-4142-8fde-c0ee7dab3c4d.jpg",
         "https://picturescdn.estatesales.net/5187498/1-1/0d7e3399-d1a8-410f-89ba-15a9c16c1278.jpg",
@@ -381,7 +383,7 @@
       ],
       "digRating": "Deep Dig",
       "ratingReasons": [
-        "208 photos",
+        "258 photos",
         "tools, furniture and vinyl & records in the listing",
         "runs 3 days"
       ],
@@ -404,11 +406,11 @@
       "id": "a46bcae00e1aad0d",
       "title": "Ivy Lane Estate Sale: Quality Finds in Terrell Hills",
       "company": null,
-      "streetAddress": null,
+      "streetAddress": "1049 Ivy Lane",
       "city": "San Antonio",
       "state": "TX",
       "zip": "78209",
-      "addressHidden": true,
+      "addressHidden": false,
       "sessions": [
         {
           "date": "2026-12-17",
@@ -459,9 +461,9 @@
         "tools, furniture and collectibles in the listing",
         "runs 4 days"
       ],
-      "lat": 29.4866772,
-      "lng": -98.4583686,
-      "approximate": true,
+      "lat": 29.47992,
+      "lng": -98.435256,
+      "approximate": false,
       "photoKeywords": [
         "rabbit figurines",
         "framed rabbit art",
@@ -506,6 +508,7 @@
       "contactUrl": "https://www.estatesales.net/companies/TX/San-Antonio/78208/135248",
       "photoCount": 148,
       "photoUrls": [
+        "https://picturescdn.estatesales.net/5189427/1-1/3e6cdc55-cca9-4c85-aea1-6a9bb7070ad1.jpg",
         "https://picturescdn.estatesales.net/5189427/1-1/7689714c-118e-4a69-bf0d-0fdcd6cf24ed.jpg",
         "https://picturescdn.estatesales.net/5189427/1-1/c4ee285a-b2f5-4e21-b51b-f465043d5fea.jpg",
         "https://picturescdn.estatesales.net/5189427/1-1/a9c0dc34-f394-4b33-a422-df47e722b1c2.jpg",
@@ -516,8 +519,7 @@
         "https://picturescdn.estatesales.net/5189427/1-1/a67e0caa-8007-4fda-83ab-4445bd911005.jpg",
         "https://picturescdn.estatesales.net/5189427/1-1/65f10ba6-3500-4a51-8516-675da103ae08.jpg",
         "https://picturescdn.estatesales.net/5189427/1-1/80243c29-ed12-4d83-a07b-db0b2be3c71b.jpg",
-        "https://picturescdn.estatesales.net/5189427/1-1/f7549074-f0ce-4925-951c-d757e02aa182.jpg",
-        "https://picturescdn.estatesales.net/5189427/1-1/3e6cdc55-cca9-4c85-aea1-6a9bb7070ad1.jpg"
+        "https://picturescdn.estatesales.net/5189427/1-1/f7549074-f0ce-4925-951c-d757e02aa182.jpg"
       ],
       "digRating": "Worth a Look",
       "ratingReasons": [
@@ -940,12 +942,160 @@
         "52 photos",
         "runs 3 days"
       ],
-      "photoKeywords": [
-        "furniture"
-      ],
-      "contentsLine": "Furniture.",
       "lat": 29.6405952,
       "lng": -98.3205808,
+      "approximate": true,
+      "photoKeywords": [
+        "round dining table",
+        "ladder-back chairs",
+        "blue and white plates",
+        "teapot",
+        "writing desk",
+        "table lamps",
+        "nightstands",
+        "strapless gown"
+      ],
+      "contentsLine": "Ladder-back chairs surround a round table. A cabinet holds blue and white plates, cups and a teapot.",
+      "photoRead": true
+    },
+    {
+      "id": "f667447e1e1a8046",
+      "title": "LONE STAR LEGACY by TEXAS ROSE ESTATE SALES",
+      "company": "Texas Rose Estate Sales",
+      "streetAddress": null,
+      "city": "Boerne",
+      "state": "TX",
+      "zip": "78015",
+      "addressHidden": true,
+      "sessions": [
+        {
+          "date": "2026-12-18",
+          "start": "10:00",
+          "end": "15:00"
+        },
+        {
+          "date": "2026-12-19",
+          "start": "10:00",
+          "end": "15:00"
+        },
+        {
+          "date": "2026-12-20",
+          "start": "11:00",
+          "end": "15:00"
+        }
+      ],
+      "sources": [
+        {
+          "name": "EstateSales.net",
+          "url": "https://www.estatesales.net/TX/Boerne/78015/5193879"
+        }
+      ],
+      "categories": [],
+      "contactPhone": "(830) 500-1315",
+      "contactUrl": "http://www.texasroseestatesales.com",
+      "photoCount": 172,
+      "photoUrls": [
+        "https://picturescdn.estatesales.net/5193879/1-1/5ea3f6e4-361d-416c-8b1b-57ebc6dcc7fb.jpg",
+        "https://picturescdn.estatesales.net/5193879/1-1/1a5413c6-2990-48ec-9403-50d940f88e31.jpg",
+        "https://picturescdn.estatesales.net/5193879/1-1/c1a4a2a5-9ef7-4511-8cb8-a2e16aaccf3e.jpg",
+        "https://picturescdn.estatesales.net/5193879/1-1/b1bcbb93-02f3-4df1-8a95-68a577603c45.jpg",
+        "https://picturescdn.estatesales.net/5193879/1-1/04a95b1e-dbac-4afc-b63f-86902346db94.jpg",
+        "https://picturescdn.estatesales.net/5193879/1-1/90166605-a1c3-4499-a33b-88afa41e1ab1.jpg",
+        "https://picturescdn.estatesales.net/5193879/1-1/7e8d8299-a3ad-4e4b-af60-1ed2d7dc44fb.jpg",
+        "https://picturescdn.estatesales.net/5193879/1-1/04571c35-6d56-4519-a8b6-8133e7809050.jpg",
+        "https://picturescdn.estatesales.net/5193879/1-1/ac1b6045-3dac-4e31-a274-ea09bc35f071.jpg",
+        "https://picturescdn.estatesales.net/5193879/1-1/d130ca89-a742-418d-a0cb-ded60b9d052d.jpg",
+        "https://picturescdn.estatesales.net/5193879/1-1/1425e3d1-57df-4a99-9d34-0f1dafa0c6d6.jpg",
+        "https://picturescdn.estatesales.net/5193879/1-1/5dd0257e-d618-474c-9467-07bc3d05d90f.jpg"
+      ],
+      "digRating": "Deep Dig",
+      "ratingReasons": [
+        "172 photos",
+        "tools, furniture and collectibles in the listing",
+        "runs 3 days"
+      ],
+      "photoKeywords": [
+        "tools",
+        "furniture",
+        "collectibles",
+        "kitchen",
+        "art",
+        "electronics",
+        "figurines",
+        "china",
+        "antiques",
+        "rugs"
+      ],
+      "contentsLine": "Tools, furniture, collectibles, kitchen and art.",
+      "lat": 29.7099405,
+      "lng": -98.6398306,
+      "approximate": true
+    },
+    {
+      "id": "e2e5f24a8999ea72",
+      "title": "Moving/Downsize",
+      "company": "Grit and Grace Estate Sales",
+      "streetAddress": null,
+      "city": "San Antonio",
+      "state": "TX",
+      "zip": "78239",
+      "addressHidden": true,
+      "sessions": [
+        {
+          "date": "2026-12-18",
+          "start": "10:00",
+          "end": "18:00"
+        },
+        {
+          "date": "2026-12-19",
+          "start": "09:00",
+          "end": "16:00"
+        }
+      ],
+      "sources": [
+        {
+          "name": "EstateSales.net",
+          "url": "https://www.estatesales.net/TX/San-Antonio/78239/5193900"
+        }
+      ],
+      "categories": [],
+      "contactPhone": "(210) 883-8572",
+      "contactUrl": "https://www.estatesales.net/companies/TX/San-Antonio/78247/166928",
+      "photoCount": 53,
+      "photoUrls": [
+        "https://picturescdn.estatesales.net/5193900/1-1/fe055e5a-2327-4846-8004-ce3d93e5e304.jpg",
+        "https://picturescdn.estatesales.net/5193900/1-1/1660b67e-7d9f-4735-8568-038456f6a946.jpg",
+        "https://picturescdn.estatesales.net/5193900/1-1/0c1abe20-4d76-410a-8126-e36ea497356e.jpg",
+        "https://picturescdn.estatesales.net/5193900/1-1/174f2d7c-3dfb-4e18-9247-25cabb5d9569.jpg",
+        "https://picturescdn.estatesales.net/5193900/1-1/623e901c-7f77-4b1f-8a91-5bdab51bd4de.jpg",
+        "https://picturescdn.estatesales.net/5193900/1-1/680813ce-ba09-4e0a-bd12-0e190153efc9.jpg",
+        "https://picturescdn.estatesales.net/5193900/1-1/3c2e10e6-0281-475e-931a-19130f09127f.jpg",
+        "https://picturescdn.estatesales.net/5193900/1-1/b20d7df9-58da-44f5-8821-9c3c968a078a.jpg",
+        "https://picturescdn.estatesales.net/5193900/1-1/91b22b02-5d12-49b5-bc18-37f739500a95.jpg",
+        "https://picturescdn.estatesales.net/5193900/1-1/6202c82d-c982-4d6e-bebe-d5d824a059f2.jpg",
+        "https://picturescdn.estatesales.net/5193900/1-1/4fe302be-6a94-4857-be70-41927b1d6be4.jpg",
+        "https://picturescdn.estatesales.net/5193900/1-1/c8945457-6099-44fa-ac83-827e8e521888.jpg"
+      ],
+      "digRating": "Worth a Look",
+      "ratingReasons": [
+        "53 photos",
+        "tools, furniture and vinyl & records in the listing"
+      ],
+      "photoKeywords": [
+        "tools",
+        "furniture",
+        "vinyl & records",
+        "kitchen",
+        "clothing",
+        "books",
+        "electronics",
+        "toys & games",
+        "china",
+        "crystal"
+      ],
+      "contentsLine": "Tools, furniture, vinyl & records, kitchen and clothing.",
+      "lat": 29.5177775,
+      "lng": -98.3748987,
       "approximate": true
     },
     {
@@ -978,6 +1128,7 @@
       "categories": [],
       "photoCount": 32,
       "photoUrls": [
+        "https://picturescdn.estatesales.net/5186400/1-1/f28d5bfb-3972-49b1-9838-458db460e2c9.jpg",
         "https://picturescdn.estatesales.net/5186400/1-1/2c3a27a0-c11c-4bc7-b783-99f91d97bb5c.jpg",
         "https://picturescdn.estatesales.net/5186400/1-1/d544801d-6753-4517-9dbf-c4d32afa9d8f.jpg",
         "https://picturescdn.estatesales.net/5186400/1-1/2444cd3b-4f04-4ec5-aea4-d740a173b233.jpg",
@@ -988,8 +1139,7 @@
         "https://picturescdn.estatesales.net/5186400/1-1/4d74f338-b051-45ac-91df-3e18edd41ab3.jpg",
         "https://picturescdn.estatesales.net/5186400/1-1/ba29d598-969d-4cd6-b1ad-d453c89ac035.jpg",
         "https://picturescdn.estatesales.net/5186400/1-1/aa631a22-a771-4449-ba6f-4684d633a41f.jpg",
-        "https://picturescdn.estatesales.net/5186400/1-1/11ad0f83-a871-4369-be7f-ad9b0e2df760.jpg",
-        "https://picturescdn.estatesales.net/5186400/1-1/c180b934-dddb-4256-a4c4-858f30bf0f61.jpg"
+        "https://picturescdn.estatesales.net/5186400/1-1/11ad0f83-a871-4369-be7f-ad9b0e2df760.jpg"
       ],
       "digRating": "Worth a Look",
       "ratingReasons": [

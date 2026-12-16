@@ -1,9 +1,9 @@
 {
-  "asOf": "2026-12-15",
-  "collectedAt": "2026-12-16T04:55:01.281Z",
+  "asOf": "2026-12-16",
+  "collectedAt": "2026-12-16T16:20:18.597Z",
   "window": {
-    "start": "2026-12-15",
-    "end": "2026-12-28",
+    "start": "2026-12-16",
+    "end": "2026-12-29",
     "timeZone": "America/Chicago"
   },
   "area": {
@@ -20,7 +20,7 @@
     },
     "EstateSales.org": {
       "status": "reached",
-      "detail": "Read 18 Houston directory cards over 1 pages. Checked 1/1 in-person local candidate details.",
+      "detail": "Read 17 Houston directory cards over 1 pages. Checked 1/1 in-person local candidate details.",
       "candidates": 1,
       "included": 1
     },
@@ -52,17 +52,19 @@
     "unlocatedListings": 0
   },
   "unlocated": [],
-  "geocodingNotes": [],
+  "geocodingNotes": [
+    "Nominatim: The operation was aborted due to timeout"
+  ],
   "sales": [
     {
       "id": "884f7fb074216c2f",
       "title": "MERRY CHRISTMAS!!!",
       "company": "Noel's Estate Sales",
-      "streetAddress": null,
+      "streetAddress": "17121 Herridge Rd",
       "city": "Pearland",
       "state": "TX",
       "zip": "77584",
-      "addressHidden": true,
+      "addressHidden": false,
       "sessions": [
         {
           "date": "2026-12-17",
@@ -110,9 +112,9 @@
         "tools, kitchen and clothing in the listing",
         "runs 3 days"
       ],
-      "lat": 29.5554315,
-      "lng": -95.3675137,
-      "approximate": true,
+      "lat": 29.5215716,
+      "lng": -95.3248296,
+      "approximate": false,
       "photoKeywords": [
         "Snap-on tool chest",
         "Husky air compressor",
@@ -129,11 +131,11 @@
       "id": "3d20becb5260afbc",
       "title": "PASADENA FULL HOUSE JUST IN TIME FOR CHRISTMAS",
       "company": null,
-      "streetAddress": null,
+      "streetAddress": "4606 Pawnee Lane",
       "city": "Pasadena",
       "state": "TX",
       "zip": "77504",
-      "addressHidden": true,
+      "addressHidden": false,
       "sessions": [
         {
           "date": "2026-12-17",
@@ -179,9 +181,9 @@
         "tools, furniture and jewelry in the listing",
         "runs 3 days"
       ],
-      "lat": 29.6488757,
-      "lng": -95.1863367,
-      "approximate": true,
+      "lat": 29.644759,
+      "lng": -95.172175,
+      "approximate": false,
       "photoKeywords": [
         "striped armchair",
         "throw pillow",
@@ -199,11 +201,11 @@
       "id": "7a437158de4516d6",
       "title": "Estate Sale by Family Tree Estates",
       "company": "Family Tree Estate Sales",
-      "streetAddress": null,
+      "streetAddress": "1508 Lake Bank Ct.",
       "city": "Seabrook",
       "state": "TX",
       "zip": "77586",
-      "addressHidden": true,
+      "addressHidden": false,
       "sessions": [
         {
           "date": "2026-12-17",
@@ -256,20 +258,21 @@
         "furniture, kitchen and books in the listing",
         "runs 4 days"
       ],
+      "lat": 29.576867,
+      "lng": -95.042145,
+      "approximate": false,
       "photoKeywords": [
-        "furniture",
-        "kitchen",
+        "blue sofa",
+        "loveseat",
+        "octagonal coffee table",
+        "armchair with cup holders",
         "books",
-        "art",
-        "electronics",
-        "toys & games",
-        "cameras",
-        "christmas decor"
+        "wine glasses",
+        "eagle figurines",
+        "floor lamp"
       ],
-      "contentsLine": "Furniture, kitchen, books, art and electronics.",
-      "lat": 29.5757359,
-      "lng": -95.0325333,
-      "approximate": true
+      "contentsLine": "A blue sofa and matching loveseat flank an octagonal coffee table. Shelves hold books, wine glasses and eagle figurines.",
+      "photoRead": true
     },
     {
       "id": "15b67090a98fc0c5",
@@ -687,21 +690,21 @@
         "tools, furniture and jewelry in the listing",
         "runs 3 days"
       ],
-      "photoKeywords": [
-        "tools",
-        "furniture",
-        "jewelry",
-        "kitchen",
-        "clothing",
-        "books",
-        "electronics",
-        "antiques",
-        "pianos"
-      ],
-      "contentsLine": "Tools, furniture, jewelry, kitchen and clothing.",
       "lat": 29.7589382,
       "lng": -95.3676974,
-      "approximate": true
+      "approximate": true,
+      "photoKeywords": [
+        "upright piano",
+        "piano bench",
+        "floor lamp",
+        "table lamp",
+        "pedestal table",
+        "framed art",
+        "blood pressure monitor",
+        "striped towel"
+      ],
+      "contentsLine": "Photos show a black upright piano and bench, framed artwork, a pedestal table and a swing-arm floor lamp.",
+      "photoRead": true
     },
     {
       "id": "d09de86aedd78964",
