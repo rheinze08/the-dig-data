@@ -1,9 +1,9 @@
 {
-  "asOf": "2026-12-16",
-  "collectedAt": "2026-12-16T20:14:00.440Z",
+  "asOf": "2026-12-17",
+  "collectedAt": "2026-12-17T14:28:39.288Z",
   "window": {
-    "start": "2026-12-16",
-    "end": "2026-12-29",
+    "start": "2026-12-17",
+    "end": "2026-12-30",
     "timeZone": "America/Denver"
   },
   "area": {
@@ -15,20 +15,20 @@
     "EstateSales.net": {
       "status": "reached",
       "detail": "Read the public sale sitemap. Checked 31/31 local candidate details.",
-      "candidates": 16,
-      "included": 16
+      "candidates": 17,
+      "included": 17
     },
     "EstateSales.org": {
       "status": "reached",
-      "detail": "Read 14 Denver directory cards over 1 pages. Checked 4/4 in-person local candidate details.",
+      "detail": "Read 15 Denver directory cards over 1 pages. Checked 4/4 in-person local candidate details.",
       "candidates": 4,
       "included": 4
     },
     "Craigslist Denver": {
       "status": "reached",
-      "detail": "11 directory listings discovered; 9 in-window estate listings before radius filtering",
-      "candidates": 9,
-      "included": 8
+      "detail": "12 directory listings discovered; 10 in-window estate listings before radius filtering",
+      "candidates": 10,
+      "included": 9
     },
     "GSALR.com": {
       "status": "partial",
@@ -38,10 +38,10 @@
     }
   },
   "counts": {
-    "candidates": 29,
-    "listings": 28,
-    "sales": 24,
-    "duplicates": 4,
+    "candidates": 31,
+    "listings": 30,
+    "sales": 27,
+    "duplicates": 3,
     "outsideRadius": 1,
     "unlocatedListings": 0
   },
@@ -233,7 +233,7 @@
     },
     {
       "id": "8eb0418e1dd9f637",
-      "title": "Pretties, 25% off Weds, SportsCards, Massage Chair, Sauna, Sporting Goods, Vntg Elect, House Full!",
+      "title": "Pretties, 50% off Thur, SportsCards, Massage Chair, Sauna, Sporting Goods, Vntg Elect, House Full!",
       "company": "Colorado Estate Sales",
       "streetAddress": "6090 Dudley Street",
       "city": "Arvada",
@@ -302,14 +302,81 @@
       "photoRead": true
     },
     {
+      "id": "e189648f3cab3842",
+      "title": "Estate Sale- Everything Must Go!",
+      "company": null,
+      "streetAddress": "2732 W 37th Ave near 37th/Clay St",
+      "city": "Denver",
+      "state": "CO",
+      "zip": null,
+      "addressHidden": false,
+      "sessions": [
+        {
+          "date": "2026-12-17",
+          "start": "09:00",
+          "end": "12PM 4PM"
+        },
+        {
+          "date": "2026-12-18",
+          "start": "09:00",
+          "end": "12PM 4PM"
+        },
+        {
+          "date": "2026-12-19",
+          "start": "09:00",
+          "end": "12PM 4PM"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Craigslist Denver",
+          "url": "https://www.craigslist.org/view/d/denver-estate-sale-everything-must-go/vnnqp7YVyY4gLb231sFb25"
+        }
+      ],
+      "categories": [],
+      "photoCount": 24,
+      "photoUrls": [
+        "https://images.craigslist.org/00c0c_59qcwfQINt8_0CI0t2_600x450.jpg",
+        "https://images.craigslist.org/00Z0Z_4mbrqPIx4DG_0CI0t2_600x450.jpg",
+        "https://images.craigslist.org/01515_G2yI3Cauw3_0t20CI_600x450.jpg",
+        "https://images.craigslist.org/00R0R_kk1Bwq6yUsD_0t20CI_600x450.jpg",
+        "https://images.craigslist.org/01010_kzqKUHTSChl_0CI0t2_600x450.jpg",
+        "https://images.craigslist.org/01515_hqduufLtHR_0CI0t2_600x450.jpg",
+        "https://images.craigslist.org/00p0p_iu1ava1nGEp_0t20CI_600x450.jpg",
+        "https://images.craigslist.org/00f0f_iZX1A0uJVYC_0t20CI_600x450.jpg",
+        "https://images.craigslist.org/00Y0Y_7arMdKTsgGZ_0t20CI_600x450.jpg",
+        "https://images.craigslist.org/00o0o_8trxJwFw6X7_0t20CI_600x450.jpg",
+        "https://images.craigslist.org/00U0U_51QruAktBZh_0t20CI_600x450.jpg",
+        "https://images.craigslist.org/00q0q_dU32i3dYxl7_0CI0t2_600x450.jpg"
+      ],
+      "digRating": "Worth a Look",
+      "ratingReasons": [
+        "24 photos",
+        "furniture, vinyl & records and jewelry in the listing",
+        "runs 3 days"
+      ],
+      "photoKeywords": [
+        "furniture",
+        "vinyl & records",
+        "jewelry",
+        "clothing",
+        "antiques",
+        "patio furniture"
+      ],
+      "contentsLine": "Furniture, vinyl & records, jewelry, clothing and antiques.",
+      "lat": 39.7392364,
+      "lng": -104.984862,
+      "approximate": true
+    },
+    {
       "id": "06aa760046528031",
-      "title": "Grasons of SE Aurora: Estate Sale – Vintage Electronics, Collectibles & Treasures in Hampden South",
-      "company": "Grasons Of Southeast Aurora, CO",
-      "streetAddress": null,
+      "title": "Grasons of SE Aurora: Last Chance Holiday Estate Sale – Vintage Electronics, Collectibles & Treasures in Hampden South",
+      "company": "Grasons of Southeast Aurora, CO",
+      "streetAddress": "3750 S Roslyn Way",
       "city": "Denver",
       "state": "CO",
       "zip": "80237",
-      "addressHidden": true,
+      "addressHidden": false,
       "sessions": [
         {
           "date": "2026-12-17",
@@ -342,9 +409,10 @@
         "electronics"
       ],
       "contactPhone": "(720) 779-0279",
-      "contactUrl": "https://www.grasons.com/southeast-aurora/",
-      "photoCount": 261,
+      "contactUrl": "https://estatesales.org/estate-sale-companies/grasons-of-southeast-aurora-co-24961",
+      "photoCount": 262,
       "photoUrls": [
+        "https://eso-cdn.tlcdn.workers.dev/s-2477604-h8z6ejmx3jomssdq.webp",
         "https://picturescdn.estatesales.net/5187618/1-1/fd85384a-7aa3-4bbc-9d1e-58b30f55f2c8.jpg",
         "https://picturescdn.estatesales.net/5187618/1-1/0e35a160-d8fd-41c9-b5a6-f06f0b15f88a.jpg",
         "https://picturescdn.estatesales.net/5187618/1-1/6e1cfae8-4cd3-4664-955f-ca0aed022235.jpg",
@@ -355,18 +423,17 @@
         "https://picturescdn.estatesales.net/5187618/1-1/58ff3cdc-7afa-4d8e-af25-81d953a76436.jpg",
         "https://picturescdn.estatesales.net/5187618/1-1/5b3a9824-adf9-4da6-8c4f-184c774f9abf.jpg",
         "https://picturescdn.estatesales.net/5187618/1-1/9b4f9441-7427-48b3-95a1-ea64f62dfac0.jpg",
-        "https://picturescdn.estatesales.net/5187618/1-1/b7af4fba-8a7a-432d-9a75-09a58d81f9f8.jpg",
-        "https://picturescdn.estatesales.net/5187618/1-1/af19a499-c963-4e3e-b38e-e45c7a42ef98.jpg"
+        "https://picturescdn.estatesales.net/5187618/1-1/b7af4fba-8a7a-432d-9a75-09a58d81f9f8.jpg"
       ],
       "digRating": "Deep Dig",
       "ratingReasons": [
-        "261 photos",
+        "262 photos",
         "tools, furniture and vinyl & records in the listing",
         "runs 3 days"
       ],
-      "lat": 39.6434931,
-      "lng": -104.89994,
-      "approximate": true,
+      "lat": 39.6479238,
+      "lng": -104.9014331,
+      "approximate": false,
       "aliases": [
         "e2067328f31c12d0"
       ],
@@ -384,11 +451,11 @@
       "id": "c0a56929c735a029",
       "title": "KISMET ESTATE SALES: Vintage/MCM Treasures! Woodworking, Trains, Crafts and Collectible Gems!",
       "company": "Kismet Estate Sales",
-      "streetAddress": null,
+      "streetAddress": "905 Laurel Street",
       "city": "Broomfield",
       "state": "CO",
       "zip": "80020",
-      "addressHidden": true,
+      "addressHidden": false,
       "sessions": [
         {
           "date": "2026-12-17",
@@ -440,9 +507,9 @@
         "tools, collectibles and vehicles in the listing",
         "runs 3 days"
       ],
-      "lat": 39.924616,
-      "lng": -105.0608115,
-      "approximate": true,
+      "lat": 39.9268793,
+      "lng": -105.0848913,
+      "approximate": false,
       "photoKeywords": [
         "LGB model trains",
         "model cabooses",
@@ -457,11 +524,11 @@
       "id": "272b8a5092755b8f",
       "title": "Bronzes, Decor and More in Greenwood Village",
       "company": "Ck & Done",
-      "streetAddress": null,
+      "streetAddress": "5875 S Goldsmith Pl",
       "city": "Englewood",
       "state": "CO",
       "zip": "80111",
-      "addressHidden": true,
+      "addressHidden": false,
       "sessions": [
         {
           "date": "2026-12-17",
@@ -482,7 +549,7 @@
       "sources": [
         {
           "name": "EstateSales.org",
-          "url": "https://estatesales.org/estate-sales/co/greenwood-village/80111/bronzes-decor-and-more-in-2478092"
+          "url": "https://estatesales.org/estate-sales/co/englewood/80111/bronzes-decor-and-more-in-2478092"
         },
         {
           "name": "EstateSales.net",
@@ -494,7 +561,7 @@
       ],
       "contactPhone": "(303) 898-5119",
       "contactUrl": "https://www.ckdone.com/",
-      "photoCount": 94,
+      "photoCount": 96,
       "photoUrls": [
         "https://picturescdn.estatesales.net/5190444/1-1/9bde6ee5-b792-4085-b2ef-e884d6e0407c.jpg",
         "https://picturescdn.estatesales.net/5190444/1-1/dcf7e045-6d95-4386-b385-7005c90715b4.jpg",
@@ -511,15 +578,16 @@
       ],
       "digRating": "Worth a Look",
       "ratingReasons": [
-        "94 photos",
+        "96 photos",
         "tools, furniture and jewelry in the listing",
         "runs 3 days"
       ],
-      "lat": 39.6101948,
-      "lng": -104.8826796,
-      "approximate": true,
+      "lat": 39.610103,
+      "lng": -104.879844,
+      "approximate": false,
       "aliases": [
-        "467fa0aa3ca5f725"
+        "467fa0aa3ca5f725",
+        "475fa4692331c9db"
       ],
       "photoKeywords": [
         "loveseat",
@@ -671,14 +739,14 @@
       "photoRead": true
     },
     {
-      "id": "dda6868fcbe948d1",
+      "id": "926e4fcafa8c854b",
       "title": "Woodworking, DVDs and Carvings in Littleton!",
       "company": "Ck & Done",
-      "streetAddress": null,
+      "streetAddress": "965 w Sage Sparrow Cir",
       "city": "Littleton",
       "state": "CO",
       "zip": "80129",
-      "addressHidden": true,
+      "addressHidden": false,
       "sessions": [
         {
           "date": "2026-12-17",
@@ -697,10 +765,6 @@
         }
       ],
       "sources": [
-        {
-          "name": "EstateSales.org",
-          "url": "https://estatesales.org/estate-sales/co/littleton/80126/woodworking-dvds-and-carvings-in-2477030"
-        },
         {
           "name": "EstateSales.net",
           "url": "https://www.estatesales.net/CO/Littleton/80129/5183526"
@@ -732,12 +796,73 @@
         "tools, furniture and jewelry in the listing",
         "runs 3 days"
       ],
-      "lat": 39.5499097,
-      "lng": -105.0065973,
-      "approximate": true,
-      "aliases": [
-        "926e4fcafa8c854b"
+      "photoKeywords": [
+        "tools",
+        "furniture",
+        "jewelry",
+        "collectibles",
+        "kitchen",
+        "books",
+        "art",
+        "figurines",
+        "christmas decor",
+        "patio furniture"
       ],
+      "contentsLine": "Tools, furniture, jewelry, collectibles and kitchen.",
+      "lat": 39.532364,
+      "lng": -105.000584,
+      "approximate": false
+    },
+    {
+      "id": "dda6868fcbe948d1",
+      "title": "Woodworking, DVDs and Carvings in Littleton!",
+      "company": "CK & Done",
+      "streetAddress": "965 W Sparrow Sage Cir",
+      "city": "Littleton",
+      "state": "CO",
+      "zip": "80126",
+      "addressHidden": false,
+      "sessions": [
+        {
+          "date": "2026-12-17",
+          "start": "10:00",
+          "end": "15:00"
+        },
+        {
+          "date": "2026-12-18",
+          "start": "10:00",
+          "end": "15:00"
+        },
+        {
+          "date": "2026-12-19",
+          "start": "10:00",
+          "end": "15:00"
+        }
+      ],
+      "sources": [
+        {
+          "name": "EstateSales.org",
+          "url": "https://estatesales.org/estate-sales/co/littleton/80126/woodworking-dvds-and-carvings-in-2477030"
+        }
+      ],
+      "categories": [
+        "tools"
+      ],
+      "contactPhone": "(303) 898-5119",
+      "contactUrl": "https://estatesales.org/estate-sale-companies/ck-done-23707",
+      "photoCount": 1,
+      "photoUrls": [
+        "https://eso-cdn.tlcdn.workers.dev/s-2477030-aldckw358hrx5dfo.webp"
+      ],
+      "digRating": "Slim Pickings",
+      "ratingReasons": [
+        "runs 3 days",
+        "only 1 photo",
+        "few details in the listing"
+      ],
+      "lat": 39.5455327,
+      "lng": -104.9508325,
+      "approximate": true,
       "photoKeywords": [
         "dining table",
         "ladder-back chairs",
@@ -918,7 +1043,7 @@
       ],
       "categories": [],
       "contactPhone": "(303) 913-9193",
-      "photoCount": 95,
+      "photoCount": 106,
       "photoUrls": [
         "https://picturescdn.estatesales.net/5190495/1-1/35944f74-daab-474c-aee2-8296a8cb8a56.jpg",
         "https://picturescdn.estatesales.net/5190495/1-1/8a3df350-05bd-4d55-b97d-9cd57938d43c.jpg",
@@ -935,7 +1060,7 @@
       ],
       "digRating": "Worth a Look",
       "ratingReasons": [
-        "95 photos",
+        "106 photos",
         "tools, furniture and vinyl & records in the listing",
         "runs 3 days"
       ],
@@ -1125,24 +1250,24 @@
         "toys & games"
       ],
       "contactUrl": "https://nextchapterestateservices.com/",
-      "photoCount": 30,
+      "photoCount": 58,
       "photoUrls": [
-        "https://picturescdn.estatesales.net/5192652/1-1/9d53eb72-0253-494d-9118-6dba1d101913.jpg",
+        "https://picturescdn.estatesales.net/5192652/1-1/10f574fc-79d6-4638-aa4f-7146fa2a3193.jpg",
         "https://picturescdn.estatesales.net/5192652/1-1/bffc69f2-a32d-421e-ab5d-b4f83ad98192.jpg",
         "https://picturescdn.estatesales.net/5192652/1-1/490bc348-48a7-43e8-995e-573461c08846.jpg",
         "https://picturescdn.estatesales.net/5192652/1-1/0eae87d3-3d8d-4616-aa9d-4cbab659256d.jpg",
         "https://picturescdn.estatesales.net/5192652/1-1/407d8f4a-63ea-459e-8034-a09bf0e04ae5.jpg",
         "https://picturescdn.estatesales.net/5192652/1-1/98ff57a6-faac-4029-847a-b5998f87aa6b.jpg",
         "https://picturescdn.estatesales.net/5192652/1-1/5ca82abb-0c79-4962-87ac-7f47e4eea3df.jpg",
+        "https://picturescdn.estatesales.net/5192652/1-1/9d53eb72-0253-494d-9118-6dba1d101913.jpg",
         "https://picturescdn.estatesales.net/5192652/1-1/21e133e6-0d4c-40e4-adce-80e3206fe28f.jpg",
         "https://picturescdn.estatesales.net/5192652/1-1/c886276f-a9da-47dc-a76f-5aab6d3679a1.jpg",
         "https://picturescdn.estatesales.net/5192652/1-1/4970a06d-9f07-4a1e-858b-5b1614d1d6ad.jpg",
-        "https://picturescdn.estatesales.net/5192652/1-1/f2c179fe-b3bb-480a-a192-0d92ffa3279e.jpg",
-        "https://picturescdn.estatesales.net/5192652/1-1/a9e4f8d7-681a-4b9f-8edc-33390fc8c93a.jpg"
+        "https://picturescdn.estatesales.net/5192652/1-1/d1b62efa-07a0-415f-a888-9d3265b480ba.jpg"
       ],
       "digRating": "Worth a Look",
       "ratingReasons": [
-        "30 photos",
+        "58 photos",
         "tools, furniture and jewelry in the listing",
         "runs 3 days"
       ],
@@ -1275,18 +1400,21 @@
         "21 photos",
         "furniture, kitchen and clothing in the listing"
       ],
-      "photoKeywords": [
-        "furniture",
-        "kitchen",
-        "clothing",
-        "art",
-        "antiques",
-        "mid-century"
-      ],
-      "contentsLine": "Furniture, kitchen, clothing, art and antiques.",
       "lat": 39.7392364,
       "lng": -104.984862,
-      "approximate": true
+      "approximate": true,
+      "photoKeywords": [
+        "sofa",
+        "framed art",
+        "candlesticks",
+        "flatware",
+        "mixing bowls",
+        "toaster",
+        "glass jars",
+        "fish platter"
+      ],
+      "contentsLine": "Tables hold trays of flatware, mixing bowls, glass jars and a two-slice toaster beside a sofa.",
+      "photoRead": true
     },
     {
       "id": "b019820b98b03a27",
@@ -1529,6 +1657,70 @@
       ],
       "contentsLine": "A brown three-seat sofa, beds with paneled and padded headboards, patterned bedding and a black electric fireplace.",
       "photoRead": true
+    },
+    {
+      "id": "e92c28448f3c272d",
+      "title": "Treasures on stone crop circle",
+      "company": "Sunrise Estate Services",
+      "streetAddress": null,
+      "city": "Castle Rock",
+      "state": "CO",
+      "zip": "80109",
+      "addressHidden": true,
+      "sessions": [
+        {
+          "date": "2026-12-19",
+          "start": "10:00",
+          "end": "16:00"
+        },
+        {
+          "date": "2026-12-20",
+          "start": "10:00",
+          "end": "14:00"
+        }
+      ],
+      "sources": [
+        {
+          "name": "EstateSales.net",
+          "url": "https://www.estatesales.net/CO/Castle-Rock/80109/5194329"
+        }
+      ],
+      "categories": [],
+      "contactPhone": "(720) 882-1273",
+      "photoCount": 39,
+      "photoUrls": [
+        "https://picturescdn.estatesales.net/5194329/1-1/6a91b945-5b60-47cd-ba58-dc3380dd662f.jpg",
+        "https://picturescdn.estatesales.net/5194329/1-1/91174e7d-6944-4739-8b82-57def49a174a.jpg",
+        "https://picturescdn.estatesales.net/5194329/1-1/963c4c41-57e3-406d-a63e-6aafb82bdde1.jpg",
+        "https://picturescdn.estatesales.net/5194329/1-1/be5c809b-3ce7-466a-8808-612a26677a89.jpg",
+        "https://picturescdn.estatesales.net/5194329/1-1/5059c622-6695-4e47-8f1a-a2624108d928.jpg",
+        "https://picturescdn.estatesales.net/5194329/1-1/57ad65d4-9ec2-4189-8380-779d31aa42e8.jpg",
+        "https://picturescdn.estatesales.net/5194329/1-1/9697d8a5-8158-4b36-a34c-48d140ff211b.jpg",
+        "https://picturescdn.estatesales.net/5194329/1-1/21a2b0c2-c2e7-4039-91ee-b3537b3e7743.jpg",
+        "https://picturescdn.estatesales.net/5194329/1-1/a3ddddec-b98f-4a0c-a4b8-ce2920ceead9.jpg",
+        "https://picturescdn.estatesales.net/5194329/1-1/fe6ab9d3-9c55-42ae-9267-d91eb885fad2.jpg",
+        "https://picturescdn.estatesales.net/5194329/1-1/ba28fc8f-a731-4132-a9ec-f47ba4301798.jpg",
+        "https://picturescdn.estatesales.net/5194329/1-1/629ebeae-dd1c-455a-a13e-fc35dfa0a61b.jpg"
+      ],
+      "digRating": "Worth a Look",
+      "ratingReasons": [
+        "39 photos",
+        "furniture, jewelry and clothing in the listing"
+      ],
+      "photoKeywords": [
+        "furniture",
+        "jewelry",
+        "clothing",
+        "art",
+        "electronics",
+        "toys & games",
+        "cameras",
+        "dolls"
+      ],
+      "contentsLine": "Furniture, jewelry, clothing, art and electronics.",
+      "lat": 39.3953228,
+      "lng": -104.8990983,
+      "approximate": true
     },
     {
       "id": "d024f5dffbbf9184",

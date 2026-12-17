@@ -1,9 +1,9 @@
 {
-  "asOf": "2026-12-16",
-  "collectedAt": "2026-12-16T20:09:43.279Z",
+  "asOf": "2026-12-17",
+  "collectedAt": "2026-12-17T14:23:12.252Z",
   "window": {
-    "start": "2026-12-16",
-    "end": "2026-12-29",
+    "start": "2026-12-17",
+    "end": "2026-12-30",
     "timeZone": "America/Chicago"
   },
   "area": {
@@ -14,19 +14,19 @@
   "coverage": {
     "EstateSales.net": {
       "status": "reached",
-      "detail": "Read the public sale sitemap. Checked 32/32 local candidate details.",
-      "candidates": 14,
-      "included": 7
+      "detail": "Read the public sale sitemap. Checked 33/33 local candidate details.",
+      "candidates": 17,
+      "included": 10
     },
     "EstateSales.org": {
       "status": "reached",
-      "detail": "Read 5 Austin directory cards over 1 pages. Checked 1/1 in-person local candidate details.",
+      "detail": "Read 5 Austin directory cards over 1 pages. Checked 2/2 in-person local candidate details.",
       "candidates": 1,
       "included": 0
     },
     "Craigslist Austin": {
       "status": "reached",
-      "detail": "12 directory listings discovered; 2 in-window estate listings before radius filtering",
+      "detail": "11 directory listings discovered; 2 in-window estate listings before radius filtering",
       "candidates": 2,
       "included": 1
     },
@@ -38,9 +38,9 @@
     }
   },
   "counts": {
-    "candidates": 17,
-    "listings": 8,
-    "sales": 8,
+    "candidates": 20,
+    "listings": 11,
+    "sales": 11,
     "duplicates": 0,
     "outsideRadius": 8,
     "unlocatedListings": 0
@@ -115,13 +115,81 @@
       "photoRead": true
     },
     {
+      "id": "27980b56b17c48b2",
+      "title": "The Nightmare Before Retail Prices — A Very Austin Christmas Sale",
+      "company": null,
+      "streetAddress": null,
+      "city": "Pflugerville",
+      "state": "TX",
+      "zip": "78660",
+      "addressHidden": true,
+      "sessions": [
+        {
+          "date": "2026-12-18",
+          "start": "08:00",
+          "end": "19:00"
+        },
+        {
+          "date": "2026-12-19",
+          "start": "08:00",
+          "end": "19:00"
+        },
+        {
+          "date": "2026-12-20",
+          "start": "08:00",
+          "end": "14:00"
+        }
+      ],
+      "sources": [
+        {
+          "name": "EstateSales.net",
+          "url": "https://www.estatesales.net/TX/Pflugerville/78660/5194515"
+        }
+      ],
+      "categories": [],
+      "photoCount": 63,
+      "photoUrls": [
+        "https://picturescdn.estatesales.net/5194515/1-1/02fa5806-3462-493b-92ab-ca5ec199c5b0.jpg",
+        "https://picturescdn.estatesales.net/5194515/1-1/5796720c-5450-4490-9caa-551fa5d10c09.jpg",
+        "https://picturescdn.estatesales.net/5194515/1-1/e7e2d371-051c-45b6-b0e4-efbe61eb01f3.jpg",
+        "https://picturescdn.estatesales.net/5194515/1-1/e6404e32-9806-4487-86ac-8de92630518c.jpg",
+        "https://picturescdn.estatesales.net/5194515/1-1/af6a9dff-b353-4e73-a4c8-d008d72912df.jpg",
+        "https://picturescdn.estatesales.net/5194515/1-1/b4aac5ab-8413-4d41-b6c4-61e75a1902b6.jpg",
+        "https://picturescdn.estatesales.net/5194515/1-1/c7c1034a-ece5-4aa6-bd41-d39bbd120a3b.jpg",
+        "https://picturescdn.estatesales.net/5194515/1-1/783b8ae2-21c5-40bd-ad70-3c3dde641939.jpg",
+        "https://picturescdn.estatesales.net/5194515/1-1/0d009b55-2e6e-44ba-8c78-2739fd79a0a0.jpg",
+        "https://picturescdn.estatesales.net/5194515/1-1/6e1dc67d-9127-495a-8223-2ed3c96980c2.jpg",
+        "https://picturescdn.estatesales.net/5194515/1-1/6c25689a-0dca-4ae8-a860-0f5bf2f92085.jpg",
+        "https://picturescdn.estatesales.net/5194515/1-1/208b3819-4aeb-4ea9-a753-2e4ece511855.jpg"
+      ],
+      "digRating": "Worth a Look",
+      "ratingReasons": [
+        "63 photos",
+        "furniture, collectibles and vehicles in the listing",
+        "runs 3 days"
+      ],
+      "photoKeywords": [
+        "furniture",
+        "collectibles",
+        "vehicles",
+        "clothing",
+        "electronics",
+        "toys & games",
+        "christmas decor"
+      ],
+      "contentsLine": "Furniture, collectibles, vehicles, clothing and electronics.",
+      "lat": 30.4415884,
+      "lng": -97.6096771,
+      "approximate": true
+    },
+    {
       "id": "3c7e8b78388ef6ba",
       "title": "Rockin' around the Rock - Round Rock, TX blowout sale",
       "company": "ATX & Beyond Estate Sales",
       "streetAddress": null,
       "city": "Round Rock",
       "state": "TX",
-      "zip": "78664",
+      "zip": "78665",
       "addressHidden": true,
       "sessions": [
         {
@@ -138,13 +206,13 @@
       "sources": [
         {
           "name": "EstateSales.net",
-          "url": "https://www.estatesales.net/TX/Round-Rock/78664/5183736"
+          "url": "https://www.estatesales.net/TX/Round-Rock/78665/5183736"
         }
       ],
       "categories": [],
       "contactPhone": "(512) 203-4414",
       "contactUrl": "Https://www.atxbeyondestatesales.com",
-      "photoCount": 86,
+      "photoCount": 106,
       "photoUrls": [
         "https://picturescdn.estatesales.net/5183736/1-1/59f22bd4-b264-46eb-85ce-5202f27029b6.jpg",
         "https://picturescdn.estatesales.net/5183736/1-1/609f9879-7702-428b-a76b-24a7976ce07d.jpg",
@@ -157,16 +225,28 @@
         "https://picturescdn.estatesales.net/5183736/1-1/e736ab9e-e30d-4f32-a96d-8e51e237c914.jpg",
         "https://picturescdn.estatesales.net/5183736/1-1/7d74d11d-680a-4e3b-a968-c7309f6b724b.jpg",
         "https://picturescdn.estatesales.net/5183736/1-1/d7727c4e-e7ae-49ac-82bc-570cfd91a745.jpg",
-        "https://picturescdn.estatesales.net/5183736/1-1/9711d433-ce3d-4956-9e0b-a391a7a4518a.jpg"
+        "https://picturescdn.estatesales.net/5183736/1-1/243e6e73-9a74-407c-9839-4f7cc4d1c9c0.jpg"
       ],
       "digRating": "Worth a Look",
       "ratingReasons": [
-        "86 photos"
+        "106 photos"
       ],
-      "photoKeywords": [],
-      "lat": 30.4868565,
-      "lng": -97.6497712,
-      "approximate": true
+      "lat": 30.5650701,
+      "lng": -97.628882,
+      "approximate": true,
+      "aliases": [
+        "bbd0c5bece9f0adb"
+      ],
+      "photoKeywords": [
+        "wristwatches",
+        "bangle bracelets",
+        "beaded necklaces",
+        "heart pendant",
+        "hoop earrings",
+        "charms"
+      ],
+      "contentsLine": "Wristwatches have colorful bands, and the jewelry includes bangles, beaded necklaces, earrings and a heart pendant.",
+      "photoRead": true
     },
     {
       "id": "edc319b09d804a1b",
@@ -224,19 +304,21 @@
         "furniture, kitchen and art in the listing",
         "runs 3 days"
       ],
-      "photoKeywords": [
-        "furniture",
-        "kitchen",
-        "art",
-        "toys & games",
-        "china",
-        "rugs",
-        "mirrors"
-      ],
-      "contentsLine": "Furniture, kitchen, art, toys & games and china.",
       "lat": 30.330647,
       "lng": -97.8668231,
-      "approximate": true
+      "approximate": true,
+      "photoKeywords": [
+        "Underwood No. 5 typewriter",
+        "Western saddle",
+        "model car",
+        "slant front desk",
+        "sling chairs",
+        "framed world map",
+        "upholstered armchairs",
+        "green bottle"
+      ],
+      "contentsLine": "An Underwood No. 5 typewriter sits on a slant-front desk between two sling chairs. A Western saddle rests on a sofa.",
+      "photoRead": true
     },
     {
       "id": "2971a93342d136cf",
@@ -273,8 +355,9 @@
       "categories": [],
       "contactPhone": "(737) 368-9977",
       "contactUrl": "https://www.estatesales.net/companies/TX/Austin/78748/172652",
-      "photoCount": 64,
+      "photoCount": 69,
       "photoUrls": [
+        "https://picturescdn.estatesales.net/5190612/1-1/2ea4765e-65fd-4531-9e25-155e46e44de3.jpg",
         "https://picturescdn.estatesales.net/5190612/1-1/37abc726-bae5-4dea-a394-e837100c1e39.jpg",
         "https://picturescdn.estatesales.net/5190612/1-1/d596515d-4630-4041-b48e-e729e3ef6952.jpg",
         "https://picturescdn.estatesales.net/5190612/1-1/56dd1168-384c-4060-bcb0-551758ebb07d.jpg",
@@ -285,12 +368,11 @@
         "https://picturescdn.estatesales.net/5190612/1-1/4e057599-6bc4-4852-804d-36accb75fa32.jpg",
         "https://picturescdn.estatesales.net/5190612/1-1/ba8c1d18-aff4-445a-b682-5813e5342745.jpg",
         "https://picturescdn.estatesales.net/5190612/1-1/074f4af7-b6fe-45ad-956d-126e7fdaa8f3.jpg",
-        "https://picturescdn.estatesales.net/5190612/1-1/770d2cfc-5930-44f2-b73c-10f8b9b5b3e2.jpg",
-        "https://picturescdn.estatesales.net/5190612/1-1/95fdeda0-ad36-4d61-9274-ef7869df7bcc.jpg"
+        "https://picturescdn.estatesales.net/5190612/1-1/770d2cfc-5930-44f2-b73c-10f8b9b5b3e2.jpg"
       ],
       "digRating": "Worth a Look",
       "ratingReasons": [
-        "64 photos",
+        "69 photos",
         "tools, jewelry and clothing in the listing",
         "runs 3 days"
       ],
@@ -307,22 +389,123 @@
       "photoRead": true
     },
     {
-      "id": "ee681c25dbd76c53",
-      "title": "HEAVY DISCOUNTED TWO DAY SALE: SUNDAY $20 DOLLAR BOX DEAL",
-      "company": "My Estate To Liquidate",
+      "id": "0ca9f2428e1b6f8a",
+      "title": "Picking in the Country",
+      "company": "Dixie Chatham",
       "streetAddress": null,
-      "city": "Lago Vista",
+      "city": "Elgin",
       "state": "TX",
-      "zip": "78645",
+      "zip": "78621",
       "addressHidden": true,
       "sessions": [
         {
           "date": "2026-12-19",
-          "start": "10:00",
-          "end": "16:00"
-        },
+          "start": "08:30",
+          "end": "14:30"
+        }
+      ],
+      "sources": [
         {
-          "date": "2026-12-20",
+          "name": "EstateSales.net",
+          "url": "https://www.estatesales.net/TX/Elgin/78621/5194512"
+        }
+      ],
+      "categories": [],
+      "contactPhone": "(512) 988-2933",
+      "contactUrl": "https://www.estatesales.net/companies/TX/Smithville/78957/135488",
+      "photoCount": 33,
+      "photoUrls": [
+        "https://picturescdn.estatesales.net/5194512/1-1/6947cd28-42c4-482b-9b54-2b67a03fb403.jpg",
+        "https://picturescdn.estatesales.net/5194512/1-1/805805df-79ac-42da-8041-613ef5ab9b9e.jpg",
+        "https://picturescdn.estatesales.net/5194512/1-1/e2b4bd5f-0db4-42f6-bdfc-acc151690c75.jpg",
+        "https://picturescdn.estatesales.net/5194512/1-1/227e9af9-6576-48c6-801f-badba34a8f3a.jpg",
+        "https://picturescdn.estatesales.net/5194512/1-1/54da67e4-fa94-4daf-a422-60578c1ab1d9.jpg",
+        "https://picturescdn.estatesales.net/5194512/1-1/6766d3d5-32e7-4ad8-b252-3dd162fb7d0e.jpg",
+        "https://picturescdn.estatesales.net/5194512/1-1/acde07f4-542b-42c8-b5cd-35217c2dc2a8.jpg",
+        "https://picturescdn.estatesales.net/5194512/1-1/b64c7d0d-f2c7-4548-ae11-e32af7fa0796.jpg",
+        "https://picturescdn.estatesales.net/5194512/1-1/7507388e-0678-43be-9843-dc4e976e3a41.jpg",
+        "https://picturescdn.estatesales.net/5194512/1-1/eb547fd9-2b60-4cd3-b827-e0f10cfbdbec.jpg",
+        "https://picturescdn.estatesales.net/5194512/1-1/1161da79-f3c3-4bbe-911d-475950845816.jpg",
+        "https://picturescdn.estatesales.net/5194512/1-1/85050cab-101a-42cc-8bd0-e6d812f8f4d7.jpg"
+      ],
+      "digRating": "Worth a Look",
+      "ratingReasons": [
+        "33 photos"
+      ],
+      "photoKeywords": [],
+      "lat": 30.3498579,
+      "lng": -97.4031534,
+      "approximate": true
+    },
+    {
+      "id": "8ffa9995b2c3ed82",
+      "title": "Estate Treasures in Round Rock~Vintage Jewelry~Collectibles~Wedding & Party Decor!",
+      "company": "DownSizing Estates",
+      "streetAddress": null,
+      "city": "Round Rock",
+      "state": "TX",
+      "zip": "78681",
+      "addressHidden": true,
+      "sessions": [
+        {
+          "date": "2026-12-19",
+          "start": "09:00",
+          "end": "14:00"
+        }
+      ],
+      "sources": [
+        {
+          "name": "EstateSales.net",
+          "url": "https://www.estatesales.net/TX/Round-Rock/78681/5194365"
+        }
+      ],
+      "categories": [
+        "jewelry",
+        "collectibles"
+      ],
+      "contactPhone": "(512) 797-6021",
+      "contactUrl": "http://www.downsizingestates.com",
+      "photoCount": 58,
+      "photoUrls": [
+        "https://picturescdn.estatesales.net/5194365/1-1/1671822d-de58-41ba-a68d-2f993f010416.jpg",
+        "https://picturescdn.estatesales.net/5194365/1-1/3a628c20-2788-4aa4-9cf6-3fd350d91b72.jpg",
+        "https://picturescdn.estatesales.net/5194365/1-1/f34c5060-28fa-42e5-b4ec-c398b510c8fb.jpg",
+        "https://picturescdn.estatesales.net/5194365/1-1/720fd5f3-732a-4f95-ba06-6dec874baab3.jpg",
+        "https://picturescdn.estatesales.net/5194365/1-1/5b2ae7be-2cda-44cb-99fa-e71e3ccf5194.jpg",
+        "https://picturescdn.estatesales.net/5194365/1-1/8034a339-c6a3-4fd7-b31b-7961e0b16cdf.jpg",
+        "https://picturescdn.estatesales.net/5194365/1-1/817846a2-7f64-4c85-9e73-8ea50b9c4971.jpg",
+        "https://picturescdn.estatesales.net/5194365/1-1/2b2c15e1-2d39-4d75-842d-2d96d4e70c2f.jpg",
+        "https://picturescdn.estatesales.net/5194365/1-1/88eaf4a2-caf4-4f54-a30c-05ceb67ef74b.jpg",
+        "https://picturescdn.estatesales.net/5194365/1-1/b87ed729-9e6f-4b06-ae1b-7ced121ea804.jpg",
+        "https://picturescdn.estatesales.net/5194365/1-1/99340420-8de3-4c6c-8d62-5da092b07a2e.jpg",
+        "https://picturescdn.estatesales.net/5194365/1-1/bb0fb74b-8e58-4b4d-b143-d9eb884a7803.jpg"
+      ],
+      "digRating": "Worth a Look",
+      "ratingReasons": [
+        "58 photos",
+        "jewelry and collectibles in the listing"
+      ],
+      "photoKeywords": [
+        "jewelry",
+        "collectibles"
+      ],
+      "contentsLine": "Jewelry and collectibles.",
+      "lat": 30.5504457,
+      "lng": -97.7400302,
+      "approximate": true
+    },
+    {
+      "id": "e8023df656150f69",
+      "title": "Last Minute Christmas in Crestview",
+      "company": null,
+      "streetAddress": null,
+      "city": "Austin",
+      "state": "TX",
+      "zip": "78757",
+      "addressHidden": true,
+      "sessions": [
+        {
+          "date": "2026-12-19",
           "start": "10:00",
           "end": "16:00"
         }
@@ -330,46 +513,40 @@
       "sources": [
         {
           "name": "EstateSales.net",
-          "url": "https://www.estatesales.net/TX/Leander/78645/5191554"
+          "url": "https://www.estatesales.net/TX/Austin/78757/5189838"
         }
       ],
       "categories": [],
-      "contactPhone": "(833) 989-8999",
-      "contactUrl": "http://www.myestatetoliquidate.com",
-      "photoCount": 74,
+      "contactPhone": "4094996250",
+      "photoCount": 39,
       "photoUrls": [
-        "https://picturescdn.estatesales.net/5191554/1-1/e9a698ee-19fd-4138-8179-f31c14f6a8b0.jpg",
-        "https://picturescdn.estatesales.net/5191554/1-1/663bd1c2-dc00-4e07-a5c0-f70acd2340ab.jpg",
-        "https://picturescdn.estatesales.net/5191554/1-1/c0a2b5ac-9203-46b0-9dfd-87983705895c.jpg",
-        "https://picturescdn.estatesales.net/5191554/1-1/1d00b8b3-71db-48d3-abca-9c5093968f33.jpg",
-        "https://picturescdn.estatesales.net/5191554/1-1/8125933a-d0d2-4b99-89d7-8b925c4121c0.jpg",
-        "https://picturescdn.estatesales.net/5191554/1-1/ce386357-196d-4f69-b4d3-178a4a22c94f.jpg",
-        "https://picturescdn.estatesales.net/5191554/1-1/fdece87e-99e6-4077-a744-2ed7e7aa01d0.jpg",
-        "https://picturescdn.estatesales.net/5191554/1-1/d2e6b61d-c6a1-48d4-baa1-71b9f4d5c304.jpg",
-        "https://picturescdn.estatesales.net/5191554/1-1/90202a8c-24ff-44be-911e-1377304a93c1.jpg",
-        "https://picturescdn.estatesales.net/5191554/1-1/b07ee433-524e-4a97-9118-989efa17b121.jpg",
-        "https://picturescdn.estatesales.net/5191554/1-1/0b8d8336-be50-43c7-9eb8-a4a7f32b587d.jpg",
-        "https://picturescdn.estatesales.net/5191554/1-1/e664071d-2e5e-4c77-abeb-3313710d440b.jpg"
+        "https://picturescdn.estatesales.net/5189838/1-1/2b16b448-9365-43c9-a292-1d2e4b9ce0ff.jpg",
+        "https://picturescdn.estatesales.net/5189838/1-1/0f95bbe4-3194-48f4-871d-17e5c6f98459.jpg",
+        "https://picturescdn.estatesales.net/5189838/1-1/ba91bd26-f77d-4ae7-8a6b-4e2c8aee84b6.jpg",
+        "https://picturescdn.estatesales.net/5189838/1-1/dd15ab15-af2e-4194-a64c-bc265511c1e6.jpg",
+        "https://picturescdn.estatesales.net/5189838/1-1/221a492e-14ad-4932-9132-54bae00f7930.jpg",
+        "https://picturescdn.estatesales.net/5189838/1-1/d9e32953-838d-43d9-a5aa-716a2fdcd9f0.jpg",
+        "https://picturescdn.estatesales.net/5189838/1-1/64bc8a78-d38c-42db-b434-4e7fc02b41e1.jpg",
+        "https://picturescdn.estatesales.net/5189838/1-1/f4361a7d-c8de-4c4b-a485-d8fcb75f2bd5.jpg",
+        "https://picturescdn.estatesales.net/5189838/1-1/e87fa97e-9c61-4f9a-973e-9082ee5cfb74.jpg",
+        "https://picturescdn.estatesales.net/5189838/1-1/c9efbb0f-5c9f-4dab-9640-5d034368a14e.jpg",
+        "https://picturescdn.estatesales.net/5189838/1-1/fb21279e-5968-4e3d-9f9b-7fd5ca76df5e.jpg",
+        "https://picturescdn.estatesales.net/5189838/1-1/c411b854-100e-4270-bbd1-27698335d1e9.jpg"
       ],
       "digRating": "Worth a Look",
       "ratingReasons": [
-        "74 photos"
+        "39 photos",
+        "jewelry and clothing in the listing"
       ],
-      "lat": 30.4500879,
-      "lng": -97.9866625,
-      "approximate": true,
       "photoKeywords": [
-        "Sceptre TV",
-        "Pioneer receiver",
-        "entertainment center",
-        "elephant side table",
-        "dresser",
-        "wall mirror",
-        "stemware",
-        "covered serving bowl"
+        "jewelry",
+        "clothing",
+        "christmas decor"
       ],
-      "contentsLine": "An entertainment center holds a Sceptre TV, a Pioneer receiver and rows of stemware behind side doors.",
-      "photoRead": true
+      "contentsLine": "Jewelry, clothing and christmas decor.",
+      "lat": 30.3508343,
+      "lng": -97.7266436,
+      "approximate": true
     },
     {
       "id": "c7d467419bf0ef47",
@@ -421,22 +598,20 @@
         "251 photos",
         "tools, furniture and vinyl & records in the listing"
       ],
-      "photoKeywords": [
-        "tools",
-        "furniture",
-        "vinyl & records",
-        "jewelry",
-        "collectibles",
-        "kitchen",
-        "clothing",
-        "art",
-        "electronics",
-        "china"
-      ],
-      "contentsLine": "Tools, furniture, vinyl & records, jewelry and collectibles.",
       "lat": 30.3222519,
       "lng": -97.9716074,
-      "approximate": true
+      "approximate": true,
+      "photoKeywords": [
+        "cuff bracelets",
+        "coin pendant",
+        "beaded necklaces",
+        "insect jewelry",
+        "golfing dog sculpture",
+        "two-handled basin",
+        "patchwork quilt"
+      ],
+      "contentsLine": "A tray holds cuff bracelets, a coin pendant and insect jewelry. A dog sculpture leans over a golf ball with a putter.",
+      "photoRead": true
     },
     {
       "id": "ab18109a9203acaf",
