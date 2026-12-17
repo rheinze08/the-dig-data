@@ -1,6 +1,6 @@
 {
   "asOf": "2026-12-17",
-  "collectedAt": "2026-12-17T14:23:12.252Z",
+  "collectedAt": "2026-12-17T16:36:53.831Z",
   "window": {
     "start": "2026-12-17",
     "end": "2026-12-30",
@@ -20,9 +20,9 @@
     },
     "EstateSales.org": {
       "status": "reached",
-      "detail": "Read 5 Austin directory cards over 1 pages. Checked 2/2 in-person local candidate details.",
-      "candidates": 1,
-      "included": 0
+      "detail": "Read 6 Austin directory cards over 1 pages. Checked 3/3 in-person local candidate details.",
+      "candidates": 2,
+      "included": 1
     },
     "Craigslist Austin": {
       "status": "reached",
@@ -31,16 +31,16 @@
       "included": 1
     },
     "GSALR.com": {
-      "status": "partial",
-      "detail": "https://gsalr.com/garage-sales-austin-tx.html — directory readable, estate listing details unverified",
+      "status": "blocked",
+      "detail": "https://gsalr.com/garage-sales-austin-tx.html — HTTP 504 Gateway Time-out",
       "candidates": 0,
       "included": 0
     }
   },
   "counts": {
-    "candidates": 20,
-    "listings": 11,
-    "sales": 11,
+    "candidates": 21,
+    "listings": 12,
+    "sales": 12,
     "duplicates": 0,
     "outsideRadius": 8,
     "unlocatedListings": 0
@@ -118,11 +118,11 @@
       "id": "27980b56b17c48b2",
       "title": "The Nightmare Before Retail Prices — A Very Austin Christmas Sale",
       "company": null,
-      "streetAddress": null,
+      "streetAddress": "13717 Bauhaus Bend",
       "city": "Pflugerville",
       "state": "TX",
       "zip": "78660",
-      "addressHidden": true,
+      "addressHidden": false,
       "sessions": [
         {
           "date": "2026-12-18",
@@ -168,29 +168,30 @@
         "furniture, collectibles and vehicles in the listing",
         "runs 3 days"
       ],
+      "lat": 30.408764,
+      "lng": -97.63843,
+      "approximate": false,
       "photoKeywords": [
-        "furniture",
-        "collectibles",
-        "vehicles",
-        "clothing",
-        "electronics",
-        "toys & games",
-        "christmas decor"
+        "four-door sideboard",
+        "tall cabinet",
+        "mounted deer head",
+        "framed landscape",
+        "gray loveseat",
+        "ottoman",
+        "six-drawer dresser"
       ],
-      "contentsLine": "Furniture, collectibles, vehicles, clothing and electronics.",
-      "lat": 30.4415884,
-      "lng": -97.6096771,
-      "approximate": true
+      "contentsLine": "Photos show a mounted deer head, a four-door sideboard, a gray loveseat with an ottoman and a cream dresser.",
+      "photoRead": true
     },
     {
       "id": "3c7e8b78388ef6ba",
       "title": "Rockin' around the Rock - Round Rock, TX blowout sale",
       "company": "ATX & Beyond Estate Sales",
-      "streetAddress": null,
+      "streetAddress": "3200 Corrigan Ln,",
       "city": "Round Rock",
       "state": "TX",
       "zip": "78665",
-      "addressHidden": true,
+      "addressHidden": false,
       "sessions": [
         {
           "date": "2026-12-18",
@@ -231,9 +232,9 @@
       "ratingReasons": [
         "106 photos"
       ],
-      "lat": 30.5650701,
-      "lng": -97.628882,
-      "approximate": true,
+      "lat": 30.5481538,
+      "lng": -97.6179306,
+      "approximate": false,
       "aliases": [
         "bbd0c5bece9f0adb"
       ],
@@ -249,14 +250,77 @@
       "photoRead": true
     },
     {
+      "id": "4ee701e6332c7714",
+      "title": "UPSCALE SOUTH AUSTIN ESTATE & MOVING SALE – DESIGNER FURNITURE, LUXURY HOME FURNISHINGS & MORE!",
+      "company": null,
+      "streetAddress": "3004 Raspberry Rd",
+      "city": "Austin",
+      "state": "TX",
+      "zip": "78748",
+      "addressHidden": false,
+      "sessions": [
+        {
+          "date": "2026-12-18",
+          "start": "09:00",
+          "end": "15:00"
+        },
+        {
+          "date": "2026-12-19",
+          "start": "09:00",
+          "end": "15:00"
+        },
+        {
+          "date": "2026-12-20",
+          "start": "10:00",
+          "end": "14:00"
+        }
+      ],
+      "sources": [
+        {
+          "name": "EstateSales.org",
+          "url": "https://estatesales.org/estate-sales/tx/austin/78748/upscale-south-austin-estate-moving-2478687"
+        }
+      ],
+      "categories": [
+        "furniture"
+      ],
+      "photoCount": 20,
+      "photoUrls": [
+        "https://eso-cdn.tlcdn.workers.dev/s-2478687-awrf32azxdt7xqlm.jpg",
+        "https://eso-cdn.tlcdn.workers.dev/s-2478687-q96b5y7r3wusu94g.jpg",
+        "https://eso-cdn.tlcdn.workers.dev/s-2478687-xsxay2nv3v07pb4u.jpg",
+        "https://eso-cdn.tlcdn.workers.dev/s-2478687-kso9gm465d0nb2xk.jpg",
+        "https://eso-cdn.tlcdn.workers.dev/s-2478687-s1f003ljwig996cp.jpg",
+        "https://eso-cdn.tlcdn.workers.dev/s-2478687-p3bga6ieb88u2pg0.jpg",
+        "https://eso-cdn.tlcdn.workers.dev/s-2478687-em3q2ieg9x9tgf3e.jpg",
+        "https://eso-cdn.tlcdn.workers.dev/s-2478687-i2qd2kismuydtp1t.jpg",
+        "https://eso-cdn.tlcdn.workers.dev/s-2478687-svz5h9wbq025q38h.jpg",
+        "https://eso-cdn.tlcdn.workers.dev/s-2478687-pr2x6ax53hsu0yaz.jpg",
+        "https://eso-cdn.tlcdn.workers.dev/s-2478687-d08q4ksxyu2cc2fx.jpg",
+        "https://eso-cdn.tlcdn.workers.dev/s-2478687-tkneg5xjk8ocn525.jpg"
+      ],
+      "digRating": "Worth a Look",
+      "ratingReasons": [
+        "20 photos",
+        "runs 3 days"
+      ],
+      "photoKeywords": [
+        "furniture"
+      ],
+      "contentsLine": "Furniture.",
+      "lat": 30.1736285,
+      "lng": -97.8494888,
+      "approximate": false
+    },
+    {
       "id": "edc319b09d804a1b",
       "title": "Austin Estate Sale in Barton Creek West | Picture Frames & Porcelain Plates",
       "company": "Blue Moon Estate Sales of Hill Country/Greater Austin",
-      "streetAddress": null,
+      "streetAddress": "2805 Creeks Edge Pkwy",
       "city": "Austin",
       "state": "TX",
       "zip": "78733",
-      "addressHidden": true,
+      "addressHidden": false,
       "sessions": [
         {
           "date": "2026-12-18",
@@ -304,9 +368,9 @@
         "furniture, kitchen and art in the listing",
         "runs 3 days"
       ],
-      "lat": 30.330647,
-      "lng": -97.8668231,
-      "approximate": true,
+      "lat": 30.293168,
+      "lng": -97.883967,
+      "approximate": false,
       "photoKeywords": [
         "Underwood No. 5 typewriter",
         "Western saddle",
@@ -324,11 +388,11 @@
       "id": "2971a93342d136cf",
       "title": "New photos added daily! Treasures, Trinkets & Timeless Style",
       "company": "Timeless Estate Sale",
-      "streetAddress": null,
+      "streetAddress": "10508 lark ct",
       "city": "Austin",
       "state": "TX",
       "zip": "78758",
-      "addressHidden": true,
+      "addressHidden": false,
       "sessions": [
         {
           "date": "2026-12-18",
@@ -376,9 +440,9 @@
         "tools, jewelry and clothing in the listing",
         "runs 3 days"
       ],
-      "lat": 30.3813323,
-      "lng": -97.7080251,
-      "approximate": true,
+      "lat": 30.377902,
+      "lng": -97.6980444,
+      "approximate": false,
       "photoKeywords": [
         "table lamp",
         "blue bell-shaped lampshade",
@@ -432,10 +496,21 @@
       "ratingReasons": [
         "33 photos"
       ],
-      "photoKeywords": [],
       "lat": 30.3498579,
       "lng": -97.4031534,
-      "approximate": true
+      "approximate": true,
+      "photoKeywords": [
+        "typewriter",
+        "camping lantern",
+        "blue train case",
+        "stacking chairs",
+        "vases",
+        "drinking glasses",
+        "measuring pitcher",
+        "woven basket"
+      ],
+      "contentsLine": "A black typewriter, red camping lantern, blue train case, stacked chairs and a table of vases and drinking glasses.",
+      "photoRead": true
     },
     {
       "id": "8ffa9995b2c3ed82",
@@ -485,14 +560,21 @@
         "58 photos",
         "jewelry and collectibles in the listing"
       ],
-      "photoKeywords": [
-        "jewelry",
-        "collectibles"
-      ],
-      "contentsLine": "Jewelry and collectibles.",
       "lat": 30.5504457,
       "lng": -97.7400302,
-      "approximate": true
+      "approximate": true,
+      "photoKeywords": [
+        "Christmas brooches",
+        "Christmas tree earrings",
+        "beaded necklaces",
+        "Gorham snowflake ornaments",
+        "pocket watches",
+        "money clips",
+        "tabletop Christmas trees",
+        "pens"
+      ],
+      "contentsLine": "Red trays hold Christmas pins and beaded necklaces. Boxed snowflake ornaments, pocket watches and pens are also shown.",
+      "photoRead": true
     },
     {
       "id": "e8023df656150f69",
@@ -538,15 +620,20 @@
         "39 photos",
         "jewelry and clothing in the listing"
       ],
-      "photoKeywords": [
-        "jewelry",
-        "clothing",
-        "christmas decor"
-      ],
-      "contentsLine": "Jewelry, clothing and christmas decor.",
       "lat": 30.3508343,
       "lng": -97.7266436,
-      "approximate": true
+      "approximate": true,
+      "photoKeywords": [
+        "Campomaggi shoulder bag",
+        "floral handbag",
+        "tote bags",
+        "zipper pouches",
+        "flip-flops",
+        "gloves",
+        "Kate Spade wallet"
+      ],
+      "contentsLine": "A woven Campomaggi bag, a floral handbag, colorful zip pouches, gloves and flip-flops are on display.",
+      "photoRead": true
     },
     {
       "id": "c7d467419bf0ef47",

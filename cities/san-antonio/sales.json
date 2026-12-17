@@ -1,6 +1,6 @@
 {
   "asOf": "2026-12-17",
-  "collectedAt": "2026-12-17T14:24:04.050Z",
+  "collectedAt": "2026-12-17T16:38:01.535Z",
   "window": {
     "start": "2026-12-17",
     "end": "2026-12-30",
@@ -16,7 +16,7 @@
       "status": "reached",
       "detail": "Read the public sale sitemap. Checked 44/44 local candidate details.",
       "candidates": 28,
-      "included": 22
+      "included": 21
     },
     "EstateSales.org": {
       "status": "reached",
@@ -26,23 +26,23 @@
     },
     "Craigslist San Antonio": {
       "status": "reached",
-      "detail": "12 directory listings discovered; 1 in-window estate listings before radius filtering",
-      "candidates": 1,
-      "included": 0
+      "detail": "13 directory listings discovered; 2 in-window estate listings before radius filtering",
+      "candidates": 2,
+      "included": 1
     },
     "GSALR.com": {
-      "status": "partial",
-      "detail": "https://gsalr.com/garage-sales-san-antonio-tx.html — directory readable, estate listing details unverified",
+      "status": "blocked",
+      "detail": "https://gsalr.com/garage-sales-san-antonio-tx.html — HTTP 504 Gateway Time-out",
       "candidates": 0,
       "included": 0
     }
   },
   "counts": {
-    "candidates": 30,
+    "candidates": 31,
     "listings": 22,
-    "sales": 22,
-    "duplicates": 0,
-    "outsideRadius": 7,
+    "sales": 21,
+    "duplicates": 1,
+    "outsideRadius": 8,
     "unlocatedListings": 0
   },
   "unlocated": [],
@@ -65,7 +65,7 @@
         },
         {
           "date": "2026-12-17",
-          "start": "10:30",
+          "start": "12:00",
           "end": "16:00"
         },
         {
@@ -91,7 +91,6 @@
       "photoCount": 98,
       "photoUrls": [
         "https://picturescdn.estatesales.net/5158845/1-1/cbdd93d5-9413-4f0a-b4d0-74776c82534b.jpg",
-        "https://picturescdn.estatesales.net/5158845/1-1/bc61495c-9282-455b-aadd-33a0415bbd70.jpg",
         "https://picturescdn.estatesales.net/5158845/1-1/ef5eaeaa-9c66-4d22-9e28-cb17816dc9ea.jpg",
         "https://picturescdn.estatesales.net/5158845/1-1/a262183e-ca48-44b1-8326-0888b7af8182.jpg",
         "https://picturescdn.estatesales.net/5158845/1-1/3cc66bc4-746a-417b-98f4-525ee09e60eb.jpg",
@@ -101,7 +100,8 @@
         "https://picturescdn.estatesales.net/5158845/1-1/02709502-514f-4129-bd05-8bc0fc43049a.jpg",
         "https://picturescdn.estatesales.net/5158845/1-1/6eac38dd-05df-4741-bbba-a7968ca8de91.jpg",
         "https://picturescdn.estatesales.net/5158845/1-1/888857dc-9b94-40cd-b1d8-9e83d1f1b68d.jpg",
-        "https://picturescdn.estatesales.net/5158845/1-1/d8d0baf8-2b55-499f-83b6-dca5603439b8.jpg"
+        "https://picturescdn.estatesales.net/5158845/1-1/d8d0baf8-2b55-499f-83b6-dca5603439b8.jpg",
+        "https://picturescdn.estatesales.net/5158845/1-1/772dd093-890d-4dad-b192-bdac58df493e.jpg"
       ],
       "digRating": "Worth a Look",
       "ratingReasons": [
@@ -700,13 +700,13 @@
     },
     {
       "id": "cf7aae66ba3515ad",
-      "title": "Boerne",
+      "title": "Boerne Gate Code #5713",
       "company": "Southern Charm Estate Sales",
-      "streetAddress": null,
+      "streetAddress": "113 Kendall Ridge",
       "city": "Boerne",
       "state": "TX",
       "zip": "78015",
-      "addressHidden": true,
+      "addressHidden": false,
       "sessions": [
         {
           "date": "2026-12-18",
@@ -753,9 +753,9 @@
         "197 photos",
         "runs 3 days"
       ],
-      "lat": 29.7099405,
-      "lng": -98.6398306,
-      "approximate": true,
+      "lat": 29.746994,
+      "lng": -98.665159,
+      "approximate": false,
       "photoKeywords": [
         "patterned comforter",
         "storage chest",
@@ -834,11 +834,11 @@
       "id": "ef7f69c76276f83c",
       "title": "EVERYTHING FROM EVERYWHERE !!!!!!!MILITARY, OLD TOYS",
       "company": "From Trash To Treasure",
-      "streetAddress": null,
+      "streetAddress": "22310 NAVASOTA CRL",
       "city": "San Antonio",
       "state": "TX",
       "zip": "78259",
-      "addressHidden": true,
+      "addressHidden": false,
       "sessions": [
         {
           "date": "2026-12-18",
@@ -887,9 +887,9 @@
         "107 photos",
         "runs 3 days"
       ],
-      "lat": 29.6325173,
-      "lng": -98.4400121,
-      "approximate": true,
+      "lat": 29.652252,
+      "lng": -98.427167,
+      "approximate": false,
       "photoKeywords": [
         "striped chairs",
         "ladder-back chairs",
@@ -906,11 +906,11 @@
       "id": "760c01655597541d",
       "title": "Windcrest Estate Sale! Mid Century and more!",
       "company": "Aes Estate Sales",
-      "streetAddress": null,
+      "streetAddress": "6020 Windbluff Dr",
       "city": "San Antonio",
       "state": "TX",
       "zip": "78239",
-      "addressHidden": true,
+      "addressHidden": false,
       "sessions": [
         {
           "date": "2026-12-18",
@@ -958,9 +958,9 @@
         "furniture, collectibles and kitchen in the listing",
         "runs 3 days"
       ],
-      "lat": 29.5177775,
-      "lng": -98.3748987,
-      "approximate": true,
+      "lat": 29.521893,
+      "lng": -98.370401,
+      "approximate": false,
       "photoKeywords": [
         "character mugs",
         "painted tankards",
@@ -977,11 +977,11 @@
       "id": "dd5671e5fc3f76a7",
       "title": "LAST ESTATE SALE OF THE YEAR SAN ANTONIO!!!",
       "company": "My Estate To Liquidate",
-      "streetAddress": null,
+      "streetAddress": "29605 Elkhorn Ridge",
       "city": "Boerne",
       "state": "TX",
       "zip": "78015",
-      "addressHidden": true,
+      "addressHidden": false,
       "sessions": [
         {
           "date": "2026-12-18",
@@ -1000,6 +1000,10 @@
         }
       ],
       "sources": [
+        {
+          "name": "Craigslist San Antonio",
+          "url": "https://www.craigslist.org/view/d/boerne-estate-sale-furniture-clothing/6SeDFFspUNaYwVmguJGywc"
+        },
         {
           "name": "EstateSales.net",
           "url": "https://www.estatesales.net/TX/Boerne/78015/5191548"
@@ -1028,9 +1032,12 @@
         "46 photos",
         "runs 3 days"
       ],
-      "lat": 29.7099405,
-      "lng": -98.6398306,
-      "approximate": true,
+      "lat": 29.736282,
+      "lng": -98.665031,
+      "approximate": false,
+      "aliases": [
+        "aa04f2104e89ce63"
+      ],
       "photoKeywords": [
         "entertainment center",
         "television",
@@ -1047,11 +1054,11 @@
       "id": "74a6e171c5fa3c5a",
       "title": "Legacy in Garden Ridge",
       "company": "Legacy Estate Sales LLC",
-      "streetAddress": null,
+      "streetAddress": "21015 Cedar Branch",
       "city": "Garden Ridge",
       "state": "TX",
       "zip": "78266",
-      "addressHidden": true,
+      "addressHidden": false,
       "sessions": [
         {
           "date": "2026-12-18",
@@ -1098,9 +1105,9 @@
         "52 photos",
         "runs 3 days"
       ],
-      "lat": 29.6405952,
-      "lng": -98.3205808,
-      "approximate": true,
+      "lat": 29.6259235,
+      "lng": -98.3029715,
+      "approximate": false,
       "photoKeywords": [
         "round dining table",
         "ladder-back chairs",
@@ -1115,86 +1122,14 @@
       "photoRead": true
     },
     {
-      "id": "f667447e1e1a8046",
-      "title": "LONE STAR LEGACY by TEXAS ROSE ESTATE SALES",
-      "company": "Texas Rose Estate Sales",
-      "streetAddress": null,
-      "city": "Boerne",
-      "state": "TX",
-      "zip": "78015",
-      "addressHidden": true,
-      "sessions": [
-        {
-          "date": "2026-12-18",
-          "start": "10:00",
-          "end": "15:00"
-        },
-        {
-          "date": "2026-12-19",
-          "start": "10:00",
-          "end": "15:00"
-        },
-        {
-          "date": "2026-12-20",
-          "start": "11:00",
-          "end": "15:00"
-        }
-      ],
-      "sources": [
-        {
-          "name": "EstateSales.net",
-          "url": "https://www.estatesales.net/TX/Boerne/78015/5193879"
-        }
-      ],
-      "categories": [],
-      "contactPhone": "(830) 500-1315",
-      "contactUrl": "http://www.texasroseestatesales.com",
-      "photoCount": 172,
-      "photoUrls": [
-        "https://picturescdn.estatesales.net/5193879/1-1/5ea3f6e4-361d-416c-8b1b-57ebc6dcc7fb.jpg",
-        "https://picturescdn.estatesales.net/5193879/1-1/1a5413c6-2990-48ec-9403-50d940f88e31.jpg",
-        "https://picturescdn.estatesales.net/5193879/1-1/c1a4a2a5-9ef7-4511-8cb8-a2e16aaccf3e.jpg",
-        "https://picturescdn.estatesales.net/5193879/1-1/b1bcbb93-02f3-4df1-8a95-68a577603c45.jpg",
-        "https://picturescdn.estatesales.net/5193879/1-1/04a95b1e-dbac-4afc-b63f-86902346db94.jpg",
-        "https://picturescdn.estatesales.net/5193879/1-1/90166605-a1c3-4499-a33b-88afa41e1ab1.jpg",
-        "https://picturescdn.estatesales.net/5193879/1-1/7e8d8299-a3ad-4e4b-af60-1ed2d7dc44fb.jpg",
-        "https://picturescdn.estatesales.net/5193879/1-1/04571c35-6d56-4519-a8b6-8133e7809050.jpg",
-        "https://picturescdn.estatesales.net/5193879/1-1/ac1b6045-3dac-4e31-a274-ea09bc35f071.jpg",
-        "https://picturescdn.estatesales.net/5193879/1-1/d130ca89-a742-418d-a0cb-ded60b9d052d.jpg",
-        "https://picturescdn.estatesales.net/5193879/1-1/1425e3d1-57df-4a99-9d34-0f1dafa0c6d6.jpg",
-        "https://picturescdn.estatesales.net/5193879/1-1/5dd0257e-d618-474c-9467-07bc3d05d90f.jpg"
-      ],
-      "digRating": "Deep Dig",
-      "ratingReasons": [
-        "172 photos",
-        "tools, furniture and collectibles in the listing",
-        "runs 3 days"
-      ],
-      "lat": 29.7099405,
-      "lng": -98.6398306,
-      "approximate": true,
-      "photoKeywords": [
-        "Western saddle",
-        "saddle stand",
-        "china hutch",
-        "hen on nest dish",
-        "casserole dishes",
-        "stemware",
-        "pitcher and basin",
-        "cookbooks"
-      ],
-      "contentsLine": "A Western saddle rests on a striped saddle pad. Shelves hold blue floral casserole dishes and a white hen on nest dish.",
-      "photoRead": true
-    },
-    {
       "id": "e2e5f24a8999ea72",
       "title": "Moving/Downsize",
       "company": "Grit and Grace Estate Sales",
-      "streetAddress": null,
+      "streetAddress": "6523 Royal Ridge",
       "city": "San Antonio",
       "state": "TX",
       "zip": "78239",
-      "addressHidden": true,
+      "addressHidden": false,
       "sessions": [
         {
           "date": "2026-12-18",
@@ -1236,9 +1171,9 @@
         "53 photos",
         "tools, furniture and vinyl & records in the listing"
       ],
-      "lat": 29.5177775,
-      "lng": -98.3748987,
-      "approximate": true,
+      "lat": 29.5376844,
+      "lng": -98.3667741,
+      "approximate": false,
       "photoKeywords": [
         "Crosley record player",
         "The Wiz album cover",
@@ -1317,11 +1252,11 @@
       "id": "36336db68e8e93ae",
       "title": "The Greatest of All Part 2 @ Olmos Park",
       "company": "Estates By Emilee LLC",
-      "streetAddress": null,
+      "streetAddress": "601 Thelma",
       "city": "Olmos Park",
       "state": "TX",
       "zip": "78212",
-      "addressHidden": true,
+      "addressHidden": false,
       "sessions": [
         {
           "date": "2026-12-18",
@@ -1369,9 +1304,9 @@
         "furniture, collectibles and kitchen in the listing",
         "runs 3 days"
       ],
-      "lat": 29.461887,
-      "lng": -98.4941623,
-      "approximate": true,
+      "lat": 29.470183,
+      "lng": -98.490745,
+      "approximate": false,
       "photoKeywords": [
         "china cabinet",
         "floral teapots",
