@@ -1,9 +1,9 @@
 {
-  "asOf": "2026-12-17",
-  "collectedAt": "2026-12-17T17:03:49.966Z",
+  "asOf": "2026-12-18",
+  "collectedAt": "2026-12-18T16:21:57.558Z",
   "window": {
-    "start": "2026-12-17",
-    "end": "2026-12-30",
+    "start": "2026-12-18",
+    "end": "2026-12-31",
     "timeZone": "America/Chicago"
   },
   "area": {
@@ -14,13 +14,13 @@
   "coverage": {
     "EstateSales.net": {
       "status": "reached",
-      "detail": "Read the public sale sitemap. Checked 33/33 local candidate details.",
+      "detail": "Read the public sale sitemap. Checked 31/31 local candidate details.",
       "candidates": 17,
       "included": 10
     },
     "EstateSales.org": {
       "status": "reached",
-      "detail": "Read 6 Austin directory cards over 1 pages. Checked 3/3 in-person local candidate details.",
+      "detail": "Read 5 Austin directory cards over 1 pages. Checked 3/3 in-person local candidate details.",
       "candidates": 2,
       "included": 1
     },
@@ -28,7 +28,7 @@
       "status": "reached",
       "detail": "11 directory listings discovered; 2 in-window estate listings before radius filtering",
       "candidates": 2,
-      "included": 1
+      "included": 0
     },
     "GSALR.com": {
       "status": "partial",
@@ -39,81 +39,15 @@
   },
   "counts": {
     "candidates": 21,
-    "listings": 12,
-    "sales": 12,
+    "listings": 11,
+    "sales": 11,
     "duplicates": 0,
-    "outsideRadius": 8,
+    "outsideRadius": 9,
     "unlocatedListings": 0
   },
   "unlocated": [],
   "geocodingNotes": [],
   "sales": [
-    {
-      "id": "7ab7d77515f9b6d9",
-      "title": "Estate sale (fully furnished Airbnb—beds, chairs, linens, bbq)",
-      "company": null,
-      "streetAddress": "12901 Wire Road, Leander TX 78641 near Off 1431 just west of Anderson Mill",
-      "city": "Leander",
-      "state": "TX",
-      "zip": null,
-      "addressHidden": false,
-      "sessions": [
-        {
-          "date": "2026-12-16",
-          "start": "08:00",
-          "end": "17:00"
-        },
-        {
-          "date": "2026-12-17",
-          "start": "08:00",
-          "end": "17:00"
-        }
-      ],
-      "sources": [
-        {
-          "name": "Craigslist Austin",
-          "url": "https://www.craigslist.org/view/d/leander-estate-sale-fully-furnished/rB4tWgQAi9N8RAE6GU44Um"
-        }
-      ],
-      "categories": [
-        "furniture"
-      ],
-      "photoCount": 15,
-      "photoUrls": [
-        "https://images.craigslist.org/00X0X_8sZWcuNkbX0_0CI0t2_600x450.jpg",
-        "https://images.craigslist.org/00Z0Z_kK1cAclhDIG_0CI0t2_600x450.jpg",
-        "https://images.craigslist.org/00101_inpQK10N5rG_0CI0t2_600x450.jpg",
-        "https://images.craigslist.org/00p0p_gdflBhJWI2c_0CI0t2_600x450.jpg",
-        "https://images.craigslist.org/00U0U_7rROqPFs0aC_0CI0t2_600x450.jpg",
-        "https://images.craigslist.org/00X0X_6EbSr3RJxuU_0CI0t2_600x450.jpg",
-        "https://images.craigslist.org/00Y0Y_lGGWUzMZZNW_0CI0t2_600x450.jpg",
-        "https://images.craigslist.org/00V0V_6M5jP8YAH2i_0CI0t2_600x450.jpg",
-        "https://images.craigslist.org/00u0u_lPr8hjv2p9e_0CI0t2_600x450.jpg",
-        "https://images.craigslist.org/00v0v_aYXhCaFpL8V_0CI0t2_600x450.jpg",
-        "https://images.craigslist.org/00Y0Y_2sLwtGjzhcw_0CI0t2_600x450.jpg",
-        "https://images.craigslist.org/00u0u_iuGeJNruGwJ_0t20CI_600x450.jpg"
-      ],
-      "digRating": "Worth a Look",
-      "ratingReasons": [
-        "15 photos",
-        "tools, furniture and kitchen in the listing"
-      ],
-      "lat": 30.5736134,
-      "lng": -97.8567339,
-      "approximate": true,
-      "photoKeywords": [
-        "twin beds",
-        "blue dresser",
-        "nightstands",
-        "table lamps",
-        "daybed with drawers",
-        "desk chair",
-        "comforters",
-        "patio bench"
-      ],
-      "contentsLine": "Two twin beds flank a blue dresser. A white daybed with two drawers sits beside a desk and a rolling chair.",
-      "photoRead": true
-    },
     {
       "id": "27980b56b17c48b2",
       "title": "The Nightmare Before Retail Prices — A Very Austin Christmas Sale",
@@ -304,13 +238,21 @@
         "20 photos",
         "runs 3 days"
       ],
-      "photoKeywords": [
-        "furniture"
-      ],
-      "contentsLine": "Furniture.",
       "lat": 30.1736285,
       "lng": -97.8494888,
-      "approximate": false
+      "approximate": false,
+      "photoKeywords": [
+        "Samsung washer",
+        "Samsung dryer",
+        "cream sectional sofa",
+        "chaise lounge",
+        "floral dinner plates",
+        "teacups and saucers",
+        "gravy boat",
+        "sugar bowl"
+      ],
+      "contentsLine": "Photos show a Samsung washer and dryer, a cream sectional sofa with a chaise, and floral dinnerware.",
+      "photoRead": true
     },
     {
       "id": "edc319b09d804a1b",
@@ -419,8 +361,9 @@
       "categories": [],
       "contactPhone": "(737) 368-9977",
       "contactUrl": "https://www.estatesales.net/companies/TX/Austin/78748/172652",
-      "photoCount": 69,
+      "photoCount": 70,
       "photoUrls": [
+        "https://picturescdn.estatesales.net/5190612/1-1/1cb86d29-0824-4e1a-9ee2-4a35d1e0e609.jpg",
         "https://picturescdn.estatesales.net/5190612/1-1/2ea4765e-65fd-4531-9e25-155e46e44de3.jpg",
         "https://picturescdn.estatesales.net/5190612/1-1/37abc726-bae5-4dea-a394-e837100c1e39.jpg",
         "https://picturescdn.estatesales.net/5190612/1-1/d596515d-4630-4041-b48e-e729e3ef6952.jpg",
@@ -431,12 +374,11 @@
         "https://picturescdn.estatesales.net/5190612/1-1/4c0d3dd7-8d7d-4db9-815f-81257f7e226d.jpg",
         "https://picturescdn.estatesales.net/5190612/1-1/4e057599-6bc4-4852-804d-36accb75fa32.jpg",
         "https://picturescdn.estatesales.net/5190612/1-1/ba8c1d18-aff4-445a-b682-5813e5342745.jpg",
-        "https://picturescdn.estatesales.net/5190612/1-1/074f4af7-b6fe-45ad-956d-126e7fdaa8f3.jpg",
-        "https://picturescdn.estatesales.net/5190612/1-1/770d2cfc-5930-44f2-b73c-10f8b9b5b3e2.jpg"
+        "https://picturescdn.estatesales.net/5190612/1-1/074f4af7-b6fe-45ad-956d-126e7fdaa8f3.jpg"
       ],
       "digRating": "Worth a Look",
       "ratingReasons": [
-        "69 photos",
+        "70 photos",
         "tools, jewelry and clothing in the listing",
         "runs 3 days"
       ],
@@ -456,11 +398,11 @@
       "id": "0ca9f2428e1b6f8a",
       "title": "Picking in the Country",
       "company": "Dixie Chatham",
-      "streetAddress": null,
+      "streetAddress": "1268 FM 1704",
       "city": "Elgin",
       "state": "TX",
       "zip": "78621",
-      "addressHidden": true,
+      "addressHidden": false,
       "sessions": [
         {
           "date": "2026-12-19",
@@ -496,9 +438,9 @@
       "ratingReasons": [
         "33 photos"
       ],
-      "lat": 30.3498579,
-      "lng": -97.4031534,
-      "approximate": true,
+      "lat": 30.330011,
+      "lng": -97.372533,
+      "approximate": false,
       "photoKeywords": [
         "typewriter",
         "camping lantern",
@@ -516,11 +458,11 @@
       "id": "8ffa9995b2c3ed82",
       "title": "Estate Treasures in Round Rock~Vintage Jewelry~Collectibles~Wedding & Party Decor!",
       "company": "DownSizing Estates",
-      "streetAddress": null,
+      "streetAddress": "2250 County Road 172, #310",
       "city": "Round Rock",
       "state": "TX",
       "zip": "78681",
-      "addressHidden": true,
+      "addressHidden": false,
       "sessions": [
         {
           "date": "2026-12-19",
@@ -560,9 +502,9 @@
         "58 photos",
         "jewelry and collectibles in the listing"
       ],
-      "lat": 30.5504457,
-      "lng": -97.7400302,
-      "approximate": true,
+      "lat": 30.489264,
+      "lng": -97.695462,
+      "approximate": false,
       "photoKeywords": [
         "Christmas brooches",
         "Christmas tree earrings",
@@ -580,11 +522,11 @@
       "id": "e8023df656150f69",
       "title": "Last Minute Christmas in Crestview",
       "company": null,
-      "streetAddress": null,
+      "streetAddress": "1306 Aggie Ln",
       "city": "Austin",
       "state": "TX",
       "zip": "78757",
-      "addressHidden": true,
+      "addressHidden": false,
       "sessions": [
         {
           "date": "2026-12-19",
@@ -620,9 +562,9 @@
         "39 photos",
         "furniture, jewelry and clothing in the listing"
       ],
-      "lat": 30.3508343,
-      "lng": -97.7266436,
-      "approximate": true,
+      "lat": 30.3466645,
+      "lng": -97.723662,
+      "approximate": false,
       "photoKeywords": [
         "Campomaggi shoulder bag",
         "floral handbag",
@@ -639,11 +581,11 @@
       "id": "c7d467419bf0ef47",
       "title": "Not the Elf on the Shelf You’d Expect- Fabulous Pop Up",
       "company": "Bartolini Estate Sales Texas",
-      "streetAddress": null,
+      "streetAddress": "7 Random Cove",
       "city": "Austin",
       "state": "TX",
       "zip": "78738",
-      "addressHidden": true,
+      "addressHidden": false,
       "sessions": [
         {
           "date": "2026-12-19",
@@ -685,9 +627,9 @@
         "251 photos",
         "tools, furniture and vinyl & records in the listing"
       ],
-      "lat": 30.3222519,
-      "lng": -97.9716074,
-      "approximate": true,
+      "lat": 30.346836,
+      "lng": -97.981582,
+      "approximate": false,
       "photoKeywords": [
         "cuff bracelets",
         "coin pendant",
@@ -704,11 +646,11 @@
       "id": "ab18109a9203acaf",
       "title": "This sale is in Tarrytown! This Saturday and Sunday!",
       "company": "Estate Services of Austin",
-      "streetAddress": null,
+      "streetAddress": "2415 Griswold",
       "city": "Austin",
       "state": "TX",
       "zip": "78703",
-      "addressHidden": true,
+      "addressHidden": false,
       "sessions": [
         {
           "date": "2026-12-19",
@@ -730,13 +672,24 @@
       "categories": [],
       "contactPhone": "(512) 796-5903",
       "contactUrl": "https://www.estatesales.net/companies/TX/Austin/78757/19058",
-      "photoCount": 2,
+      "photoCount": 95,
       "photoUrls": [
         "https://picturescdn.estatesales.net/5191797/1-1/53f1d520-3ce7-4cf0-b41d-d79e0c1be57c.jpg",
-        "https://picturescdn.estatesales.net/5191797/1-1/ce251114-250b-43d5-bbdf-b95f8486640b.jpg"
+        "https://picturescdn.estatesales.net/5191797/1-1/ce251114-250b-43d5-bbdf-b95f8486640b.jpg",
+        "https://picturescdn.estatesales.net/5191797/1-1/195720f0-6d6c-4c8a-abea-ea91e2821bc4.jpg",
+        "https://picturescdn.estatesales.net/5191797/1-1/b9ae65e6-d2b4-4bb5-8ec3-07677459f4a4.jpg",
+        "https://picturescdn.estatesales.net/5191797/1-1/7f964307-405c-43ce-899b-9fd35acd0bac.jpg",
+        "https://picturescdn.estatesales.net/5191797/1-1/8d501da4-8528-4586-a9a3-ee1f5eb2bfc4.jpg",
+        "https://picturescdn.estatesales.net/5191797/1-1/871ec2b8-93f4-4365-a38c-ff102051af27.jpg",
+        "https://picturescdn.estatesales.net/5191797/1-1/46c4b060-fb38-419d-8b1c-7ea63b5a13df.jpg",
+        "https://picturescdn.estatesales.net/5191797/1-1/5f4ebc6d-610a-420d-93f5-0953cbb4715a.jpg",
+        "https://picturescdn.estatesales.net/5191797/1-1/c89f3010-aeb9-42f2-9354-23c400a668a1.jpg",
+        "https://picturescdn.estatesales.net/5191797/1-1/da868a59-0642-44a5-a41d-bf04b253cb31.jpg",
+        "https://picturescdn.estatesales.net/5191797/1-1/526e21ca-5700-4d18-a2e0-18e1e2168a8e.jpg"
       ],
       "digRating": "Worth a Look",
       "ratingReasons": [
+        "95 photos",
         "furniture, clothing and electronics in the listing"
       ],
       "photoKeywords": [
@@ -745,9 +698,9 @@
         "electronics"
       ],
       "contentsLine": "Furniture, clothing and electronics.",
-      "lat": 30.2883182,
-      "lng": -97.7650135,
-      "approximate": true
+      "lat": 30.292533,
+      "lng": -97.767603,
+      "approximate": false
     },
     {
       "id": "e9c23bdeb53c34c3",
