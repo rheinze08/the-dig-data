@@ -1,6 +1,6 @@
 {
   "asOf": "2026-12-18",
-  "collectedAt": "2026-12-18T16:26:03.408Z",
+  "collectedAt": "2026-12-18T16:41:13.881Z",
   "window": {
     "start": "2026-12-18",
     "end": "2026-12-31",
@@ -26,9 +26,9 @@
     },
     "Craigslist Atlanta": {
       "status": "reached",
-      "detail": "11 directory listings discovered; 2 in-window estate listings before radius filtering",
-      "candidates": 2,
-      "included": 2
+      "detail": "12 directory listings discovered; 3 in-window estate listings before radius filtering",
+      "candidates": 3,
+      "included": 3
     },
     "GSALR.com": {
       "status": "partial",
@@ -38,9 +38,9 @@
     }
   },
   "counts": {
-    "candidates": 36,
-    "listings": 33,
-    "sales": 29,
+    "candidates": 37,
+    "listings": 34,
+    "sales": 30,
     "duplicates": 4,
     "outsideRadius": 3,
     "unlocatedListings": 0
@@ -1996,6 +1996,68 @@
       ],
       "contentsLine": "A dresser with an arched mirror, a bookcase with lower doors and a nightstand with a shaded lamp furnish the bedroom.",
       "photoRead": true
+    },
+    {
+      "id": "4f26533047999fa7",
+      "title": "TOOLS! TOOLS! Mechanics, Landscapers, Welcome! Also LP's, Vintage",
+      "company": null,
+      "streetAddress": "1333 King Road near King Road",
+      "city": "Riverdale",
+      "state": "GA",
+      "zip": null,
+      "addressHidden": false,
+      "sessions": [
+        {
+          "date": "2026-12-20",
+          "start": "11:00",
+          "end": "15:00"
+        },
+        {
+          "date": "2026-12-21",
+          "start": "11:00",
+          "end": "15:00"
+        },
+        {
+          "date": "2026-12-22",
+          "start": "11:00",
+          "end": "15:00"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Craigslist Atlanta",
+          "url": "https://www.craigslist.org/view/d/riverdale-tools-tools-mechanics/4Fm2HYEL1vDdz6iBcrkgyV"
+        }
+      ],
+      "categories": [
+        "tools",
+        "vinyl & records"
+      ],
+      "photoCount": 1,
+      "photoUrls": [
+        "https://images.craigslist.org/00M0M_dIbu0YV7HDl_0cc0lG_600x450.jpg"
+      ],
+      "digRating": "Worth a Look",
+      "ratingReasons": [
+        "tools, furniture and vinyl & records in the listing",
+        "runs 3 days"
+      ],
+      "photoKeywords": [
+        "tools",
+        "furniture",
+        "vinyl & records",
+        "collectibles",
+        "books",
+        "art",
+        "electronics",
+        "antiques",
+        "mid-century",
+        "christmas decor"
+      ],
+      "contentsLine": "Tools, furniture, vinyl & records, collectibles and books.",
+      "lat": 33.5726113,
+      "lng": -84.4132594,
+      "approximate": true
     }
   ]
 }
