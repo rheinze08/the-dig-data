@@ -14,6 +14,11 @@
     "lng": -97.1430671,
     "basis": "OpenStreetMap Nominatim"
   },
+  "city:carrollton": {
+    "lat": 32.9515472,
+    "lng": -96.9034244,
+    "basis": "OpenStreetMap Nominatim"
+  },
   "city:carrolton": {
     "retryAfter": 1795828641481
   },
@@ -152,11 +157,17 @@
   "nominatim:street:1605 trailridge dr 76012:76012": {
     "retryAfter": 1795828557885
   },
+  "nominatim:street:1608 whitlock ln near i 35:carrollton": {
+    "retryAfter": 1798299746191
+  },
   "nominatim:street:1608 whitlock ln unit e:75006": {
     "retryAfter": 1798215667136
   },
   "nominatim:street:16126 red cedar trail dallas tx 75248 near amberwood dr:dallas": {
     "retryAfter": 1798130165177
+  },
+  "nominatim:street:16126 red cedar trail dallas tx 75248 near amberwood rd:dallas": {
+    "retryAfter": 1798299745263
   },
   "nominatim:street:1713 creek point dr:75067": {
     "retryAfter": 1795828509533
@@ -193,6 +204,9 @@
   },
   "nominatim:street:2207 warm springs rd:75149": {
     "retryAfter": 1796877337398
+  },
+  "nominatim:street:2208 buttercup:75409": {
+    "retryAfter": 1798299743128
   },
   "nominatim:street:2208 buttercup:richardson": {
     "retryAfter": 1798122147093
@@ -319,6 +333,9 @@
   },
   "nominatim:street:5901 royalcrest dr:76017": {
     "retryAfter": 1795828581885
+  },
+  "nominatim:street:6078 averill way unit b:75225": {
+    "retryAfter": 1798299743991
   },
   "nominatim:street:631 artesian dr:76226": {
     "retryAfter": 1796877331625
@@ -928,6 +945,11 @@
   "street:2207 warm springs rd:75149": {
     "lat": 32.7805454,
     "lng": -96.631776,
+    "basis": "Public listing map: EstateSales.net"
+  },
+  "street:2208 buttercup:75409": {
+    "lat": 32.994143,
+    "lng": -96.681239,
     "basis": "Public listing map: EstateSales.net"
   },
   "street:2209 egyptian way:75050": {
@@ -1669,6 +1691,11 @@
     "lat": 32.855081,
     "lng": -97.225212,
     "basis": "OpenStreetMap Nominatim"
+  },
+  "street:6078 averill way unit b:75225": {
+    "lat": 32.866209,
+    "lng": -96.803174,
+    "basis": "Public listing map: EstateSales.net"
   },
   "street:608 n winnetka ave:75208": {
     "lat": 32.7499362,
@@ -2568,6 +2595,11 @@
   "zip:76244": {
     "lat": 32.9290621,
     "lng": -97.2888642,
+    "basis": "OpenStreetMap Nominatim"
+  },
+  "zip:76247": {
+    "lat": 33.075909,
+    "lng": -97.3233453,
     "basis": "OpenStreetMap Nominatim"
   },
   "zip:76248": {

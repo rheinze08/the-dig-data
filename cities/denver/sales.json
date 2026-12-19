@@ -1,9 +1,9 @@
 {
-  "asOf": "2026-12-18",
-  "collectedAt": "2026-12-18T16:41:46.767Z",
+  "asOf": "2026-12-19",
+  "collectedAt": "2026-12-19T15:47:24.713Z",
   "window": {
-    "start": "2026-12-18",
-    "end": "2026-12-31",
+    "start": "2026-12-19",
+    "end": "2027-01-01",
     "timeZone": "America/Denver"
   },
   "area": {
@@ -14,21 +14,21 @@
   "coverage": {
     "EstateSales.net": {
       "status": "reached",
-      "detail": "Read the public sale sitemap. Checked 28/28 local candidate details.",
+      "detail": "Read the public sale sitemap. Checked 25/25 local candidate details.",
       "candidates": 17,
       "included": 17
     },
     "EstateSales.org": {
       "status": "reached",
-      "detail": "Read 18 Denver directory cards over 1 pages. Checked 7/7 in-person local candidate details.",
-      "candidates": 7,
-      "included": 7
+      "detail": "Read 18 Denver directory cards over 1 pages. Checked 8/8 in-person local candidate details.",
+      "candidates": 8,
+      "included": 8
     },
     "Craigslist Denver": {
       "status": "reached",
-      "detail": "18 directory listings discovered; 11 in-window estate listings before radius filtering",
-      "candidates": 11,
-      "included": 10
+      "detail": "22 directory listings discovered; 12 in-window estate listings before radius filtering",
+      "candidates": 12,
+      "included": 11
     },
     "GSALR.com": {
       "status": "partial",
@@ -38,10 +38,10 @@
     }
   },
   "counts": {
-    "candidates": 35,
-    "listings": 34,
-    "sales": 26,
-    "duplicates": 8,
+    "candidates": 37,
+    "listings": 36,
+    "sales": 27,
+    "duplicates": 9,
     "outsideRadius": 1,
     "unlocatedListings": 0
   },
@@ -97,69 +97,83 @@
       "approximate": true
     },
     {
-      "id": "e953deb2ccbbc404",
-      "title": "Mid-Century Modern, Vintage Audio/Camera & Eclectic Home Decor Estate Auction",
-      "company": null,
-      "streetAddress": "https://www.auctionninja.com/timeless-relics-what-knots/sales/details/mid-century-modern-vintage-aud",
-      "city": "Lakewood",
+      "id": "06aa760046528031",
+      "title": "50% Off Sat! Grasons of SE Aurora: Last Chance Holiday Estate Sale – Vintage Electronics, Collectibles & Treasures in Hampden South",
+      "company": "Grasons of Southeast Aurora, CO",
+      "streetAddress": "3750 S Roslyn Way",
+      "city": "Denver",
       "state": "CO",
-      "zip": "80232",
+      "zip": "80237",
       "addressHidden": false,
       "sessions": [
         {
-          "date": "2026-12-15",
-          "start": "00:00",
-          "end": null
+          "date": "2026-12-17",
+          "start": "09:00",
+          "end": "14:00"
         },
         {
           "date": "2026-12-18",
-          "start": "00:00",
-          "end": "19:00"
+          "start": "09:00",
+          "end": "14:00"
+        },
+        {
+          "date": "2026-12-19",
+          "start": "09:00",
+          "end": "14:00"
         }
       ],
       "sources": [
         {
+          "name": "EstateSales.org",
+          "url": "https://estatesales.org/estate-sales/co/denver/80237/25-off-fri-grasons-of-2477604"
+        },
+        {
           "name": "EstateSales.net",
-          "url": "https://www.estatesales.net/CO/Denver/80232/5190126"
+          "url": "https://www.estatesales.net/CO/Denver/80237/5187618"
         }
       ],
       "categories": [
+        "collectibles",
         "electronics"
       ],
-      "photoCount": 50,
+      "contactPhone": "(720) 779-0279",
+      "contactUrl": "https://estatesales.org/estate-sale-companies/grasons-of-southeast-aurora-co-24961",
+      "photoCount": 262,
       "photoUrls": [
-        "https://picturescdn.estatesales.net/5190126/1-1/3b4d7818-81c9-437b-b0a2-db389972a80e.jpg",
-        "https://picturescdn.estatesales.net/5190126/1-1/8e0dcde4-be98-4bb5-9a59-a9a709d28193.jpg",
-        "https://picturescdn.estatesales.net/5190126/1-1/a5f486bb-c49b-402d-9548-356b4a9be0b5.jpg",
-        "https://picturescdn.estatesales.net/5190126/1-1/45950c91-1237-4ef8-88af-cba1cdfb0002.jpg",
-        "https://picturescdn.estatesales.net/5190126/1-1/89db64b0-0a14-442b-9fde-b1131c95b3c6.jpg",
-        "https://picturescdn.estatesales.net/5190126/1-1/c64a1b99-5f10-4fb4-9687-cf6ae981dcdd.jpg",
-        "https://picturescdn.estatesales.net/5190126/1-1/50c5535c-f8a2-4116-9d50-33d07bf27b59.jpg",
-        "https://picturescdn.estatesales.net/5190126/1-1/31a5eb1f-d979-42f1-8d91-307c8ce1d1e9.jpg",
-        "https://picturescdn.estatesales.net/5190126/1-1/a1bd3d7f-85ce-4450-a55b-67fe0ba4ec77.jpg",
-        "https://picturescdn.estatesales.net/5190126/1-1/824c3d9f-9b89-4167-a70c-2da0c43599a6.jpg",
-        "https://picturescdn.estatesales.net/5190126/1-1/3ab4b9e5-98d8-4870-a36d-fd5682c99f38.jpg",
-        "https://picturescdn.estatesales.net/5190126/1-1/962a23db-8e35-4ac0-a43d-5ce57276d922.jpg"
+        "https://eso-cdn.tlcdn.workers.dev/s-2477604-h8z6ejmx3jomssdq.webp",
+        "https://picturescdn.estatesales.net/5187618/1-1/fd85384a-7aa3-4bbc-9d1e-58b30f55f2c8.jpg",
+        "https://picturescdn.estatesales.net/5187618/1-1/0e35a160-d8fd-41c9-b5a6-f06f0b15f88a.jpg",
+        "https://picturescdn.estatesales.net/5187618/1-1/6e1cfae8-4cd3-4664-955f-ca0aed022235.jpg",
+        "https://picturescdn.estatesales.net/5187618/1-1/d3806e06-8246-4665-9444-f1ecca787859.jpg",
+        "https://picturescdn.estatesales.net/5187618/1-1/b75ba43e-76c7-4b7c-804c-da2094afdce3.jpg",
+        "https://picturescdn.estatesales.net/5187618/1-1/5ff182a2-7380-47e7-96f3-b959f0a6ad25.jpg",
+        "https://picturescdn.estatesales.net/5187618/1-1/821ab821-037c-496e-8077-3525ad953aad.jpg",
+        "https://picturescdn.estatesales.net/5187618/1-1/58ff3cdc-7afa-4d8e-af25-81d953a76436.jpg",
+        "https://picturescdn.estatesales.net/5187618/1-1/5b3a9824-adf9-4da6-8c4f-184c774f9abf.jpg",
+        "https://picturescdn.estatesales.net/5187618/1-1/9b4f9441-7427-48b3-95a1-ea64f62dfac0.jpg",
+        "https://picturescdn.estatesales.net/5187618/1-1/b7af4fba-8a7a-432d-9a75-09a58d81f9f8.jpg"
       ],
-      "digRating": "Worth a Look",
+      "digRating": "Deep Dig",
       "ratingReasons": [
-        "50 photos",
-        "furniture, collectibles and vehicles in the listing"
+        "262 photos",
+        "tools, furniture and vinyl & records in the listing",
+        "runs 3 days"
       ],
-      "lat": 39.691165,
-      "lng": -105.081056,
+      "lat": 39.6479238,
+      "lng": -104.9014331,
       "approximate": false,
-      "photoKeywords": [
-        "blue and white plates",
-        "serving platters",
-        "gravy boat",
-        "teacups",
-        "women's hats",
-        "Dr Pepper bottles",
-        "wire puzzles",
-        "decorative tins"
+      "aliases": [
+        "2dd0616453b93d5f",
+        "e2067328f31c12d0"
       ],
-      "contentsLine": "Blue and white dishes, a gravy boat, five hats, four Dr Pepper bottles and wire puzzles are on display.",
+      "photoKeywords": [
+        "display dolls",
+        "mountain landscape art",
+        "framed sailboat art",
+        "brown belt",
+        "truck belt buckle"
+      ],
+      "contentsLine": "Two robed dolls sit in a glass case. A coiled brown belt has a rectangular buckle with a truck on it.",
       "photoRead": true
     },
     {
@@ -230,85 +244,6 @@
         "dining chairs"
       ],
       "contentsLine": "Photos show an aquarium, a floor-standing radio, a grandfather clock and a white stove with coil burners.",
-      "photoRead": true
-    },
-    {
-      "id": "06aa760046528031",
-      "title": "Grasons of SE Aurora: Last Chance Holiday Estate Sale – Vintage Electronics, Collectibles & Treasures in Hampden South",
-      "company": "Grasons of Southeast Aurora, CO",
-      "streetAddress": "3750 S Roslyn Way",
-      "city": "Denver",
-      "state": "CO",
-      "zip": "80237",
-      "addressHidden": false,
-      "sessions": [
-        {
-          "date": "2026-12-17",
-          "start": "09:00",
-          "end": "14:00"
-        },
-        {
-          "date": "2026-12-18",
-          "start": "09:00",
-          "end": "14:00"
-        },
-        {
-          "date": "2026-12-19",
-          "start": "09:00",
-          "end": "14:00"
-        }
-      ],
-      "sources": [
-        {
-          "name": "EstateSales.org",
-          "url": "https://estatesales.org/estate-sales/co/denver/80237/grasons-of-se-aurora-last-2477604"
-        },
-        {
-          "name": "EstateSales.net",
-          "url": "https://www.estatesales.net/CO/Denver/80237/5187618"
-        }
-      ],
-      "categories": [
-        "collectibles",
-        "electronics"
-      ],
-      "contactPhone": "(720) 779-0279",
-      "contactUrl": "https://estatesales.org/estate-sale-companies/grasons-of-southeast-aurora-co-24961",
-      "photoCount": 262,
-      "photoUrls": [
-        "https://eso-cdn.tlcdn.workers.dev/s-2477604-h8z6ejmx3jomssdq.webp",
-        "https://picturescdn.estatesales.net/5187618/1-1/fd85384a-7aa3-4bbc-9d1e-58b30f55f2c8.jpg",
-        "https://picturescdn.estatesales.net/5187618/1-1/0e35a160-d8fd-41c9-b5a6-f06f0b15f88a.jpg",
-        "https://picturescdn.estatesales.net/5187618/1-1/6e1cfae8-4cd3-4664-955f-ca0aed022235.jpg",
-        "https://picturescdn.estatesales.net/5187618/1-1/d3806e06-8246-4665-9444-f1ecca787859.jpg",
-        "https://picturescdn.estatesales.net/5187618/1-1/b75ba43e-76c7-4b7c-804c-da2094afdce3.jpg",
-        "https://picturescdn.estatesales.net/5187618/1-1/5ff182a2-7380-47e7-96f3-b959f0a6ad25.jpg",
-        "https://picturescdn.estatesales.net/5187618/1-1/821ab821-037c-496e-8077-3525ad953aad.jpg",
-        "https://picturescdn.estatesales.net/5187618/1-1/58ff3cdc-7afa-4d8e-af25-81d953a76436.jpg",
-        "https://picturescdn.estatesales.net/5187618/1-1/5b3a9824-adf9-4da6-8c4f-184c774f9abf.jpg",
-        "https://picturescdn.estatesales.net/5187618/1-1/9b4f9441-7427-48b3-95a1-ea64f62dfac0.jpg",
-        "https://picturescdn.estatesales.net/5187618/1-1/b7af4fba-8a7a-432d-9a75-09a58d81f9f8.jpg"
-      ],
-      "digRating": "Deep Dig",
-      "ratingReasons": [
-        "262 photos",
-        "tools, furniture and vinyl & records in the listing",
-        "runs 3 days"
-      ],
-      "lat": 39.6479238,
-      "lng": -104.9014331,
-      "approximate": false,
-      "aliases": [
-        "e2067328f31c12d0"
-      ],
-      "photoKeywords": [
-        "display dolls",
-        "mountain landscape art",
-        "framed sailboat art",
-        "brown belt",
-        "truck belt buckle"
-      ],
-      "contentsLine": "Two robed dolls sit in a glass case. A coiled brown belt has a rectangular buckle with a truck on it.",
       "photoRead": true
     },
     {
@@ -901,6 +836,10 @@
       ],
       "sources": [
         {
+          "name": "Craigslist Denver",
+          "url": "https://www.craigslist.org/view/d/denver-estate-sale-in-denver-come-take/k9KPHRMhZkVUc3BcYQkbNY"
+        },
+        {
           "name": "EstateSales.net",
           "url": "https://www.estatesales.net/CO/Denver/80231/5190969"
         }
@@ -934,6 +873,9 @@
       "lat": 39.6555764,
       "lng": -104.8818221,
       "approximate": false,
+      "aliases": [
+        "4111f627ec3c37c8"
+      ],
       "photoKeywords": [
         "Hot Wheels car",
         "toy tractor",
@@ -1232,7 +1174,7 @@
     },
     {
       "id": "d5a00e2f5c043628",
-      "title": "All mile high estates",
+      "title": "All mile high estates sat 25% off",
       "company": "All Mile High Estates LLC",
       "streetAddress": "4961 Bryant St",
       "city": "Denver",
@@ -1259,7 +1201,7 @@
       "sources": [
         {
           "name": "EstateSales.org",
-          "url": "https://estatesales.org/estate-sales/co/denver-/80221/all-mile-high-estates-2478708"
+          "url": "https://estatesales.org/estate-sales/co/denver/80221/all-mile-high-estates-2478708"
         },
         {
           "name": "EstateSales.net",
@@ -1304,66 +1246,9 @@
       "lng": -105.0195936,
       "approximate": false,
       "aliases": [
-        "1af8ec3619108476"
+        "1af8ec3619108476",
+        "ab307415d5b84bee"
       ]
-    },
-    {
-      "id": "b019820b98b03a27",
-      "title": "Estate Sale!!",
-      "company": null,
-      "streetAddress": "9377 E. 147th Place",
-      "city": "Brighton",
-      "state": "CO",
-      "zip": null,
-      "addressHidden": false,
-      "sessions": [
-        {
-          "date": "2026-12-18",
-          "start": "12:00",
-          "end": "18:00"
-        }
-      ],
-      "sources": [
-        {
-          "name": "Craigslist Denver",
-          "url": "https://www.craigslist.org/view/d/brighton-estate-sale/9V2xWAfm9xz9c3iDu99meb"
-        }
-      ],
-      "categories": [],
-      "photoCount": 15,
-      "photoUrls": [
-        "https://images.craigslist.org/00g0g_3uFLfVhIug6_0j10eL_600x450.jpg",
-        "https://images.craigslist.org/00s0s_3hnjAdaPzB3_0gw0oM_600x450.jpg",
-        "https://images.craigslist.org/00G0G_4Mzh4km7LNg_0t20CI_600x450.jpg",
-        "https://images.craigslist.org/00P0P_45wq1ZIdYMh_0t20CI_600x450.jpg",
-        "https://images.craigslist.org/01313_6R1jF6qzGmb_0t20CI_600x450.jpg",
-        "https://images.craigslist.org/00z0z_8dQrXvD61Yg_0CI0t2_600x450.jpg",
-        "https://images.craigslist.org/00606_3RodADdvmkA_0t20CI_600x450.jpg",
-        "https://images.craigslist.org/00Y0Y_g6Bntd7SUwP_0t20CI_600x450.jpg",
-        "https://images.craigslist.org/00y0y_6gjEOPhaieb_0t20CI_600x450.jpg",
-        "https://images.craigslist.org/00Q0Q_iv8utjx9Xze_0t20CI_600x450.jpg",
-        "https://images.craigslist.org/01717_lo0JiPokKzC_0t20CI_600x450.jpg",
-        "https://images.craigslist.org/00K0K_l2UoOImBzMK_0t20CI_600x450.jpg"
-      ],
-      "digRating": "Worth a Look",
-      "ratingReasons": [
-        "15 photos"
-      ],
-      "lat": 39.983721,
-      "lng": -104.8110775,
-      "approximate": true,
-      "photoKeywords": [
-        "pool table",
-        "pool balls",
-        "pool cues",
-        "cue rack",
-        "dartboard",
-        "exercise bike",
-        "Pilates reformer",
-        "exercise mats"
-      ],
-      "contentsLine": "A red pool table, wall rack of cues and dartboard are shown along with an exercise bike and Pilates reformer.",
-      "photoRead": true
     },
     {
       "id": "d019911fbea38fee",
@@ -1393,12 +1278,24 @@
         }
       ],
       "categories": [],
-      "photoCount": 1,
+      "photoCount": 17,
       "photoUrls": [
-        "https://images.craigslist.org/01515_a6o0RlCREvP_0mr0t2_600x450.jpg"
+        "https://images.craigslist.org/01515_a6o0RlCREvP_0mr0t2_600x450.jpg",
+        "https://images.craigslist.org/01111_hWVqGLmgZms_05a03S_600x450.jpg",
+        "https://images.craigslist.org/01212_bvWKqpDlRSH_05a03S_600x450.jpg",
+        "https://images.craigslist.org/00n0n_DR0jpbrUN9_05302J_600x450.jpg",
+        "https://images.craigslist.org/00A0A_2lNOqgbPZcQ_05a02l_600x450.jpg",
+        "https://images.craigslist.org/00r0r_basOrHOcU0N_052030_600x450.jpg",
+        "https://images.craigslist.org/00R0R_hP008FwuZZG_04M02U_600x450.jpg",
+        "https://images.craigslist.org/00c0c_lNwcYX6ioYg_03S03b_600x450.jpg",
+        "https://images.craigslist.org/00L0L_fc4evpjVdJJ_05403N_600x450.jpg",
+        "https://images.craigslist.org/00B0B_giTneBPjBik_05a03j_600x450.jpg",
+        "https://images.craigslist.org/00G0G_khAoCOST9y_05a03S_600x450.jpg",
+        "https://images.craigslist.org/01111_fabrLsfzEn3_05a03S_600x450.jpg"
       ],
       "digRating": "Worth a Look",
       "ratingReasons": [
+        "17 photos",
         "collectibles, vehicles and kitchen in the listing"
       ],
       "photoKeywords": [
@@ -1412,6 +1309,63 @@
       "contentsLine": "Collectibles, vehicles, kitchen, clothing and art.",
       "lat": 39.579155,
       "lng": -104.8769227,
+      "approximate": true
+    },
+    {
+      "id": "06605be2ad495fb9",
+      "title": "Vintage Art & Artifacts & Art Books Estate Sale",
+      "company": null,
+      "streetAddress": "3211 Walnut Street near 32nd Street",
+      "city": "Boulder",
+      "state": "CO",
+      "zip": null,
+      "addressHidden": false,
+      "sessions": [
+        {
+          "date": "2026-12-19",
+          "start": "1;00 PM",
+          "end": null
+        }
+      ],
+      "sources": [
+        {
+          "name": "Craigslist Denver",
+          "url": "https://www.craigslist.org/view/d/boulder-vintage-art-artifacts-art-books/88PsZ9wnaZeVNEhsZT9c4H"
+        }
+      ],
+      "categories": [
+        "books",
+        "art"
+      ],
+      "photoCount": 12,
+      "photoUrls": [
+        "https://images.craigslist.org/00505_BkCKOlQS7e_0j10f4_600x450.jpg",
+        "https://images.craigslist.org/00o0o_faObGcfbjRD_0jI0d9_600x450.jpg",
+        "https://images.craigslist.org/00q0q_jyd1NJOHQQ7_0jI0fC_600x450.jpg",
+        "https://images.craigslist.org/00E0E_cMCBRQK9Zr2_0ak07K_600x450.jpg",
+        "https://images.craigslist.org/00b0b_2c9QV3d3tMp_0jm0jm_600x450.jpg",
+        "https://images.craigslist.org/00F0F_8aAqFo9BLxj_0jI0jG_600x450.jpg",
+        "https://images.craigslist.org/00808_alZXll3Dt7K_0mc0t2_600x450.jpg",
+        "https://images.craigslist.org/00K0K_4hp8MJ7Xjrv_0jI0d9_600x450.jpg",
+        "https://images.craigslist.org/01010_hTRtR8MBX2k_0vC0t2_600x450.jpg",
+        "https://images.craigslist.org/00l0l_ctwbvZFHkML_0lM0t2_600x450.jpg",
+        "https://images.craigslist.org/00E0E_2ACCCYMEV2F_0lM0t2_600x450.jpg",
+        "https://images.craigslist.org/01616_lL5bXV8AkL_0jI0eN_600x450.jpg"
+      ],
+      "digRating": "Worth a Look",
+      "ratingReasons": [
+        "12 photos",
+        "jewelry, collectibles and books in the listing"
+      ],
+      "photoKeywords": [
+        "jewelry",
+        "collectibles",
+        "books",
+        "art"
+      ],
+      "contentsLine": "Jewelry, collectibles, books and art.",
+      "lat": 40.0149856,
+      "lng": -105.270545,
       "approximate": true
     },
     {
@@ -1624,11 +1578,11 @@
       "id": "e92c28448f3c272d",
       "title": "Treasures on stone crop circle",
       "company": "Sunrise Estate Services",
-      "streetAddress": null,
+      "streetAddress": "5006 stone crop circle",
       "city": "Castle Rock",
       "state": "CO",
       "zip": "80109",
-      "addressHidden": true,
+      "addressHidden": false,
       "sessions": [
         {
           "date": "2026-12-19",
@@ -1649,7 +1603,7 @@
       ],
       "categories": [],
       "contactPhone": "(720) 882-1273",
-      "photoCount": 47,
+      "photoCount": 62,
       "photoUrls": [
         "https://picturescdn.estatesales.net/5194329/1-1/6a91b945-5b60-47cd-ba58-dc3380dd662f.jpg",
         "https://picturescdn.estatesales.net/5194329/1-1/91174e7d-6944-4739-8b82-57def49a174a.jpg",
@@ -1666,12 +1620,12 @@
       ],
       "digRating": "Worth a Look",
       "ratingReasons": [
-        "47 photos",
+        "62 photos",
         "furniture, jewelry and clothing in the listing"
       ],
-      "lat": 39.3953228,
-      "lng": -104.8990983,
-      "approximate": true,
+      "lat": 39.4122916,
+      "lng": -104.9053535,
+      "approximate": false,
       "photoKeywords": [
         "nesting tables",
         "desk with hutch",
@@ -1684,6 +1638,68 @@
       ],
       "contentsLine": "Four nesting tables, a desk with a hutch, a bed and an orange leaf-patterned armchair are shown.",
       "photoRead": true
+    },
+    {
+      "id": "0980cc2bd10b84b4",
+      "title": "Connie's Antiques & Treasures-In Store Shopping of Vintage, Antiques and Collectibles",
+      "company": "Connie's Antiques & Treasures",
+      "streetAddress": "6080 W 92nd Ave",
+      "city": "Westminster",
+      "state": "CO",
+      "zip": "80031",
+      "addressHidden": false,
+      "sessions": [
+        {
+          "date": "2026-12-19",
+          "start": "11:00",
+          "end": "17:00"
+        },
+        {
+          "date": "2026-12-20",
+          "start": "11:00",
+          "end": "17:00"
+        },
+        {
+          "date": "2026-12-22",
+          "start": "11:00",
+          "end": "17:00"
+        },
+        {
+          "date": "2026-12-23",
+          "start": "11:00",
+          "end": "17:00"
+        }
+      ],
+      "sources": [
+        {
+          "name": "EstateSales.org",
+          "url": "https://estatesales.org/estate-sales/co/westminster/80031/connies-antiques-treasuresin-store-shopping-2478921"
+        }
+      ],
+      "categories": [
+        "collectibles"
+      ],
+      "contactPhone": "(303) 514-2183",
+      "contactUrl": "https://estatesales.org/estate-sale-companies/connies-antiques-treasures-11465",
+      "photoCount": 1,
+      "photoUrls": [
+        "https://eso-cdn.tlcdn.workers.dev/s-2478921-fmnmnub3p9zbi5bx.webp"
+      ],
+      "digRating": "Slim Pickings",
+      "ratingReasons": [
+        "runs 4 days",
+        "only 1 photo",
+        "few details in the listing"
+      ],
+      "photoKeywords": [
+        "collectibles",
+        "antiques",
+        "christmas decor"
+      ],
+      "contentsLine": "Collectibles, antiques and christmas decor.",
+      "lat": 39.8632241,
+      "lng": -105.0644682,
+      "approximate": false
     },
     {
       "id": "d024f5dffbbf9184",
@@ -1802,6 +1818,75 @@
       ],
       "contentsLine": "Photos show upholstered armchairs, a dining table with chairs, beds, nightstands, lamps and amber-colored glasses.",
       "photoRead": true
+    },
+    {
+      "id": "627e0af3eb313083",
+      "title": "Littleton Historical Prints and Ephemera, Art, SW Decor and More Blue Moon Estate Sale",
+      "company": "Blue Moon Estate Sales",
+      "streetAddress": null,
+      "city": "Littleton",
+      "state": "CO",
+      "zip": "80120",
+      "addressHidden": true,
+      "sessions": [
+        {
+          "date": "2027-01-01",
+          "start": "09:00",
+          "end": "15:00"
+        },
+        {
+          "date": "2027-01-02",
+          "start": "10:00",
+          "end": "14:00"
+        }
+      ],
+      "sources": [
+        {
+          "name": "EstateSales.net",
+          "url": "https://www.estatesales.net/CO/Littleton/80120/5192742"
+        }
+      ],
+      "categories": [
+        "art"
+      ],
+      "contactPhone": "(303) 646-6000",
+      "contactUrl": "https://www.bluemoonestatesales.com/se-denver",
+      "photoCount": 810,
+      "photoUrls": [
+        "https://picturescdn.estatesales.net/5192742/1-1/dc5106e4-c4d8-4f8c-8c6c-33e855f6c93a.jpg",
+        "https://picturescdn.estatesales.net/5192742/1-1/685cba0c-59d4-4f52-8bb3-53098c900d07.jpg",
+        "https://picturescdn.estatesales.net/5192742/1-1/2deb31fa-ef08-4907-8d4a-7d31d3308a88.jpg",
+        "https://picturescdn.estatesales.net/5192742/1-1/5e632f1c-439c-4eb8-9e85-b9410b5799e6.jpg",
+        "https://picturescdn.estatesales.net/5192742/1-1/c10982a6-b744-451f-b290-f1d42dd1f644.jpg",
+        "https://picturescdn.estatesales.net/5192742/1-1/af0fb29b-3566-4051-b417-e61c8f301863.jpg",
+        "https://picturescdn.estatesales.net/5192742/1-1/2a33c454-3418-4285-918f-14f79c52cb72.jpg",
+        "https://picturescdn.estatesales.net/5192742/1-1/b7795b38-a515-47da-b097-65c2ae950fed.jpg",
+        "https://picturescdn.estatesales.net/5192742/1-1/65f3c3c5-b84f-4ebf-b1fb-9d3c1324188d.jpg",
+        "https://picturescdn.estatesales.net/5192742/1-1/a772dc9e-c3b6-4674-ade8-ae5479368f75.jpg",
+        "https://picturescdn.estatesales.net/5192742/1-1/cc3e20b4-8c3d-488e-81b8-5d9afd53b636.jpg",
+        "https://picturescdn.estatesales.net/5192742/1-1/ad7be92d-e7e4-4375-9558-b38f29b49678.jpg"
+      ],
+      "digRating": "Deep Dig",
+      "ratingReasons": [
+        "810 photos",
+        "furniture, collectibles and vehicles in the listing"
+      ],
+      "photoKeywords": [
+        "furniture",
+        "collectibles",
+        "vehicles",
+        "kitchen",
+        "clothing",
+        "books",
+        "art",
+        "electronics",
+        "toys & games",
+        "figurines"
+      ],
+      "contentsLine": "Furniture, collectibles, vehicles, kitchen and clothing.",
+      "lat": 39.5915951,
+      "lng": -105.0063981,
+      "approximate": true
     }
   ]
 }
