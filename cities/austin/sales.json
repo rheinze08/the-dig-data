@@ -1,9 +1,9 @@
 {
-  "asOf": "2026-12-20",
-  "collectedAt": "2026-12-20T15:57:17.199Z",
+  "asOf": "2026-12-21",
+  "collectedAt": "2026-12-21T14:22:07.901Z",
   "window": {
-    "start": "2026-12-20",
-    "end": "2027-01-02",
+    "start": "2026-12-21",
+    "end": "2027-01-03",
     "timeZone": "America/Chicago"
   },
   "area": {
@@ -14,20 +14,20 @@
   "coverage": {
     "EstateSales.net": {
       "status": "reached",
-      "detail": "Read the public sale sitemap. Checked 27/27 local candidate details.",
-      "candidates": 15,
-      "included": 10
+      "detail": "Read the public sale sitemap. Checked 15/15 local candidate details.",
+      "candidates": 4,
+      "included": 4
     },
     "EstateSales.org": {
       "status": "reached",
-      "detail": "Read 3 Austin directory cards over 1 pages. Checked 3/3 in-person local candidate details.",
-      "candidates": 2,
-      "included": 1
+      "detail": "Read 1 Austin directory cards over 1 pages. Checked 1/1 in-person local candidate details.",
+      "candidates": 0,
+      "included": 0
     },
     "Craigslist Austin": {
       "status": "reached",
-      "detail": "14 directory listings discovered; 1 in-window estate listings before radius filtering",
-      "candidates": 1,
+      "detail": "5 directory listings discovered; 0 in-window estate listings before radius filtering",
+      "candidates": 0,
       "included": 0
     },
     "GSALR.com": {
@@ -38,497 +38,16 @@
     }
   },
   "counts": {
-    "candidates": 18,
-    "listings": 11,
-    "sales": 11,
+    "candidates": 4,
+    "listings": 4,
+    "sales": 4,
     "duplicates": 0,
-    "outsideRadius": 6,
+    "outsideRadius": 0,
     "unlocatedListings": 0
   },
   "unlocated": [],
   "geocodingNotes": [],
   "sales": [
-    {
-      "id": "27980b56b17c48b2",
-      "title": "Sunday Morning! Everything Remaining In Garage Is $1 Or Better!",
-      "company": null,
-      "streetAddress": "13717 Bauhaus Bend",
-      "city": "Pflugerville",
-      "state": "TX",
-      "zip": "78660",
-      "addressHidden": false,
-      "sessions": [
-        {
-          "date": "2026-12-18",
-          "start": "08:00",
-          "end": "19:00"
-        },
-        {
-          "date": "2026-12-19",
-          "start": "08:00",
-          "end": "19:00"
-        },
-        {
-          "date": "2026-12-20",
-          "start": "08:00",
-          "end": "12:00"
-        }
-      ],
-      "sources": [
-        {
-          "name": "EstateSales.net",
-          "url": "https://www.estatesales.net/TX/Pflugerville/78660/5194515"
-        }
-      ],
-      "categories": [],
-      "photoCount": 64,
-      "photoUrls": [
-        "https://picturescdn.estatesales.net/5194515/1-1/fd967c44-3c00-48b9-bc88-d8f2702842e5.jpg",
-        "https://picturescdn.estatesales.net/5194515/1-1/02fa5806-3462-493b-92ab-ca5ec199c5b0.jpg",
-        "https://picturescdn.estatesales.net/5194515/1-1/5796720c-5450-4490-9caa-551fa5d10c09.jpg",
-        "https://picturescdn.estatesales.net/5194515/1-1/e7e2d371-051c-45b6-b0e4-efbe61eb01f3.jpg",
-        "https://picturescdn.estatesales.net/5194515/1-1/e6404e32-9806-4487-86ac-8de92630518c.jpg",
-        "https://picturescdn.estatesales.net/5194515/1-1/af6a9dff-b353-4e73-a4c8-d008d72912df.jpg",
-        "https://picturescdn.estatesales.net/5194515/1-1/b4aac5ab-8413-4d41-b6c4-61e75a1902b6.jpg",
-        "https://picturescdn.estatesales.net/5194515/1-1/c7c1034a-ece5-4aa6-bd41-d39bbd120a3b.jpg",
-        "https://picturescdn.estatesales.net/5194515/1-1/783b8ae2-21c5-40bd-ad70-3c3dde641939.jpg",
-        "https://picturescdn.estatesales.net/5194515/1-1/0d009b55-2e6e-44ba-8c78-2739fd79a0a0.jpg",
-        "https://picturescdn.estatesales.net/5194515/1-1/6e1dc67d-9127-495a-8223-2ed3c96980c2.jpg",
-        "https://picturescdn.estatesales.net/5194515/1-1/6c25689a-0dca-4ae8-a860-0f5bf2f92085.jpg"
-      ],
-      "digRating": "Worth a Look",
-      "ratingReasons": [
-        "64 photos",
-        "furniture, collectibles and vehicles in the listing",
-        "runs 3 days"
-      ],
-      "lat": 30.408764,
-      "lng": -97.63843,
-      "approximate": false,
-      "photoKeywords": [
-        "four-door sideboard",
-        "tall cabinet",
-        "mounted deer head",
-        "framed landscape",
-        "gray loveseat",
-        "ottoman",
-        "six-drawer dresser"
-      ],
-      "contentsLine": "Photos show a mounted deer head, a four-door sideboard, a gray loveseat with an ottoman and a cream dresser.",
-      "photoRead": true
-    },
-    {
-      "id": "3c7e8b78388ef6ba",
-      "title": "75% OFF EVERYTHING- Round Rock, TX",
-      "company": "ATX & Beyond Estate Sales",
-      "streetAddress": "3200 Corrigan Ln,",
-      "city": "Round Rock",
-      "state": "TX",
-      "zip": "78665",
-      "addressHidden": false,
-      "sessions": [
-        {
-          "date": "2026-12-18",
-          "start": "09:00",
-          "end": "16:00"
-        },
-        {
-          "date": "2026-12-19",
-          "start": "09:00",
-          "end": "15:00"
-        },
-        {
-          "date": "2026-12-20",
-          "start": "10:00",
-          "end": "14:00"
-        }
-      ],
-      "sources": [
-        {
-          "name": "EstateSales.net",
-          "url": "https://www.estatesales.net/TX/Round-Rock/78665/5183736"
-        }
-      ],
-      "categories": [],
-      "contactPhone": "(512) 203-4414",
-      "contactUrl": "Https://www.atxbeyondestatesales.com",
-      "photoCount": 144,
-      "photoUrls": [
-        "https://picturescdn.estatesales.net/5183736/1-1/59f22bd4-b264-46eb-85ce-5202f27029b6.jpg",
-        "https://picturescdn.estatesales.net/5183736/1-1/609f9879-7702-428b-a76b-24a7976ce07d.jpg",
-        "https://picturescdn.estatesales.net/5183736/1-1/61251cfc-aca1-4042-8d44-c39d1ddd9377.jpg",
-        "https://picturescdn.estatesales.net/5183736/1-1/19451752-a310-42d2-bfe9-0b84082cd37e.jpg",
-        "https://picturescdn.estatesales.net/5183736/1-1/291e109c-8b82-449b-945a-a5a2678366ad.jpg",
-        "https://picturescdn.estatesales.net/5183736/1-1/174cd20d-89b8-4961-ae1c-3f3c9423b763.jpg",
-        "https://picturescdn.estatesales.net/5183736/1-1/20dbb412-f7a6-4761-b0ff-8d50eea02df8.jpg",
-        "https://picturescdn.estatesales.net/5183736/1-1/50b16e09-d760-44f7-8cb8-cfd2d772bcb8.jpg",
-        "https://picturescdn.estatesales.net/5183736/1-1/e736ab9e-e30d-4f32-a96d-8e51e237c914.jpg",
-        "https://picturescdn.estatesales.net/5183736/1-1/7d74d11d-680a-4e3b-a968-c7309f6b724b.jpg",
-        "https://picturescdn.estatesales.net/5183736/1-1/d7727c4e-e7ae-49ac-82bc-570cfd91a745.jpg",
-        "https://picturescdn.estatesales.net/5183736/1-1/243e6e73-9a74-407c-9839-4f7cc4d1c9c0.jpg"
-      ],
-      "digRating": "Worth a Look",
-      "ratingReasons": [
-        "144 photos",
-        "runs 3 days"
-      ],
-      "lat": 30.5481538,
-      "lng": -97.6179306,
-      "approximate": false,
-      "aliases": [
-        "bbd0c5bece9f0adb"
-      ],
-      "photoKeywords": [
-        "wristwatches",
-        "bangle bracelets",
-        "beaded necklaces",
-        "heart pendant",
-        "hoop earrings",
-        "charms"
-      ],
-      "contentsLine": "Wristwatches have colorful bands, and the jewelry includes bangles, beaded necklaces, earrings and a heart pendant.",
-      "photoRead": true
-    },
-    {
-      "id": "4ee701e6332c7714",
-      "title": "UPSCALE SOUTH AUSTIN ESTATE & MOVING SALE – DESIGNER FURNITURE, LUXURY HOME FURNISHINGS & MORE!",
-      "company": null,
-      "streetAddress": "3004 Raspberry Rd",
-      "city": "Austin",
-      "state": "TX",
-      "zip": "78748",
-      "addressHidden": false,
-      "sessions": [
-        {
-          "date": "2026-12-18",
-          "start": "09:00",
-          "end": "15:00"
-        },
-        {
-          "date": "2026-12-19",
-          "start": "09:00",
-          "end": "15:00"
-        },
-        {
-          "date": "2026-12-20",
-          "start": "10:00",
-          "end": "14:00"
-        }
-      ],
-      "sources": [
-        {
-          "name": "EstateSales.org",
-          "url": "https://estatesales.org/estate-sales/tx/austin/78748/upscale-south-austin-estate-moving-2478687"
-        }
-      ],
-      "categories": [
-        "furniture"
-      ],
-      "photoCount": 20,
-      "photoUrls": [
-        "https://eso-cdn.tlcdn.workers.dev/s-2478687-awrf32azxdt7xqlm.jpg",
-        "https://eso-cdn.tlcdn.workers.dev/s-2478687-q96b5y7r3wusu94g.jpg",
-        "https://eso-cdn.tlcdn.workers.dev/s-2478687-xsxay2nv3v07pb4u.jpg",
-        "https://eso-cdn.tlcdn.workers.dev/s-2478687-kso9gm465d0nb2xk.jpg",
-        "https://eso-cdn.tlcdn.workers.dev/s-2478687-em3q2ieg9x9tgf3e.jpg",
-        "https://eso-cdn.tlcdn.workers.dev/s-2478687-i2qd2kismuydtp1t.jpg",
-        "https://eso-cdn.tlcdn.workers.dev/s-2478687-svz5h9wbq025q38h.jpg",
-        "https://eso-cdn.tlcdn.workers.dev/s-2478687-pr2x6ax53hsu0yaz.jpg",
-        "https://eso-cdn.tlcdn.workers.dev/s-2478687-d08q4ksxyu2cc2fx.jpg",
-        "https://eso-cdn.tlcdn.workers.dev/s-2478687-tkneg5xjk8ocn525.jpg",
-        "https://eso-cdn.tlcdn.workers.dev/s-2478687-huuf24ipuots3110.jpg",
-        "https://eso-cdn.tlcdn.workers.dev/s-2478687-6y1lyqeszncyscer.jpg"
-      ],
-      "digRating": "Worth a Look",
-      "ratingReasons": [
-        "20 photos",
-        "runs 3 days"
-      ],
-      "lat": 30.1736285,
-      "lng": -97.8494888,
-      "approximate": false,
-      "photoKeywords": [
-        "Samsung washer",
-        "Samsung dryer",
-        "cream sectional sofa",
-        "chaise lounge",
-        "floral dinner plates",
-        "teacups and saucers",
-        "gravy boat",
-        "sugar bowl"
-      ],
-      "contentsLine": "Photos show a Samsung washer and dryer, a cream sectional sofa with a chaise, and floral dinnerware.",
-      "photoRead": true
-    },
-    {
-      "id": "2971a93342d136cf",
-      "title": "50% off Sunday! Treasures, Trinkets & Timeless Style",
-      "company": "Timeless Estate Sale",
-      "streetAddress": "10508 lark ct",
-      "city": "Austin",
-      "state": "TX",
-      "zip": "78758",
-      "addressHidden": false,
-      "sessions": [
-        {
-          "date": "2026-12-18",
-          "start": "10:00",
-          "end": "15:00"
-        },
-        {
-          "date": "2026-12-19",
-          "start": "09:00",
-          "end": "14:00"
-        },
-        {
-          "date": "2026-12-20",
-          "start": "10:00",
-          "end": "14:00"
-        }
-      ],
-      "sources": [
-        {
-          "name": "EstateSales.net",
-          "url": "https://www.estatesales.net/TX/Austin/78758/5190612"
-        }
-      ],
-      "categories": [],
-      "contactPhone": "(737) 368-9977",
-      "contactUrl": "https://www.estatesales.net/companies/TX/Austin/78748/172652",
-      "photoCount": 81,
-      "photoUrls": [
-        "https://picturescdn.estatesales.net/5190612/1-1/1cb86d29-0824-4e1a-9ee2-4a35d1e0e609.jpg",
-        "https://picturescdn.estatesales.net/5190612/1-1/2ea4765e-65fd-4531-9e25-155e46e44de3.jpg",
-        "https://picturescdn.estatesales.net/5190612/1-1/37abc726-bae5-4dea-a394-e837100c1e39.jpg",
-        "https://picturescdn.estatesales.net/5190612/1-1/d596515d-4630-4041-b48e-e729e3ef6952.jpg",
-        "https://picturescdn.estatesales.net/5190612/1-1/56dd1168-384c-4060-bcb0-551758ebb07d.jpg",
-        "https://picturescdn.estatesales.net/5190612/1-1/86b5d0ff-ce1f-437d-94f6-d2c6919e0cd7.jpg",
-        "https://picturescdn.estatesales.net/5190612/1-1/87f1be1b-76dd-4060-96a4-4eac7a84fd67.jpg",
-        "https://picturescdn.estatesales.net/5190612/1-1/61640dd4-0d5b-4c34-8d49-69062934a494.jpg",
-        "https://picturescdn.estatesales.net/5190612/1-1/4c0d3dd7-8d7d-4db9-815f-81257f7e226d.jpg",
-        "https://picturescdn.estatesales.net/5190612/1-1/4e057599-6bc4-4852-804d-36accb75fa32.jpg",
-        "https://picturescdn.estatesales.net/5190612/1-1/ba8c1d18-aff4-445a-b682-5813e5342745.jpg",
-        "https://picturescdn.estatesales.net/5190612/1-1/074f4af7-b6fe-45ad-956d-126e7fdaa8f3.jpg"
-      ],
-      "digRating": "Worth a Look",
-      "ratingReasons": [
-        "81 photos",
-        "tools, jewelry and clothing in the listing",
-        "runs 3 days"
-      ],
-      "lat": 30.377902,
-      "lng": -97.6980444,
-      "approximate": false,
-      "photoKeywords": [
-        "table lamp",
-        "blue bell-shaped lampshade",
-        "lion trinket box",
-        "blue and white decorative box"
-      ],
-      "contentsLine": "A table lamp has a swirled blue shade. One of five decorative boxes has a gold-colored lion on its lid.",
-      "photoRead": true
-    },
-    {
-      "id": "edc319b09d804a1b",
-      "title": "Austin Estate Sale in Barton Creek West | Picture Frames & Porcelain Plates",
-      "company": "Blue Moon Estate Sales of Hill Country/Greater Austin",
-      "streetAddress": "2805 Creeks Edge Pkwy",
-      "city": "Austin",
-      "state": "TX",
-      "zip": "78733",
-      "addressHidden": false,
-      "sessions": [
-        {
-          "date": "2026-12-18",
-          "start": "10:00",
-          "end": "15:00"
-        },
-        {
-          "date": "2026-12-19",
-          "start": "09:00",
-          "end": "14:00"
-        },
-        {
-          "date": "2026-12-20",
-          "start": "11:00",
-          "end": "14:00"
-        }
-      ],
-      "sources": [
-        {
-          "name": "EstateSales.net",
-          "url": "https://www.estatesales.net/TX/Austin/78733/5172927"
-        }
-      ],
-      "categories": [],
-      "contactPhone": "(512) 504-7374",
-      "contactUrl": "https://www.bluemoonestatesales.com/hillcountry-greateraustin/",
-      "photoCount": 122,
-      "photoUrls": [
-        "https://picturescdn.estatesales.net/5172927/1-1/922621f5-8234-4ac4-b0b7-e94c1a0d10bc.jpg",
-        "https://picturescdn.estatesales.net/5172927/1-1/008740db-b12f-4404-bdeb-27781f5be141.jpg",
-        "https://picturescdn.estatesales.net/5172927/1-1/804138f0-3f0e-4b43-a3c9-9cebce8130ed.jpg",
-        "https://picturescdn.estatesales.net/5172927/1-1/5e000e63-4c2a-4bb1-85ca-881ff7e94cf4.jpg",
-        "https://picturescdn.estatesales.net/5172927/1-1/e283740e-45e1-4900-ae02-dc2e55752d0c.jpg",
-        "https://picturescdn.estatesales.net/5172927/1-1/ccae3de0-c9e5-4976-889e-293f3693d9f4.jpg",
-        "https://picturescdn.estatesales.net/5172927/1-1/64d440da-25d9-4f18-9543-dd9be441a4ac.jpg",
-        "https://picturescdn.estatesales.net/5172927/1-1/7f01d165-c383-4912-a1d4-b782c598734c.jpg",
-        "https://picturescdn.estatesales.net/5172927/1-1/0597652b-73b0-450e-9f53-d177b0f662af.jpg",
-        "https://picturescdn.estatesales.net/5172927/1-1/f3e542f6-2b5c-4bbb-bdbd-39dac14aa58b.jpg",
-        "https://picturescdn.estatesales.net/5172927/1-1/a69cf9f0-7f74-4b6a-98c8-8c2ad0c74588.jpg",
-        "https://picturescdn.estatesales.net/5172927/1-1/74c5233c-fcc4-49e9-8124-dc652ebcf3c4.jpg"
-      ],
-      "digRating": "Worth a Look",
-      "ratingReasons": [
-        "122 photos",
-        "furniture, kitchen and art in the listing",
-        "runs 3 days"
-      ],
-      "lat": 30.293168,
-      "lng": -97.883967,
-      "approximate": false,
-      "photoKeywords": [
-        "Underwood No. 5 typewriter",
-        "Western saddle",
-        "model car",
-        "slant front desk",
-        "sling chairs",
-        "framed world map",
-        "upholstered armchairs",
-        "green bottle"
-      ],
-      "contentsLine": "An Underwood No. 5 typewriter sits on a slant-front desk between two sling chairs. A Western saddle rests on a sofa.",
-      "photoRead": true
-    },
-    {
-      "id": "c7d467419bf0ef47",
-      "title": "Not the Elf on the Shelf You’d Expect- Fabulous Pop Up",
-      "company": "Bartolini Estate Sales Texas",
-      "streetAddress": "7 Random Cove",
-      "city": "Austin",
-      "state": "TX",
-      "zip": "78738",
-      "addressHidden": false,
-      "sessions": [
-        {
-          "date": "2026-12-19",
-          "start": "10:00",
-          "end": "16:00"
-        },
-        {
-          "date": "2026-12-20",
-          "start": "10:00",
-          "end": "16:00"
-        }
-      ],
-      "sources": [
-        {
-          "name": "EstateSales.net",
-          "url": "https://www.estatesales.net/TX/Austin/78738/5193849"
-        }
-      ],
-      "categories": [],
-      "contactPhone": "(512) 680-6561",
-      "contactUrl": "https://www.estatesales.net/companies/TX/Round-Rock/78664/146822",
-      "photoCount": 251,
-      "photoUrls": [
-        "https://picturescdn.estatesales.net/5193849/1-1/75b1ba7c-007f-4016-bd58-6e9892b6e5cc.jpg",
-        "https://picturescdn.estatesales.net/5193849/1-1/d0d69348-33a8-4766-8170-86511542fd25.jpg",
-        "https://picturescdn.estatesales.net/5193849/1-1/b1e34e49-91c2-4530-a868-d9eb20cf3b54.jpg",
-        "https://picturescdn.estatesales.net/5193849/1-1/85990642-464f-461b-922e-3d815761e88b.jpg",
-        "https://picturescdn.estatesales.net/5193849/1-1/a161f13a-5832-4232-92e2-977c06468eef.jpg",
-        "https://picturescdn.estatesales.net/5193849/1-1/dbb0f1c4-310c-4db6-8baf-e1e4cbe239ef.jpg",
-        "https://picturescdn.estatesales.net/5193849/1-1/5315947b-7235-4a6b-b232-3ae7378d1e4f.jpg",
-        "https://picturescdn.estatesales.net/5193849/1-1/50335af1-25b5-43cc-b2df-9d5ee332e00b.jpg",
-        "https://picturescdn.estatesales.net/5193849/1-1/a0fd1c89-6aef-4bf0-8c5d-e7d2bedc6aee.jpg",
-        "https://picturescdn.estatesales.net/5193849/1-1/2930b38d-46bd-4977-beff-58b956edae84.jpg",
-        "https://picturescdn.estatesales.net/5193849/1-1/8d4e9d52-a698-45be-a3ec-eaa54a972fc1.jpg",
-        "https://picturescdn.estatesales.net/5193849/1-1/ea540327-5678-4849-8ce0-15f829da1884.jpg"
-      ],
-      "digRating": "Worth a Look",
-      "ratingReasons": [
-        "251 photos",
-        "tools, furniture and vinyl & records in the listing"
-      ],
-      "lat": 30.346836,
-      "lng": -97.981582,
-      "approximate": false,
-      "photoKeywords": [
-        "cuff bracelets",
-        "coin pendant",
-        "beaded necklaces",
-        "insect jewelry",
-        "golfing dog sculpture",
-        "two-handled basin",
-        "patchwork quilt"
-      ],
-      "contentsLine": "A tray holds cuff bracelets, a coin pendant and insect jewelry. A dog sculpture leans over a golf ball with a putter.",
-      "photoRead": true
-    },
-    {
-      "id": "ab18109a9203acaf",
-      "title": "This sale is in Tarrytown! This Saturday and Sunday!",
-      "company": "Estate Services of Austin",
-      "streetAddress": "2415 Griswold",
-      "city": "Austin",
-      "state": "TX",
-      "zip": "78703",
-      "addressHidden": false,
-      "sessions": [
-        {
-          "date": "2026-12-19",
-          "start": "11:00",
-          "end": "15:00"
-        },
-        {
-          "date": "2026-12-20",
-          "start": "11:00",
-          "end": "15:00"
-        }
-      ],
-      "sources": [
-        {
-          "name": "EstateSales.net",
-          "url": "https://www.estatesales.net/TX/Austin/78703/5191797"
-        }
-      ],
-      "categories": [],
-      "contactPhone": "(512) 796-5903",
-      "contactUrl": "https://www.estatesales.net/companies/TX/Austin/78757/19058",
-      "photoCount": 95,
-      "photoUrls": [
-        "https://picturescdn.estatesales.net/5191797/1-1/53f1d520-3ce7-4cf0-b41d-d79e0c1be57c.jpg",
-        "https://picturescdn.estatesales.net/5191797/1-1/ce251114-250b-43d5-bbdf-b95f8486640b.jpg",
-        "https://picturescdn.estatesales.net/5191797/1-1/195720f0-6d6c-4c8a-abea-ea91e2821bc4.jpg",
-        "https://picturescdn.estatesales.net/5191797/1-1/b9ae65e6-d2b4-4bb5-8ec3-07677459f4a4.jpg",
-        "https://picturescdn.estatesales.net/5191797/1-1/7f964307-405c-43ce-899b-9fd35acd0bac.jpg",
-        "https://picturescdn.estatesales.net/5191797/1-1/8d501da4-8528-4586-a9a3-ee1f5eb2bfc4.jpg",
-        "https://picturescdn.estatesales.net/5191797/1-1/871ec2b8-93f4-4365-a38c-ff102051af27.jpg",
-        "https://picturescdn.estatesales.net/5191797/1-1/46c4b060-fb38-419d-8b1c-7ea63b5a13df.jpg",
-        "https://picturescdn.estatesales.net/5191797/1-1/5f4ebc6d-610a-420d-93f5-0953cbb4715a.jpg",
-        "https://picturescdn.estatesales.net/5191797/1-1/c89f3010-aeb9-42f2-9354-23c400a668a1.jpg",
-        "https://picturescdn.estatesales.net/5191797/1-1/da868a59-0642-44a5-a41d-bf04b253cb31.jpg",
-        "https://picturescdn.estatesales.net/5191797/1-1/526e21ca-5700-4d18-a2e0-18e1e2168a8e.jpg"
-      ],
-      "digRating": "Worth a Look",
-      "ratingReasons": [
-        "95 photos",
-        "furniture, clothing and electronics in the listing"
-      ],
-      "lat": 30.292533,
-      "lng": -97.767603,
-      "approximate": false,
-      "photoKeywords": [
-        "plaid shirt",
-        "striped tops",
-        "clothes hangers",
-        "bookcase",
-        "books",
-        "table lamp"
-      ],
-      "contentsLine": "A closet holds a plaid shirt and striped tops. A lamp with a pleated shade sits on a red table.",
-      "photoRead": true
-    },
     {
       "id": "e9c23bdeb53c34c3",
       "title": "The Grand Tour Collection | French & Italian Antiques, Fine Art & Decorative Furnishings",
@@ -699,10 +218,21 @@
         "7 photos",
         "few details in the listing"
       ],
-      "photoKeywords": [],
       "lat": 30.4552356,
       "lng": -97.7699028,
-      "approximate": true
+      "approximate": true,
+      "photoKeywords": [
+        "mobility scooter",
+        "Sony TV",
+        "TV stand",
+        "plant stand",
+        "cake stands",
+        "floral plates",
+        "serving bowls",
+        "vases"
+      ],
+      "contentsLine": "A red and black mobility scooter, a Sony TV, a tiered plant stand and a hutch full of serving dishes.",
+      "photoRead": true
     },
     {
       "id": "9fe791557f237891",

@@ -1,9 +1,9 @@
 {
-  "asOf": "2026-12-20",
-  "collectedAt": "2026-12-20T16:00:02.484Z",
+  "asOf": "2026-12-21",
+  "collectedAt": "2026-12-21T14:24:15.426Z",
   "window": {
-    "start": "2026-12-20",
-    "end": "2027-01-02",
+    "start": "2026-12-21",
+    "end": "2027-01-03",
     "timeZone": "America/New_York"
   },
   "area": {
@@ -14,21 +14,21 @@
   "coverage": {
     "EstateSales.net": {
       "status": "reached",
-      "detail": "Read the public sale sitemap. Checked 65/65 local candidate details.",
-      "candidates": 15,
-      "included": 12
+      "detail": "Read the public sale sitemap. Checked 54/54 local candidate details.",
+      "candidates": 9,
+      "included": 8
     },
     "EstateSales.org": {
       "status": "reached",
-      "detail": "Read 17 Atlanta directory cards over 1 pages. Checked 7/7 in-person local candidate details.",
-      "candidates": 2,
-      "included": 2
+      "detail": "Read 16 Atlanta directory cards over 1 pages. Checked 6/6 in-person local candidate details.",
+      "candidates": 1,
+      "included": 1
     },
     "Craigslist Atlanta": {
       "status": "reached",
-      "detail": "10 directory listings discovered; 2 in-window estate listings before radius filtering",
-      "candidates": 2,
-      "included": 2
+      "detail": "5 directory listings discovered; 1 in-window estate listings before radius filtering",
+      "candidates": 1,
+      "included": 1
     },
     "GSALR.com": {
       "status": "partial",
@@ -38,382 +38,19 @@
     }
   },
   "counts": {
-    "candidates": 19,
-    "listings": 16,
-    "sales": 14,
-    "duplicates": 2,
-    "outsideRadius": 3,
+    "candidates": 11,
+    "listings": 10,
+    "sales": 9,
+    "duplicates": 1,
+    "outsideRadius": 1,
     "unlocatedListings": 0
   },
   "unlocated": [],
   "geocodingNotes": [],
   "sales": [
     {
-      "id": "3929236d7871e878",
-      "title": "ECLECTIC FINDS, UNIQUE TREASURES & SOMETHING FOR EVERYONE!",
-      "company": null,
-      "streetAddress": "2478 Batavia Street",
-      "city": "East Point",
-      "state": "GA",
-      "zip": null,
-      "addressHidden": false,
-      "sessions": [
-        {
-          "date": "2026-12-10",
-          "start": "9:00 (AM/PM unspecified)",
-          "end": null
-        },
-        {
-          "date": "2026-12-12",
-          "start": "9:00 (AM/PM unspecified)",
-          "end": null
-        },
-        {
-          "date": "2026-12-20",
-          "start": "9:00 (AM/PM unspecified)",
-          "end": null
-        }
-      ],
-      "sources": [
-        {
-          "name": "Craigslist Atlanta",
-          "url": "https://www.craigslist.org/view/d/atlanta-eclectic-finds-unique-treasures/1ce3M7L4nnWBUitK8qoxZi"
-        }
-      ],
-      "categories": [],
-      "photoCount": 24,
-      "photoUrls": [
-        "https://images.craigslist.org/00X0X_dLMqihGo8w1_0CI0t2_600x450.jpg",
-        "https://images.craigslist.org/00909_kwa16R09RjX_0lR0t2_600x450.jpg",
-        "https://images.craigslist.org/01313_pReURg71SD_0lR0t2_600x450.jpg",
-        "https://images.craigslist.org/00101_awHZJmvy6nS_0lR0t2_600x450.jpg",
-        "https://images.craigslist.org/00J0J_haWrolQl5FM_0lR0t2_600x450.jpg",
-        "https://images.craigslist.org/01111_gFP4KiGyrEl_0lR0t2_600x450.jpg",
-        "https://images.craigslist.org/00u0u_ygo96ryAwc_0lR0t2_600x450.jpg",
-        "https://images.craigslist.org/00J0J_ihpah29WJpO_0lR0t2_600x450.jpg",
-        "https://images.craigslist.org/00101_4ulwShp9fLR_0lR0t2_600x450.jpg",
-        "https://images.craigslist.org/00505_jpPPyAbSXdU_0dW0iA_600x450.jpg",
-        "https://images.craigslist.org/00404_jU6kiXsCUlb_0dp0t2_600x450.jpg",
-        "https://images.craigslist.org/00Y0Y_6HTPqTgLn6z_0lM0t2_600x450.jpg"
-      ],
-      "digRating": "Worth a Look",
-      "ratingReasons": [
-        "24 photos",
-        "furniture, collectibles and vehicles in the listing",
-        "runs 3 days"
-      ],
-      "lat": 33.6795531,
-      "lng": -84.4393724,
-      "approximate": true,
-      "aliases": [
-        "9435a19d509bcaa7"
-      ],
-      "photoKeywords": [
-        "high-roof van",
-        "framed harbor scene",
-        "framed canal scene",
-        "jewelry armoire"
-      ],
-      "contentsLine": "A silver high-roof van has cabinets inside. Other photos show framed harbor and canal scenes and a jewelry armoire.",
-      "photoRead": true
-    },
-    {
-      "id": "96c92b0d32011471",
-      "title": "Christmas Comes to Turnage Place! Last-Minute Treasures & Fresh Markdowns",
-      "company": "The Turnage Place Estate Sales Co.",
-      "streetAddress": "711 Trabert Ave NW",
-      "city": "Atlanta",
-      "state": "GA",
-      "zip": "30318",
-      "addressHidden": false,
-      "sessions": [
-        {
-          "date": "2026-12-17",
-          "start": "10:00",
-          "end": "17:00"
-        },
-        {
-          "date": "2026-12-18",
-          "start": "10:00",
-          "end": "17:00"
-        },
-        {
-          "date": "2026-12-19",
-          "start": "10:00",
-          "end": "17:00"
-        },
-        {
-          "date": "2026-12-20",
-          "start": "10:00",
-          "end": "17:00"
-        }
-      ],
-      "sources": [
-        {
-          "name": "EstateSales.net",
-          "url": "https://www.estatesales.net/GA/Atlanta/30318/5191224"
-        }
-      ],
-      "categories": [],
-      "contactPhone": "(770) 300-7775",
-      "contactUrl": "http://www.turnageplace.com",
-      "photoCount": 31,
-      "photoUrls": [
-        "https://picturescdn.estatesales.net/5191224/1-1/718ecd64-e0f5-41b1-b623-ca6151763c91.jpg",
-        "https://picturescdn.estatesales.net/5191224/1-1/1ccd852a-a551-4e6b-9e96-8e5c0ba7880d.jpg",
-        "https://picturescdn.estatesales.net/5191224/1-1/4bc101a3-4b06-458e-9e69-cd38e019bf93.jpg",
-        "https://picturescdn.estatesales.net/5191224/1-1/e058353e-ef49-45b4-8709-db305bb9690b.jpg",
-        "https://picturescdn.estatesales.net/5191224/1-1/cb4e5322-e46a-4afb-881a-8ff84baac0a0.jpg",
-        "https://picturescdn.estatesales.net/5191224/1-1/7892269d-713e-4d6c-baab-0697fb07b89c.jpg",
-        "https://picturescdn.estatesales.net/5191224/1-1/90a62397-7cd8-493f-9b6c-21f57e819f80.jpg",
-        "https://picturescdn.estatesales.net/5191224/1-1/b1e2a570-4603-4d89-8d91-ed2d195a46d2.jpg",
-        "https://picturescdn.estatesales.net/5191224/1-1/f1736a17-2c87-4962-a87e-7123f7ccadde.jpg",
-        "https://picturescdn.estatesales.net/5191224/1-1/b3befaa3-3c6b-442e-aaa8-a56c9e6e9aed.jpg",
-        "https://picturescdn.estatesales.net/5191224/1-1/a3cf3e0d-4895-455d-af90-03aa03ac231c.jpg",
-        "https://picturescdn.estatesales.net/5191224/1-1/0bfec956-bf80-4220-a01e-90b9a514a0cb.jpg"
-      ],
-      "digRating": "Worth a Look",
-      "ratingReasons": [
-        "31 photos",
-        "furniture, clothing and books in the listing",
-        "runs 4 days"
-      ],
-      "lat": 33.7954852,
-      "lng": -84.411255,
-      "approximate": false,
-      "photoKeywords": [
-        "checkered sofa",
-        "table lamps",
-        "highboy",
-        "rocking chair",
-        "wall tapestry",
-        "oval mirror",
-        "china cabinet",
-        "candelabra"
-      ],
-      "contentsLine": "A red and cream checkered sofa sits between matching lamps. Other pieces include a highboy and a green rocking chair.",
-      "photoRead": true
-    },
-    {
-      "id": "341f11241b64f330",
-      "title": "50% off our Year End Finale at Chastain Park!",
-      "company": "Rhett's Estate Sales",
-      "streetAddress": "15 W. Park Ct. NW",
-      "city": "Atlanta",
-      "state": "GA",
-      "zip": "30342",
-      "addressHidden": false,
-      "sessions": [
-        {
-          "date": "2026-12-18",
-          "start": "09:00",
-          "end": "16:00"
-        },
-        {
-          "date": "2026-12-19",
-          "start": "09:00",
-          "end": "16:00"
-        },
-        {
-          "date": "2026-12-20",
-          "start": "09:00",
-          "end": "16:00"
-        }
-      ],
-      "sources": [
-        {
-          "name": "EstateSales.net",
-          "url": "https://www.estatesales.net/GA/Atlanta/30342/5191947"
-        }
-      ],
-      "categories": [],
-      "contactPhone": "(678) 900-8443",
-      "contactUrl": "https://www.estatesales.net/companies/GA/Atlanta/30318/133754",
-      "photoCount": 145,
-      "photoUrls": [
-        "https://picturescdn.estatesales.net/5191947/1-1/6f90a3a4-c22b-4371-a9a5-1183a9863c8b.jpg",
-        "https://picturescdn.estatesales.net/5191947/1-1/4b1aaaab-7b64-46ea-a4ea-b5c9172bc0dd.jpg",
-        "https://picturescdn.estatesales.net/5191947/1-1/3250528e-ad32-44a8-a143-07ff4891c6f0.jpg",
-        "https://picturescdn.estatesales.net/5191947/1-1/3d2a3490-727c-4d44-a232-58efabfee2f2.jpg",
-        "https://picturescdn.estatesales.net/5191947/1-1/7847877c-6685-41a2-ad65-3b448ff32bdc.jpg",
-        "https://picturescdn.estatesales.net/5191947/1-1/3551736c-1187-4786-b81b-dcf47fcf6849.jpg",
-        "https://picturescdn.estatesales.net/5191947/1-1/98e8e19f-0f10-411a-9e12-011a68bbd906.jpg",
-        "https://picturescdn.estatesales.net/5191947/1-1/c8a50031-93e7-4b0c-928f-0f1156c921e0.jpg",
-        "https://picturescdn.estatesales.net/5191947/1-1/c63b1675-fa2d-4fe1-81ea-d7f6be7c63cc.jpg",
-        "https://picturescdn.estatesales.net/5191947/1-1/dc0e7349-3e01-4ab1-bf63-342f6425650e.jpg",
-        "https://picturescdn.estatesales.net/5191947/1-1/34ebad30-2764-4f41-b2fc-395f206a74fe.jpg",
-        "https://picturescdn.estatesales.net/5191947/1-1/0953ee02-b90d-46fb-877d-1fdb8e0ff7a2.jpg"
-      ],
-      "digRating": "Worth a Look",
-      "ratingReasons": [
-        "145 photos",
-        "furniture, collectibles and books in the listing",
-        "runs 3 days"
-      ],
-      "lat": 33.8623899,
-      "lng": -84.3921504,
-      "approximate": false,
-      "photoKeywords": [
-        "dog figurines",
-        "books",
-        "floral chairs",
-        "pedestal table",
-        "table lamp",
-        "andirons",
-        "oval wall mirror",
-        "drop-leaf table"
-      ],
-      "contentsLine": "Spotted dog figurines stand in front of books. Two matching floral chairs flank a pedestal table.",
-      "photoRead": true
-    },
-    {
-      "id": "672158fa005536d8",
-      "title": "50% OFF SUNDAY MASSIVE DEPARTMENT 56 COLLECTION & MUCH MORE",
-      "company": "The Good \"Buy\" Girls",
-      "streetAddress": "405 Vanderwall",
-      "city": "Peachtree City",
-      "state": "GA",
-      "zip": "30269",
-      "addressHidden": false,
-      "sessions": [
-        {
-          "date": "2026-12-18",
-          "start": "09:00",
-          "end": "16:00"
-        },
-        {
-          "date": "2026-12-19",
-          "start": "09:00",
-          "end": "16:00"
-        },
-        {
-          "date": "2026-12-20",
-          "start": "09:00",
-          "end": "16:00"
-        }
-      ],
-      "sources": [
-        {
-          "name": "EstateSales.net",
-          "url": "https://www.estatesales.net/GA/Peachtree-City/30269/5185785"
-        }
-      ],
-      "categories": [
-        "collectibles"
-      ],
-      "contactPhone": "(404) 944-2552",
-      "contactUrl": "https://www.estatesales.net/companies/GA/Sharpsburg/30277/129380",
-      "photoCount": 229,
-      "photoUrls": [
-        "https://picturescdn.estatesales.net/5185785/1-1/2d3f5167-a548-4604-8de2-3a0e4a6dbcc2.jpg",
-        "https://picturescdn.estatesales.net/5185785/1-1/990d4a7b-b9db-481b-bf94-e9b066a48911.jpg",
-        "https://picturescdn.estatesales.net/5185785/1-1/67a821e0-5f67-4dfd-b8a7-4c7e73bff050.jpg",
-        "https://picturescdn.estatesales.net/5185785/1-1/fff4c820-e36e-401b-bb3a-2d97deb064fa.jpg",
-        "https://picturescdn.estatesales.net/5185785/1-1/55a559c4-3d70-4f33-9cc4-fd94ac0ae495.jpg",
-        "https://picturescdn.estatesales.net/5185785/1-1/269defee-7982-4109-8a4f-693e5113ef9f.jpg",
-        "https://picturescdn.estatesales.net/5185785/1-1/84b36c7c-775a-4ad9-8925-34029b54e03b.jpg",
-        "https://picturescdn.estatesales.net/5185785/1-1/442cfb1d-687f-4d41-8ac2-d41ad7f1406b.jpg",
-        "https://picturescdn.estatesales.net/5185785/1-1/e0dc32a0-f6e9-40cc-904a-c0d408809db2.jpg",
-        "https://picturescdn.estatesales.net/5185785/1-1/cd3e8394-9c90-4a75-ab2b-f49f4deeb5cd.jpg",
-        "https://picturescdn.estatesales.net/5185785/1-1/c1867fce-ebf7-486e-9fec-fc473f901824.jpg",
-        "https://picturescdn.estatesales.net/5185785/1-1/bce39fda-e5d4-48b6-b968-2bb204aa4a50.jpg"
-      ],
-      "digRating": "Worth a Look",
-      "ratingReasons": [
-        "229 photos",
-        "runs 3 days"
-      ],
-      "lat": 33.4269435,
-      "lng": -84.5727524,
-      "approximate": false,
-      "photoKeywords": [
-        "Christmas village houses",
-        "Dickensville train set",
-        "miniature bridge",
-        "village figurines",
-        "model observatory",
-        "miniature trees"
-      ],
-      "contentsLine": "Shelves hold Christmas village cottages, a snowy bridge, figurines and a boxed Dickensville train set.",
-      "photoRead": true
-    },
-    {
-      "id": "451265b3aba6b2e3",
-      "title": "50% off Vintage Treasures, Ornate Furniture, Atlanta Olympics Collectibles & Packed Kitchen!",
-      "company": "Professional Estate Sales, LLC",
-      "streetAddress": "442 Lantern Wood Dr",
-      "city": "Scottdale",
-      "state": "GA",
-      "zip": "30079",
-      "addressHidden": false,
-      "sessions": [
-        {
-          "date": "2026-12-18",
-          "start": "09:00",
-          "end": "16:00"
-        },
-        {
-          "date": "2026-12-19",
-          "start": "09:00",
-          "end": "16:00"
-        },
-        {
-          "date": "2026-12-20",
-          "start": "09:00",
-          "end": "16:00"
-        }
-      ],
-      "sources": [
-        {
-          "name": "EstateSales.net",
-          "url": "https://www.estatesales.net/GA/Scottdale/30079/5174979"
-        }
-      ],
-      "categories": [
-        "furniture",
-        "collectibles",
-        "kitchen"
-      ],
-      "contactPhone": "(770) 648-1919",
-      "contactUrl": "http://www.professionalestatesale.com",
-      "photoCount": 218,
-      "photoUrls": [
-        "https://picturescdn.estatesales.net/5174979/1-1/5732b293-ce1a-4f0f-88c9-72dd6908f7a3.jpg",
-        "https://picturescdn.estatesales.net/5174979/1-1/6eb29c2c-de82-494e-b31b-0be5cd79f7ec.jpg",
-        "https://picturescdn.estatesales.net/5174979/1-1/d708e8ac-89bb-408b-8bb3-9460e2caff8b.jpg",
-        "https://picturescdn.estatesales.net/5174979/1-1/dc98f7cc-5267-4e48-824b-06f745ad6553.jpg",
-        "https://picturescdn.estatesales.net/5174979/1-1/a6433c92-9935-4c2c-b4f0-75a86d3f5905.jpg",
-        "https://picturescdn.estatesales.net/5174979/1-1/81bab5f6-7b20-4401-8d72-30cc45eca38f.jpg",
-        "https://picturescdn.estatesales.net/5174979/1-1/28c5a9e7-625f-4586-997a-5976ae73104e.jpg",
-        "https://picturescdn.estatesales.net/5174979/1-1/9533b834-9d9e-4d49-9bd3-00a6a1cd5758.jpg",
-        "https://picturescdn.estatesales.net/5174979/1-1/a2987cac-00e3-4ca4-a471-cdee6f485782.jpg",
-        "https://picturescdn.estatesales.net/5174979/1-1/8fe66a79-c541-4c84-b9ea-b5e7818e7c96.jpg",
-        "https://picturescdn.estatesales.net/5174979/1-1/a37715d5-0837-4f97-b148-9b5907397a64.jpg",
-        "https://picturescdn.estatesales.net/5174979/1-1/a7d13e8a-6200-4521-a0fa-87e22c2b57cb.jpg"
-      ],
-      "digRating": "Deep Dig",
-      "ratingReasons": [
-        "218 photos",
-        "tools, furniture and collectibles in the listing",
-        "runs 3 days"
-      ],
-      "lat": 33.7885486,
-      "lng": -84.2480089,
-      "approximate": false,
-      "photoKeywords": [
-        "kitchen canisters",
-        "tea kettle",
-        "box grater",
-        "pitchers",
-        "elephant figurine",
-        "decorative tin"
-      ],
-      "contentsLine": "The shelves hold four lidded canisters, a kettle, a box grater, pitchers and an elephant carrying a basket.",
-      "photoRead": true
-    },
-    {
       "id": "94ac2968f22b9369",
-      "title": "Up to 50% off, Designer Handbag, Jewelry & Home Decor Sale in Buckhead",
+      "title": "Up to 60% off, Designer Handbag, Jewelry & Home Decor Sale in Buckhead",
       "company": null,
       "streetAddress": "1231 Woods Cir NE",
       "city": "Atlanta",
@@ -430,6 +67,11 @@
           "date": "2026-12-20",
           "start": "09:30",
           "end": "17:00"
+        },
+        {
+          "date": "2026-12-21",
+          "start": "10:00",
+          "end": "16:00"
         }
       ],
       "sources": [
@@ -460,7 +102,8 @@
       "digRating": "Worth a Look",
       "ratingReasons": [
         "46 photos",
-        "furniture, jewelry and kitchen in the listing"
+        "furniture, jewelry and kitchen in the listing",
+        "runs 3 days"
       ],
       "lat": 33.841828,
       "lng": -84.347627,
@@ -474,79 +117,6 @@
         "beaded bracelets"
       ],
       "contentsLine": "Glass cases hold quilted handbags with chain straps, pendant necklaces, rings, earrings and beaded bracelets.",
-      "photoRead": true
-    },
-    {
-      "id": "9c8309387b2e76aa",
-      "title": "50% OFF SUN-HUGE BLUE MOON HOLIDAY ESTATE SALE EXTRAORDINAIRE in Atlanta-PRICED TO SELL!",
-      "company": "Blue Moon Estate Sales Buckhead",
-      "streetAddress": "1861 Aspen Drive NE",
-      "city": "Atlanta",
-      "state": "GA",
-      "zip": "30345",
-      "addressHidden": false,
-      "sessions": [
-        {
-          "date": "2026-12-19",
-          "start": "10:00",
-          "end": "16:00"
-        },
-        {
-          "date": "2026-12-20",
-          "start": "12:00",
-          "end": "16:00"
-        }
-      ],
-      "sources": [
-        {
-          "name": "EstateSales.org",
-          "url": "https://estatesales.org/estate-sales/ga/atlanta/30345/huge-blue-moon-holiday-estate-2475825"
-        },
-        {
-          "name": "EstateSales.net",
-          "url": "https://www.estatesales.net/GA/Atlanta/30345/5174892"
-        }
-      ],
-      "categories": [],
-      "contactPhone": "(770) 710-7513",
-      "contactUrl": "http://www.bluemoonestatesales.com/buckhead",
-      "photoCount": 552,
-      "photoUrls": [
-        "https://picturescdn.estatesales.net/5174892/1-1/08bbf6d0-38cc-4a81-8800-c1240393dab8.jpg",
-        "https://picturescdn.estatesales.net/5174892/1-1/2197511d-b7bc-472e-bfe0-3785e6a84ca2.jpg",
-        "https://picturescdn.estatesales.net/5174892/1-1/0d935c83-e00c-4b1a-8359-a2c739cb8200.jpg",
-        "https://picturescdn.estatesales.net/5174892/1-1/edf8477a-d665-4523-bf52-394c65c0536b.jpg",
-        "https://picturescdn.estatesales.net/5174892/1-1/68db32b0-c657-436e-a97d-b0fd23c3191b.jpg",
-        "https://picturescdn.estatesales.net/5174892/1-1/0f006a46-ff8f-417c-aa69-b67ac8f26941.jpg",
-        "https://picturescdn.estatesales.net/5174892/1-1/08cbbe71-7406-48f7-9016-873b9c17e034.jpg",
-        "https://picturescdn.estatesales.net/5174892/1-1/62d1e886-90b8-4285-afd4-15bc4bacf96d.jpg",
-        "https://picturescdn.estatesales.net/5174892/1-1/ebcbf705-6262-40b8-8646-a43a3b56b726.jpg",
-        "https://picturescdn.estatesales.net/5174892/1-1/5e667a7f-8967-4d8c-97bc-8349d28d1c7b.jpg",
-        "https://picturescdn.estatesales.net/5174892/1-1/a0377272-953f-45d4-82b8-9ead4ef3bddf.jpg",
-        "https://picturescdn.estatesales.net/5174892/1-1/091ad671-9078-4065-ab02-dcca483d66a5.jpg"
-      ],
-      "digRating": "Deep Dig",
-      "ratingReasons": [
-        "552 photos",
-        "tools, furniture and jewelry in the listing"
-      ],
-      "lat": 33.837855,
-      "lng": -84.27161,
-      "approximate": false,
-      "aliases": [
-        "afbef5d04110c550"
-      ],
-      "photoKeywords": [
-        "cream sofa",
-        "red nesting tables",
-        "table lamps",
-        "area rugs",
-        "oval coffee table",
-        "throw pillows",
-        "framed bird art",
-        "armchair"
-      ],
-      "contentsLine": "Tall lamps flank a cream sofa with patterned pillows. Red floral nesting tables and an oval coffee table sit nearby.",
       "photoRead": true
     },
     {
@@ -605,14 +175,19 @@
         "furniture and kitchen in the listing",
         "runs 3 days"
       ],
-      "photoKeywords": [
-        "furniture",
-        "kitchen"
-      ],
-      "contentsLine": "Furniture and kitchen.",
       "lat": 33.8311189,
       "lng": -84.3715432,
-      "approximate": false
+      "approximate": false,
+      "photoKeywords": [
+        "white sofa",
+        "throw pillows",
+        "console table",
+        "wall mirror",
+        "six-drawer dresser",
+        "area rugs"
+      ],
+      "contentsLine": "A white skirted sofa with tasseled pillows, a three-drawer console table and a dresser with ring pulls.",
+      "photoRead": true
     },
     {
       "id": "83a477d9891bfb32",
@@ -764,147 +339,6 @@
       "approximate": true
     },
     {
-      "id": "eb35dbdb476e51da",
-      "title": "Tons of Furniture, Bikes, Signed Swatch Collections and More!",
-      "company": "Dunwoody Estate Treasures",
-      "streetAddress": null,
-      "city": "Peachtree Corners",
-      "state": "GA",
-      "zip": "30092",
-      "addressHidden": true,
-      "sessions": [
-        {
-          "date": "2026-12-20",
-          "start": "12:00",
-          "end": "17:00"
-        },
-        {
-          "date": "2026-12-21",
-          "start": "10:30",
-          "end": "17:00"
-        }
-      ],
-      "sources": [
-        {
-          "name": "EstateSales.net",
-          "url": "https://www.estatesales.net/GA/Peachtree-Corners/30092/5195856"
-        }
-      ],
-      "categories": [
-        "furniture"
-      ],
-      "contactPhone": "7706095146",
-      "contactUrl": "Https://www.dunwoodyestatetreasures.com ",
-      "photoCount": 89,
-      "photoUrls": [
-        "https://picturescdn.estatesales.net/5150499/1-1/c70de997-1e9b-4ad0-b642-a52c3aed68b6.jpg",
-        "https://picturescdn.estatesales.net/5150499/1-1/87ffc8c4-c3bf-4afe-a825-8a1d6ea789f8.jpg",
-        "https://picturescdn.estatesales.net/5150499/1-1/1d98dcd3-99a4-4fcf-8944-14e9bc451de3.jpg",
-        "https://picturescdn.estatesales.net/5150499/1-1/08ba151b-3692-4848-8086-4150c3a58c53.jpg",
-        "https://picturescdn.estatesales.net/5150499/1-1/fdf370a7-76ac-496a-8d52-0925f60a2bd6.jpg",
-        "https://picturescdn.estatesales.net/5150499/1-1/c1e799a3-376d-497c-a784-9a428a842d6c.jpg",
-        "https://picturescdn.estatesales.net/5150499/1-1/ae2bdbcc-6e45-4094-b34a-7166a16d9d9f.jpg",
-        "https://picturescdn.estatesales.net/5150499/1-1/f6a4349c-1c6b-41e4-95d7-b7463ddf5856.jpg",
-        "https://picturescdn.estatesales.net/5150499/1-1/4eadcdf1-ba64-4123-9c1e-2aed66f5cd0b.jpg",
-        "https://picturescdn.estatesales.net/5150499/1-1/eb51ae29-a282-4902-83be-080689ce6306.jpg",
-        "https://picturescdn.estatesales.net/5150499/1-1/bc8697df-5b4a-4fb4-9a58-662bc3ea0aae.jpg",
-        "https://picturescdn.estatesales.net/5150499/1-1/1aee8a9a-feb6-4d57-b457-b93c37977ae7.jpg"
-      ],
-      "digRating": "Worth a Look",
-      "ratingReasons": [
-        "89 photos",
-        "furniture, jewelry and collectibles in the listing"
-      ],
-      "photoKeywords": [
-        "furniture",
-        "jewelry",
-        "collectibles",
-        "kitchen",
-        "clothing",
-        "toys & games",
-        "figurines",
-        "antiques",
-        "silver",
-        "watches"
-      ],
-      "contentsLine": "Furniture, jewelry, collectibles, kitchen and clothing.",
-      "lat": 33.9664631,
-      "lng": -84.2433532,
-      "approximate": true
-    },
-    {
-      "id": "740e2a848ba50b8a",
-      "title": "High End Designer Home Full of Must See Treasures",
-      "company": "Dunwoody Estate Treasures",
-      "streetAddress": null,
-      "city": "Atlanta",
-      "state": "GA",
-      "zip": "30338",
-      "addressHidden": true,
-      "sessions": [
-        {
-          "date": "2026-12-21",
-          "start": "10:30",
-          "end": "17:00"
-        },
-        {
-          "date": "2026-12-22",
-          "start": "12:30",
-          "end": "16:30"
-        },
-        {
-          "date": "2026-12-23",
-          "start": "10:00",
-          "end": null
-        }
-      ],
-      "sources": [
-        {
-          "name": "EstateSales.net",
-          "url": "https://www.estatesales.net/GA/Atlanta/30338/5193297"
-        }
-      ],
-      "categories": [],
-      "contactPhone": "7706095146",
-      "contactUrl": "Https://www.dunwoodyestatetreasures.com ",
-      "photoCount": 57,
-      "photoUrls": [
-        "https://picturescdn.estatesales.net/5193297/1-1/68f0d75f-d271-4270-a921-83dff83644e5.jpg",
-        "https://picturescdn.estatesales.net/5193297/1-1/c85f4242-6a95-42c3-80b7-9b41faaa5f1d.jpg",
-        "https://picturescdn.estatesales.net/5193297/1-1/db380b85-49c7-4b23-86b7-156f37491264.jpg",
-        "https://picturescdn.estatesales.net/5193297/1-1/2a7277b5-671b-46e1-ba1a-bf6f28f345e2.jpg",
-        "https://picturescdn.estatesales.net/5193297/1-1/965042ad-d38f-4695-895f-21c29f20b6b2.jpg",
-        "https://picturescdn.estatesales.net/5193297/1-1/df3411c4-9495-4553-b3bb-8ae982f29ff0.jpg",
-        "https://picturescdn.estatesales.net/5193297/1-1/e4cd8c6d-afb1-4d86-935f-f6a557e83da2.jpg",
-        "https://picturescdn.estatesales.net/5193297/1-1/27a2e7b1-034d-4065-8daa-7f1191aea147.jpg",
-        "https://picturescdn.estatesales.net/5193297/1-1/73b9a082-42f3-40d0-9281-e30fbb494d3a.jpg",
-        "https://picturescdn.estatesales.net/5193297/1-1/938539ba-38be-4eae-a72a-b055e89bdb70.jpg",
-        "https://picturescdn.estatesales.net/5193297/1-1/0f4c12bb-cd4f-4091-9258-acf707b2269b.jpg",
-        "https://picturescdn.estatesales.net/5193297/1-1/c6a08841-fa2f-458e-8465-17f7aa2ab235.jpg"
-      ],
-      "digRating": "Worth a Look",
-      "ratingReasons": [
-        "57 photos",
-        "furniture and vehicles in the listing",
-        "runs 3 days"
-      ],
-      "lat": 33.9441071,
-      "lng": -84.321633,
-      "approximate": true,
-      "photoKeywords": [
-        "Mason & Hamlin grand piano",
-        "piano bench",
-        "plaid armchair",
-        "coffee table",
-        "area rugs",
-        "upholstered sofa",
-        "office desk",
-        "desk lamp"
-      ],
-      "contentsLine": "A black Mason & Hamlin grand piano and bench, a plaid armchair, a brown sofa and a desk with a lamp.",
-      "photoRead": true
-    },
-    {
       "id": "1ee0339953df788d",
       "title": "HUGE MARKDOWNS! Dining Sets, Bedroom Sets, Marble furniture, Decor and more!",
       "company": "Dunwoody Estate Treasures",
@@ -972,8 +406,211 @@
       "photoRead": true
     },
     {
+      "id": "43de6bb25591f8b6",
+      "title": "Designer Furniture in Dunwoody",
+      "company": "Dunwoody Estate Treasures",
+      "streetAddress": null,
+      "city": "Atlanta",
+      "state": "GA",
+      "zip": "30338",
+      "addressHidden": true,
+      "sessions": [
+        {
+          "date": "2026-12-21",
+          "start": "11:00",
+          "end": "17:00"
+        },
+        {
+          "date": "2026-12-22",
+          "start": "12:30",
+          "end": null
+        },
+        {
+          "date": "2026-12-23",
+          "start": "10:00",
+          "end": null
+        }
+      ],
+      "sources": [
+        {
+          "name": "EstateSales.net",
+          "url": "https://www.estatesales.net/GA/Atlanta/30338/5196240"
+        }
+      ],
+      "categories": [
+        "furniture"
+      ],
+      "contactPhone": "(678) 358-5603",
+      "contactUrl": "Https://www.dunwoodyestatetreasures.com ",
+      "photoCount": 12,
+      "photoUrls": [
+        "https://picturescdn.estatesales.net/5191794/1-1/60388736-a778-42a2-abb0-c91d9dcaa088.jpg",
+        "https://picturescdn.estatesales.net/5191794/1-1/1769db43-a596-49d1-8fac-34664b5eae21.jpg",
+        "https://picturescdn.estatesales.net/5191794/1-1/6328edc2-5a97-4956-94d4-89184ffde03c.jpg",
+        "https://picturescdn.estatesales.net/5191794/1-1/603325b0-2a48-4133-aa6c-0b14ede9b1c8.jpg",
+        "https://picturescdn.estatesales.net/5191794/1-1/6f8b0e30-49ed-429d-84a7-ca2a739fbe49.jpg",
+        "https://picturescdn.estatesales.net/5191794/1-1/1812b0da-b4ab-4d4f-92af-ba8ef46f663d.jpg",
+        "https://picturescdn.estatesales.net/5191794/1-1/5fd380fe-fa80-4135-95b9-741dfaecdebf.jpg",
+        "https://picturescdn.estatesales.net/5191794/1-1/493fc47e-f83a-4e16-8d7a-2af2fad15782.jpg",
+        "https://picturescdn.estatesales.net/5191794/1-1/23c6c9b6-a8bf-4184-938f-c6cd54d3f609.jpg",
+        "https://picturescdn.estatesales.net/5191794/1-1/db0330cd-17d8-4430-99d1-133a77dd5eaf.jpg",
+        "https://picturescdn.estatesales.net/5191794/1-1/4ab6cd53-63c1-4e22-8942-5d36f34a6b27.jpg",
+        "https://picturescdn.estatesales.net/5191794/1-1/bb204e4c-71ed-405c-aaed-7d215ab9dc47.jpg"
+      ],
+      "digRating": "Worth a Look",
+      "ratingReasons": [
+        "12 photos",
+        "furniture and electronics in the listing",
+        "runs 3 days"
+      ],
+      "photoKeywords": [
+        "furniture",
+        "electronics",
+        "patio furniture"
+      ],
+      "contentsLine": "Furniture, electronics and patio furniture.",
+      "lat": 33.9441071,
+      "lng": -84.321633,
+      "approximate": true
+    },
+    {
+      "id": "740e2a848ba50b8a",
+      "title": "High End Designer Home Full of Must See Treasures",
+      "company": "Dunwoody Estate Treasures",
+      "streetAddress": null,
+      "city": "Atlanta",
+      "state": "GA",
+      "zip": "30338",
+      "addressHidden": true,
+      "sessions": [
+        {
+          "date": "2026-12-21",
+          "start": "14:00",
+          "end": "17:00"
+        },
+        {
+          "date": "2026-12-22",
+          "start": "12:30",
+          "end": "16:30"
+        },
+        {
+          "date": "2026-12-23",
+          "start": "10:00",
+          "end": null
+        }
+      ],
+      "sources": [
+        {
+          "name": "EstateSales.net",
+          "url": "https://www.estatesales.net/GA/Atlanta/30338/5193297"
+        }
+      ],
+      "categories": [],
+      "contactPhone": "7706095146",
+      "contactUrl": "Https://www.dunwoodyestatetreasures.com ",
+      "photoCount": 57,
+      "photoUrls": [
+        "https://picturescdn.estatesales.net/5193297/1-1/68f0d75f-d271-4270-a921-83dff83644e5.jpg",
+        "https://picturescdn.estatesales.net/5193297/1-1/c85f4242-6a95-42c3-80b7-9b41faaa5f1d.jpg",
+        "https://picturescdn.estatesales.net/5193297/1-1/db380b85-49c7-4b23-86b7-156f37491264.jpg",
+        "https://picturescdn.estatesales.net/5193297/1-1/2a7277b5-671b-46e1-ba1a-bf6f28f345e2.jpg",
+        "https://picturescdn.estatesales.net/5193297/1-1/965042ad-d38f-4695-895f-21c29f20b6b2.jpg",
+        "https://picturescdn.estatesales.net/5193297/1-1/df3411c4-9495-4553-b3bb-8ae982f29ff0.jpg",
+        "https://picturescdn.estatesales.net/5193297/1-1/e4cd8c6d-afb1-4d86-935f-f6a557e83da2.jpg",
+        "https://picturescdn.estatesales.net/5193297/1-1/27a2e7b1-034d-4065-8daa-7f1191aea147.jpg",
+        "https://picturescdn.estatesales.net/5193297/1-1/73b9a082-42f3-40d0-9281-e30fbb494d3a.jpg",
+        "https://picturescdn.estatesales.net/5193297/1-1/938539ba-38be-4eae-a72a-b055e89bdb70.jpg",
+        "https://picturescdn.estatesales.net/5193297/1-1/0f4c12bb-cd4f-4091-9258-acf707b2269b.jpg",
+        "https://picturescdn.estatesales.net/5193297/1-1/c6a08841-fa2f-458e-8465-17f7aa2ab235.jpg"
+      ],
+      "digRating": "Worth a Look",
+      "ratingReasons": [
+        "57 photos",
+        "furniture and vehicles in the listing",
+        "runs 3 days"
+      ],
+      "lat": 33.9441071,
+      "lng": -84.321633,
+      "approximate": true,
+      "photoKeywords": [
+        "Mason & Hamlin grand piano",
+        "piano bench",
+        "plaid armchair",
+        "coffee table",
+        "area rugs",
+        "upholstered sofa",
+        "office desk",
+        "desk lamp"
+      ],
+      "contentsLine": "A black Mason & Hamlin grand piano and bench, a plaid armchair, a brown sofa and a desk with a lamp.",
+      "photoRead": true
+    },
+    {
+      "id": "eb35dbdb476e51da",
+      "title": "Tons of Furniture, Bikes, Signed Swatch Collections and More!",
+      "company": "Dunwoody Estate Treasures",
+      "streetAddress": null,
+      "city": "Peachtree Corners",
+      "state": "GA",
+      "zip": "30092",
+      "addressHidden": true,
+      "sessions": [
+        {
+          "date": "2026-12-23",
+          "start": "10:00",
+          "end": null
+        }
+      ],
+      "sources": [
+        {
+          "name": "EstateSales.net",
+          "url": "https://www.estatesales.net/GA/Peachtree-Corners/30092/5195856"
+        }
+      ],
+      "categories": [
+        "furniture"
+      ],
+      "contactPhone": "7706095146",
+      "contactUrl": "Https://www.dunwoodyestatetreasures.com ",
+      "photoCount": 91,
+      "photoUrls": [
+        "https://picturescdn.estatesales.net/5195856/1-1/cfb0ec84-5e7c-470e-ae5e-d3a4a87dfcf8.jpg",
+        "https://picturescdn.estatesales.net/5195856/1-1/891424c8-c20e-43c5-8ed2-fc078ce01481.jpg",
+        "https://picturescdn.estatesales.net/5150499/1-1/c70de997-1e9b-4ad0-b642-a52c3aed68b6.jpg",
+        "https://picturescdn.estatesales.net/5150499/1-1/87ffc8c4-c3bf-4afe-a825-8a1d6ea789f8.jpg",
+        "https://picturescdn.estatesales.net/5150499/1-1/1d98dcd3-99a4-4fcf-8944-14e9bc451de3.jpg",
+        "https://picturescdn.estatesales.net/5150499/1-1/a55f0a3f-6e0a-4fff-85c3-189c090ff7cb.jpg",
+        "https://picturescdn.estatesales.net/5150499/1-1/08ba151b-3692-4848-8086-4150c3a58c53.jpg",
+        "https://picturescdn.estatesales.net/5150499/1-1/fdf370a7-76ac-496a-8d52-0925f60a2bd6.jpg",
+        "https://picturescdn.estatesales.net/5150499/1-1/1f28dbad-42c5-487f-88f2-386b2fbd814e.jpg",
+        "https://picturescdn.estatesales.net/5150499/1-1/c1e799a3-376d-497c-a784-9a428a842d6c.jpg",
+        "https://picturescdn.estatesales.net/5150499/1-1/f5a3bf00-3cab-489d-83ec-7b78203a8fa9.jpg",
+        "https://picturescdn.estatesales.net/5150499/1-1/ae2bdbcc-6e45-4094-b34a-7166a16d9d9f.jpg"
+      ],
+      "digRating": "Worth a Look",
+      "ratingReasons": [
+        "91 photos",
+        "furniture, jewelry and collectibles in the listing"
+      ],
+      "lat": 33.9664631,
+      "lng": -84.2433532,
+      "approximate": true,
+      "photoKeywords": [
+        "sleigh bed",
+        "nightstands",
+        "table lamps",
+        "dresser",
+        "sideboard",
+        "narrow chest of drawers",
+        "gray armchair",
+        "bookcase"
+      ],
+      "contentsLine": "A sleigh bed and nightstands, a curved-front dresser, a two-door sideboard and a gray armchair.",
+      "photoRead": true
+    },
+    {
       "id": "3325dc5263223c9e",
-      "title": "WONDERFUL WEDNESDAY VINTAGE SALE! ( MORE PICS TODAY)",
+      "title": "MARVELOUS MONDAY DECATUR SALE ( MORE PICS )",
       "company": "Blue Dot Estate Sales",
       "streetAddress": null,
       "city": "Decatur",
@@ -982,7 +619,7 @@
       "addressHidden": true,
       "sessions": [
         {
-          "date": "2026-12-23",
+          "date": "2026-12-28",
           "start": "09:00",
           "end": "13:00"
         }
@@ -1016,16 +653,17 @@
         "14 photos",
         "furniture, jewelry and clothing in the listing"
       ],
-      "photoKeywords": [
-        "furniture",
-        "jewelry",
-        "clothing",
-        "art"
-      ],
-      "contentsLine": "Furniture, jewelry, clothing and art.",
       "lat": 33.7429123,
       "lng": -84.256777,
-      "approximate": true
+      "approximate": true,
+      "photoKeywords": [
+        "Levi's 501 jeans",
+        "hanging ornaments",
+        "Playboy magazines",
+        "Hustler magazine"
+      ],
+      "contentsLine": "Levi's 501 jeans in several washes, four hanging ornaments and issues of Playboy and Hustler.",
+      "photoRead": true
     }
   ]
 }
