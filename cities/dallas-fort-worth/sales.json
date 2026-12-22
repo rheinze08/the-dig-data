@@ -1,9 +1,9 @@
 {
-  "asOf": "2026-12-21",
-  "collectedAt": "2026-12-21T20:01:37.062Z",
+  "asOf": "2026-12-22",
+  "collectedAt": "2026-12-22T11:04:38.895Z",
   "window": {
-    "start": "2026-12-21",
-    "end": "2027-01-03",
+    "start": "2026-12-22",
+    "end": "2027-01-04",
     "timeZone": "America/Chicago"
   },
   "area": {
@@ -14,19 +14,19 @@
   "coverage": {
     "EstateSales.net": {
       "status": "reached",
-      "detail": "Read the public sale sitemap. Checked 65/65 local candidate details.",
+      "detail": "Read the public sale sitemap. Checked 62/62 local candidate details.",
       "candidates": 18,
-      "included": 13
+      "included": 11
     },
     "EstateSales.org": {
       "status": "reached",
-      "detail": "Read 20 Dallas–Fort Worth directory cards over 1 pages. Checked 4/4 in-person local candidate details.",
-      "candidates": 0,
-      "included": 0
+      "detail": "Read 14 Dallas–Fort Worth directory cards over 1 pages. Checked 5/5 in-person local candidate details.",
+      "candidates": 1,
+      "included": 1
     },
     "Craigslist Dallas / Fort Worth": {
       "status": "reached",
-      "detail": "5 directory listings discovered; 2 in-window estate listings before radius filtering",
+      "detail": "3 directory listings discovered; 2 in-window estate listings before radius filtering",
       "candidates": 2,
       "included": 2
     },
@@ -38,96 +38,16 @@
     }
   },
   "counts": {
-    "candidates": 20,
-    "listings": 15,
-    "sales": 15,
+    "candidates": 21,
+    "listings": 14,
+    "sales": 14,
     "duplicates": 0,
-    "outsideRadius": 5,
+    "outsideRadius": 7,
     "unlocatedListings": 0
   },
   "unlocated": [],
   "geocodingNotes": [],
   "sales": [
-    {
-      "id": "3a13a57c96f1a4cc",
-      "title": "Everything Must go!!",
-      "company": "Triguytreasures",
-      "streetAddress": "307 Chasemore lane",
-      "city": "Arlington",
-      "state": "TX",
-      "zip": "76018",
-      "addressHidden": false,
-      "sessions": [
-        {
-          "date": "2026-12-18",
-          "start": "09:00",
-          "end": "17:00"
-        },
-        {
-          "date": "2026-12-19",
-          "start": "09:00",
-          "end": "17:00"
-        },
-        {
-          "date": "2026-12-20",
-          "start": "09:00",
-          "end": "17:00"
-        },
-        {
-          "date": "2026-12-21",
-          "start": "10:00",
-          "end": "14:00"
-        }
-      ],
-      "sources": [
-        {
-          "name": "EstateSales.net",
-          "url": "https://www.estatesales.net/TX/Arlington/76018/5194815"
-        }
-      ],
-      "categories": [],
-      "contactPhone": "(817) 500-5831",
-      "contactUrl": "https://triguytreasures.com/",
-      "photoCount": 54,
-      "photoUrls": [
-        "https://picturescdn.estatesales.net/5194815/1-1/01ef9e88-8171-43e5-bc70-ab4a815f3e56.jpg",
-        "https://picturescdn.estatesales.net/5194815/1-1/3f872c31-7d80-4307-af71-37c651506199.jpg",
-        "https://picturescdn.estatesales.net/5194815/1-1/95035437-79ea-4f5b-a13c-013f7afe2edb.jpg",
-        "https://picturescdn.estatesales.net/5194815/1-1/e2c68541-9b97-47fa-87a7-ef72234f0106.jpg",
-        "https://picturescdn.estatesales.net/5194815/1-1/703e535c-4534-40e4-b9d8-d3380bdb960b.jpg",
-        "https://picturescdn.estatesales.net/5194815/1-1/953949f7-9084-4c5d-bf66-37dc14a28eaa.jpg",
-        "https://picturescdn.estatesales.net/5194815/1-1/7b981729-26d6-4c25-a534-9f3a7cfe631d.jpg",
-        "https://picturescdn.estatesales.net/5194815/1-1/dbe99e62-51e6-491e-aea8-e6ac84e656de.jpg",
-        "https://picturescdn.estatesales.net/5194815/1-1/8c6e0103-30aa-4398-995f-dfadee087236.jpg",
-        "https://picturescdn.estatesales.net/5194815/1-1/d0c258f7-d8b9-4187-b9b9-0428a1685c50.jpg",
-        "https://picturescdn.estatesales.net/5194815/1-1/5b23488e-c29a-435a-85ea-274c2c629666.jpg",
-        "https://picturescdn.estatesales.net/5194815/1-1/f2b26369-010f-46d1-83a9-876ea4a54127.jpg"
-      ],
-      "digRating": "Worth a Look",
-      "ratingReasons": [
-        "54 photos",
-        "tools, furniture and vinyl & records in the listing",
-        "runs 4 days"
-      ],
-      "lat": 32.6686812,
-      "lng": -97.1094722,
-      "approximate": false,
-      "aliases": [
-        "0eff2f07ee1b89b7"
-      ],
-      "photoKeywords": [
-        "Whirlpool dryer",
-        "Samsung washer",
-        "bicycle",
-        "folding ladder",
-        "chest of drawers",
-        "teddy bears",
-        "table lamps",
-        "lidded jars"
-      ],
-      "contentsLine": "A Whirlpool dryer and Samsung top-loading washer, a bicycle, a folding ladder and a chest topped with teddy bears.",
-      "photoRead": true
-    },
     {
       "id": "b5c506f5f6955781",
       "title": "Holiday Warehouse Sale & Clearance",
@@ -168,15 +88,25 @@
       "categories": [],
       "contactPhone": "(214) 501-3386",
       "contactUrl": "https://www.planoestatesales.com/",
-      "photoCount": 1,
+      "photoCount": 88,
       "photoUrls": [
-        "https://picturescdn.estatesales.net/5195901/1-1/14d6ba2b-a792-4f2d-8f82-d11f91b1790c.jpg"
+        "https://picturescdn.estatesales.net/5195901/1-1/064a960d-13e4-4e2a-b118-cf2c10615d10.jpg",
+        "https://picturescdn.estatesales.net/5195901/1-1/20d3d450-bd80-4e03-9a3c-051adfde426c.jpg",
+        "https://picturescdn.estatesales.net/5195901/1-1/83a2c762-d95a-4c7f-90b0-ea3b08934d29.jpg",
+        "https://picturescdn.estatesales.net/5195901/1-1/c9a7b97b-bee7-47f4-9c88-b48ff82ed11a.jpg",
+        "https://picturescdn.estatesales.net/5195901/1-1/3d666f10-1bb8-4765-9574-afba432a0450.jpg",
+        "https://picturescdn.estatesales.net/5195901/1-1/d6503c8d-436e-41bb-a606-a52d9425607b.jpg",
+        "https://picturescdn.estatesales.net/5195901/1-1/215feb63-cae9-4a67-a729-1bb4c428098b.jpg",
+        "https://picturescdn.estatesales.net/5195901/1-1/b4c89360-2f5e-46b1-a17d-935f5ab2aff1.jpg",
+        "https://picturescdn.estatesales.net/5195901/1-1/5aca7d06-9989-4098-9111-7062dcef506c.jpg",
+        "https://picturescdn.estatesales.net/5195901/1-1/5da5cd70-cc89-4ba2-a5e4-fbad46ca4fc6.jpg",
+        "https://picturescdn.estatesales.net/5195901/1-1/3f2ed3a9-b744-4eb8-ae21-345f35be781e.jpg",
+        "https://picturescdn.estatesales.net/5195901/1-1/b4ede6b5-1db7-4f1f-bdc8-a20da50c4df0.jpg"
       ],
-      "digRating": "Slim Pickings",
+      "digRating": "Worth a Look",
       "ratingReasons": [
-        "runs 4 days",
-        "only 1 photo",
-        "few details in the listing"
+        "88 photos",
+        "runs 4 days"
       ],
       "photoKeywords": [],
       "lat": 33.018423,
@@ -241,131 +171,59 @@
       "approximate": true
     },
     {
-      "id": "2faeabd8751685a5",
-      "title": "90% off Designer and Resellers dream sale",
-      "company": "C&c Vintage Vibes",
-      "streetAddress": "2440 Colonial Parkway",
-      "city": "Fort Worth",
+      "id": "81218e8e2558bc72",
+      "title": "Holiday Warehouse Sales & Clearance",
+      "company": "Consignment Crush Estate Sales",
+      "streetAddress": "1301 Custer Road #706 (Directly behind Tee Time Bar)",
+      "city": "Plano",
       "state": "TX",
-      "zip": "76109",
+      "zip": "75075",
       "addressHidden": false,
       "sessions": [
         {
           "date": "2026-12-21",
-          "start": "10:00",
-          "end": "14:45"
-        }
-      ],
-      "sources": [
-        {
-          "name": "EstateSales.net",
-          "url": "https://www.estatesales.net/TX/Fort-Worth/76109/5196351"
-        }
-      ],
-      "categories": [],
-      "contactPhone": "8177763749",
-      "contactUrl": "https://www.estatesales.net/companies/TX/Fort-Worth/76132/173924",
-      "photoCount": 137,
-      "photoUrls": [
-        "https://picturescdn.estatesales.net/5196351/1-1/5f791a32-453f-4352-b65a-e189446dc9e2.jpg",
-        "https://picturescdn.estatesales.net/5196351/1-1/afcb6d7e-5ee2-4a5f-be17-37876d0525ec.jpg",
-        "https://picturescdn.estatesales.net/5196351/1-1/2769108e-fab4-43b0-96d1-3e4cf6a215d6.jpg",
-        "https://picturescdn.estatesales.net/5196351/1-1/bc6aa178-3ff4-4f32-8083-7fea9d2eb3d6.jpg",
-        "https://picturescdn.estatesales.net/5196351/1-1/c4d8a96b-ca02-449f-ac75-f073249100c7.jpg",
-        "https://picturescdn.estatesales.net/5196351/1-1/4062c17c-0952-495f-a093-63e3f213ebe7.jpg",
-        "https://picturescdn.estatesales.net/5196351/1-1/2eaba671-26e8-4927-98fd-232f23af1bf8.jpg",
-        "https://picturescdn.estatesales.net/5196351/1-1/bf41e1fa-34f4-4078-b1a2-32e3c47c3e8d.jpg",
-        "https://picturescdn.estatesales.net/5196351/1-1/d36ed466-e376-4ccf-89bc-937f214fa195.jpg",
-        "https://picturescdn.estatesales.net/5196351/1-1/8f673c3f-564b-4442-a708-ce32a3e6c676.jpg",
-        "https://picturescdn.estatesales.net/5196351/1-1/1648e94e-ee33-4543-91a5-b962267276da.jpg",
-        "https://picturescdn.estatesales.net/5196351/1-1/98d4fce6-7118-42cb-ab20-e3dda5141754.jpg"
-      ],
-      "digRating": "Worth a Look",
-      "ratingReasons": [
-        "137 photos"
-      ],
-      "photoKeywords": [
-        "christmas decor"
-      ],
-      "contentsLine": "Christmas decor.",
-      "lat": 32.7165769,
-      "lng": -97.3710213,
-      "approximate": false
-    },
-    {
-      "id": "80344e37de6b2b25",
-      "title": "HUGE WHOLE HOUSE MOVING SALE – EVERYTHING MUST GO!",
-      "company": null,
-      "streetAddress": "810 Glen Hollow Dr",
-      "city": "Garland",
-      "state": "TX",
-      "zip": "75044",
-      "addressHidden": false,
-      "sessions": [
-        {
-          "date": "2026-12-21",
-          "start": "12:00",
-          "end": "19:00"
+          "start": "09:00",
+          "end": "17:00"
         },
         {
           "date": "2026-12-22",
-          "start": "13:00",
-          "end": "19:00"
+          "start": "09:00",
+          "end": "17:00"
         },
         {
           "date": "2026-12-23",
-          "start": "13:00",
-          "end": "19:00"
+          "start": "09:00",
+          "end": "17:00"
         },
         {
           "date": "2026-12-24",
-          "start": "13:00",
-          "end": "19:00"
+          "start": "09:00",
+          "end": "14:00"
         }
       ],
       "sources": [
         {
-          "name": "EstateSales.net",
-          "url": "https://www.estatesales.net/TX/Garland/75044/5192784"
+          "name": "EstateSales.org",
+          "url": "https://estatesales.org/estate-sales/tx/plano/75075/holiday-warehouse-sales-clearance-2478929"
         }
       ],
       "categories": [],
-      "photoCount": 30,
+      "contactPhone": "(214) 501-3386",
+      "contactUrl": "https://estatesales.org/estate-sale-companies/consignment-crush-estate-sales-24996",
+      "photoCount": 1,
       "photoUrls": [
-        "https://picturescdn.estatesales.net/5192784/1-1/ac13c647-e74e-4c4e-81ca-d6aea13ba079.jpg",
-        "https://picturescdn.estatesales.net/5192784/1-1/13c8a017-6a1a-4fd4-a0fe-7eed1092fcf1.jpg",
-        "https://picturescdn.estatesales.net/5192784/1-1/eb9a2281-af4f-4873-9855-b618118fc585.jpg",
-        "https://picturescdn.estatesales.net/5192784/1-1/cde16d8b-6ce9-4d58-af5d-2ec58db439a5.jpg",
-        "https://picturescdn.estatesales.net/5192784/1-1/54852d3a-f73c-41eb-a3ba-40ad871597d8.jpg",
-        "https://picturescdn.estatesales.net/5192784/1-1/04d3cb41-d085-41fd-bc64-61f2d70241e5.jpg",
-        "https://picturescdn.estatesales.net/5192784/1-1/cb1493eb-461d-490f-9ffc-9868c860db23.jpg",
-        "https://picturescdn.estatesales.net/5192784/1-1/2c1c0391-d9a3-44b3-b9be-11cc95145c5d.jpg",
-        "https://picturescdn.estatesales.net/5192784/1-1/38d6e9e2-cf28-43a3-9f32-098d3028a1de.jpg",
-        "https://picturescdn.estatesales.net/5192784/1-1/82e7fec8-bbda-4038-bab1-1d203cba4db8.jpg",
-        "https://picturescdn.estatesales.net/5192784/1-1/730a70e8-980d-4f10-bda6-c3bd5538a992.jpg",
-        "https://picturescdn.estatesales.net/5192784/1-1/86b45ffa-22f4-4f35-aeac-12a343d67e3b.jpg"
+        "https://eso-cdn.tlcdn.workers.dev/s-2478929-0wa6ojkjhvk59p8z.webp"
       ],
-      "digRating": "Worth a Look",
+      "digRating": "Slim Pickings",
       "ratingReasons": [
-        "30 photos",
-        "furniture and kitchen in the listing",
-        "runs 4 days"
+        "runs 4 days",
+        "only 1 photo",
+        "few details in the listing"
       ],
-      "lat": 32.9794996,
-      "lng": -96.6212338,
-      "approximate": false,
-      "photoKeywords": [
-        "reclining sofa",
-        "loveseat",
-        "armchair",
-        "area rug",
-        "canopy bed",
-        "dressers with mirrors",
-        "nightstands",
-        "chests of drawers"
-      ],
-      "contentsLine": "A reclining sofa has a fold-down tray with cup holders. Bedroom furniture includes a canopy bed and mirrored dressers.",
-      "photoRead": true
+      "photoKeywords": [],
+      "lat": 33.0162157,
+      "lng": -96.7363333,
+      "approximate": true
     },
     {
       "id": "a1fa08a3746e8b7a",
@@ -417,6 +275,81 @@
       "lat": 32.9265668,
       "lng": -96.8960916,
       "approximate": true
+    },
+    {
+      "id": "80344e37de6b2b25",
+      "title": "HUGE WHOLE HOUSE MOVING SALE – EVERYTHING MUST GO!",
+      "company": null,
+      "streetAddress": "810 Glen Hollow Dr",
+      "city": "Garland",
+      "state": "TX",
+      "zip": "75044",
+      "addressHidden": false,
+      "sessions": [
+        {
+          "date": "2026-12-22",
+          "start": "13:00",
+          "end": "19:00"
+        },
+        {
+          "date": "2026-12-23",
+          "start": "13:00",
+          "end": "19:00"
+        },
+        {
+          "date": "2026-12-24",
+          "start": "13:00",
+          "end": "19:00"
+        },
+        {
+          "date": "2026-12-25",
+          "start": "09:00",
+          "end": "19:00"
+        }
+      ],
+      "sources": [
+        {
+          "name": "EstateSales.net",
+          "url": "https://www.estatesales.net/TX/Garland/75044/5192784"
+        }
+      ],
+      "categories": [],
+      "photoCount": 30,
+      "photoUrls": [
+        "https://picturescdn.estatesales.net/5192784/1-1/ac13c647-e74e-4c4e-81ca-d6aea13ba079.jpg",
+        "https://picturescdn.estatesales.net/5192784/1-1/13c8a017-6a1a-4fd4-a0fe-7eed1092fcf1.jpg",
+        "https://picturescdn.estatesales.net/5192784/1-1/eb9a2281-af4f-4873-9855-b618118fc585.jpg",
+        "https://picturescdn.estatesales.net/5192784/1-1/cde16d8b-6ce9-4d58-af5d-2ec58db439a5.jpg",
+        "https://picturescdn.estatesales.net/5192784/1-1/54852d3a-f73c-41eb-a3ba-40ad871597d8.jpg",
+        "https://picturescdn.estatesales.net/5192784/1-1/04d3cb41-d085-41fd-bc64-61f2d70241e5.jpg",
+        "https://picturescdn.estatesales.net/5192784/1-1/cb1493eb-461d-490f-9ffc-9868c860db23.jpg",
+        "https://picturescdn.estatesales.net/5192784/1-1/2c1c0391-d9a3-44b3-b9be-11cc95145c5d.jpg",
+        "https://picturescdn.estatesales.net/5192784/1-1/38d6e9e2-cf28-43a3-9f32-098d3028a1de.jpg",
+        "https://picturescdn.estatesales.net/5192784/1-1/82e7fec8-bbda-4038-bab1-1d203cba4db8.jpg",
+        "https://picturescdn.estatesales.net/5192784/1-1/730a70e8-980d-4f10-bda6-c3bd5538a992.jpg",
+        "https://picturescdn.estatesales.net/5192784/1-1/86b45ffa-22f4-4f35-aeac-12a343d67e3b.jpg"
+      ],
+      "digRating": "Worth a Look",
+      "ratingReasons": [
+        "30 photos",
+        "furniture and kitchen in the listing",
+        "runs 4 days"
+      ],
+      "lat": 32.9794996,
+      "lng": -96.6212338,
+      "approximate": false,
+      "photoKeywords": [
+        "reclining sofa",
+        "loveseat",
+        "armchair",
+        "area rug",
+        "canopy bed",
+        "dressers with mirrors",
+        "nightstands",
+        "chests of drawers"
+      ],
+      "contentsLine": "A reclining sofa has a fold-down tray with cup holders. Bedroom furniture includes a canopy bed and mirrored dressers.",
+      "photoRead": true
     },
     {
       "id": "4563cc0f4e91d544",
