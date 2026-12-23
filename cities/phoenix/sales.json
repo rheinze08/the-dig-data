@@ -1,9 +1,9 @@
 {
-  "asOf": "2026-12-22",
-  "collectedAt": "2026-12-22T14:21:59.362Z",
+  "asOf": "2026-12-23",
+  "collectedAt": "2026-12-23T11:06:33.708Z",
   "window": {
-    "start": "2026-12-22",
-    "end": "2027-01-04",
+    "start": "2026-12-23",
+    "end": "2027-01-05",
     "timeZone": "America/Phoenix"
   },
   "area": {
@@ -14,19 +14,19 @@
   "coverage": {
     "EstateSales.net": {
       "status": "reached",
-      "detail": "Read the public sale sitemap. Checked 39/39 local candidate details.",
-      "candidates": 10,
-      "included": 8
+      "detail": "Read the public sale sitemap. Checked 36/36 local candidate details.",
+      "candidates": 9,
+      "included": 7
     },
     "EstateSales.org": {
       "status": "reached",
-      "detail": "Read 14 Phoenix directory cards over 1 pages. Checked 7/7 in-person local candidate details.",
-      "candidates": 4,
-      "included": 3
+      "detail": "Read 13 Phoenix directory cards over 1 pages. Checked 6/6 in-person local candidate details.",
+      "candidates": 3,
+      "included": 2
     },
     "Craigslist Phoenix": {
       "status": "reached",
-      "detail": "7 directory listings discovered; 2 in-window estate listings before radius filtering",
+      "detail": "8 directory listings discovered; 2 in-window estate listings before radius filtering",
       "candidates": 2,
       "included": 2
     },
@@ -38,10 +38,10 @@
     }
   },
   "counts": {
-    "candidates": 16,
-    "listings": 13,
-    "sales": 11,
-    "duplicates": 2,
+    "candidates": 14,
+    "listings": 11,
+    "sales": 10,
+    "duplicates": 1,
     "outsideRadius": 2,
     "unlocatedListings": 0
   },
@@ -49,176 +49,63 @@
   "geocodingNotes": [],
   "sales": [
     {
-      "id": "51dabcaf723752f2",
-      "title": "Luxury Christmas Collector's Market & Estate Sale",
+      "id": "d962063c862adefa",
+      "title": "Estate sale 61 yrs 50% off Wednesday cember 23rd .9 to 6 make offers",
       "company": null,
-      "streetAddress": null,
-      "city": "Phoenix",
+      "streetAddress": "51st ave. . near Komatke lane",
+      "city": "Laveen",
       "state": "AZ",
       "zip": null,
-      "addressHidden": true,
-      "sessions": [
-        {
-          "date": "2026-12-20",
-          "start": "08:00",
-          "end": null
-        },
-        {
-          "date": "2026-12-22",
-          "start": "08:00",
-          "end": null
-        }
-      ],
-      "sources": [
-        {
-          "name": "Craigslist Phoenix",
-          "url": "https://www.craigslist.org/view/d/phoenix-luxury-christmas-collectors/uJpxfa4TcS2s3kpGMhWGsz"
-        }
-      ],
-      "categories": [
-        "collectibles"
-      ],
-      "photoCount": 9,
-      "photoUrls": [
-        "https://images.craigslist.org/00o0o_dnauimonnpS_0jl0la_600x450.jpg",
-        "https://images.craigslist.org/00Z0Z_hrSL3yTkAF8_0oM0iA_600x450.jpg",
-        "https://images.craigslist.org/00202_9dun9qEguq8_0hq0ne_600x450.jpg",
-        "https://images.craigslist.org/00a0a_io3EWKp7Nhk_0hq0ne_600x450.jpg",
-        "https://images.craigslist.org/01414_kgyGZ8IN24X_0oM0iA_600x450.jpg",
-        "https://images.craigslist.org/00N0N_eAr6ZiBIaRb_0oM0iA_600x450.jpg",
-        "https://images.craigslist.org/00y0y_fyEO7B7QDlA_0oM0iA_600x450.jpg",
-        "https://images.craigslist.org/00D0D_bM8169c3SlB_0hq0ne_600x450.jpg",
-        "https://images.craigslist.org/00V0V_9AYV3He3Ad7_0oM0iA_600x450.jpg"
-      ],
-      "digRating": "Slim Pickings",
-      "ratingReasons": [
-        "9 photos",
-        "few details in the listing"
-      ],
-      "lat": 33.4484367,
-      "lng": -112.074141,
-      "approximate": true,
-      "photoKeywords": [
-        "nutcrackers",
-        "Santa figurines",
-        "snow globes",
-        "Christmas ornaments"
-      ],
-      "contentsLine": "Soldier nutcrackers line the counter. Tables hold Santa figurines, snow globes and Christmas ornaments.",
-      "photoRead": true
-    },
-    {
-      "id": "ce7ea538a3bcee39",
-      "title": "Luxury Christmas Collector's Market & Estate Sale",
-      "company": null,
-      "streetAddress": "2217 N. Alvarado Rd",
-      "city": "Phoenix",
-      "state": "AZ",
-      "zip": "85004",
       "addressHidden": false,
       "sessions": [
         {
-          "date": "2026-12-20",
-          "start": "08:00",
-          "end": "12:00"
-        },
-        {
-          "date": "2026-12-22",
-          "start": "14:00",
+          "date": "2026-12-23",
+          "start": "09:00",
           "end": "18:00"
         }
       ],
       "sources": [
         {
-          "name": "EstateSales.org",
-          "url": "https://estatesales.org/estate-sales/az/phoenix/85004/luxury-christmas-collectors-market-estate-2478459"
-        },
-        {
-          "name": "EstateSales.net",
-          "url": "https://www.estatesales.net/AZ/Phoenix/85004/5193141"
-        }
-      ],
-      "categories": [
-        "collectibles"
-      ],
-      "photoCount": 9,
-      "photoUrls": [
-        "https://picturescdn.estatesales.net/5193141/1-1/a888c483-94af-469c-b6b5-f5aa47357075.jpg",
-        "https://picturescdn.estatesales.net/5193141/1-1/15138348-7c8f-485d-84bc-5388abb0954c.jpg",
-        "https://picturescdn.estatesales.net/5193141/1-1/62cbbd85-eac2-4846-a95d-5abecd57672c.jpg",
-        "https://picturescdn.estatesales.net/5193141/1-1/544d3907-46a3-4153-aab0-dd143df56d96.jpg",
-        "https://picturescdn.estatesales.net/5193141/1-1/781d4e7e-37f4-495b-b6f4-f89f2c16953c.jpg",
-        "https://picturescdn.estatesales.net/5193141/1-1/2de482ce-8e3e-4605-9395-642a3f3be846.jpg",
-        "https://picturescdn.estatesales.net/5193141/1-1/29c16e04-4267-4ef7-97cc-4a87a8586938.jpg",
-        "https://picturescdn.estatesales.net/5193141/1-1/63e3930f-523f-492a-b0c6-4827e7d9dc06.jpg",
-        "https://picturescdn.estatesales.net/5193141/1-1/b2c7c06a-a0d9-4a4d-af4e-7fde4105a04c.jpg",
-        "https://eso-cdn.tlcdn.workers.dev/s-2478459-trtyqx4dnoxhs9lh.jpg",
-        "https://eso-cdn.tlcdn.workers.dev/s-2478459-fdku0w0fru902lpy.jpg",
-        "https://eso-cdn.tlcdn.workers.dev/s-2478459-2sfff8gqtdatljik.jpg"
-      ],
-      "digRating": "Slim Pickings",
-      "ratingReasons": [
-        "9 photos",
-        "few details in the listing"
-      ],
-      "lat": 33.4719335,
-      "lng": -112.0708137,
-      "approximate": false,
-      "aliases": [
-        "f2221de452801582"
-      ],
-      "photoKeywords": [
-        "soldier nutcrackers",
-        "Santa figurines",
-        "Christmas ornaments",
-        "snow globes",
-        "mushroom ornaments"
-      ],
-      "contentsLine": "Nutcrackers and Santa figures line the counter. The Christmas ornaments include balls, stars and mushrooms.",
-      "photoRead": true
-    },
-    {
-      "id": "f03d265f6dfdb44d",
-      "title": "Garage sale",
-      "company": "Starlite Estate",
-      "streetAddress": "5234 w redfield rd",
-      "city": "Glendale",
-      "state": "AZ",
-      "zip": "85306",
-      "addressHidden": false,
-      "sessions": [
-        {
-          "date": "2026-12-22",
-          "start": "07:00",
-          "end": "14:00"
-        }
-      ],
-      "sources": [
-        {
-          "name": "EstateSales.net",
-          "url": "https://www.estatesales.net/AZ/Glendale/85306/5196336"
+          "name": "Craigslist Phoenix",
+          "url": "https://www.craigslist.org/view/d/laveen-estate-sale-61-yrs-50-off/nMkJymcHKeF3iPFGS2USYG"
         }
       ],
       "categories": [],
-      "contactPhone": "(602) 359-2527",
-      "contactUrl": "https://www.estatesales.net/companies/AZ/Glendale/85308/168977",
-      "photoCount": 0,
+      "photoCount": 24,
+      "photoUrls": [
+        "https://images.craigslist.org/00X0X_5qZWxkymUWL_0CI0t2_600x450.jpg",
+        "https://images.craigslist.org/00n0n_jLwc8GQ4PIT_0CI0t2_600x450.jpg",
+        "https://images.craigslist.org/00303_aoExRBO3nKl_0CI0t2_600x450.jpg",
+        "https://images.craigslist.org/00202_dZexOBVE0HV_0Nm13O_600x450.jpg",
+        "https://images.craigslist.org/00808_cBbHpbyg0VW_0CI0t2_600x450.jpg",
+        "https://images.craigslist.org/00F0F_6gASe69j8PJ_13O0Nm_600x450.jpg",
+        "https://images.craigslist.org/00g0g_7afE11XFgEk_0Nm13O_600x450.jpg",
+        "https://images.craigslist.org/00D0D_geSklITD8SV_13O0Nm_600x450.jpg",
+        "https://images.craigslist.org/00m0m_ly96iHhWYA6_0Nm13O_600x450.jpg",
+        "https://images.craigslist.org/00y0y_j6AC5OPP16L_0Nm13O_600x450.jpg",
+        "https://images.craigslist.org/00z0z_7L9fIu2uMAP_13O0Nm_600x450.jpg",
+        "https://images.craigslist.org/00u0u_uiBL9vvHsR_0Nm13O_600x450.jpg"
+      ],
       "digRating": "Worth a Look",
       "ratingReasons": [
-        "tools, furniture and jewelry in the listing"
+        "24 photos",
+        "collectibles, vehicles and kitchen in the listing"
       ],
       "photoKeywords": [
-        "tools",
-        "furniture",
-        "jewelry",
+        "collectibles",
+        "vehicles",
         "kitchen",
-        "clothing",
-        "electronics"
+        "toys & games",
+        "antiques",
+        "silver",
+        "coins",
+        "dolls",
+        "christmas decor"
       ],
-      "contentsLine": "Tools, furniture, jewelry, kitchen and clothing.",
-      "lat": 33.6142826,
-      "lng": -112.173138,
-      "approximate": false
+      "contentsLine": "Collectibles, vehicles, kitchen, toys & games and antiques.",
+      "lat": 33.3618814,
+      "lng": -112.1533861,
+      "approximate": true
     },
     {
       "id": "cb9191bedee19f9c",
@@ -291,6 +178,84 @@
       ],
       "contentsLine": "Copper-colored pans and colanders hang from a rack. Displays include beaded necklaces, earrings and pumpkin candles.",
       "photoRead": true
+    },
+    {
+      "id": "0cdfda31c5105b4b",
+      "title": "With Loving Cate Estate Liquidators",
+      "company": "With Loving Care Estate Liquidators",
+      "streetAddress": null,
+      "city": "Sun City",
+      "state": "AZ",
+      "zip": "85373",
+      "addressHidden": true,
+      "sessions": [
+        {
+          "date": "2026-12-28",
+          "start": "07:00",
+          "end": "14:00"
+        },
+        {
+          "date": "2026-12-29",
+          "start": "07:00",
+          "end": "14:00"
+        },
+        {
+          "date": "2026-12-30",
+          "start": "07:00",
+          "end": "14:00"
+        },
+        {
+          "date": "2026-12-31",
+          "start": "07:00",
+          "end": "14:00"
+        }
+      ],
+      "sources": [
+        {
+          "name": "EstateSales.net",
+          "url": "https://www.estatesales.net/AZ/Sun-City/85373/5119932"
+        }
+      ],
+      "categories": [],
+      "contactPhone": "(623) 606-1966",
+      "contactUrl": "http://www.withlovingcareestateliquidatorsaz.com",
+      "photoCount": 229,
+      "photoUrls": [
+        "https://picturescdn.estatesales.net/5119932/1-1/d92f923b-650c-4b2e-b510-0dc5f9169fcc.jpg",
+        "https://picturescdn.estatesales.net/5119932/1-1/3589b00e-0f82-4282-9b5c-bdd47fbbc735.jpg",
+        "https://picturescdn.estatesales.net/5119932/1-1/5ad1f004-cd22-430f-9b67-498311327b9b.jpg",
+        "https://picturescdn.estatesales.net/5119932/1-1/32e5c3b6-963d-4619-be8c-d8f6614d6ade.jpg",
+        "https://picturescdn.estatesales.net/5119932/1-1/f81a13af-685f-4d6a-9852-5058a5c556cd.jpg",
+        "https://picturescdn.estatesales.net/5119932/1-1/0f55c6bd-3ba7-4cab-b560-2a27f654ff5e.jpg",
+        "https://picturescdn.estatesales.net/5119932/1-1/3c67b32d-d5f1-4277-8bda-da16bea04c11.jpg",
+        "https://picturescdn.estatesales.net/5119932/1-1/99db7ccd-eca3-44c8-9726-1a78cce93813.jpg",
+        "https://picturescdn.estatesales.net/5119932/1-1/8baeb27d-1c0b-420b-a088-9ffcef6cf328.jpg",
+        "https://picturescdn.estatesales.net/5119932/1-1/100d5ad0-f82b-4640-84b8-2e921931763d.jpg",
+        "https://picturescdn.estatesales.net/5119932/1-1/a596897a-9111-49ba-9fe4-9594bc2af257.jpg",
+        "https://picturescdn.estatesales.net/5119932/1-1/dcfbffc6-879a-4992-a1e6-5bb3ac8c0cf7.jpg"
+      ],
+      "digRating": "Deep Dig",
+      "ratingReasons": [
+        "229 photos",
+        "furniture, collectibles and kitchen in the listing",
+        "runs 4 days"
+      ],
+      "photoKeywords": [
+        "furniture",
+        "collectibles",
+        "kitchen",
+        "clothing",
+        "books",
+        "art",
+        "electronics",
+        "antiques",
+        "rugs",
+        "lamps"
+      ],
+      "contentsLine": "Furniture, collectibles, kitchen, clothing and books.",
+      "lat": 33.6617412,
+      "lng": -112.2899359,
+      "approximate": true
     },
     {
       "id": "9cfbc0cabb1ce2cf",
