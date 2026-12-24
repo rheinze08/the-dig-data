@@ -1,6 +1,6 @@
 {
   "asOf": "2026-12-24",
-  "collectedAt": "2026-12-24T11:08:12.840Z",
+  "collectedAt": "2026-12-24T14:26:02.145Z",
   "window": {
     "start": "2026-12-24",
     "end": "2027-01-06",
@@ -31,8 +31,8 @@
       "included": 0
     },
     "GSALR.com": {
-      "status": "partial",
-      "detail": "https://gsalr.com/garage-sales-nashville-tn.html — directory readable, estate listing details unverified",
+      "status": "blocked",
+      "detail": "https://gsalr.com/garage-sales-nashville-tn.html — HTTP 403 Forbidden",
       "candidates": 0,
       "included": 0
     }
@@ -154,19 +154,18 @@
       "ratingReasons": [
         "furniture, collectibles and kitchen in the listing"
       ],
-      "photoKeywords": [
-        "furniture",
-        "collectibles",
-        "kitchen",
-        "clothing",
-        "art",
-        "china",
-        "antiques"
-      ],
-      "contentsLine": "Furniture, collectibles, kitchen, clothing and art.",
       "lat": 36.1151393,
       "lng": -86.7771901,
-      "approximate": true
+      "approximate": true,
+      "photoKeywords": [
+        "dog figurines",
+        "bird figurines",
+        "child figurines",
+        "mixing bowls",
+        "green plates"
+      ],
+      "contentsLine": "Dog, bird and child figurines sit in front of colorful mixing bowls and stacks of green plates.",
+      "photoRead": true
     },
     {
       "id": "b77248bd884e7c41",
