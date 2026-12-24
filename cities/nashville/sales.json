@@ -1,9 +1,9 @@
 {
-  "asOf": "2026-12-23",
-  "collectedAt": "2026-12-23T14:22:28.806Z",
+  "asOf": "2026-12-24",
+  "collectedAt": "2026-12-24T11:08:12.840Z",
   "window": {
-    "start": "2026-12-23",
-    "end": "2027-01-05",
+    "start": "2026-12-24",
+    "end": "2027-01-06",
     "timeZone": "America/Chicago"
   },
   "area": {
@@ -14,15 +14,15 @@
   "coverage": {
     "EstateSales.net": {
       "status": "reached",
-      "detail": "Read the public sale sitemap. Checked 17/17 local candidate details.",
-      "candidates": 2,
+      "detail": "Read the public sale sitemap. Checked 21/21 local candidate details.",
+      "candidates": 3,
       "included": 2
     },
     "EstateSales.org": {
       "status": "reached",
-      "detail": "Read 5 Nashville directory cards over 1 pages. Checked 5/5 in-person local candidate details.",
-      "candidates": 0,
-      "included": 0
+      "detail": "Read 7 Nashville directory cards over 1 pages. Checked 6/6 in-person local candidate details.",
+      "candidates": 1,
+      "included": 1
     },
     "Craigslist Nashville": {
       "status": "reached",
@@ -38,11 +38,11 @@
     }
   },
   "counts": {
-    "candidates": 2,
-    "listings": 2,
-    "sales": 2,
+    "candidates": 4,
+    "listings": 3,
+    "sales": 3,
     "duplicates": 0,
-    "outsideRadius": 0,
+    "outsideRadius": 1,
     "unlocatedListings": 0
   },
   "unlocated": [],
@@ -76,9 +76,9 @@
         }
       ],
       "categories": [],
-      "contactPhone": "(615) 899-4222",
+      "contactPhone": "6293173222",
       "contactUrl": "https://estategreats.net",
-      "photoCount": 21,
+      "photoCount": 631,
       "photoUrls": [
         "https://picturescdn.estatesales.net/5193237/1-1/a082db24-91e5-410c-99d2-b111735a352c.jpg",
         "https://picturescdn.estatesales.net/5193237/1-1/1ee70cf2-46c4-4d61-b364-a8b641969b96.jpg",
@@ -93,9 +93,10 @@
         "https://picturescdn.estatesales.net/5193237/1-1/c5450dab-8ba2-4403-b767-ca170b682d59.jpg",
         "https://picturescdn.estatesales.net/5193237/1-1/456a43f1-40b3-4a22-91aa-fa068f9b3358.jpg"
       ],
-      "digRating": "Worth a Look",
+      "digRating": "Deep Dig",
       "ratingReasons": [
-        "21 photos"
+        "631 photos",
+        "furniture, collectibles and kitchen in the listing"
       ],
       "lat": 36.1151393,
       "lng": -86.7771901,
@@ -114,6 +115,58 @@
       ],
       "contentsLine": "Nested mixing bowls, orange casserole dishes, dog figurines, a Christmas tree jar and a ship-shaped coin bank.",
       "photoRead": true
+    },
+    {
+      "id": "0e48d8593d48ec04",
+      "title": "Berry Hill Estate Sale | Friendly Village China, Antique Pine & Vintage Finds",
+      "company": "Estate Greats Estate Sales",
+      "streetAddress": null,
+      "city": "Nashville",
+      "state": "TN",
+      "zip": "37204",
+      "addressHidden": true,
+      "sessions": [
+        {
+          "date": "2026-12-26",
+          "start": "09:00",
+          "end": "15:00"
+        },
+        {
+          "date": "2026-12-27",
+          "start": "09:00",
+          "end": "15:00"
+        }
+      ],
+      "sources": [
+        {
+          "name": "EstateSales.org",
+          "url": "https://estatesales.org/estate-sales/tn/nashville/37204/berry-hill-estate-sale-friendly-2478453"
+        }
+      ],
+      "categories": [],
+      "contactPhone": "(615) 899-4222",
+      "contactUrl": "https://estatesales.org/estate-sale-companies/estate-greats-23125",
+      "photoCount": 1,
+      "photoUrls": [
+        "https://eso-cdn.tlcdn.workers.dev/s-2478453-33k5qaj1bz4lapz0.webp"
+      ],
+      "digRating": "Worth a Look",
+      "ratingReasons": [
+        "furniture, collectibles and kitchen in the listing"
+      ],
+      "photoKeywords": [
+        "furniture",
+        "collectibles",
+        "kitchen",
+        "clothing",
+        "art",
+        "china",
+        "antiques"
+      ],
+      "contentsLine": "Furniture, collectibles, kitchen, clothing and art.",
+      "lat": 36.1151393,
+      "lng": -86.7771901,
+      "approximate": true
     },
     {
       "id": "b77248bd884e7c41",

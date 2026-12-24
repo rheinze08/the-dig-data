@@ -1,9 +1,9 @@
 {
-  "asOf": "2026-12-23",
-  "collectedAt": "2026-12-23T14:22:08.420Z",
+  "asOf": "2026-12-24",
+  "collectedAt": "2026-12-24T11:07:48.227Z",
   "window": {
-    "start": "2026-12-23",
-    "end": "2027-01-05",
+    "start": "2026-12-24",
+    "end": "2027-01-06",
     "timeZone": "America/Denver"
   },
   "area": {
@@ -14,19 +14,19 @@
   "coverage": {
     "EstateSales.net": {
       "status": "reached",
-      "detail": "Read the public sale sitemap. Checked 5/5 local candidate details.",
+      "detail": "Read the public sale sitemap. Checked 6/6 local candidate details.",
       "candidates": 1,
       "included": 1
     },
     "EstateSales.org": {
       "status": "reached",
       "detail": "Read 5 Denver directory cards over 1 pages. Checked 1/1 in-person local candidate details.",
-      "candidates": 1,
-      "included": 1
+      "candidates": 0,
+      "included": 0
     },
     "Craigslist Denver": {
       "status": "reached",
-      "detail": "2 directory listings discovered; 0 in-window estate listings before radius filtering",
+      "detail": "4 directory listings discovered; 0 in-window estate listings before radius filtering",
       "candidates": 0,
       "included": 0
     },
@@ -38,9 +38,9 @@
     }
   },
   "counts": {
-    "candidates": 2,
-    "listings": 2,
-    "sales": 2,
+    "candidates": 1,
+    "listings": 1,
+    "sales": 1,
     "duplicates": 0,
     "outsideRadius": 0,
     "unlocatedListings": 0
@@ -48,73 +48,6 @@
   "unlocated": [],
   "geocodingNotes": [],
   "sales": [
-    {
-      "id": "0980cc2bd10b84b4",
-      "title": "Connie's Antiques & Treasures-In Store Shopping of Vintage, Antiques and Collectibles",
-      "company": "Connie's Antiques & Treasures",
-      "streetAddress": "6080 W 92nd Ave",
-      "city": "Westminster",
-      "state": "CO",
-      "zip": "80031",
-      "addressHidden": false,
-      "sessions": [
-        {
-          "date": "2026-12-19",
-          "start": "11:00",
-          "end": "17:00"
-        },
-        {
-          "date": "2026-12-20",
-          "start": "11:00",
-          "end": "17:00"
-        },
-        {
-          "date": "2026-12-22",
-          "start": "11:00",
-          "end": "17:00"
-        },
-        {
-          "date": "2026-12-23",
-          "start": "11:00",
-          "end": "17:00"
-        }
-      ],
-      "sources": [
-        {
-          "name": "EstateSales.org",
-          "url": "https://estatesales.org/estate-sales/co/westminster/80031/connies-antiques-treasuresin-store-shopping-2478921"
-        }
-      ],
-      "categories": [
-        "collectibles"
-      ],
-      "contactPhone": "(303) 514-2183",
-      "contactUrl": "https://estatesales.org/estate-sale-companies/connies-antiques-treasures-11465",
-      "photoCount": 1,
-      "photoUrls": [
-        "https://eso-cdn.tlcdn.workers.dev/s-2478921-fmnmnub3p9zbi5bx.webp"
-      ],
-      "digRating": "Slim Pickings",
-      "ratingReasons": [
-        "runs 4 days",
-        "only 1 photo",
-        "few details in the listing"
-      ],
-      "lat": 39.8632241,
-      "lng": -105.0644682,
-      "approximate": false,
-      "photoKeywords": [
-        "Santa figure",
-        "red sleigh",
-        "reindeer decoration",
-        "floral clock",
-        "display cabinet",
-        "plates",
-        "mugs"
-      ],
-      "contentsLine": "Santa sits in a red sleigh behind a reindeer on a display cabinet filled with plates and mugs.",
-      "photoRead": true
-    },
     {
       "id": "627e0af3eb313083",
       "title": "Littleton Historical Prints and Ephemera, Art, SW Decor and More Blue Moon Estate Sale",
