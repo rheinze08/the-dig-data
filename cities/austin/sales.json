@@ -1,9 +1,9 @@
 {
-  "asOf": "2026-12-24",
-  "collectedAt": "2026-12-24T14:23:12.895Z",
+  "asOf": "2026-12-25",
+  "collectedAt": "2026-12-25T11:05:28.003Z",
   "window": {
-    "start": "2026-12-24",
-    "end": "2027-01-06",
+    "start": "2026-12-25",
+    "end": "2027-01-07",
     "timeZone": "America/Chicago"
   },
   "area": {
@@ -14,9 +14,9 @@
   "coverage": {
     "EstateSales.net": {
       "status": "reached",
-      "detail": "Read the public sale sitemap. Checked 19/19 local candidate details.",
-      "candidates": 3,
-      "included": 3
+      "detail": "Read the public sale sitemap. Checked 22/22 local candidate details.",
+      "candidates": 6,
+      "included": 6
     },
     "EstateSales.org": {
       "status": "reached",
@@ -26,21 +26,21 @@
     },
     "Craigslist Austin": {
       "status": "reached",
-      "detail": "3 directory listings discovered; 1 in-window estate listings before radius filtering",
+      "detail": "2 directory listings discovered; 1 in-window estate listings before radius filtering",
       "candidates": 1,
       "included": 1
     },
     "GSALR.com": {
-      "status": "blocked",
-      "detail": "https://gsalr.com/garage-sales-austin-tx.html — HTTP 403 Forbidden",
+      "status": "partial",
+      "detail": "https://gsalr.com/garage-sales-austin-tx.html — directory readable, estate listing details unverified",
       "candidates": 0,
       "included": 0
     }
   },
   "counts": {
-    "candidates": 4,
-    "listings": 4,
-    "sales": 4,
+    "candidates": 7,
+    "listings": 7,
+    "sales": 7,
     "duplicates": 0,
     "outsideRadius": 0,
     "unlocatedListings": 0
@@ -48,6 +48,55 @@
   "unlocated": [],
   "geocodingNotes": [],
   "sales": [
+    {
+      "id": "d4ce5ed9e3d5987e",
+      "title": "Blow Out- The Hills",
+      "company": "Bartolini Estate Sales Texas",
+      "streetAddress": null,
+      "city": "Austin",
+      "state": "TX",
+      "zip": "78738",
+      "addressHidden": true,
+      "sessions": [
+        {
+          "date": "2026-12-27",
+          "start": "10:00",
+          "end": "15:00"
+        }
+      ],
+      "sources": [
+        {
+          "name": "EstateSales.net",
+          "url": "https://www.estatesales.net/TX/Austin/78738/5198343"
+        }
+      ],
+      "categories": [],
+      "contactPhone": "(512) 680-6561",
+      "contactUrl": "https://www.estatesales.net/companies/TX/Round-Rock/78664/146822",
+      "photoCount": 82,
+      "photoUrls": [
+        "https://picturescdn.estatesales.net/5198343/1-1/73d49a62-b9a9-4b0b-9dc3-2660064efeb5.jpg",
+        "https://picturescdn.estatesales.net/5198343/1-1/f25149fd-f0a5-4017-bd31-c2410fae289b.jpg",
+        "https://picturescdn.estatesales.net/5198343/1-1/af321ba9-f8a0-4c8a-a2af-1bb8a31fd18f.jpg",
+        "https://picturescdn.estatesales.net/5198343/1-1/27f8edb9-849c-403b-870f-b0b040beca2d.jpg",
+        "https://picturescdn.estatesales.net/5198343/1-1/6200bb64-cb14-4fb2-aff9-5ef27a4a0d05.jpg",
+        "https://picturescdn.estatesales.net/5198343/1-1/e90b3110-f0b0-4b3d-979f-704bd6a86dc6.jpg",
+        "https://picturescdn.estatesales.net/5198343/1-1/29a9a1dc-9c16-446f-9180-eee8922e10f9.jpg",
+        "https://picturescdn.estatesales.net/5198343/1-1/a80e1887-4061-416e-9a8b-43d0b1ac6ac9.jpg",
+        "https://picturescdn.estatesales.net/5198343/1-1/1f5fa0a8-3d26-4bd9-9af9-c0b3a547cc42.jpg",
+        "https://picturescdn.estatesales.net/5198343/1-1/43a539c4-ace4-4477-9359-d7a2796e8bd8.jpg",
+        "https://picturescdn.estatesales.net/5198343/1-1/a0cf74a1-4eb0-4285-8353-23dcd74b2d99.jpg",
+        "https://picturescdn.estatesales.net/5198343/1-1/7247221d-0e45-466b-a79c-0563704dccfa.jpg"
+      ],
+      "digRating": "Worth a Look",
+      "ratingReasons": [
+        "82 photos"
+      ],
+      "photoKeywords": [],
+      "lat": 30.3222519,
+      "lng": -97.9716074,
+      "approximate": true
+    },
     {
       "id": "abaa0c362d96a814",
       "title": "Christmas - Crafts - Collectables Galore",
@@ -119,6 +168,72 @@
       ],
       "contentsLine": "A teddy bear cookie jar, a green lidded jar, a balance scale and bins of colorful Christmas ornaments are pictured.",
       "photoRead": true
+    },
+    {
+      "id": "ff04479d41666ed5",
+      "title": "The AVENGERS MOVIE SUCKED, BUT THIS ESTATE SALE WON’T! FIRST SALE OF THE YEAR!",
+      "company": "My Estate To Liquidate",
+      "streetAddress": null,
+      "city": "Austin",
+      "state": "TX",
+      "zip": "78737",
+      "addressHidden": true,
+      "sessions": [
+        {
+          "date": "2027-01-01",
+          "start": "10:00",
+          "end": "16:00"
+        },
+        {
+          "date": "2027-01-02",
+          "start": "10:00",
+          "end": "16:00"
+        },
+        {
+          "date": "2027-01-03",
+          "start": "11:00",
+          "end": "15:00"
+        }
+      ],
+      "sources": [
+        {
+          "name": "EstateSales.net",
+          "url": "https://www.estatesales.net/TX/Austin/78737/5198439"
+        }
+      ],
+      "categories": [],
+      "contactPhone": "(833) 989-8999",
+      "contactUrl": "https://myestatetoliquidate.com/",
+      "photoCount": 102,
+      "photoUrls": [
+        "https://picturescdn.estatesales.net/5198439/1-1/6ff335eb-ce4b-4d3b-8f62-a7b9aab7a32a.jpg",
+        "https://picturescdn.estatesales.net/5198439/1-1/651d77ff-ad33-4a98-86d9-379fa5aacb2a.jpg",
+        "https://picturescdn.estatesales.net/5198439/1-1/9fe431d3-7f04-4123-a99c-862916d6289c.jpg",
+        "https://picturescdn.estatesales.net/5198439/1-1/139deb31-da8f-4e5c-a9ec-1fd74273e2c5.jpg",
+        "https://picturescdn.estatesales.net/5198439/1-1/458429e9-e21a-4372-a401-1aaab21e7034.jpg",
+        "https://picturescdn.estatesales.net/5198439/1-1/2b13eb4e-0084-4ab5-b8ec-8db272b2b161.jpg",
+        "https://picturescdn.estatesales.net/5198439/1-1/151aaac9-0e1e-49c7-9af1-9d453c68120c.jpg",
+        "https://picturescdn.estatesales.net/5198439/1-1/b7ad7b3f-6a59-4246-96a2-426cb1c539a2.jpg",
+        "https://picturescdn.estatesales.net/5198439/1-1/96fa0b13-993c-46d8-9507-fd2c23070538.jpg",
+        "https://picturescdn.estatesales.net/5198439/1-1/1a4d104c-0509-4622-b6a5-216b4fc0f1f9.jpg",
+        "https://picturescdn.estatesales.net/5198439/1-1/9e99b44e-90f8-4fbc-88d4-aa33ea11a7fb.jpg",
+        "https://picturescdn.estatesales.net/5198439/1-1/94855090-7c1f-4a17-b0de-a0685fffe97c.jpg"
+      ],
+      "digRating": "Worth a Look",
+      "ratingReasons": [
+        "102 photos",
+        "furniture, collectibles and art in the listing",
+        "runs 3 days"
+      ],
+      "photoKeywords": [
+        "furniture",
+        "collectibles",
+        "art"
+      ],
+      "contentsLine": "Furniture, collectibles and art.",
+      "lat": 30.2096979,
+      "lng": -97.9331525,
+      "approximate": true
     },
     {
       "id": "0cfc33e3b9ad54ae",
@@ -233,7 +348,7 @@
       "addressHidden": true,
       "sessions": [
         {
-          "date": "2027-01-05",
+          "date": "2027-01-06",
           "start": "9:30 (AM/PM unspecified)",
           "end": null
         }
@@ -245,7 +360,7 @@
         }
       ],
       "categories": [],
-      "photoCount": 19,
+      "photoCount": 20,
       "photoUrls": [
         "https://images.craigslist.org/01212_gzqGa0m3LTW_0ak07K_600x450.jpg",
         "https://images.craigslist.org/00A0A_87EkUpiQ9T_07K0ak_600x450.jpg",
@@ -262,7 +377,7 @@
       ],
       "digRating": "Worth a Look",
       "ratingReasons": [
-        "19 photos",
+        "20 photos",
         "tools, furniture and jewelry in the listing"
       ],
       "lat": 30.2649261,
@@ -279,6 +394,60 @@
       ],
       "contentsLine": "A wall unit has shelves, cabinets and drawers. Other photos show a beige sofa, a blue vase and a tabletop globe.",
       "photoRead": true
+    },
+    {
+      "id": "d49da3bef4bcdc66",
+      "title": "A Crafter’s Dream & Treasure Hunter’s Paradise in Round Rock",
+      "company": "Heirloom Harvesters",
+      "streetAddress": null,
+      "city": "Round Rock",
+      "state": "TX",
+      "zip": "78681",
+      "addressHidden": true,
+      "sessions": [
+        {
+          "date": "2027-01-07",
+          "start": "13:00",
+          "end": "17:00"
+        },
+        {
+          "date": "2027-01-08",
+          "start": "09:00",
+          "end": "15:00"
+        },
+        {
+          "date": "2027-01-09",
+          "start": "09:00",
+          "end": "15:00"
+        }
+      ],
+      "sources": [
+        {
+          "name": "EstateSales.net",
+          "url": "https://www.estatesales.net/TX/Round-Rock/78681/5197212"
+        }
+      ],
+      "categories": [],
+      "contactPhone": "(512) 991-1877",
+      "contactUrl": "http://www.heirloomharvesters.com",
+      "photoCount": 0,
+      "digRating": "Worth a Look",
+      "ratingReasons": [
+        "furniture, collectibles and kitchen in the listing",
+        "runs 3 days"
+      ],
+      "photoKeywords": [
+        "furniture",
+        "collectibles",
+        "kitchen",
+        "books",
+        "art",
+        "figurines"
+      ],
+      "contentsLine": "Furniture, collectibles, kitchen, books and art.",
+      "lat": 30.5504457,
+      "lng": -97.7400302,
+      "approximate": true
     }
   ]
 }

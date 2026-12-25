@@ -1,9 +1,9 @@
 {
-  "asOf": "2026-12-24",
-  "collectedAt": "2026-12-24T14:26:02.145Z",
+  "asOf": "2026-12-25",
+  "collectedAt": "2026-12-25T11:08:30.599Z",
   "window": {
-    "start": "2026-12-24",
-    "end": "2027-01-06",
+    "start": "2026-12-25",
+    "end": "2027-01-07",
     "timeZone": "America/Chicago"
   },
   "area": {
@@ -15,14 +15,14 @@
     "EstateSales.net": {
       "status": "reached",
       "detail": "Read the public sale sitemap. Checked 21/21 local candidate details.",
-      "candidates": 3,
-      "included": 2
+      "candidates": 6,
+      "included": 4
     },
     "EstateSales.org": {
       "status": "reached",
       "detail": "Read 7 Nashville directory cards over 1 pages. Checked 6/6 in-person local candidate details.",
-      "candidates": 1,
-      "included": 1
+      "candidates": 2,
+      "included": 2
     },
     "Craigslist Nashville": {
       "status": "reached",
@@ -31,18 +31,18 @@
       "included": 0
     },
     "GSALR.com": {
-      "status": "blocked",
-      "detail": "https://gsalr.com/garage-sales-nashville-tn.html — HTTP 403 Forbidden",
+      "status": "partial",
+      "detail": "https://gsalr.com/garage-sales-nashville-tn.html — directory readable, estate listing details unverified",
       "candidates": 0,
       "included": 0
     }
   },
   "counts": {
-    "candidates": 4,
-    "listings": 3,
-    "sales": 3,
-    "duplicates": 0,
-    "outsideRadius": 1,
+    "candidates": 8,
+    "listings": 6,
+    "sales": 5,
+    "duplicates": 1,
+    "outsideRadius": 2,
     "unlocatedListings": 0
   },
   "unlocated": [],
@@ -227,6 +227,142 @@
       "lat": 36.1151393,
       "lng": -86.7771901,
       "approximate": true
+    },
+    {
+      "id": "6cf8afdc25e9f086",
+      "title": "Brentwood Estate Sale",
+      "company": "Marigold Estate Sales - TN",
+      "streetAddress": null,
+      "city": "Brentwood",
+      "state": "TN",
+      "zip": "37027",
+      "addressHidden": true,
+      "sessions": [
+        {
+          "date": "2027-01-07",
+          "start": "09:00",
+          "end": "15:00"
+        },
+        {
+          "date": "2027-01-08",
+          "start": "09:00",
+          "end": "15:00"
+        },
+        {
+          "date": "2027-01-09",
+          "start": "10:00",
+          "end": "16:00"
+        }
+      ],
+      "sources": [
+        {
+          "name": "EstateSales.net",
+          "url": "https://www.estatesales.net/TN/Brentwood/37027/5195196"
+        }
+      ],
+      "categories": [],
+      "contactPhone": "6152199371",
+      "contactUrl": "http://www.marigoldestatesalestn.net",
+      "photoCount": 58,
+      "photoUrls": [
+        "https://picturescdn.estatesales.net/5195196/1-1/825c1044-be54-445c-a75e-18c128159fdf.jpg",
+        "https://picturescdn.estatesales.net/5195196/1-1/3d6ec26e-7b26-48fc-b06d-2eaec3548fb7.jpg",
+        "https://picturescdn.estatesales.net/5195196/1-1/455a24d0-87e1-46f3-b9a3-9d24f865f5ea.jpg",
+        "https://picturescdn.estatesales.net/5195196/1-1/9ac2eb03-d3d0-4f4a-a38c-e8c57b3f859c.jpg",
+        "https://picturescdn.estatesales.net/5195196/1-1/3d67374d-a0c9-4333-b4cf-809203016978.jpg",
+        "https://picturescdn.estatesales.net/5195196/1-1/d6187b21-6d9a-49f9-a687-8c7a98e0c27b.jpg",
+        "https://picturescdn.estatesales.net/5195196/1-1/6726a3be-05fb-423a-9bf4-7068ecd99143.jpg",
+        "https://picturescdn.estatesales.net/5195196/1-1/caef332b-89da-428d-b410-bb94b03f52e5.jpg",
+        "https://picturescdn.estatesales.net/5195196/1-1/154b0142-c905-48fc-821a-34fb5f1b7718.jpg",
+        "https://picturescdn.estatesales.net/5195196/1-1/fe361267-fc6f-4d83-9443-0aa525c7af38.jpg",
+        "https://picturescdn.estatesales.net/5195196/1-1/a17079f3-9dcf-439e-bd66-7d22e06eda29.jpg",
+        "https://picturescdn.estatesales.net/5195196/1-1/1a1db842-d47a-4bb4-8fe1-29937cfe10de.jpg"
+      ],
+      "digRating": "Worth a Look",
+      "ratingReasons": [
+        "58 photos",
+        "runs 3 days"
+      ],
+      "photoKeywords": [],
+      "lat": 35.997952,
+      "lng": -86.7739498,
+      "approximate": true
+    },
+    {
+      "id": "61c736ab35331a8d",
+      "title": "Grasons of Nashville - Fabulous Whole Home Estate Sale in Franklin!",
+      "company": "Grasons Of Nashville, TN",
+      "streetAddress": null,
+      "city": "Franklin",
+      "state": "TN",
+      "zip": "37067",
+      "addressHidden": true,
+      "sessions": [
+        {
+          "date": "2027-01-07",
+          "start": "10:00",
+          "end": "14:00"
+        },
+        {
+          "date": "2027-01-08",
+          "start": "10:00",
+          "end": "14:00"
+        },
+        {
+          "date": "2027-01-09",
+          "start": "09:00",
+          "end": "15:00"
+        }
+      ],
+      "sources": [
+        {
+          "name": "EstateSales.org",
+          "url": "https://estatesales.org/estate-sales/tn/franklin/37067/grasons-of-nashville-fabulous-whole-2476195"
+        },
+        {
+          "name": "EstateSales.net",
+          "url": "https://www.estatesales.net/TN/Franklin/37067/5178159"
+        }
+      ],
+      "categories": [],
+      "contactPhone": "(615) 967-8773",
+      "contactUrl": "https://www.grasons.com/nashville/",
+      "photoCount": 273,
+      "photoUrls": [
+        "https://picturescdn.estatesales.net/5178159/1-1/33d757b0-486f-48a2-92ba-e3b6715c98b4.jpg",
+        "https://picturescdn.estatesales.net/5178159/1-1/e7f0e8f4-44d0-4ae1-849c-a6e32f6a1db9.jpg",
+        "https://picturescdn.estatesales.net/5178159/1-1/d45c30f0-fd4e-4a43-a7fe-062bf4f036e1.jpg",
+        "https://picturescdn.estatesales.net/5178159/1-1/71767f84-2d48-4042-90d5-006dbbf892af.jpg",
+        "https://picturescdn.estatesales.net/5178159/1-1/146fc764-44bf-4d6d-918e-1e2b1816ea30.jpg",
+        "https://picturescdn.estatesales.net/5178159/1-1/5853c0a3-6ae9-4bbb-a55c-3f8ec1a27e08.jpg",
+        "https://picturescdn.estatesales.net/5178159/1-1/e8bb4971-4fa2-45cb-90fa-1bf3967694a7.jpg",
+        "https://picturescdn.estatesales.net/5178159/1-1/bcc874a3-2540-4f4a-b5d5-f58375299c73.jpg",
+        "https://picturescdn.estatesales.net/5178159/1-1/cab849db-762d-46de-ad49-048a02753035.jpg",
+        "https://picturescdn.estatesales.net/5178159/1-1/7686bd18-0647-450f-acb1-03fa6f8fef42.jpg",
+        "https://picturescdn.estatesales.net/5178159/1-1/d793f545-641e-41f5-940d-8f69e506b2c5.jpg",
+        "https://picturescdn.estatesales.net/5178159/1-1/563eb425-5f9a-4dc0-833b-e532d6c34d37.jpg"
+      ],
+      "digRating": "Deep Dig",
+      "ratingReasons": [
+        "273 photos",
+        "tools, furniture and clothing in the listing",
+        "runs 3 days"
+      ],
+      "photoKeywords": [
+        "tools",
+        "furniture",
+        "clothing",
+        "art",
+        "rugs",
+        "lamps"
+      ],
+      "contentsLine": "Tools, furniture, clothing, art and rugs.",
+      "lat": 35.9277988,
+      "lng": -86.8034417,
+      "approximate": true,
+      "aliases": [
+        "74a724d808fd9348"
+      ]
     }
   ]
 }

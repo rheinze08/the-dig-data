@@ -1,9 +1,9 @@
 {
-  "asOf": "2026-12-24",
-  "collectedAt": "2026-12-24T14:24:19.733Z",
+  "asOf": "2026-12-25",
+  "collectedAt": "2026-12-25T11:06:41.796Z",
   "window": {
-    "start": "2026-12-24",
-    "end": "2027-01-06",
+    "start": "2026-12-25",
+    "end": "2027-01-07",
     "timeZone": "America/Phoenix"
   },
   "area": {
@@ -14,35 +14,35 @@
   "coverage": {
     "EstateSales.net": {
       "status": "reached",
-      "detail": "Read the public sale sitemap. Checked 37/37 local candidate details.",
-      "candidates": 10,
-      "included": 8
+      "detail": "Read the public sale sitemap. Checked 38/38 local candidate details.",
+      "candidates": 12,
+      "included": 11
     },
     "EstateSales.org": {
       "status": "reached",
-      "detail": "Read 13 Phoenix directory cards over 1 pages. Checked 6/6 in-person local candidate details.",
-      "candidates": 3,
-      "included": 2
+      "detail": "Read 14 Phoenix directory cards over 1 pages. Checked 7/7 in-person local candidate details.",
+      "candidates": 5,
+      "included": 4
     },
     "Craigslist Phoenix": {
       "status": "reached",
-      "detail": "12 directory listings discovered; 2 in-window estate listings before radius filtering",
+      "detail": "11 directory listings discovered; 2 in-window estate listings before radius filtering",
       "candidates": 2,
       "included": 2
     },
     "GSALR.com": {
-      "status": "blocked",
-      "detail": "https://gsalr.com/garage-sales-phoenix-az.html — HTTP 403 Forbidden",
+      "status": "partial",
+      "detail": "https://gsalr.com/garage-sales-phoenix-az.html — directory readable, estate listing details unverified",
       "candidates": 0,
       "included": 0
     }
   },
   "counts": {
-    "candidates": 15,
-    "listings": 12,
-    "sales": 11,
-    "duplicates": 1,
-    "outsideRadius": 2,
+    "candidates": 19,
+    "listings": 17,
+    "sales": 14,
+    "duplicates": 3,
+    "outsideRadius": 1,
     "unlocatedListings": 0
   },
   "unlocated": [],
@@ -50,7 +50,7 @@
   "sales": [
     {
       "id": "d962063c862adefa",
-      "title": "Estate sale 61 yrs 50% off thursday dcember 24 christmas eve.9 to 5",
+      "title": "Estate sale 61 yrs 50% off friday. december 25th christmas day9 to 5",
       "company": null,
       "streetAddress": "51st ave. . near Komatke lane",
       "city": "Laveen",
@@ -59,7 +59,7 @@
       "addressHidden": false,
       "sessions": [
         {
-          "date": "2026-12-24",
+          "date": "2026-12-25",
           "start": "09:00",
           "end": "18:00"
         }
@@ -67,7 +67,7 @@
       "sources": [
         {
           "name": "Craigslist Phoenix",
-          "url": "https://www.craigslist.org/view/d/laveen-estate-sale-61-yrs-50-off/nMkJymcHKeF3iPFGS2USYG"
+          "url": "https://www.craigslist.org/view/d/laveen-estate-sale-61-yrs-50-off-friday/nMkJymcHKeF3iPFGS2USYG"
         }
       ],
       "categories": [],
@@ -94,6 +94,9 @@
       "lat": 33.3618814,
       "lng": -112.1533861,
       "approximate": true,
+      "aliases": [
+        "200044c7268e650a"
+      ],
       "photoKeywords": [
         "children's bicycle",
         "training wheels",
@@ -291,7 +294,7 @@
       ],
       "categories": [],
       "contactUrl": "https://fabfindsestatesales.com",
-      "photoCount": 449,
+      "photoCount": 448,
       "photoUrls": [
         "https://picturescdn.estatesales.net/5187636/1-1/7949a2e1-4256-4f3d-afe8-d11de1fb19b5.jpg",
         "https://picturescdn.estatesales.net/5187636/1-1/5f48902e-2415-4f9e-9d97-bef6f1aa18e8.jpg",
@@ -308,7 +311,7 @@
       ],
       "digRating": "Deep Dig",
       "ratingReasons": [
-        "449 photos",
+        "448 photos",
         "tools, furniture and jewelry in the listing",
         "runs 4 days"
       ],
@@ -389,6 +392,70 @@
       ],
       "contentsLine": "Heart-shaped dishes and a cactus plate sit beside green wine glasses, teapots and a floral tray.",
       "photoRead": true
+    },
+    {
+      "id": "3595725e3badd11e",
+      "title": "***AGELESS ESTATE SALE IN AVONDALE***",
+      "company": "Anderson Family Estate Sales & Services, LLC",
+      "streetAddress": null,
+      "city": "Avondale",
+      "state": "AZ",
+      "zip": "85323",
+      "addressHidden": true,
+      "sessions": [
+        {
+          "date": "2027-01-01",
+          "start": "08:00",
+          "end": "14:00"
+        },
+        {
+          "date": "2027-01-02",
+          "start": "08:00",
+          "end": "14:00"
+        }
+      ],
+      "sources": [
+        {
+          "name": "EstateSales.org",
+          "url": "https://estatesales.org/estate-sales/az/avondale/85323/ageless-estate-sale-in-avondale-2479324"
+        },
+        {
+          "name": "EstateSales.net",
+          "url": "https://www.estatesales.net/AZ/Avondale/85323/5198304"
+        }
+      ],
+      "categories": [],
+      "contactPhone": "(602) 319-0272",
+      "contactUrl": "http://www.azestatesellers.com",
+      "photoCount": 198,
+      "photoUrls": [
+        "https://picturescdn.estatesales.net/5198304/1-1/e49838d2-ccda-434d-be27-49b069135753.jpg",
+        "https://picturescdn.estatesales.net/5198304/1-1/dcd0c2b4-b7d6-41f8-9aca-bab87c0c8cbd.jpg",
+        "https://picturescdn.estatesales.net/5198304/1-1/a692e0c5-6ebc-40e7-abcf-58bba1e42bf2.jpg",
+        "https://picturescdn.estatesales.net/5198304/1-1/c9ddc53a-1ecd-4c42-b6d0-da69ffc84290.jpg",
+        "https://picturescdn.estatesales.net/5198304/1-1/4e21bc30-3555-48b9-a7b9-210509d17958.jpg",
+        "https://picturescdn.estatesales.net/5198304/1-1/5732bcbb-e7d6-4532-87cb-83b888c91151.jpg",
+        "https://picturescdn.estatesales.net/5198304/1-1/39259ae8-f858-43bc-a2d6-47489dd6883a.jpg",
+        "https://picturescdn.estatesales.net/5198304/1-1/61fea54a-d837-4667-bf59-11bb3fc06e5e.jpg",
+        "https://picturescdn.estatesales.net/5198304/1-1/3e0c64d1-23f0-41ca-9414-48999dc93f41.jpg",
+        "https://picturescdn.estatesales.net/5198304/1-1/38fd482d-bca4-4857-b718-0d9872ffafdc.jpg",
+        "https://picturescdn.estatesales.net/5198304/1-1/00f3b88f-654f-493e-b8c1-bfe377237e8c.jpg",
+        "https://picturescdn.estatesales.net/5198304/1-1/3a5ad898-4d1d-4fe7-82a5-88ffe95daa11.jpg"
+      ],
+      "digRating": "Worth a Look",
+      "ratingReasons": [
+        "198 photos"
+      ],
+      "photoKeywords": [
+        "furniture"
+      ],
+      "contentsLine": "Furniture.",
+      "lat": 33.4327061,
+      "lng": -112.3194422,
+      "approximate": true,
+      "aliases": [
+        "5421313c103fc3fb"
+      ]
     },
     {
       "id": "c6c2b1e68a23fece",
@@ -809,6 +876,149 @@
       ],
       "contentsLine": "Framed pictures show a bull rider, two riders on horseback and striped hot air balloons.",
       "photoRead": true
+    },
+    {
+      "id": "a7c480bbce8f563a",
+      "title": "Bonjour Estate Sales - Packed House in Sun City West",
+      "company": "Bonjour Estate Sales",
+      "streetAddress": null,
+      "city": "Sun City West",
+      "state": "AZ",
+      "zip": "85375",
+      "addressHidden": true,
+      "sessions": [
+        {
+          "date": "2027-01-07",
+          "start": "08:00",
+          "end": "13:00"
+        },
+        {
+          "date": "2027-01-08",
+          "start": "08:00",
+          "end": "13:00"
+        },
+        {
+          "date": "2027-01-09",
+          "start": "08:00",
+          "end": "13:00"
+        }
+      ],
+      "sources": [
+        {
+          "name": "EstateSales.org",
+          "url": "https://estatesales.org/estate-sales/az/sun-city-west/85375/bonjour-estate-sales-packed-house-2478151"
+        },
+        {
+          "name": "EstateSales.net",
+          "url": "https://www.estatesales.net/AZ/Sun-City-West/85375/5190831"
+        }
+      ],
+      "categories": [],
+      "contactPhone": "(602) 785-8531",
+      "contactUrl": "http://www.bonjourestatesales.com",
+      "photoCount": 118,
+      "photoUrls": [
+        "https://picturescdn.estatesales.net/5190831/1-1/ef854b66-5008-496f-bcc1-25c2fda0049a.jpg",
+        "https://picturescdn.estatesales.net/5190831/1-1/dc4b12f0-8bca-436e-9042-e6cd9f586a80.jpg",
+        "https://picturescdn.estatesales.net/5190831/1-1/709f2b80-079a-4986-ab7b-115fbf31fb5b.jpg",
+        "https://picturescdn.estatesales.net/5190831/1-1/6a305694-7b5e-4716-9446-053c4c9f4a60.jpg",
+        "https://picturescdn.estatesales.net/5190831/1-1/e772e730-a9a3-4feb-8065-c7827d3e8524.jpg",
+        "https://picturescdn.estatesales.net/5190831/1-1/2bf8cee2-d5a3-4bda-8994-77ed4af4cefc.jpg",
+        "https://picturescdn.estatesales.net/5190831/1-1/cbaa8e8a-df15-45d8-9919-08a98248f940.jpg",
+        "https://picturescdn.estatesales.net/5190831/1-1/85002f8a-37d6-49a6-bcb9-c856e82461e7.jpg",
+        "https://picturescdn.estatesales.net/5190831/1-1/5d53b46e-e0f6-495e-b046-ca676db92de2.jpg",
+        "https://picturescdn.estatesales.net/5190831/1-1/ee2ea644-4b5a-48c9-87fa-b2c4798c9db0.jpg",
+        "https://picturescdn.estatesales.net/5190831/1-1/49bb6f0f-2728-4cd2-b00f-c0dbc9f2c99f.jpg",
+        "https://picturescdn.estatesales.net/5190831/1-1/dd02f782-f5c0-4722-b027-fa720b874b78.jpg"
+      ],
+      "digRating": "Worth a Look",
+      "ratingReasons": [
+        "118 photos",
+        "runs 3 days"
+      ],
+      "photoKeywords": [
+        "clothing"
+      ],
+      "contentsLine": "Clothing.",
+      "lat": 33.6709975,
+      "lng": -112.3552134,
+      "approximate": true,
+      "aliases": [
+        "1390a084ffc3be9f"
+      ]
+    },
+    {
+      "id": "c3ec035f5a598886",
+      "title": "Large home in Sun City, everything must go!",
+      "company": "Settle Simply",
+      "streetAddress": null,
+      "city": "Sun City",
+      "state": "AZ",
+      "zip": "85351",
+      "addressHidden": true,
+      "sessions": [
+        {
+          "date": "2027-01-07",
+          "start": "09:00",
+          "end": "13:00"
+        },
+        {
+          "date": "2027-01-08",
+          "start": "09:00",
+          "end": "13:00"
+        },
+        {
+          "date": "2027-01-09",
+          "start": "09:00",
+          "end": "13:00"
+        }
+      ],
+      "sources": [
+        {
+          "name": "EstateSales.net",
+          "url": "https://www.estatesales.net/AZ/Sun-City/85351/5183421"
+        }
+      ],
+      "categories": [],
+      "contactPhone": "4802019526",
+      "contactUrl": "https://www.estatesales.net/companies/AZ/Scottsdale/85254/177011",
+      "photoCount": 292,
+      "photoUrls": [
+        "https://picturescdn.estatesales.net/5183421/1-1/083485e0-d509-4578-96f9-5274f421da0c.jpg",
+        "https://picturescdn.estatesales.net/5183421/1-1/a48be9f2-4045-4573-b053-4358bfdcc3f5.jpg",
+        "https://picturescdn.estatesales.net/5183421/1-1/ad060fc2-42b9-43e1-8b4f-066be170762e.jpg",
+        "https://picturescdn.estatesales.net/5183421/1-1/b9786ec4-5bd7-4a6e-911f-53fcc7df16ed.jpg",
+        "https://picturescdn.estatesales.net/5183421/1-1/2cfee696-a41c-4fc3-8a46-275f3995c430.jpg",
+        "https://picturescdn.estatesales.net/5183421/1-1/22417e9d-5b32-491f-ad2f-015dca3706b3.jpg",
+        "https://picturescdn.estatesales.net/5183421/1-1/86f9c021-cfa8-49fd-b4ae-04ef3979ebdf.jpg",
+        "https://picturescdn.estatesales.net/5183421/1-1/d09ad0f8-05c4-44d9-b91a-f1e22564d6a1.jpg",
+        "https://picturescdn.estatesales.net/5183421/1-1/1ab57cb5-3208-487c-8867-514c27a24f98.jpg",
+        "https://picturescdn.estatesales.net/5183421/1-1/99534dc7-3113-43b2-8b5c-734a0ab89062.jpg",
+        "https://picturescdn.estatesales.net/5183421/1-1/9c47907f-cc47-41fa-b141-7bdb35565226.jpg",
+        "https://picturescdn.estatesales.net/5183421/1-1/419aad70-20d9-45d9-a757-336e3856a6b9.jpg"
+      ],
+      "digRating": "Deep Dig",
+      "ratingReasons": [
+        "292 photos",
+        "tools, furniture and jewelry in the listing",
+        "runs 3 days"
+      ],
+      "photoKeywords": [
+        "tools",
+        "furniture",
+        "jewelry",
+        "collectibles",
+        "vehicles",
+        "kitchen",
+        "clothing",
+        "books",
+        "art",
+        "electronics"
+      ],
+      "contentsLine": "Tools, furniture, jewelry, collectibles and vehicles.",
+      "lat": 33.6054313,
+      "lng": -112.2815411,
+      "approximate": true
     }
   ]
 }

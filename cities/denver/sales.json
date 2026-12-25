@@ -1,9 +1,9 @@
 {
-  "asOf": "2026-12-24",
-  "collectedAt": "2026-12-24T14:25:37.159Z",
+  "asOf": "2026-12-25",
+  "collectedAt": "2026-12-25T11:08:05.835Z",
   "window": {
-    "start": "2026-12-24",
-    "end": "2027-01-06",
+    "start": "2026-12-25",
+    "end": "2027-01-07",
     "timeZone": "America/Denver"
   },
   "area": {
@@ -14,9 +14,9 @@
   "coverage": {
     "EstateSales.net": {
       "status": "reached",
-      "detail": "Read the public sale sitemap. Checked 6/6 local candidate details.",
-      "candidates": 1,
-      "included": 1
+      "detail": "Read the public sale sitemap. Checked 8/8 local candidate details.",
+      "candidates": 2,
+      "included": 2
     },
     "EstateSales.org": {
       "status": "reached",
@@ -31,16 +31,16 @@
       "included": 0
     },
     "GSALR.com": {
-      "status": "blocked",
-      "detail": "https://gsalr.com/garage-sales-denver-co.html — HTTP 403 Forbidden",
+      "status": "partial",
+      "detail": "https://gsalr.com/garage-sales-denver-co.html — directory readable, estate listing details unverified",
       "candidates": 0,
       "included": 0
     }
   },
   "counts": {
-    "candidates": 1,
-    "listings": 1,
-    "sales": 1,
+    "candidates": 2,
+    "listings": 2,
+    "sales": 2,
     "duplicates": 0,
     "outsideRadius": 0,
     "unlocatedListings": 0
@@ -110,6 +110,78 @@
       ],
       "contentsLine": "A painted figurine holding smaller figures, framed purple floral art and a Lincoln and Johnson campaign poster.",
       "photoRead": true
+    },
+    {
+      "id": "ae477f91f8749f0f",
+      "title": "Ring in the New Year with this Lovely Littleton Sale!",
+      "company": "Meadowlark Estate Services",
+      "streetAddress": null,
+      "city": "Littleton",
+      "state": "CO",
+      "zip": "80120",
+      "addressHidden": true,
+      "sessions": [
+        {
+          "date": "2027-01-07",
+          "start": "10:00",
+          "end": "15:00"
+        },
+        {
+          "date": "2027-01-08",
+          "start": "10:00",
+          "end": "15:00"
+        },
+        {
+          "date": "2027-01-09",
+          "start": "10:00",
+          "end": "15:00"
+        }
+      ],
+      "sources": [
+        {
+          "name": "EstateSales.net",
+          "url": "https://www.estatesales.net/CO/Littleton/80120/5197578"
+        }
+      ],
+      "categories": [],
+      "contactUrl": "https://www.meadowlarkestateservices.net/",
+      "photoCount": 126,
+      "photoUrls": [
+        "https://picturescdn.estatesales.net/5197578/1-1/c7819caa-0236-4fc9-b6eb-c35ce812be7a.jpg",
+        "https://picturescdn.estatesales.net/5197578/1-1/ce47a4d0-8d2d-41e9-8779-259e487dda30.jpg",
+        "https://picturescdn.estatesales.net/5197578/1-1/4430d940-e155-4c76-8df4-622a006d3405.jpg",
+        "https://picturescdn.estatesales.net/5197578/1-1/7fc2d83a-2b45-4e02-ac64-52a1bbcb9fd7.jpg",
+        "https://picturescdn.estatesales.net/5197578/1-1/b9e76cae-edde-4a7f-a6f3-fc0c791540b4.jpg",
+        "https://picturescdn.estatesales.net/5197578/1-1/3da2235b-a101-488d-80c8-dd284b1aebde.jpg",
+        "https://picturescdn.estatesales.net/5197578/1-1/2bc0d4a6-2531-4bef-a483-7c8b5af3a7cf.jpg",
+        "https://picturescdn.estatesales.net/5197578/1-1/dff2b257-e68a-4a2f-9573-60c5c3745e7b.jpg",
+        "https://picturescdn.estatesales.net/5197578/1-1/3d2b9827-d7dd-4f3e-b3a1-5860ffe396f8.jpg",
+        "https://picturescdn.estatesales.net/5197578/1-1/b0d19397-adc1-410f-b0c8-f84f4798339b.jpg",
+        "https://picturescdn.estatesales.net/5197578/1-1/9ea4ff57-d0b1-43e9-b9b3-2c56dbd06acb.jpg",
+        "https://picturescdn.estatesales.net/5197578/1-1/15a771b4-457e-4a66-8201-cdd7ad129d68.jpg"
+      ],
+      "digRating": "Worth a Look",
+      "ratingReasons": [
+        "126 photos",
+        "furniture, collectibles and vehicles in the listing",
+        "runs 3 days"
+      ],
+      "photoKeywords": [
+        "furniture",
+        "collectibles",
+        "vehicles",
+        "kitchen",
+        "electronics",
+        "toys & games",
+        "china",
+        "crystal",
+        "lamps",
+        "mirrors"
+      ],
+      "contentsLine": "Furniture, collectibles, vehicles, kitchen and electronics.",
+      "lat": 39.5915951,
+      "lng": -105.0063981,
+      "approximate": true
     }
   ]
 }

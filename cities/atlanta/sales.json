@@ -1,9 +1,9 @@
 {
-  "asOf": "2026-12-24",
-  "collectedAt": "2026-12-24T14:25:29.332Z",
+  "asOf": "2026-12-25",
+  "collectedAt": "2026-12-25T11:07:55.405Z",
   "window": {
-    "start": "2026-12-24",
-    "end": "2027-01-06",
+    "start": "2026-12-25",
+    "end": "2027-01-07",
     "timeZone": "America/New_York"
   },
   "area": {
@@ -14,9 +14,9 @@
   "coverage": {
     "EstateSales.net": {
       "status": "reached",
-      "detail": "Read the public sale sitemap. Checked 62/62 local candidate details.",
-      "candidates": 9,
-      "included": 7
+      "detail": "Read the public sale sitemap. Checked 63/63 local candidate details.",
+      "candidates": 13,
+      "included": 11
     },
     "EstateSales.org": {
       "status": "reached",
@@ -26,21 +26,21 @@
     },
     "Craigslist Atlanta": {
       "status": "reached",
-      "detail": "3 directory listings discovered; 1 in-window estate listings before radius filtering",
-      "candidates": 1,
+      "detail": "3 directory listings discovered; 0 in-window estate listings before radius filtering",
+      "candidates": 0,
       "included": 0
     },
     "GSALR.com": {
-      "status": "blocked",
-      "detail": "https://gsalr.com/garage-sales-atlanta-ga.html — HTTP 403 Forbidden",
+      "status": "partial",
+      "detail": "https://gsalr.com/garage-sales-atlanta-ga.html — directory readable, estate listing details unverified",
       "candidates": 0,
       "included": 0
     }
   },
   "counts": {
-    "candidates": 11,
-    "listings": 8,
-    "sales": 7,
+    "candidates": 14,
+    "listings": 12,
+    "sales": 11,
     "duplicates": 1,
     "outsideRadius": 2,
     "unlocatedListings": 0
@@ -268,7 +268,7 @@
     },
     {
       "id": "3325dc5263223c9e",
-      "title": "MARVELOUS MONDAY DECATUR SALE ( MORE PICS POSTED WED.)",
+      "title": "MARVELOUS MONDAY DECATUR SALE ( MORE PICS POSTED SAT PM)",
       "company": "Blue Dot Estate Sales",
       "streetAddress": null,
       "city": "Decatur",
@@ -465,6 +465,68 @@
       "photoRead": true
     },
     {
+      "id": "0d5c4d752f73feb1",
+      "title": "Brand New Jewelry Purses and Accessories in Norcross! Just in time for New Years Eve!",
+      "company": "Professional Estate Sales, LLC",
+      "streetAddress": null,
+      "city": "Norcross",
+      "state": "GA",
+      "zip": "30093",
+      "addressHidden": true,
+      "sessions": [
+        {
+          "date": "2026-12-31",
+          "start": "09:00",
+          "end": "16:00"
+        },
+        {
+          "date": "2027-01-02",
+          "start": "09:00",
+          "end": "16:00"
+        }
+      ],
+      "sources": [
+        {
+          "name": "EstateSales.net",
+          "url": "https://www.estatesales.net/GA/Norcross/30093/5198415"
+        }
+      ],
+      "categories": [
+        "jewelry",
+        "clothing"
+      ],
+      "contactPhone": "(770) 648-1919",
+      "contactUrl": "http://www.professionalestatesale.com",
+      "photoCount": 35,
+      "photoUrls": [
+        "https://picturescdn.estatesales.net/5198415/1-1/f7787549-f302-4b0c-895f-cd9fea75a7b0.jpg",
+        "https://picturescdn.estatesales.net/5198415/1-1/5ff88e41-a713-4b7b-b31e-5d93a377c767.jpg",
+        "https://picturescdn.estatesales.net/5198415/1-1/2eaf4ef6-ca36-494e-8409-31d02b8fa65e.jpg",
+        "https://picturescdn.estatesales.net/5198415/1-1/2fce5111-a568-49c8-92c6-431ab680702d.jpg",
+        "https://picturescdn.estatesales.net/5198415/1-1/b87cc788-3539-4eeb-a666-043b15205555.jpg",
+        "https://picturescdn.estatesales.net/5198415/1-1/c915f649-884d-4b33-9230-f9ed994d3c14.jpg",
+        "https://picturescdn.estatesales.net/5198415/1-1/a070d616-5cc9-4126-9775-1bad40ee09d5.jpg",
+        "https://picturescdn.estatesales.net/5198415/1-1/4f88ba49-16d5-4c5c-a2a3-545abc19b428.jpg",
+        "https://picturescdn.estatesales.net/5198415/1-1/294dd490-7b49-472f-9364-2f557dacc905.jpg",
+        "https://picturescdn.estatesales.net/5198415/1-1/a4eaec2d-6585-4a64-ada1-453e8dc6f40c.jpg",
+        "https://picturescdn.estatesales.net/5198415/1-1/4bfe2c1b-eeec-4ece-8fe4-141e6c3989b5.jpg",
+        "https://picturescdn.estatesales.net/5198415/1-1/3168076d-9879-46e7-831b-f03d8b6d7fcf.jpg"
+      ],
+      "digRating": "Worth a Look",
+      "ratingReasons": [
+        "35 photos",
+        "jewelry and clothing in the listing"
+      ],
+      "photoKeywords": [
+        "jewelry",
+        "clothing"
+      ],
+      "contentsLine": "Jewelry and clothing.",
+      "lat": 33.9164308,
+      "lng": -84.168065,
+      "approximate": true
+    },
+    {
       "id": "b9b8a311dffa767d",
       "title": "High End Designer Home Full of Must See Treasures",
       "company": "Dunwoody Estate Treasures",
@@ -529,6 +591,214 @@
       ],
       "contentsLine": "Photos show a black Mason & Hamlin grand piano and bench, two desks, a brown sofa and a plaid armchair.",
       "photoRead": true
+    },
+    {
+      "id": "42ecd0a19dffa7cc",
+      "title": "Maple Street Estate Sales: Johns Creek Estate Sale - Vintage Toys",
+      "company": "Maple Street Estate Sales",
+      "streetAddress": null,
+      "city": "Alpharetta",
+      "state": "GA",
+      "zip": "30022",
+      "addressHidden": true,
+      "sessions": [
+        {
+          "date": "2027-01-07",
+          "start": "10:00",
+          "end": "17:00"
+        },
+        {
+          "date": "2027-01-08",
+          "start": "10:00",
+          "end": "17:00"
+        },
+        {
+          "date": "2027-01-09",
+          "start": "10:00",
+          "end": "17:00"
+        }
+      ],
+      "sources": [
+        {
+          "name": "EstateSales.net",
+          "url": "https://www.estatesales.net/GA/Alpharetta/30022/5176749"
+        }
+      ],
+      "categories": [
+        "toys & games"
+      ],
+      "contactPhone": "(678) 878-4570",
+      "contactUrl": "https://maplestreetestates.com",
+      "photoCount": 398,
+      "photoUrls": [
+        "https://picturescdn.estatesales.net/5176749/1-1/55d4e346-585b-4699-bfc0-fa9c94f37c8d.jpg",
+        "https://picturescdn.estatesales.net/5176749/1-1/c5aee4ad-28a8-47cf-901f-a8160e000fd6.jpg",
+        "https://picturescdn.estatesales.net/5176749/1-1/e423d5dd-14fa-4898-92f8-1e03ed3d7aaf.jpg",
+        "https://picturescdn.estatesales.net/5176749/1-1/ec1ed482-fea0-4b42-8b22-4527ec32ff99.jpg",
+        "https://picturescdn.estatesales.net/5176749/1-1/2ee4412c-c80f-424e-bac9-c0b985037bed.jpg",
+        "https://picturescdn.estatesales.net/5176749/1-1/5b021fe2-6f33-4ad4-a07f-b2fe26129ed7.jpg",
+        "https://picturescdn.estatesales.net/5176749/1-1/15a55d73-ac87-4d68-8267-8bd1fe0e7aab.jpg",
+        "https://picturescdn.estatesales.net/5176749/1-1/613e41bc-5d32-4773-bdec-99d2e3f02db0.jpg",
+        "https://picturescdn.estatesales.net/5176749/1-1/5e35d324-3bc1-4f69-9a3f-a379d1e54a83.jpg",
+        "https://picturescdn.estatesales.net/5176749/1-1/2e02aabb-553e-41cc-8067-159b30cf0d90.jpg",
+        "https://picturescdn.estatesales.net/5176749/1-1/680bab39-344a-41e4-a7cc-f600fc2296b7.jpg",
+        "https://picturescdn.estatesales.net/5176749/1-1/be7330b2-34f9-4de3-8515-9ffa37719c5a.jpg"
+      ],
+      "digRating": "Deep Dig",
+      "ratingReasons": [
+        "398 photos",
+        "furniture, collectibles and kitchen in the listing",
+        "runs 3 days"
+      ],
+      "photoKeywords": [
+        "furniture",
+        "collectibles",
+        "kitchen",
+        "clothing",
+        "books",
+        "electronics",
+        "toys & games",
+        "china",
+        "rugs",
+        "cameras"
+      ],
+      "contentsLine": "Furniture, collectibles, kitchen, clothing and books.",
+      "lat": 34.0168061,
+      "lng": -84.2570891,
+      "approximate": true
+    },
+    {
+      "id": "4169a76b4e807499",
+      "title": "Premier Woodstock Estate Sale",
+      "company": "Estate Sales Over Georgia LLC",
+      "streetAddress": "130 Cornerstone Place",
+      "city": "Woodstock",
+      "state": "GA",
+      "zip": "30188",
+      "addressHidden": false,
+      "sessions": [
+        {
+          "date": "2027-01-07",
+          "start": "10:00",
+          "end": "16:00"
+        },
+        {
+          "date": "2027-01-08",
+          "start": "10:00",
+          "end": "16:00"
+        },
+        {
+          "date": "2027-01-09",
+          "start": "10:00",
+          "end": "16:00"
+        },
+        {
+          "date": "2027-01-10",
+          "start": "10:00",
+          "end": "16:00"
+        }
+      ],
+      "sources": [
+        {
+          "name": "EstateSales.net",
+          "url": "https://www.estatesales.net/GA/Woodstock/30188/5156028"
+        }
+      ],
+      "categories": [],
+      "contactPhone": "(770) 316-2030",
+      "contactUrl": "https://www.facebook.com/EstateSalesOverGeorgia/",
+      "photoCount": 1,
+      "photoUrls": [
+        "https://picturescdn.estatesales.net/5156028/1-1/d26d8020-2e0d-4199-8f97-1ac658814d73.jpg"
+      ],
+      "digRating": "Slim Pickings",
+      "ratingReasons": [
+        "runs 4 days",
+        "only 1 photo",
+        "few details in the listing"
+      ],
+      "photoKeywords": [],
+      "lat": 34.0892272,
+      "lng": -84.4640998,
+      "approximate": false
+    },
+    {
+      "id": "801e1ae5fa7aee86",
+      "title": "Spectacular Sandy Springs Estate Sale – Exceptional Finds!",
+      "company": "Powers Estate Sales",
+      "streetAddress": null,
+      "city": "Atlanta",
+      "state": "GA",
+      "zip": "30327",
+      "addressHidden": true,
+      "sessions": [
+        {
+          "date": "2027-01-07",
+          "start": "10:00",
+          "end": "16:00"
+        },
+        {
+          "date": "2027-01-08",
+          "start": "10:00",
+          "end": "16:00"
+        },
+        {
+          "date": "2027-01-09",
+          "start": "10:00",
+          "end": "16:00"
+        },
+        {
+          "date": "2027-01-10",
+          "start": "10:00",
+          "end": "16:00"
+        }
+      ],
+      "sources": [
+        {
+          "name": "EstateSales.net",
+          "url": "https://www.estatesales.net/GA/Atlanta/30327/5197479"
+        }
+      ],
+      "categories": [],
+      "contactPhone": "(678) 464-2688",
+      "contactUrl": "http://www.powersestatesales.com",
+      "photoCount": 260,
+      "photoUrls": [
+        "https://picturescdn.estatesales.net/5197479/1-1/8dd62a4b-ca80-4587-833d-86bfb835174f.jpg",
+        "https://picturescdn.estatesales.net/5197479/1-1/dbfe40b3-4576-4acb-b41f-f305b64433a6.jpg",
+        "https://picturescdn.estatesales.net/5197479/1-1/f75baf29-7fad-4bf0-bb97-6008419d7ba5.jpg",
+        "https://picturescdn.estatesales.net/5197479/1-1/ca54135b-2b56-49a6-b4ce-78e60d44d3f9.jpg",
+        "https://picturescdn.estatesales.net/5197479/1-1/d16efbc2-4a38-4640-bafe-1c45ee08e98b.jpg",
+        "https://picturescdn.estatesales.net/5197479/1-1/98ee0987-3ae0-407c-ba7c-a8919711f716.jpg",
+        "https://picturescdn.estatesales.net/5197479/1-1/445e5af1-7061-44aa-9450-90f228a61d90.jpg",
+        "https://picturescdn.estatesales.net/5197479/1-1/01bab4d0-a202-4247-9760-284d8db8c8ba.jpg",
+        "https://picturescdn.estatesales.net/5197479/1-1/d050514c-aaf4-4cfd-a71b-159a965d4dfd.jpg",
+        "https://picturescdn.estatesales.net/5197479/1-1/3b9b92e9-1257-4705-9e6d-cd5ee51178eb.jpg",
+        "https://picturescdn.estatesales.net/5197479/1-1/99660f4c-acd4-497d-962f-79a569e3bf37.jpg",
+        "https://picturescdn.estatesales.net/5197479/1-1/264e4a4e-3ba1-484b-a7c1-2c1fc36f67bf.jpg"
+      ],
+      "digRating": "Deep Dig",
+      "ratingReasons": [
+        "260 photos",
+        "furniture, kitchen and clothing in the listing",
+        "runs 4 days"
+      ],
+      "photoKeywords": [
+        "furniture",
+        "kitchen",
+        "clothing",
+        "art",
+        "toys & games",
+        "china",
+        "rugs",
+        "lamps",
+        "mirrors",
+        "patio furniture"
+      ],
+      "contentsLine": "Furniture, kitchen, clothing, art and toys & games.",
+      "lat": 33.8644888,
+      "lng": -84.4185391,
+      "approximate": true
     }
   ]
 }

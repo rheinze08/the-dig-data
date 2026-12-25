@@ -1,9 +1,9 @@
 {
-  "asOf": "2026-12-24",
-  "collectedAt": "2026-12-24T14:21:23.474Z",
+  "asOf": "2026-12-25",
+  "collectedAt": "2026-12-25T11:03:28.027Z",
   "window": {
-    "start": "2026-12-24",
-    "end": "2027-01-06",
+    "start": "2026-12-25",
+    "end": "2027-01-07",
     "timeZone": "America/Chicago"
   },
   "area": {
@@ -16,11 +16,11 @@
       "status": "reached",
       "detail": "Read the public sale sitemap. Checked 21/21 local candidate details.",
       "candidates": 3,
-      "included": 2
+      "included": 1
     },
     "EstateSales.org": {
       "status": "reached",
-      "detail": "Read 20 Houston directory cards over 1 pages. Checked 1/1 in-person local candidate details.",
+      "detail": "Read 21 Houston directory cards over 2 pages. Checked 1/1 in-person local candidate details.",
       "candidates": 0,
       "included": 0
     },
@@ -37,100 +37,26 @@
       "included": 0
     },
     "GSALR.com": {
-      "status": "blocked",
-      "detail": "https://gsalr.com/garage-sales-friendswood-tx.html — HTTP 403 Forbidden",
+      "status": "partial",
+      "detail": "https://gsalr.com/garage-sales-friendswood-tx.html — directory readable, estate listing details unverified",
       "candidates": 0,
       "included": 0
     }
   },
   "counts": {
     "candidates": 3,
-    "listings": 2,
-    "sales": 2,
+    "listings": 1,
+    "sales": 1,
     "duplicates": 0,
-    "outsideRadius": 1,
+    "outsideRadius": 2,
     "unlocatedListings": 0
   },
   "unlocated": [],
   "geocodingNotes": [],
   "sales": [
     {
-      "id": "211795a86c625590",
-      "title": "WAREHOUSE OPEN",
-      "company": "Family Tree Estate Sales",
-      "streetAddress": "4815 FM 646 Road East",
-      "city": "Dickinson",
-      "state": "TX",
-      "zip": "77539",
-      "addressHidden": false,
-      "sessions": [
-        {
-          "date": "2026-12-21",
-          "start": "10:00",
-          "end": "15:00"
-        },
-        {
-          "date": "2026-12-22",
-          "start": "10:00",
-          "end": "15:00"
-        },
-        {
-          "date": "2026-12-23",
-          "start": "10:00",
-          "end": "15:00"
-        },
-        {
-          "date": "2026-12-24",
-          "start": "10:00",
-          "end": "14:00"
-        }
-      ],
-      "sources": [
-        {
-          "name": "EstateSales.net",
-          "url": "https://www.estatesales.net/TX/Dickinson/77539/5189133"
-        }
-      ],
-      "categories": [],
-      "contactPhone": "8322676961",
-      "contactUrl": "https://www.estatesales.net/companies/TX/Kemah/77565/135479",
-      "photoCount": 158,
-      "photoUrls": [
-        "https://picturescdn.estatesales.net/5189133/1-1/e0c86c0c-102b-4be2-943c-8689f173d19d.jpg",
-        "https://picturescdn.estatesales.net/5189133/1-1/99ac3f2d-6064-44dd-846a-6bf77d7e5b88.jpg",
-        "https://picturescdn.estatesales.net/5189133/1-1/b6051953-a8a2-4af0-bbce-c0c09565bea5.jpg",
-        "https://picturescdn.estatesales.net/5189133/1-1/7e2662f9-4cef-463f-8e71-ba76de663750.jpg",
-        "https://picturescdn.estatesales.net/5189133/1-1/cd7145fa-c0f6-4c9d-a573-c69f292aa8cc.jpg",
-        "https://picturescdn.estatesales.net/5189133/1-1/e0e94abf-bfb1-4087-949c-a0db1cd8d55c.jpg",
-        "https://picturescdn.estatesales.net/5189133/1-1/064ee5d9-8883-4069-af5c-796039871fb6.jpg",
-        "https://picturescdn.estatesales.net/5189133/1-1/0a17b0aa-0269-40ba-b09b-41bf4f811a9c.jpg",
-        "https://picturescdn.estatesales.net/5189133/1-1/d94f1176-4eb7-44ff-b757-5fc57b84e08e.jpg",
-        "https://picturescdn.estatesales.net/5189133/1-1/36090aa3-37fd-4608-95c8-7842e97137d1.jpg",
-        "https://picturescdn.estatesales.net/5189133/1-1/d168010b-ccd9-4e27-a440-27da1c2420bd.jpg",
-        "https://picturescdn.estatesales.net/5189133/1-1/a9e30ee9-0973-4753-8d6f-c80544814e4f.jpg"
-      ],
-      "digRating": "Deep Dig",
-      "ratingReasons": [
-        "158 photos",
-        "furniture, collectibles and books in the listing",
-        "runs 4 days"
-      ],
-      "lat": 29.493523,
-      "lng": -95.008802,
-      "approximate": false,
-      "photoKeywords": [
-        "plush gnome",
-        "plush reindeer",
-        "Christmas letter blocks",
-        "bear figurines",
-        "character mugs"
-      ],
-      "contentsLine": "A plush gnome and reindeer stand beside a framed sign. Other displays hold Christmas letter blocks and bear figurines.",
-      "photoRead": true
-    },
-    {
       "id": "6fa5a19532078124",
-      "title": "New Years Great Estate by Family Tree Estates",
+      "title": "New Years Great Estate by Family Tree Estates(Part1of2)",
       "company": "Family Tree Estate Sales",
       "streetAddress": null,
       "city": "Pasadena",
@@ -168,24 +94,25 @@
       "categories": [],
       "contactPhone": "8322676961",
       "contactUrl": "https://www.estatesales.net/companies/TX/Kemah/77565/135479",
-      "photoCount": 68,
+      "photoCount": 145,
       "photoUrls": [
-        "https://picturescdn.estatesales.net/5163621/1-1/f68952de-43c7-482b-b4f0-fae059febd96.jpg",
-        "https://picturescdn.estatesales.net/5163621/1-1/27f03504-85b1-4334-9d4a-3e7f6b5827eb.jpg",
-        "https://picturescdn.estatesales.net/5163621/1-1/4271030b-cb11-464d-a8f1-12b3292e0394.jpg",
-        "https://picturescdn.estatesales.net/5163621/1-1/ba34ed6c-5891-47a1-b785-b0f45cc5b9f7.jpg",
-        "https://picturescdn.estatesales.net/5163621/1-1/0412b504-7f05-43fa-8456-be311c23f4c0.jpg",
-        "https://picturescdn.estatesales.net/5163621/1-1/b384dfdb-2f35-4700-93da-6f14d7d9d40d.jpg",
-        "https://picturescdn.estatesales.net/5163621/1-1/e93abd91-6e7c-4d20-9bdf-4748c55ef0a9.jpg",
-        "https://picturescdn.estatesales.net/5163621/1-1/9234c450-2acb-4cfc-a2c0-8e3ba7dba1c1.jpg",
-        "https://picturescdn.estatesales.net/5163621/1-1/d45586b9-90af-4f7b-983f-8660baa69d3f.jpg",
-        "https://picturescdn.estatesales.net/5163621/1-1/81297442-d954-4d0e-9907-93bb44ab028d.jpg",
-        "https://picturescdn.estatesales.net/5163621/1-1/60284038-10b0-4ae3-a5b7-1edd75cd7152.jpg",
-        "https://picturescdn.estatesales.net/5163621/1-1/33745888-4d75-4deb-9b12-b1f295e6cdac.jpg"
+        "https://picturescdn.estatesales.net/5163621/1-1/d40126cd-e28e-48e8-803d-c60ae75e9923.jpg",
+        "https://picturescdn.estatesales.net/5163621/1-1/3c346aae-b327-4675-892f-14c9949994f9.jpg",
+        "https://picturescdn.estatesales.net/5163621/1-1/dfc64e8b-641f-4a3e-9205-fde2199f3883.jpg",
+        "https://picturescdn.estatesales.net/5163621/1-1/214cf987-9458-4bb5-be00-6d4764a5b777.jpg",
+        "https://picturescdn.estatesales.net/5163621/1-1/c1a326f7-cb06-4902-ad0e-680bba98d82a.jpg",
+        "https://picturescdn.estatesales.net/5163621/1-1/d1783199-ed91-4c93-ac6e-4b8c94edeef8.jpg",
+        "https://picturescdn.estatesales.net/5163621/1-1/d3b29c48-fade-40a4-8b79-834b4721ba01.jpg",
+        "https://picturescdn.estatesales.net/5163621/1-1/21923371-ce0e-4f06-a010-9728dfed96fe.jpg",
+        "https://picturescdn.estatesales.net/5163621/1-1/cc87c54b-614e-43fc-bf7d-a007e221a385.jpg",
+        "https://picturescdn.estatesales.net/5163621/1-1/075e104a-54d9-4b09-abae-f689287bb3f8.jpg",
+        "https://picturescdn.estatesales.net/5163621/1-1/940444bd-59fe-46ec-9b7d-5902d216020a.jpg",
+        "https://picturescdn.estatesales.net/5163621/1-1/9020c021-57b4-4404-872b-d014a4676f29.jpg"
       ],
       "digRating": "Worth a Look",
       "ratingReasons": [
-        "68 photos",
+        "145 photos",
+        "furniture, collectibles and clothing in the listing",
         "runs 4 days"
       ],
       "lat": 29.6808784,
