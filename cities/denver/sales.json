@@ -1,9 +1,9 @@
 {
-  "asOf": "2026-12-25",
-  "collectedAt": "2026-12-25T14:22:51.265Z",
+  "asOf": "2026-12-26",
+  "collectedAt": "2026-12-26T11:08:08.200Z",
   "window": {
-    "start": "2026-12-25",
-    "end": "2027-01-07",
+    "start": "2026-12-26",
+    "end": "2027-01-08",
     "timeZone": "America/Denver"
   },
   "area": {
@@ -14,21 +14,21 @@
   "coverage": {
     "EstateSales.net": {
       "status": "reached",
-      "detail": "Read the public sale sitemap. Checked 8/8 local candidate details.",
+      "detail": "Read the public sale sitemap. Checked 10/10 local candidate details.",
       "candidates": 2,
       "included": 2
     },
     "EstateSales.org": {
       "status": "reached",
       "detail": "Read 5 Denver directory cards over 1 pages. Checked 1/1 in-person local candidate details.",
-      "candidates": 0,
-      "included": 0
+      "candidates": 1,
+      "included": 1
     },
     "Craigslist Denver": {
       "status": "reached",
-      "detail": "4 directory listings discovered; 0 in-window estate listings before radius filtering",
-      "candidates": 0,
-      "included": 0
+      "detail": "6 directory listings discovered; 1 in-window estate listings before radius filtering",
+      "candidates": 1,
+      "included": 1
     },
     "GSALR.com": {
       "status": "partial",
@@ -38,9 +38,9 @@
     }
   },
   "counts": {
-    "candidates": 2,
-    "listings": 2,
-    "sales": 2,
+    "candidates": 4,
+    "listings": 4,
+    "sales": 4,
     "duplicates": 0,
     "outsideRadius": 0,
     "unlocatedListings": 0
@@ -48,6 +48,63 @@
   "unlocated": [],
   "geocodingNotes": [],
   "sales": [
+    {
+      "id": "4252b7b2d81da184",
+      "title": "Vintage Art & Artifacts & Art Books Estate Sale",
+      "company": null,
+      "streetAddress": "3211 Walnut Street near 32nd Street",
+      "city": "Boulder",
+      "state": "CO",
+      "zip": null,
+      "addressHidden": false,
+      "sessions": [
+        {
+          "date": "2026-12-26",
+          "start": "1;00 PM",
+          "end": null
+        }
+      ],
+      "sources": [
+        {
+          "name": "Craigslist Denver",
+          "url": "https://www.craigslist.org/view/d/boulder-vintage-art-artifacts-art-books/j6SjKx3E4ig27vGPbA2c4N"
+        }
+      ],
+      "categories": [
+        "books",
+        "art"
+      ],
+      "photoCount": 12,
+      "photoUrls": [
+        "https://images.craigslist.org/00Z0Z_dOXDuI30vAT_0j10f4_600x450.jpg",
+        "https://images.craigslist.org/00o0o_faObGcfbjRD_0jI0d9_600x450.jpg",
+        "https://images.craigslist.org/00q0q_jyd1NJOHQQ7_0jI0fC_600x450.jpg",
+        "https://images.craigslist.org/00E0E_cMCBRQK9Zr2_0ak07K_600x450.jpg",
+        "https://images.craigslist.org/00b0b_2c9QV3d3tMp_0jm0jm_600x450.jpg",
+        "https://images.craigslist.org/01616_119WvR28eZW_0jI0dn_600x450.jpg",
+        "https://images.craigslist.org/00808_alZXll3Dt7K_0mc0t2_600x450.jpg",
+        "https://images.craigslist.org/01010_hTRtR8MBX2k_0vC0t2_600x450.jpg",
+        "https://images.craigslist.org/00l0l_ctwbvZFHkML_0lM0t2_600x450.jpg",
+        "https://images.craigslist.org/00E0E_2ACCCYMEV2F_0lM0t2_600x450.jpg",
+        "https://images.craigslist.org/01616_lL5bXV8AkL_0jI0eN_600x450.jpg",
+        "https://images.craigslist.org/00F0F_8aAqFo9BLxj_0jI0jG_600x450.jpg"
+      ],
+      "digRating": "Worth a Look",
+      "ratingReasons": [
+        "12 photos",
+        "jewelry, collectibles and books in the listing"
+      ],
+      "photoKeywords": [
+        "jewelry",
+        "collectibles",
+        "books",
+        "art"
+      ],
+      "contentsLine": "Jewelry, collectibles, books and art.",
+      "lat": 40.0149856,
+      "lng": -105.270545,
+      "approximate": true
+    },
     {
       "id": "627e0af3eb313083",
       "title": "Littleton Historical Prints and Ephemera, Art, SW Decor and More Blue Moon Estate Sale",
@@ -181,6 +238,77 @@
       ],
       "contentsLine": "A black china cabinet holds white plates, bowls and cups behind rows of upholstered dining chairs.",
       "photoRead": true
+    },
+    {
+      "id": "ce8f8f2c135fb178",
+      "title": "Huge Estate sale",
+      "company": "Mountain Estate Sales",
+      "streetAddress": "180 Grape St",
+      "city": "Denver",
+      "state": "CO",
+      "zip": "80220",
+      "addressHidden": false,
+      "sessions": [
+        {
+          "date": "2027-01-08",
+          "start": "09:00",
+          "end": "14:00"
+        },
+        {
+          "date": "2027-01-09",
+          "start": "09:00",
+          "end": "14:00"
+        },
+        {
+          "date": "2027-01-10",
+          "start": "09:00",
+          "end": "14:00"
+        }
+      ],
+      "sources": [
+        {
+          "name": "EstateSales.org",
+          "url": "https://estatesales.org/estate-sales/co/denver/80220/huge-estate-sale-2479283"
+        }
+      ],
+      "categories": [],
+      "contactUrl": "https://estatesales.org/estate-sale-companies/colorado-estate-sale-liquidators-24393",
+      "photoCount": 20,
+      "photoUrls": [
+        "https://eso-cdn.tlcdn.workers.dev/s-2479283-ju1is7n4f10srnch.jpg",
+        "https://eso-cdn.tlcdn.workers.dev/s-2479283-0t9p8yk8rj021ga0.jpg",
+        "https://eso-cdn.tlcdn.workers.dev/s-2479283-l7got84a0tfug8sx.jpg",
+        "https://eso-cdn.tlcdn.workers.dev/s-2479283-92dvisquil04zcsw.jpg",
+        "https://eso-cdn.tlcdn.workers.dev/s-2479283-4gnqbobjo05burdt.jpg",
+        "https://eso-cdn.tlcdn.workers.dev/s-2479283-oqtpnh6iv6384j9z.jpg",
+        "https://eso-cdn.tlcdn.workers.dev/s-2479283-4i2izwu091xhpv0j.jpg",
+        "https://eso-cdn.tlcdn.workers.dev/s-2479283-qnzxxgrytwxy1mex.jpg",
+        "https://eso-cdn.tlcdn.workers.dev/s-2479283-c5628ebimnqyzyhm.jpg",
+        "https://eso-cdn.tlcdn.workers.dev/s-2479283-x2j7btrxq5jjyf98.jpg",
+        "https://eso-cdn.tlcdn.workers.dev/s-2479283-bakr211oi062n4s6.jpg",
+        "https://eso-cdn.tlcdn.workers.dev/s-2479283-dzn6676nqwr3mi8c.jpg"
+      ],
+      "digRating": "Worth a Look",
+      "ratingReasons": [
+        "20 photos",
+        "vinyl & records, jewelry and collectibles in the listing",
+        "runs 3 days"
+      ],
+      "photoKeywords": [
+        "vinyl & records",
+        "jewelry",
+        "collectibles",
+        "kitchen",
+        "art",
+        "electronics",
+        "toys & games",
+        "antiques",
+        "watches"
+      ],
+      "contentsLine": "Vinyl & records, jewelry, collectibles, kitchen and art.",
+      "lat": 39.7329745,
+      "lng": -104.9100739,
+      "approximate": true
     }
   ]
 }
