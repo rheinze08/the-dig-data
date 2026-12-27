@@ -1,9 +1,9 @@
 {
-  "asOf": "2026-12-26",
-  "collectedAt": "2026-12-26T14:34:35.371Z",
+  "asOf": "2026-12-27",
+  "collectedAt": "2026-12-27T11:08:02.983Z",
   "window": {
-    "start": "2026-12-26",
-    "end": "2027-01-08",
+    "start": "2026-12-27",
+    "end": "2027-01-09",
     "timeZone": "America/New_York"
   },
   "area": {
@@ -13,21 +13,21 @@
   },
   "coverage": {
     "EstateSales.net": {
-      "status": "reached",
-      "detail": "Read the public sale sitemap. Checked 64/64 local candidate details.",
-      "candidates": 19,
-      "included": 14
+      "status": "partial",
+      "detail": "Read the public sale sitemap. Checked 63/65 local candidate details. https://www.estatesales.net/GA/McDonough/30252/86899 — Sale detail is missing | https://www.estatesales.net/GA/Dallas/30157/86965 — Sale detail is missing",
+      "candidates": 21,
+      "included": 15
     },
     "EstateSales.org": {
       "status": "reached",
-      "detail": "Read 17 Atlanta directory cards over 1 pages. Checked 7/7 in-person local candidate details.",
-      "candidates": 3,
+      "detail": "Read 18 Atlanta directory cards over 1 pages. Checked 8/8 in-person local candidate details.",
+      "candidates": 4,
       "included": 3
     },
     "Craigslist Atlanta": {
       "status": "reached",
-      "detail": "3 directory listings discovered; 0 in-window estate listings before radius filtering",
-      "candidates": 0,
+      "detail": "5 directory listings discovered; 1 in-window estate listings before radius filtering",
+      "candidates": 1,
       "included": 0
     },
     "GSALR.com": {
@@ -38,11 +38,11 @@
     }
   },
   "counts": {
-    "candidates": 22,
-    "listings": 17,
-    "sales": 15,
+    "candidates": 26,
+    "listings": 18,
+    "sales": 16,
     "duplicates": 2,
-    "outsideRadius": 5,
+    "outsideRadius": 7,
     "unlocatedListings": 0
   },
   "unlocated": [],
@@ -86,7 +86,7 @@
         }
       ],
       "categories": [],
-      "photoCount": 46,
+      "photoCount": 52,
       "photoUrls": [
         "https://picturescdn.estatesales.net/5197728/1-1/daa2d272-5cf9-4e49-9a01-fba475749f35.jpg",
         "https://picturescdn.estatesales.net/5197728/1-1/be6d713c-4068-44b2-8f03-31764c3b86ec.jpg",
@@ -103,7 +103,7 @@
       ],
       "digRating": "Worth a Look",
       "ratingReasons": [
-        "46 photos",
+        "52 photos",
         "tools, furniture and kitchen in the listing",
         "runs 4 days"
       ],
@@ -142,6 +142,11 @@
           "date": "2026-12-27",
           "start": "10:00",
           "end": "17:00"
+        },
+        {
+          "date": "2026-12-28",
+          "start": "10:30",
+          "end": "17:00"
         }
       ],
       "sources": [
@@ -173,7 +178,8 @@
       "digRating": "Worth a Look",
       "ratingReasons": [
         "12 photos",
-        "furniture and electronics in the listing"
+        "furniture and electronics in the listing",
+        "runs 3 days"
       ],
       "lat": 33.9441071,
       "lng": -84.321633,
@@ -187,6 +193,73 @@
         "wall mirror"
       ],
       "contentsLine": "Dining chairs with cream seats surround a pedestal table beside a six-drawer sideboard.",
+      "photoRead": true
+    },
+    {
+      "id": "1ee0339953df788d",
+      "title": "HUGE MARKDOWNS! Dining Sets, Bedroom Sets, Marble furniture, Decor and more!",
+      "company": "Dunwoody Estate Treasures",
+      "streetAddress": null,
+      "city": "Atlanta",
+      "state": "GA",
+      "zip": "30338",
+      "addressHidden": true,
+      "sessions": [
+        {
+          "date": "2026-12-26",
+          "start": "10:30",
+          "end": "17:00"
+        },
+        {
+          "date": "2026-12-27",
+          "start": "10:00",
+          "end": "17:00"
+        }
+      ],
+      "sources": [
+        {
+          "name": "EstateSales.net",
+          "url": "https://www.estatesales.net/GA/Atlanta/30338/5170545"
+        }
+      ],
+      "categories": [
+        "furniture"
+      ],
+      "contactPhone": "7706095146",
+      "contactUrl": "Https://www.dunwoodyestatetreasures.com ",
+      "photoCount": 162,
+      "photoUrls": [
+        "https://picturescdn.estatesales.net/5170545/1-1/1a04d48c-583d-4483-8ee1-43de11d3fe7d.jpg",
+        "https://picturescdn.estatesales.net/5170545/1-1/02134c0f-87bc-4e0e-b741-be63f73d11cc.jpg",
+        "https://picturescdn.estatesales.net/5170545/1-1/b9ac6269-8733-467b-8fd4-628e11c6d00c.jpg",
+        "https://picturescdn.estatesales.net/5170545/1-1/9430b192-06b1-4d5c-a9a7-ab5edfea7427.jpg",
+        "https://picturescdn.estatesales.net/5170545/1-1/4cb2f701-503d-4ee2-9c56-aa8d6e4d515f.jpg",
+        "https://picturescdn.estatesales.net/5170545/1-1/5a241649-a829-4820-adc6-8e92afdf7e15.jpg",
+        "https://picturescdn.estatesales.net/5170545/1-1/0a3940c3-48cc-47e3-9ac8-6e4ba56801c2.jpg",
+        "https://picturescdn.estatesales.net/5170545/1-1/9aa81385-160c-4381-a99a-0756141cfb52.jpg",
+        "https://picturescdn.estatesales.net/5170545/1-1/9f667380-af11-4c69-8ea2-ca2100b8f76d.jpg",
+        "https://picturescdn.estatesales.net/5170545/1-1/bb6825f1-c813-4b5c-a8b9-245fd10828d8.jpg",
+        "https://picturescdn.estatesales.net/5170545/1-1/a6e7a534-b65b-4311-94ba-4a166c025328.jpg",
+        "https://picturescdn.estatesales.net/5170545/1-1/3818c3e4-5056-478c-b169-397025ebea20.jpg"
+      ],
+      "digRating": "Worth a Look",
+      "ratingReasons": [
+        "162 photos",
+        "furniture, collectibles and kitchen in the listing"
+      ],
+      "lat": 33.9441071,
+      "lng": -84.321633,
+      "approximate": true,
+      "photoKeywords": [
+        "grand piano",
+        "piano bench",
+        "sideboard",
+        "console table",
+        "dresser with mirror",
+        "floral table lamp",
+        "plant stand"
+      ],
+      "contentsLine": "A black grand piano and bench, a sideboard with turned legs, a mirrored dresser and a lamp with a rose-patterned shade.",
       "photoRead": true
     },
     {
@@ -267,141 +340,6 @@
       "photoRead": true
     },
     {
-      "id": "3325dc5263223c9e",
-      "title": "MARVELOUS MONDAY DECATUR SALE ( MORE PICS POSTED SAT PM)",
-      "company": "Blue Dot Estate Sales",
-      "streetAddress": null,
-      "city": "Decatur",
-      "state": "GA",
-      "zip": "30032",
-      "addressHidden": true,
-      "sessions": [
-        {
-          "date": "2026-12-28",
-          "start": "09:00",
-          "end": "13:00"
-        }
-      ],
-      "sources": [
-        {
-          "name": "EstateSales.net",
-          "url": "https://www.estatesales.net/GA/Decatur/30032/5196027"
-        }
-      ],
-      "categories": [],
-      "contactPhone": "(470) 610-3159",
-      "contactUrl": "https://www.estatesales.net/companies/GA/Atlanta/30342/154301",
-      "photoCount": 50,
-      "photoUrls": [
-        "https://picturescdn.estatesales.net/5196027/1-1/a98cd3fb-917e-403e-957b-6c6570ced323.jpg",
-        "https://picturescdn.estatesales.net/5196027/1-1/bce24a76-6bf3-4092-9e02-2245ab88c059.jpg",
-        "https://picturescdn.estatesales.net/5196027/1-1/261ba690-e4c7-4c39-b442-953996e222e8.jpg",
-        "https://picturescdn.estatesales.net/5196027/1-1/0d89e4c1-1f49-4659-bbff-862932a69b44.jpg",
-        "https://picturescdn.estatesales.net/5196027/1-1/71364aab-0620-40fb-b75c-f497c5a54a8d.jpg",
-        "https://picturescdn.estatesales.net/5196027/1-1/45f1fbe7-7f3a-4d2c-a6bb-6c7238b0185e.jpg",
-        "https://picturescdn.estatesales.net/5196027/1-1/c1816337-38f7-4e5b-b1ad-2022eb7faca9.jpg",
-        "https://picturescdn.estatesales.net/5196027/1-1/b366ea53-b0fc-41e8-ad07-cd59054dd133.jpg",
-        "https://picturescdn.estatesales.net/5196027/1-1/320954d9-5b18-4356-bde6-faeb2b9e3d1a.jpg",
-        "https://picturescdn.estatesales.net/5196027/1-1/8510c9f6-4cda-48ff-a0bf-421c7b8ccd4f.jpg",
-        "https://picturescdn.estatesales.net/5196027/1-1/fca251f6-2fa0-4149-baca-7c001360e5d8.jpg",
-        "https://picturescdn.estatesales.net/5196027/1-1/e40479f8-815d-4ea4-90a9-57cba81aa9bd.jpg"
-      ],
-      "digRating": "Worth a Look",
-      "ratingReasons": [
-        "50 photos",
-        "furniture, jewelry and clothing in the listing"
-      ],
-      "lat": 33.7429123,
-      "lng": -84.256777,
-      "approximate": true,
-      "photoKeywords": [
-        "Levi's 501 jeans",
-        "hanging ornaments",
-        "Playboy magazines",
-        "Hustler magazine"
-      ],
-      "contentsLine": "Levi's 501 jeans in several washes, four hanging ornaments and issues of Playboy and Hustler.",
-      "photoRead": true
-    },
-    {
-      "id": "1ee0339953df788d",
-      "title": "HUGE MARKDOWNS! Dining Sets, Bedroom Sets, Marble furniture, Decor and more!",
-      "company": "Dunwoody Estate Treasures",
-      "streetAddress": null,
-      "city": "Atlanta",
-      "state": "GA",
-      "zip": "30338",
-      "addressHidden": true,
-      "sessions": [
-        {
-          "date": "2026-12-28",
-          "start": "10:30",
-          "end": "17:00"
-        },
-        {
-          "date": "2026-12-29",
-          "start": "12:30",
-          "end": null
-        },
-        {
-          "date": "2026-12-30",
-          "start": "15:00",
-          "end": null
-        },
-        {
-          "date": "2026-12-31",
-          "start": "10:00",
-          "end": "18:00"
-        }
-      ],
-      "sources": [
-        {
-          "name": "EstateSales.net",
-          "url": "https://www.estatesales.net/GA/Atlanta/30338/5170545"
-        }
-      ],
-      "categories": [
-        "furniture"
-      ],
-      "contactPhone": "7706095146",
-      "contactUrl": "Https://www.dunwoodyestatetreasures.com ",
-      "photoCount": 162,
-      "photoUrls": [
-        "https://picturescdn.estatesales.net/5170545/1-1/02134c0f-87bc-4e0e-b741-be63f73d11cc.jpg",
-        "https://picturescdn.estatesales.net/5170545/1-1/b9ac6269-8733-467b-8fd4-628e11c6d00c.jpg",
-        "https://picturescdn.estatesales.net/5170545/1-1/9430b192-06b1-4d5c-a9a7-ab5edfea7427.jpg",
-        "https://picturescdn.estatesales.net/5170545/1-1/4cb2f701-503d-4ee2-9c56-aa8d6e4d515f.jpg",
-        "https://picturescdn.estatesales.net/5170545/1-1/5a241649-a829-4820-adc6-8e92afdf7e15.jpg",
-        "https://picturescdn.estatesales.net/5170545/1-1/0a3940c3-48cc-47e3-9ac8-6e4ba56801c2.jpg",
-        "https://picturescdn.estatesales.net/5170545/1-1/9aa81385-160c-4381-a99a-0756141cfb52.jpg",
-        "https://picturescdn.estatesales.net/5170545/1-1/9f667380-af11-4c69-8ea2-ca2100b8f76d.jpg",
-        "https://picturescdn.estatesales.net/5170545/1-1/bb6825f1-c813-4b5c-a8b9-245fd10828d8.jpg",
-        "https://picturescdn.estatesales.net/5170545/1-1/a6e7a534-b65b-4311-94ba-4a166c025328.jpg",
-        "https://picturescdn.estatesales.net/5170545/1-1/3818c3e4-5056-478c-b169-397025ebea20.jpg",
-        "https://picturescdn.estatesales.net/5170545/1-1/d0ab2fc1-96c1-488c-b6b6-b1deea5ab0db.jpg"
-      ],
-      "digRating": "Deep Dig",
-      "ratingReasons": [
-        "162 photos",
-        "furniture, collectibles and kitchen in the listing",
-        "runs 4 days"
-      ],
-      "lat": 33.9441071,
-      "lng": -84.321633,
-      "approximate": true,
-      "photoKeywords": [
-        "grand piano",
-        "piano bench",
-        "sideboard",
-        "console table",
-        "dresser with mirror",
-        "floral table lamp",
-        "plant stand"
-      ],
-      "contentsLine": "A black grand piano and bench, a sideboard with turned legs, a mirrored dresser and a lamp with a rose-patterned shade.",
-      "photoRead": true
-    },
-    {
       "id": "eb35dbdb476e51da",
       "title": "Just Marked Down: Tons of Furniture, Bikes, Signed Swatch Collections and More!",
       "company": "Dunwoody Estate Treasures",
@@ -411,6 +349,11 @@
       "zip": "30092",
       "addressHidden": true,
       "sessions": [
+        {
+          "date": "2026-12-27",
+          "start": "12:00",
+          "end": "17:00"
+        },
         {
           "date": "2026-12-28",
           "start": "10:30",
@@ -438,10 +381,10 @@
         "https://picturescdn.estatesales.net/5150499/1-1/a55f0a3f-6e0a-4fff-85c3-189c090ff7cb.jpg",
         "https://picturescdn.estatesales.net/5150499/1-1/08ba151b-3692-4848-8086-4150c3a58c53.jpg",
         "https://picturescdn.estatesales.net/5150499/1-1/fdf370a7-76ac-496a-8d52-0925f60a2bd6.jpg",
-        "https://picturescdn.estatesales.net/5150499/1-1/1f28dbad-42c5-487f-88f2-386b2fbd814e.jpg",
         "https://picturescdn.estatesales.net/5150499/1-1/c1e799a3-376d-497c-a784-9a428a842d6c.jpg",
         "https://picturescdn.estatesales.net/5150499/1-1/f5a3bf00-3cab-489d-83ec-7b78203a8fa9.jpg",
-        "https://picturescdn.estatesales.net/5150499/1-1/ae2bdbcc-6e45-4094-b34a-7166a16d9d9f.jpg"
+        "https://picturescdn.estatesales.net/5150499/1-1/ae2bdbcc-6e45-4094-b34a-7166a16d9d9f.jpg",
+        "https://picturescdn.estatesales.net/5150499/1-1/f6a4349c-1c6b-41e4-95d7-b7463ddf5856.jpg"
       ],
       "digRating": "Worth a Look",
       "ratingReasons": [
@@ -634,7 +577,7 @@
       ],
       "contactPhone": "(678) 878-4570",
       "contactUrl": "https://maplestreetestates.com",
-      "photoCount": 398,
+      "photoCount": 443,
       "photoUrls": [
         "https://picturescdn.estatesales.net/5176749/1-1/55d4e346-585b-4699-bfc0-fa9c94f37c8d.jpg",
         "https://picturescdn.estatesales.net/5176749/1-1/c5aee4ad-28a8-47cf-901f-a8160e000fd6.jpg",
@@ -651,7 +594,7 @@
       ],
       "digRating": "Deep Dig",
       "ratingReasons": [
-        "398 photos",
+        "443 photos",
         "furniture, collectibles and kitchen in the listing",
         "runs 3 days"
       ],
@@ -1092,6 +1035,96 @@
       ],
       "contentsLine": "A beige sectional wraps around a square coffee table with a large crab figure on top.",
       "photoRead": true
+    },
+    {
+      "id": "7d502831fb925970",
+      "title": "$3.2mm Certified Estate Sale in ACC",
+      "company": "Certified Estate Sales",
+      "streetAddress": null,
+      "city": "Marietta",
+      "state": "GA",
+      "zip": "30067",
+      "addressHidden": true,
+      "sessions": [
+        {
+          "date": "2027-01-09",
+          "start": "10:00",
+          "end": "16:00"
+        },
+        {
+          "date": "2027-01-10",
+          "start": "10:00",
+          "end": "16:00"
+        }
+      ],
+      "sources": [
+        {
+          "name": "EstateSales.net",
+          "url": "https://www.estatesales.net/GA/Marietta/30067/5196435"
+        }
+      ],
+      "categories": [],
+      "contactUrl": "http://www.certifiedestatesales.com",
+      "photoCount": 1,
+      "photoUrls": [
+        "https://picturescdn.estatesales.net/5196435/1-1/4a5afcfc-50b7-44b7-9b95-5d6726e0011e.jpg"
+      ],
+      "digRating": "Slim Pickings",
+      "ratingReasons": [
+        "only 1 photo",
+        "few details in the listing"
+      ],
+      "photoKeywords": [],
+      "lat": 33.9283727,
+      "lng": -84.4701928,
+      "approximate": true
+    },
+    {
+      "id": "68f93ba857d8ce01",
+      "title": "Moving & Combining Households Sale!",
+      "company": "Golden Leira Designs LLC",
+      "streetAddress": null,
+      "city": "Marietta",
+      "state": "GA",
+      "zip": "30008",
+      "addressHidden": true,
+      "sessions": [
+        {
+          "date": "2027-01-09",
+          "start": "10:00",
+          "end": "16:30"
+        },
+        {
+          "date": "2027-01-10",
+          "start": "10:00",
+          "end": "16:30"
+        }
+      ],
+      "sources": [
+        {
+          "name": "EstateSales.net",
+          "url": "https://www.estatesales.net/GA/Marietta/30008/5187735"
+        }
+      ],
+      "categories": [],
+      "contactPhone": "4044293395",
+      "contactUrl": "https://liveatlantaga.com/golden-leira-designs-moving-downsizing-estate-sales/",
+      "photoCount": 0,
+      "digRating": "Worth a Look",
+      "ratingReasons": [
+        "furniture, collectibles and kitchen in the listing"
+      ],
+      "photoKeywords": [
+        "furniture",
+        "collectibles",
+        "kitchen",
+        "clothing",
+        "art"
+      ],
+      "contentsLine": "Furniture, collectibles, kitchen, clothing and art.",
+      "lat": 33.8953837,
+      "lng": -84.5860111,
+      "approximate": true
     }
   ]
 }

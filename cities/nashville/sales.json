@@ -1,9 +1,9 @@
 {
-  "asOf": "2026-12-26",
-  "collectedAt": "2026-12-26T14:35:12.459Z",
+  "asOf": "2026-12-27",
+  "collectedAt": "2026-12-27T11:08:39.402Z",
   "window": {
-    "start": "2026-12-26",
-    "end": "2027-01-08",
+    "start": "2026-12-27",
+    "end": "2027-01-09",
     "timeZone": "America/Chicago"
   },
   "area": {
@@ -14,19 +14,19 @@
   "coverage": {
     "EstateSales.net": {
       "status": "reached",
-      "detail": "Read the public sale sitemap. Checked 21/21 local candidate details.",
-      "candidates": 8,
-      "included": 6
+      "detail": "Read the public sale sitemap. Checked 20/20 local candidate details.",
+      "candidates": 12,
+      "included": 10
     },
     "EstateSales.org": {
       "status": "reached",
       "detail": "Read 7 Nashville directory cards over 1 pages. Checked 6/6 in-person local candidate details.",
-      "candidates": 4,
-      "included": 4
+      "candidates": 6,
+      "included": 6
     },
     "Craigslist Nashville": {
       "status": "reached",
-      "detail": "2 directory listings discovered; 0 in-window estate listings before radius filtering",
+      "detail": "1 directory listings discovered; 0 in-window estate listings before radius filtering",
       "candidates": 0,
       "included": 0
     },
@@ -38,10 +38,10 @@
     }
   },
   "counts": {
-    "candidates": 12,
-    "listings": 10,
-    "sales": 6,
-    "duplicates": 4,
+    "candidates": 18,
+    "listings": 16,
+    "sales": 10,
+    "duplicates": 6,
     "outsideRadius": 2,
     "unlocatedListings": 0
   },
@@ -50,7 +50,7 @@
   "sales": [
     {
       "id": "227831f44e1bff43",
-      "title": "Berry Hill Estate Sale - Phase 2",
+      "title": "30% off Sunday!! Added additional sale day Monday! Berry Hill Estate Sale - Phase 2",
       "company": "Estate Greats",
       "streetAddress": "644 W Iris Drive",
       "city": "Nashville",
@@ -65,6 +65,11 @@
         },
         {
           "date": "2026-12-27",
+          "start": "09:00",
+          "end": "15:00"
+        },
+        {
+          "date": "2026-12-28",
           "start": "09:00",
           "end": "15:00"
         }
@@ -100,7 +105,8 @@
       "digRating": "Deep Dig",
       "ratingReasons": [
         "631 photos",
-        "furniture, collectibles and kitchen in the listing"
+        "furniture, collectibles and kitchen in the listing",
+        "runs 3 days"
       ],
       "lat": 36.114527,
       "lng": -86.768837,
@@ -454,6 +460,241 @@
       ],
       "contentsLine": "Striped chairs flank a dark dining table. Two lamps stand on a sideboard beneath an arched mirror.",
       "photoRead": true
+    },
+    {
+      "id": "1a66acd47d90ed29",
+      "title": "AMAZING MT. JULIET ESTATE SALE!!!",
+      "company": "Estate Sales By Sheila",
+      "streetAddress": null,
+      "city": "Mount Juliet",
+      "state": "TN",
+      "zip": "37122",
+      "addressHidden": true,
+      "sessions": [
+        {
+          "date": "2027-01-09",
+          "start": "08:00",
+          "end": "17:00"
+        },
+        {
+          "date": "2027-01-10",
+          "start": "08:00",
+          "end": "17:00"
+        }
+      ],
+      "sources": [
+        {
+          "name": "EstateSales.net",
+          "url": "https://www.estatesales.net/TN/Mount-Juliet/37122/5184399"
+        }
+      ],
+      "categories": [],
+      "contactPhone": "(615) 202-8401",
+      "contactUrl": "https://estatesalesbysheila.com/",
+      "photoCount": 0,
+      "digRating": "Worth a Look",
+      "ratingReasons": [
+        "furniture, kitchen and clothing in the listing"
+      ],
+      "photoKeywords": [
+        "furniture",
+        "kitchen",
+        "clothing",
+        "books",
+        "china",
+        "crystal",
+        "lamps",
+        "christmas decor"
+      ],
+      "contentsLine": "Furniture, kitchen, clothing, books and china.",
+      "lat": 36.1843077,
+      "lng": -86.4967726,
+      "approximate": true
+    },
+    {
+      "id": "d87899fb8a64f644",
+      "title": "BEAUTIFUL BRENTWOOD ESTATE SALE!!!",
+      "company": "Estate Sales By Sheila",
+      "streetAddress": null,
+      "city": "Brentwood",
+      "state": "TN",
+      "zip": "37027",
+      "addressHidden": true,
+      "sessions": [
+        {
+          "date": "2027-01-09",
+          "start": "08:00",
+          "end": "17:00"
+        },
+        {
+          "date": "2027-01-10",
+          "start": "08:00",
+          "end": "17:00"
+        }
+      ],
+      "sources": [
+        {
+          "name": "EstateSales.net",
+          "url": "https://www.estatesales.net/TN/Brentwood/37027/5184357"
+        }
+      ],
+      "categories": [],
+      "contactPhone": "(615) 202-8401",
+      "contactUrl": "https://estatesalesbysheila.com/",
+      "photoCount": 0,
+      "digRating": "Worth a Look",
+      "ratingReasons": [
+        "tools, furniture and kitchen in the listing"
+      ],
+      "photoKeywords": [
+        "tools",
+        "furniture",
+        "kitchen",
+        "china",
+        "crystal",
+        "rugs",
+        "christmas decor",
+        "patio furniture"
+      ],
+      "contentsLine": "Tools, furniture, kitchen, china and crystal.",
+      "lat": 35.997952,
+      "lng": -86.7739498,
+      "approximate": true
+    },
+    {
+      "id": "d11e74dd9ec31556",
+      "title": "GREAT MIDCENTURY ESTATE SALE!",
+      "company": "Estate Sales By Sheila",
+      "streetAddress": null,
+      "city": "Nashville",
+      "state": "TN",
+      "zip": "37221",
+      "addressHidden": true,
+      "sessions": [
+        {
+          "date": "2027-01-09",
+          "start": "08:00",
+          "end": "17:00"
+        },
+        {
+          "date": "2027-01-10",
+          "start": "08:00",
+          "end": "17:00"
+        }
+      ],
+      "sources": [
+        {
+          "name": "EstateSales.org",
+          "url": "https://estatesales.org/estate-sales/tn/nashville/37221/great-midcentury-estate-sale-2477172"
+        },
+        {
+          "name": "EstateSales.net",
+          "url": "https://www.estatesales.net/TN/Nashville/37221/5184381"
+        }
+      ],
+      "categories": [],
+      "contactPhone": "(615) 202-8401",
+      "contactUrl": "https://estatesalesbysheila.com/",
+      "photoCount": 1,
+      "photoUrls": [
+        "https://picturescdn.estatesales.net/5184381/1-1/fe62018a-67aa-447f-b3c7-c82832280f3c.jpg",
+        "https://eso-cdn.tlcdn.workers.dev/s-2477172-vbej6gf32ye5a6e4.webp"
+      ],
+      "digRating": "Worth a Look",
+      "ratingReasons": [
+        "tools, furniture and kitchen in the listing"
+      ],
+      "photoKeywords": [
+        "tools",
+        "furniture",
+        "kitchen",
+        "books",
+        "china",
+        "crystal",
+        "rugs",
+        "lamps",
+        "christmas decor"
+      ],
+      "contentsLine": "Tools, furniture, kitchen, books and china.",
+      "lat": 36.0663164,
+      "lng": -86.9456557,
+      "approximate": true,
+      "aliases": [
+        "95a35b69df78a28e"
+      ]
+    },
+    {
+      "id": "7f01fd3271c2fea1",
+      "title": "WONDERFUL WESTHAVEN ESTATE SALE!!!",
+      "company": "Estate Sales By Sheila",
+      "streetAddress": null,
+      "city": "Franklin",
+      "state": "TN",
+      "zip": "37064",
+      "addressHidden": true,
+      "sessions": [
+        {
+          "date": "2027-01-09",
+          "start": "08:00",
+          "end": "17:00"
+        },
+        {
+          "date": "2027-01-10",
+          "start": "08:00",
+          "end": "17:00"
+        }
+      ],
+      "sources": [
+        {
+          "name": "EstateSales.org",
+          "url": "https://estatesales.org/estate-sales/tn/franklin/37064/wonderful-westhaven-estate-sale-2477165"
+        },
+        {
+          "name": "EstateSales.net",
+          "url": "https://www.estatesales.net/TN/Franklin/37064/5077470"
+        }
+      ],
+      "categories": [],
+      "contactPhone": "(615) 202-8401",
+      "contactUrl": "https://estatesalesbysheila.com/",
+      "photoCount": 14,
+      "photoUrls": [
+        "https://picturescdn.estatesales.net/5077470/1-1/fdc37888-414d-40a2-a8e4-d977d7821784.jpg",
+        "https://picturescdn.estatesales.net/5077470/1-1/867b613d-119a-4d73-8b00-c115bf2f9209.jpg",
+        "https://picturescdn.estatesales.net/5077470/1-1/ac7c2e8f-6b70-4dd8-aefd-f3de8725336a.jpg",
+        "https://picturescdn.estatesales.net/5077470/1-1/9fca4fc7-3384-4f82-a371-a2a3dda8d63f.jpg",
+        "https://picturescdn.estatesales.net/5077470/1-1/d9a12224-e81a-492f-a222-c58c2c81963b.jpg",
+        "https://picturescdn.estatesales.net/5077470/1-1/f60aeb84-5a98-45e7-82eb-83c55005091f.jpg",
+        "https://picturescdn.estatesales.net/5077470/1-1/1b44db37-31bf-43a5-bcd3-3e3cf397c5e6.jpg",
+        "https://picturescdn.estatesales.net/5077470/1-1/fb642073-fbc9-4481-91fc-685a5053824b.jpg",
+        "https://picturescdn.estatesales.net/5077470/1-1/10ebdbc3-9e65-4feb-bb52-e5f226001e71.jpg",
+        "https://picturescdn.estatesales.net/5077470/1-1/f031a3bb-f9a4-4841-bd5f-b0837d45b1ae.jpg",
+        "https://picturescdn.estatesales.net/5077470/1-1/620a7e34-d9ea-430e-a3e8-7817eab4d6cc.jpg",
+        "https://picturescdn.estatesales.net/5077470/1-1/1862332c-fe25-4f82-82cc-96befc8917c7.jpg"
+      ],
+      "digRating": "Worth a Look",
+      "ratingReasons": [
+        "14 photos",
+        "tools, furniture and kitchen in the listing"
+      ],
+      "photoKeywords": [
+        "tools",
+        "furniture",
+        "kitchen",
+        "clothing",
+        "china",
+        "crystal",
+        "lamps",
+        "mirrors",
+        "christmas decor"
+      ],
+      "contentsLine": "Tools, furniture, kitchen, clothing and china.",
+      "lat": 35.9062737,
+      "lng": -86.8682941,
+      "approximate": true,
+      "aliases": [
+        "019790d64eed79c8"
+      ]
     }
   ]
 }

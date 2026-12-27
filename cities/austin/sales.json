@@ -1,9 +1,9 @@
 {
-  "asOf": "2026-12-26",
-  "collectedAt": "2026-12-26T14:32:14.708Z",
+  "asOf": "2026-12-27",
+  "collectedAt": "2026-12-27T11:05:37.774Z",
   "window": {
-    "start": "2026-12-26",
-    "end": "2027-01-08",
+    "start": "2026-12-27",
+    "end": "2027-01-09",
     "timeZone": "America/Chicago"
   },
   "area": {
@@ -14,9 +14,9 @@
   "coverage": {
     "EstateSales.net": {
       "status": "reached",
-      "detail": "Read the public sale sitemap. Checked 25/25 local candidate details.",
-      "candidates": 9,
-      "included": 9
+      "detail": "Read the public sale sitemap. Checked 27/27 local candidate details.",
+      "candidates": 10,
+      "included": 10
     },
     "EstateSales.org": {
       "status": "reached",
@@ -26,7 +26,7 @@
     },
     "Craigslist Austin": {
       "status": "reached",
-      "detail": "6 directory listings discovered; 2 in-window estate listings before radius filtering",
+      "detail": "3 directory listings discovered; 2 in-window estate listings before radius filtering",
       "candidates": 2,
       "included": 2
     },
@@ -38,9 +38,9 @@
     }
   },
   "counts": {
-    "candidates": 11,
-    "listings": 11,
-    "sales": 11,
+    "candidates": 12,
+    "listings": 12,
+    "sales": 12,
     "duplicates": 0,
     "outsideRadius": 0,
     "unlocatedListings": 0
@@ -52,11 +52,11 @@
       "id": "d4ce5ed9e3d5987e",
       "title": "Blow Out- The Hills",
       "company": "Bartolini Estate Sales Texas",
-      "streetAddress": null,
+      "streetAddress": "7 Random Cove",
       "city": "Austin",
       "state": "TX",
       "zip": "78738",
-      "addressHidden": true,
+      "addressHidden": false,
       "sessions": [
         {
           "date": "2026-12-27",
@@ -92,9 +92,9 @@
       "ratingReasons": [
         "82 photos"
       ],
-      "lat": 30.3222519,
-      "lng": -97.9716074,
-      "approximate": true,
+      "lat": 30.346836,
+      "lng": -97.981582,
+      "approximate": false,
       "photoKeywords": [
         "dome-top trunk",
         "secretary desk",
@@ -423,6 +423,76 @@
       "approximate": false
     },
     {
+      "id": "6c913e7feb90b149",
+      "title": "Payton Gin area Estate sale",
+      "company": null,
+      "streetAddress": null,
+      "city": "Austin",
+      "state": "TX",
+      "zip": "78758",
+      "addressHidden": true,
+      "sessions": [
+        {
+          "date": "2027-01-07",
+          "start": "09:30",
+          "end": "15:00"
+        },
+        {
+          "date": "2027-01-08",
+          "start": "10:00",
+          "end": "15:00"
+        },
+        {
+          "date": "2027-01-09",
+          "start": "09:00",
+          "end": "12:00"
+        }
+      ],
+      "sources": [
+        {
+          "name": "EstateSales.net",
+          "url": "https://www.estatesales.net/TX/Austin/78758/5182407"
+        }
+      ],
+      "categories": [],
+      "contactPhone": "5125859583",
+      "photoCount": 74,
+      "photoUrls": [
+        "https://picturescdn.estatesales.net/5182407/1-1/8920173e-4fde-45c7-82fd-b0481ecd0576.jpg",
+        "https://picturescdn.estatesales.net/5182407/1-1/aabe8e1b-8375-4f6e-bddd-c0135517acd3.jpg",
+        "https://picturescdn.estatesales.net/5182407/1-1/b6bd30b8-8432-4ecf-b903-e05776eabd65.jpg",
+        "https://picturescdn.estatesales.net/5182407/1-1/b8d0070d-80c1-4eed-927a-b49ae5b1cda8.jpg",
+        "https://picturescdn.estatesales.net/5182407/1-1/30c44b2d-4087-4ef2-a138-b3c24ed5a4d3.jpg",
+        "https://picturescdn.estatesales.net/5182407/1-1/3789706b-485d-421f-bd2c-02027586d193.jpg",
+        "https://picturescdn.estatesales.net/5182407/1-1/7fb1d76d-9d4b-4819-980a-0c22f739bbf2.jpg",
+        "https://picturescdn.estatesales.net/5182407/1-1/3b39a6eb-1d59-4a32-b6fc-2e847e1799a0.jpg",
+        "https://picturescdn.estatesales.net/5182407/1-1/6a5b4bf8-18fd-4202-9b77-dc98318c9bf7.jpg",
+        "https://picturescdn.estatesales.net/5182407/1-1/b4e8bb0b-ee39-4781-ad63-e418b320adcd.jpg",
+        "https://picturescdn.estatesales.net/5182407/1-1/1ccce378-3a93-48f8-96b7-4ac21d51e442.jpg",
+        "https://picturescdn.estatesales.net/5182407/1-1/a22cc7e7-9970-45d5-8eb0-d59489c9d98a.jpg"
+      ],
+      "digRating": "Worth a Look",
+      "ratingReasons": [
+        "74 photos",
+        "tools, furniture and jewelry in the listing",
+        "runs 3 days"
+      ],
+      "lat": 30.3813323,
+      "lng": -97.7080251,
+      "approximate": true,
+      "photoKeywords": [
+        "wall unit",
+        "drop-front cabinet",
+        "shelving",
+        "vases",
+        "stemware",
+        "clock",
+        "praying hands sculpture"
+      ],
+      "contentsLine": "The wall unit has open shelves, drawers and a drop-front cabinet with stemware inside.",
+      "photoRead": true
+    },
+    {
       "id": "d49da3bef4bcdc66",
       "title": "A Crafter’s Dream & Treasure Hunter’s Paradise in Round Rock",
       "company": "Heirloom Harvesters",
@@ -488,6 +558,11 @@
       "sessions": [
         {
           "date": "2027-01-07",
+          "start": "9:30 (AM/PM unspecified)",
+          "end": null
+        },
+        {
+          "date": "2027-01-08",
           "start": "9:30 (AM/PM unspecified)",
           "end": null
         }
@@ -569,7 +644,7 @@
       "categories": [],
       "contactPhone": "(512) 576-8062",
       "contactUrl": "https://simplyfelicia.com/",
-      "photoCount": 86,
+      "photoCount": 114,
       "photoUrls": [
         "https://picturescdn.estatesales.net/5197029/1-1/8dfbb120-789f-47e8-8f6d-5b2fe854e4ac.jpg",
         "https://picturescdn.estatesales.net/5197029/1-1/b8c4cd41-bc45-44c2-9de6-93e2f59fc10f.jpg",
@@ -586,7 +661,7 @@
       ],
       "digRating": "Worth a Look",
       "ratingReasons": [
-        "86 photos",
+        "114 photos",
         "runs 3 days"
       ],
       "lat": 30.2991346,
@@ -601,70 +676,6 @@
         "floor lamp"
       ],
       "contentsLine": "Blue tufted chairs surround a round dining table. A cream sofa faces a coffee table with a patterned top.",
-      "photoRead": true
-    },
-    {
-      "id": "6c913e7feb90b149",
-      "title": "Payton Gin area Estate sale",
-      "company": null,
-      "streetAddress": null,
-      "city": "Austin",
-      "state": "TX",
-      "zip": "78758",
-      "addressHidden": true,
-      "sessions": [
-        {
-          "date": "2027-01-08",
-          "start": "09:30",
-          "end": "16:00"
-        },
-        {
-          "date": "2027-01-09",
-          "start": "09:00",
-          "end": "15:00"
-        }
-      ],
-      "sources": [
-        {
-          "name": "EstateSales.net",
-          "url": "https://www.estatesales.net/TX/Austin/78758/5182407"
-        }
-      ],
-      "categories": [],
-      "contactPhone": "5125859583",
-      "photoCount": 75,
-      "photoUrls": [
-        "https://picturescdn.estatesales.net/5182407/1-1/8920173e-4fde-45c7-82fd-b0481ecd0576.jpg",
-        "https://picturescdn.estatesales.net/5182407/1-1/aabe8e1b-8375-4f6e-bddd-c0135517acd3.jpg",
-        "https://picturescdn.estatesales.net/5182407/1-1/b6bd30b8-8432-4ecf-b903-e05776eabd65.jpg",
-        "https://picturescdn.estatesales.net/5182407/1-1/b8d0070d-80c1-4eed-927a-b49ae5b1cda8.jpg",
-        "https://picturescdn.estatesales.net/5182407/1-1/30c44b2d-4087-4ef2-a138-b3c24ed5a4d3.jpg",
-        "https://picturescdn.estatesales.net/5182407/1-1/3789706b-485d-421f-bd2c-02027586d193.jpg",
-        "https://picturescdn.estatesales.net/5182407/1-1/7fb1d76d-9d4b-4819-980a-0c22f739bbf2.jpg",
-        "https://picturescdn.estatesales.net/5182407/1-1/3b39a6eb-1d59-4a32-b6fc-2e847e1799a0.jpg",
-        "https://picturescdn.estatesales.net/5182407/1-1/6a5b4bf8-18fd-4202-9b77-dc98318c9bf7.jpg",
-        "https://picturescdn.estatesales.net/5182407/1-1/b4e8bb0b-ee39-4781-ad63-e418b320adcd.jpg",
-        "https://picturescdn.estatesales.net/5182407/1-1/1ccce378-3a93-48f8-96b7-4ac21d51e442.jpg",
-        "https://picturescdn.estatesales.net/5182407/1-1/fee21e1a-7cb1-4411-b81a-b06dfee91e29.jpg"
-      ],
-      "digRating": "Worth a Look",
-      "ratingReasons": [
-        "75 photos",
-        "tools, furniture and jewelry in the listing"
-      ],
-      "lat": 30.3813323,
-      "lng": -97.7080251,
-      "approximate": true,
-      "photoKeywords": [
-        "wall unit",
-        "drop-front cabinet",
-        "shelving",
-        "vases",
-        "stemware",
-        "clock",
-        "praying hands sculpture"
-      ],
-      "contentsLine": "The wall unit has open shelves, drawers and a drop-front cabinet with stemware inside.",
       "photoRead": true
     },
     {
@@ -729,6 +740,60 @@
       "contentsLine": "Tools, furniture, collectibles, vehicles and kitchen.",
       "lat": 30.0760885,
       "lng": -97.7746529,
+      "approximate": true
+    },
+    {
+      "id": "3f21bddeb78ef76e",
+      "title": "OAK HILL SOUTH AUSTIN SALE",
+      "company": "Relic Revival Estate Sales & Services",
+      "streetAddress": null,
+      "city": "Austin",
+      "state": "TX",
+      "zip": "78736",
+      "addressHidden": true,
+      "sessions": [
+        {
+          "date": "2027-01-09",
+          "start": "10:00",
+          "end": "16:00"
+        },
+        {
+          "date": "2027-01-10",
+          "start": "10:00",
+          "end": "15:00"
+        }
+      ],
+      "sources": [
+        {
+          "name": "EstateSales.net",
+          "url": "https://www.estatesales.net/TX/Austin/78736/5196645"
+        }
+      ],
+      "categories": [],
+      "contactPhone": "(830) 734-8403",
+      "contactUrl": "https://www.relicrevivalestatesales.com/",
+      "photoCount": 134,
+      "photoUrls": [
+        "https://picturescdn.estatesales.net/5196645/1-1/2c13b068-b8a3-4328-b27d-9ab7b2022503.jpg",
+        "https://picturescdn.estatesales.net/5196645/1-1/8b732426-3944-4ba3-9a05-63404869e60d.jpg",
+        "https://picturescdn.estatesales.net/5196645/1-1/9d4b5e07-3063-4905-994b-507b0e4491e3.jpg",
+        "https://picturescdn.estatesales.net/5196645/1-1/053141df-fb56-4f6c-994a-7b9b01eb4436.jpg",
+        "https://picturescdn.estatesales.net/5196645/1-1/22791cf0-b998-47fa-ba79-78ed99451b78.jpg",
+        "https://picturescdn.estatesales.net/5196645/1-1/a81ed9b2-15c1-4a7a-a80e-b07ef6165ea7.jpg",
+        "https://picturescdn.estatesales.net/5196645/1-1/01006583-ac4e-492f-b6ad-57cdb7454bb1.jpg",
+        "https://picturescdn.estatesales.net/5196645/1-1/ce6ff327-13d8-4bcb-aa74-4ebade9c0aef.jpg",
+        "https://picturescdn.estatesales.net/5196645/1-1/16f2b294-81a6-4a0f-8302-a467168bc797.jpg",
+        "https://picturescdn.estatesales.net/5196645/1-1/9b7c3dff-7914-4037-b77a-565b342bd783.jpg",
+        "https://picturescdn.estatesales.net/5196645/1-1/530d68e0-ef58-42b0-913c-b5780b0c74d1.jpg",
+        "https://picturescdn.estatesales.net/5196645/1-1/9044ba5a-01ca-4505-a6cb-adc5c9b7affa.jpg"
+      ],
+      "digRating": "Worth a Look",
+      "ratingReasons": [
+        "134 photos"
+      ],
+      "photoKeywords": [],
+      "lat": 30.2424863,
+      "lng": -97.9290251,
       "approximate": true
     }
   ]
