@@ -1,9 +1,9 @@
 {
-  "asOf": "2026-12-27",
-  "collectedAt": "2026-12-27T14:24:23.832Z",
+  "asOf": "2026-12-28",
+  "collectedAt": "2026-12-28T11:09:00.627Z",
   "window": {
-    "start": "2026-12-27",
-    "end": "2027-01-09",
+    "start": "2026-12-28",
+    "end": "2027-01-10",
     "timeZone": "America/Chicago"
   },
   "area": {
@@ -14,15 +14,15 @@
   "coverage": {
     "EstateSales.net": {
       "status": "reached",
-      "detail": "Read the public sale sitemap. Checked 20/20 local candidate details.",
-      "candidates": 12,
-      "included": 10
+      "detail": "Read the public sale sitemap. Checked 21/21 local candidate details.",
+      "candidates": 13,
+      "included": 11
     },
     "EstateSales.org": {
       "status": "reached",
-      "detail": "Read 7 Nashville directory cards over 1 pages. Checked 6/6 in-person local candidate details.",
-      "candidates": 6,
-      "included": 6
+      "detail": "Read 8 Nashville directory cards over 1 pages. Checked 7/7 in-person local candidate details.",
+      "candidates": 7,
+      "included": 7
     },
     "Craigslist Nashville": {
       "status": "reached",
@@ -38,10 +38,10 @@
     }
   },
   "counts": {
-    "candidates": 18,
-    "listings": 16,
-    "sales": 10,
-    "duplicates": 6,
+    "candidates": 20,
+    "listings": 18,
+    "sales": 11,
+    "duplicates": 7,
     "outsideRadius": 2,
     "unlocatedListings": 0
   },
@@ -50,7 +50,7 @@
   "sales": [
     {
       "id": "227831f44e1bff43",
-      "title": "30% off Sunday!! Added additional sale day Monday! Berry Hill Estate Sale - Phase 2",
+      "title": "50% off Monday!! Added additional sale day Monday! Berry Hill Estate Sale - Phase 2",
       "company": "Estate Greats",
       "streetAddress": "644 W Iris Drive",
       "city": "Nashville",
@@ -462,6 +462,69 @@
       "photoRead": true
     },
     {
+      "id": "0a2118810507065f",
+      "title": "Ms.Martys estate sale",
+      "company": null,
+      "streetAddress": null,
+      "city": "Donelson",
+      "state": "TN",
+      "zip": "37214",
+      "addressHidden": true,
+      "sessions": [
+        {
+          "date": "2027-01-08",
+          "start": "09:00",
+          "end": "16:00"
+        },
+        {
+          "date": "2027-01-09",
+          "start": "09:00",
+          "end": "16:00"
+        }
+      ],
+      "sources": [
+        {
+          "name": "EstateSales.net",
+          "url": "https://www.estatesales.net/TN/Nashville/37214/5199309"
+        }
+      ],
+      "categories": [],
+      "photoCount": 40,
+      "photoUrls": [
+        "https://picturescdn.estatesales.net/5199309/1-1/dab6d37c-1357-4f57-9ed4-a6a727dc7b0b.jpg",
+        "https://picturescdn.estatesales.net/5199309/1-1/5a30ee90-b57b-4e52-a6d1-82b0b94e3072.jpg",
+        "https://picturescdn.estatesales.net/5199309/1-1/e9601095-1cd0-4d2c-a765-909f96700b16.jpg",
+        "https://picturescdn.estatesales.net/5199309/1-1/346bfbce-39b4-42ea-9110-81c138fd5725.jpg",
+        "https://picturescdn.estatesales.net/5199309/1-1/512cb6b1-692a-475d-a73e-0ffe9aba8296.jpg",
+        "https://picturescdn.estatesales.net/5199309/1-1/e85cdffa-eb35-49e2-bc62-f177d86f317d.jpg",
+        "https://picturescdn.estatesales.net/5199309/1-1/64f23212-65eb-4a50-aad1-6e840c2e5ac9.jpg",
+        "https://picturescdn.estatesales.net/5199309/1-1/f731f66b-f788-4ffe-9a32-2a68e3d7bc8f.jpg",
+        "https://picturescdn.estatesales.net/5199309/1-1/981060f7-0c0d-4cb0-985b-fbddb25e4127.jpg",
+        "https://picturescdn.estatesales.net/5199309/1-1/84b99c80-ec6b-42b9-8a70-90c1d39984c0.jpg",
+        "https://picturescdn.estatesales.net/5199309/1-1/30814a99-4dc2-4136-a115-85fbf9d775a8.jpg",
+        "https://picturescdn.estatesales.net/5199309/1-1/cdce1779-b38e-4c70-831d-e2856bc491c8.jpg"
+      ],
+      "digRating": "Worth a Look",
+      "ratingReasons": [
+        "40 photos",
+        "furniture, kitchen and clothing in the listing"
+      ],
+      "photoKeywords": [
+        "furniture",
+        "kitchen",
+        "clothing",
+        "electronics",
+        "china",
+        "antiques",
+        "rugs",
+        "lamps"
+      ],
+      "contentsLine": "Furniture, kitchen, clothing, electronics and china.",
+      "lat": 36.130938,
+      "lng": -86.6754191,
+      "approximate": true
+    },
+    {
       "id": "1a66acd47d90ed29",
       "title": "AMAZING MT. JULIET ESTATE SALE!!!",
       "company": "Estate Sales By Sheila",
@@ -484,6 +547,10 @@
       ],
       "sources": [
         {
+          "name": "EstateSales.org",
+          "url": "https://estatesales.org/estate-sales/tn/mt-juliet/37122/amazing-mt-juliet-estate-sale-2477174"
+        },
+        {
           "name": "EstateSales.net",
           "url": "https://www.estatesales.net/TN/Mount-Juliet/37122/5184399"
         }
@@ -491,9 +558,24 @@
       "categories": [],
       "contactPhone": "(615) 202-8401",
       "contactUrl": "https://estatesalesbysheila.com/",
-      "photoCount": 0,
+      "photoCount": 63,
+      "photoUrls": [
+        "https://picturescdn.estatesales.net/5184399/1-1/cd3dbae7-c957-4dcc-98b4-2d590d1ce9a4.jpg",
+        "https://picturescdn.estatesales.net/5184399/1-1/6ad3719f-1d61-46f3-bb86-65bdf5243ff6.jpg",
+        "https://picturescdn.estatesales.net/5184399/1-1/08f6596b-1700-4f92-a4b2-7ec95fd8b68a.jpg",
+        "https://picturescdn.estatesales.net/5184399/1-1/dd9a2621-9206-4c24-b9dc-cea903c21a88.jpg",
+        "https://picturescdn.estatesales.net/5184399/1-1/24893292-3db7-4b74-9b22-6b839a9661a6.jpg",
+        "https://picturescdn.estatesales.net/5184399/1-1/5d604f31-5c6c-493f-941b-14e637721877.jpg",
+        "https://picturescdn.estatesales.net/5184399/1-1/4d48f5b6-eb74-4428-ab8a-e9f87903261e.jpg",
+        "https://picturescdn.estatesales.net/5184399/1-1/319ce8b6-4ee9-4173-baf4-6a37d18e2b2c.jpg",
+        "https://picturescdn.estatesales.net/5184399/1-1/86379715-5ea5-47d8-b0e8-65a6153442f7.jpg",
+        "https://picturescdn.estatesales.net/5184399/1-1/e92687f5-62fc-4706-96c2-5216f8ab8715.jpg",
+        "https://picturescdn.estatesales.net/5184399/1-1/3ff1dffa-57da-4f8a-8b0a-33d619c5c364.jpg",
+        "https://picturescdn.estatesales.net/5184399/1-1/501b1187-2c7a-453e-b289-badbcb91416a.jpg"
+      ],
       "digRating": "Worth a Look",
       "ratingReasons": [
+        "63 photos",
         "furniture, kitchen and clothing in the listing"
       ],
       "photoKeywords": [
@@ -509,7 +591,10 @@
       "contentsLine": "Furniture, kitchen, clothing, books and china.",
       "lat": 36.1843077,
       "lng": -86.4967726,
-      "approximate": true
+      "approximate": true,
+      "aliases": [
+        "e179a51b84afb6ad"
+      ]
     },
     {
       "id": "d87899fb8a64f644",

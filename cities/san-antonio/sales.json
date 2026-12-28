@@ -1,9 +1,9 @@
 {
-  "asOf": "2026-12-27",
-  "collectedAt": "2026-12-27T14:21:43.774Z",
+  "asOf": "2026-12-28",
+  "collectedAt": "2026-12-28T11:06:19.943Z",
   "window": {
-    "start": "2026-12-27",
-    "end": "2027-01-09",
+    "start": "2026-12-28",
+    "end": "2027-01-10",
     "timeZone": "America/Chicago"
   },
   "area": {
@@ -14,9 +14,9 @@
   "coverage": {
     "EstateSales.net": {
       "status": "reached",
-      "detail": "Read the public sale sitemap. Checked 22/22 local candidate details.",
-      "candidates": 6,
-      "included": 4
+      "detail": "Read the public sale sitemap. Checked 23/23 local candidate details.",
+      "candidates": 8,
+      "included": 6
     },
     "EstateSales.org": {
       "status": "reached",
@@ -26,9 +26,9 @@
     },
     "Craigslist San Antonio": {
       "status": "reached",
-      "detail": "2 directory listings discovered; 0 in-window estate listings before radius filtering",
-      "candidates": 0,
-      "included": 0
+      "detail": "4 directory listings discovered; 1 in-window estate listings before radius filtering",
+      "candidates": 1,
+      "included": 1
     },
     "GSALR.com": {
       "status": "partial",
@@ -38,9 +38,9 @@
     }
   },
   "counts": {
-    "candidates": 7,
-    "listings": 4,
-    "sales": 4,
+    "candidates": 10,
+    "listings": 7,
+    "sales": 7,
     "duplicates": 0,
     "outsideRadius": 2,
     "unlocatedListings": 0
@@ -52,11 +52,11 @@
       "id": "46e6b7eb01b92644",
       "title": "Churchill Estates",
       "company": "Southern Charm Estate Sales",
-      "streetAddress": null,
+      "streetAddress": "14944 Forward Pass",
       "city": "San Antonio",
       "state": "TX",
       "zip": "78248",
-      "addressHidden": true,
+      "addressHidden": false,
       "sessions": [
         {
           "date": "2026-12-28",
@@ -103,9 +103,9 @@
         "107 photos",
         "runs 3 days"
       ],
-      "lat": 29.588897,
-      "lng": -98.523012,
-      "approximate": true,
+      "lat": 29.5846008,
+      "lng": -98.5316537,
+      "approximate": false,
       "photoKeywords": [
         "round dining table",
         "dining chairs",
@@ -152,7 +152,7 @@
       "categories": [],
       "contactPhone": "(210) 313-2722",
       "contactUrl": "https://estatesalesbyemilee.com",
-      "photoCount": 486,
+      "photoCount": 585,
       "photoUrls": [
         "https://picturescdn.estatesales.net/5125305/1-1/bb3b39f5-6ad8-4a4e-bca7-864e358044cf.jpg",
         "https://picturescdn.estatesales.net/5125305/1-1/56bd51d1-70f3-45c1-92fe-a58f7db6c8f0.jpg",
@@ -169,7 +169,7 @@
       ],
       "digRating": "Deep Dig",
       "ratingReasons": [
-        "486 photos",
+        "585 photos",
         "furniture, jewelry and collectibles in the listing",
         "runs 3 days"
       ],
@@ -187,6 +187,179 @@
       ],
       "contentsLine": "Slat-back chairs surround a long dining table. Framed pictures and books sit on a four-drawer sideboard.",
       "photoRead": true
+    },
+    {
+      "id": "77808e3b3e5e5154",
+      "title": "Stone Oak Luxury Moving & Estate Sale - Rove Concepts, Designer Shoes",
+      "company": null,
+      "streetAddress": null,
+      "city": "San Antonio",
+      "state": "TX",
+      "zip": null,
+      "addressHidden": true,
+      "sessions": [
+        {
+          "date": "2027-01-02",
+          "start": "09:00",
+          "end": null
+        }
+      ],
+      "sources": [
+        {
+          "name": "Craigslist San Antonio",
+          "url": "https://www.craigslist.org/view/d/san-antonio-stone-oak-luxury-moving/9KLMTrSRTr3Bq2fdzSeAkX"
+        }
+      ],
+      "categories": [
+        "clothing"
+      ],
+      "photoCount": 4,
+      "photoUrls": [
+        "https://images.craigslist.org/00u0u_crv1RpcvETm_0uY0hq_600x450.jpg",
+        "https://images.craigslist.org/01212_dPTK0L4nfai_0oM0hq_600x450.jpg",
+        "https://images.craigslist.org/00H0H_eRMwT6Hkpk9_0dW0iA_600x450.jpg",
+        "https://images.craigslist.org/00d0d_aw0XEMqulze_0dW0iA_600x450.jpg"
+      ],
+      "digRating": "Worth a Look",
+      "ratingReasons": [
+        "tools, furniture and vehicles in the listing"
+      ],
+      "photoKeywords": [
+        "tools",
+        "furniture",
+        "vehicles",
+        "clothing",
+        "books",
+        "electronics",
+        "christmas decor"
+      ],
+      "contentsLine": "Tools, furniture, vehicles, clothing and books.",
+      "lat": 29.4246002,
+      "lng": -98.4951405,
+      "approximate": true
+    },
+    {
+      "id": "4c2314cc0f9f8fa4",
+      "title": "Stone Oak Luxury Moving & Estate Sale - Rove Concepts, Designer Shoes & Patio",
+      "company": null,
+      "streetAddress": null,
+      "city": "San Antonio",
+      "state": "TX",
+      "zip": "78258",
+      "addressHidden": true,
+      "sessions": [
+        {
+          "date": "2027-01-02",
+          "start": "09:00",
+          "end": "18:00"
+        }
+      ],
+      "sources": [
+        {
+          "name": "EstateSales.net",
+          "url": "https://www.estatesales.net/TX/San-Antonio/78258/5199459"
+        }
+      ],
+      "categories": [
+        "clothing"
+      ],
+      "photoCount": 36,
+      "photoUrls": [
+        "https://picturescdn.estatesales.net/5199459/1-1/2b8b0013-c1e3-4e5b-8a06-3924b1ce1a5c.jpg",
+        "https://picturescdn.estatesales.net/5199459/1-1/b3ebc587-f444-4b8b-ad9b-6cde99dce079.jpg",
+        "https://picturescdn.estatesales.net/5199459/1-1/c6b09529-ddb3-4c76-8f46-5c3a69848046.jpg",
+        "https://picturescdn.estatesales.net/5199459/1-1/833b3856-0917-4c26-af7a-12e29deb333b.jpg",
+        "https://picturescdn.estatesales.net/5199459/1-1/50fcc8da-a320-42c9-9f84-2af79d60af53.jpg",
+        "https://picturescdn.estatesales.net/5199459/1-1/a232079f-52e4-4565-9ec3-91d20cfa6ed3.jpg",
+        "https://picturescdn.estatesales.net/5199459/1-1/34759b57-4b5e-4010-b3b3-493188f14db9.jpg",
+        "https://picturescdn.estatesales.net/5199459/1-1/57582df0-266f-461f-a422-e331788ee4fc.jpg",
+        "https://picturescdn.estatesales.net/5199459/1-1/205d3646-170d-4ee4-9b2e-b59f82d1bbb9.jpg",
+        "https://picturescdn.estatesales.net/5199459/1-1/8a58d0e6-3dbf-4075-9d8d-b903a45be788.jpg",
+        "https://picturescdn.estatesales.net/5199459/1-1/98acb35a-7599-4af1-8da6-5c4791528847.jpg",
+        "https://picturescdn.estatesales.net/5199459/1-1/eb79afa2-54e7-47d2-9350-7c66a414f2a0.jpg"
+      ],
+      "digRating": "Worth a Look",
+      "ratingReasons": [
+        "36 photos",
+        "tools, furniture and clothing in the listing"
+      ],
+      "photoKeywords": [
+        "tools",
+        "furniture",
+        "clothing",
+        "books",
+        "electronics",
+        "guitars",
+        "christmas decor"
+      ],
+      "contentsLine": "Tools, furniture, clothing, books and electronics.",
+      "lat": 29.6428509,
+      "lng": -98.484536,
+      "approximate": true
+    },
+    {
+      "id": "07564dd381efdf2e",
+      "title": "Balcony heights",
+      "company": "Bargains & Treasure",
+      "streetAddress": "2015 w. Wildwood",
+      "city": "San Antonio",
+      "state": "TX",
+      "zip": "78201",
+      "addressHidden": false,
+      "sessions": [
+        {
+          "date": "2027-01-08",
+          "start": "09:00",
+          "end": "18:00"
+        },
+        {
+          "date": "2027-01-09",
+          "start": "09:00",
+          "end": "18:00"
+        },
+        {
+          "date": "2027-01-10",
+          "start": "09:00",
+          "end": "16:30"
+        }
+      ],
+      "sources": [
+        {
+          "name": "EstateSales.net",
+          "url": "https://www.estatesales.net/TX/San-Antonio/78201/5199117"
+        }
+      ],
+      "categories": [],
+      "contactPhone": "(210) 264-9224",
+      "contactUrl": "https://www.estatesales.net/companies/TX/San-Antonio/78264/176468",
+      "photoCount": 52,
+      "photoUrls": [
+        "https://picturescdn.estatesales.net/5199117/1-1/81eb8b09-d298-43ca-a51f-0eb1c66555b1.jpg",
+        "https://picturescdn.estatesales.net/5199117/1-1/a429ecc3-2b29-4e16-9e14-c19adcb055bc.jpg",
+        "https://picturescdn.estatesales.net/5199117/1-1/41ce10bd-c00e-4f34-b911-a15195160389.jpg",
+        "https://picturescdn.estatesales.net/5199117/1-1/a9c69387-dee1-46de-88ce-2f5b7060406b.jpg",
+        "https://picturescdn.estatesales.net/5199117/1-1/c9b29b9f-0d25-473e-8e5e-c8f7e198e975.jpg",
+        "https://picturescdn.estatesales.net/5199117/1-1/64f8c8ff-37c1-44bd-82e8-d42a29df0df0.jpg",
+        "https://picturescdn.estatesales.net/5199117/1-1/52107492-5a3c-4f58-be66-311f9cea34b2.jpg",
+        "https://picturescdn.estatesales.net/5199117/1-1/9e8b5b45-11be-4489-bf40-c6acc41a23fc.jpg",
+        "https://picturescdn.estatesales.net/5199117/1-1/0e1780a3-6646-436a-8d11-16c12a725a0c.jpg",
+        "https://picturescdn.estatesales.net/5199117/1-1/6ee8e553-7dd7-4a5a-b61d-11efce1d53ca.jpg",
+        "https://picturescdn.estatesales.net/5199117/1-1/f406c766-3e6c-4bef-a3cb-0510bdf498e6.jpg",
+        "https://picturescdn.estatesales.net/5199117/1-1/8557fc4c-fda1-4eb2-a410-450cfee0e058.jpg"
+      ],
+      "digRating": "Worth a Look",
+      "ratingReasons": [
+        "52 photos",
+        "runs 3 days"
+      ],
+      "photoKeywords": [
+        "furniture",
+        "patio furniture"
+      ],
+      "contentsLine": "Furniture and patio furniture.",
+      "lat": 29.479541,
+      "lng": -98.528062,
+      "approximate": false
     },
     {
       "id": "8d9dd7ed7264c1ef",

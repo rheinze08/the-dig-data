@@ -1,9 +1,9 @@
 {
-  "asOf": "2026-12-27",
-  "collectedAt": "2026-12-27T14:23:59.295Z",
+  "asOf": "2026-12-28",
+  "collectedAt": "2026-12-28T11:08:35.914Z",
   "window": {
-    "start": "2026-12-27",
-    "end": "2027-01-09",
+    "start": "2026-12-28",
+    "end": "2027-01-10",
     "timeZone": "America/Denver"
   },
   "area": {
@@ -14,19 +14,19 @@
   "coverage": {
     "EstateSales.net": {
       "status": "reached",
-      "detail": "Read the public sale sitemap. Checked 10/10 local candidate details.",
-      "candidates": 2,
-      "included": 2
+      "detail": "Read the public sale sitemap. Checked 12/12 local candidate details.",
+      "candidates": 3,
+      "included": 3
     },
     "EstateSales.org": {
       "status": "reached",
-      "detail": "Read 7 Denver directory cards over 1 pages. Checked 1/1 in-person local candidate details.",
+      "detail": "Read 7 Denver directory cards over 1 pages. Checked 2/2 in-person local candidate details.",
       "candidates": 1,
       "included": 1
     },
     "Craigslist Denver": {
       "status": "reached",
-      "detail": "3 directory listings discovered; 0 in-window estate listings before radius filtering",
+      "detail": "2 directory listings discovered; 0 in-window estate listings before radius filtering",
       "candidates": 0,
       "included": 0
     },
@@ -38,9 +38,9 @@
     }
   },
   "counts": {
-    "candidates": 3,
-    "listings": 3,
-    "sales": 3,
+    "candidates": 4,
+    "listings": 4,
+    "sales": 4,
     "duplicates": 0,
     "outsideRadius": 0,
     "unlocatedListings": 0
@@ -250,6 +250,77 @@
       ],
       "contentsLine": "One two-tone watch has a TAG Heuer dial. A dark heart pendant, colorful charms and round earrings are also shown.",
       "photoRead": true
+    },
+    {
+      "id": "c72a889e8e7103e2",
+      "title": "Rocking rabbit",
+      "company": null,
+      "streetAddress": null,
+      "city": "Denver",
+      "state": "CO",
+      "zip": "80215",
+      "addressHidden": true,
+      "sessions": [
+        {
+          "date": "2027-01-08",
+          "start": "09:00",
+          "end": "16:00"
+        },
+        {
+          "date": "2027-01-09",
+          "start": "09:00",
+          "end": "16:00"
+        },
+        {
+          "date": "2027-01-10",
+          "start": "09:00",
+          "end": "16:00"
+        }
+      ],
+      "sources": [
+        {
+          "name": "EstateSales.net",
+          "url": "https://www.estatesales.net/CO/Denver/80215/5199252"
+        }
+      ],
+      "categories": [],
+      "photoCount": 24,
+      "photoUrls": [
+        "https://picturescdn.estatesales.net/5199252/1-1/35ac4df5-82b8-4570-9274-1b68d2e8f9df.jpg",
+        "https://picturescdn.estatesales.net/5199252/1-1/13e2ded4-7b73-412e-ad7d-18f336d614fc.jpg",
+        "https://picturescdn.estatesales.net/5199252/1-1/c8ede69c-4c62-4bf3-b0b4-1a1a9738676c.jpg",
+        "https://picturescdn.estatesales.net/5199252/1-1/3b6bc76b-161e-42d5-a761-a8c349560e9d.jpg",
+        "https://picturescdn.estatesales.net/5199252/1-1/cc9fbbf3-79b3-459a-a75b-ec62a45ccc54.jpg",
+        "https://picturescdn.estatesales.net/5199252/1-1/4195512d-3c8f-4784-915f-5bfdb1ce8586.jpg",
+        "https://picturescdn.estatesales.net/5199252/1-1/59bd6201-2cbb-4f9e-ac7f-98873aff7813.jpg",
+        "https://picturescdn.estatesales.net/5199252/1-1/db9bef74-4840-4e79-b4ff-3e799eea030b.jpg",
+        "https://picturescdn.estatesales.net/5199252/1-1/38b4c352-6bbc-4352-a49f-721c8fb184f9.jpg",
+        "https://picturescdn.estatesales.net/5199252/1-1/7b3b0915-4c84-4f56-861a-52a2d010556a.jpg",
+        "https://picturescdn.estatesales.net/5199252/1-1/b9077002-d1b3-4f08-8d27-d96efbb07166.jpg",
+        "https://picturescdn.estatesales.net/5199252/1-1/32fe4229-93b3-4908-a3e2-d704ac485be8.jpg"
+      ],
+      "digRating": "Worth a Look",
+      "ratingReasons": [
+        "24 photos",
+        "tools, furniture and vinyl & records in the listing",
+        "runs 3 days"
+      ],
+      "photoKeywords": [
+        "tools",
+        "furniture",
+        "vinyl & records",
+        "vehicles",
+        "clothing",
+        "books",
+        "art",
+        "electronics",
+        "toys & games",
+        "crystal"
+      ],
+      "contentsLine": "Tools, furniture, vinyl & records, vehicles and clothing.",
+      "lat": 39.7410945,
+      "lng": -105.1152566,
+      "approximate": true
     }
   ]
 }
