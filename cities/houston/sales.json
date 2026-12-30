@@ -1,6 +1,6 @@
 {
   "asOf": "2026-12-30",
-  "collectedAt": "2026-12-30T11:03:35.172Z",
+  "collectedAt": "2026-12-30T14:19:43.216Z",
   "window": {
     "start": "2026-12-30",
     "end": "2027-01-12",
@@ -14,13 +14,13 @@
   "coverage": {
     "EstateSales.net": {
       "status": "reached",
-      "detail": "Read the public sale sitemap. Checked 24/24 local candidate details.",
-      "candidates": 9,
-      "included": 5
+      "detail": "Read the public sale sitemap. Checked 25/25 local candidate details.",
+      "candidates": 10,
+      "included": 6
     },
     "EstateSales.org": {
       "status": "reached",
-      "detail": "Read 19 Houston directory cards over 1 pages. Checked 2/2 in-person local candidate details.",
+      "detail": "Read 20 Houston directory cards over 1 pages. Checked 2/2 in-person local candidate details.",
       "candidates": 2,
       "included": 1
     },
@@ -44,9 +44,9 @@
     }
   },
   "counts": {
-    "candidates": 11,
-    "listings": 6,
-    "sales": 6,
+    "candidates": 12,
+    "listings": 7,
+    "sales": 7,
     "duplicates": 0,
     "outsideRadius": 4,
     "unlocatedListings": 0
@@ -318,14 +318,58 @@
       "photoRead": true
     },
     {
+      "id": "b54f1abc0f9d20b2",
+      "title": "Maplewood South Estate Sale | Greater Meyerland, Houston",
+      "company": "Blue Moon Estate Sales Central Houston and Sugar Land",
+      "streetAddress": null,
+      "city": "Houston",
+      "state": "TX",
+      "zip": "77096",
+      "addressHidden": true,
+      "sessions": [
+        {
+          "date": "2027-01-08",
+          "start": "09:00",
+          "end": "15:00"
+        },
+        {
+          "date": "2027-01-09",
+          "start": "09:00",
+          "end": "15:00"
+        }
+      ],
+      "sources": [
+        {
+          "name": "EstateSales.net",
+          "url": "https://www.estatesales.net/TX/Houston/77096/5200536"
+        }
+      ],
+      "categories": [],
+      "contactPhone": "(713) 931-0493",
+      "contactUrl": "https://bluemoonestatesales.com/central-houston-sugar-land/",
+      "photoCount": 1,
+      "photoUrls": [
+        "https://picturescdn.estatesales.net/5200536/1-1/ba57b21b-f312-427c-b0e7-0c39dead7120.jpg"
+      ],
+      "digRating": "Slim Pickings",
+      "ratingReasons": [
+        "only 1 photo",
+        "few details in the listing"
+      ],
+      "photoKeywords": [],
+      "lat": 29.6774503,
+      "lng": -95.4754387,
+      "approximate": true
+    },
+    {
       "id": "697ed0a9dc3a90ce",
       "title": "Pre Sale contact Gina 832-353-8600-River Oaks Luxury & Couture Estate Sale",
       "company": "HTX Estate Sales",
-      "streetAddress": "3006 Eastside St",
+      "streetAddress": null,
       "city": "Houston",
       "state": "TX",
       "zip": "77098",
-      "addressHidden": false,
+      "addressHidden": true,
       "sessions": [
         {
           "date": "2027-01-08",
@@ -378,9 +422,9 @@
         "furniture, jewelry and collectibles in the listing",
         "runs 4 days"
       ],
-      "lat": 29.7375817,
-      "lng": -95.4248687,
-      "approximate": false,
+      "lat": 29.7357343,
+      "lng": -95.4132958,
+      "approximate": true,
       "photoKeywords": [
         "bow handbag",
         "wedge sandals",
