@@ -1,9 +1,9 @@
 {
-  "asOf": "2026-12-30",
-  "collectedAt": "2026-12-30T14:19:43.216Z",
+  "asOf": "2026-12-31",
+  "collectedAt": "2026-12-31T11:03:35.316Z",
   "window": {
-    "start": "2026-12-30",
-    "end": "2027-01-12",
+    "start": "2026-12-31",
+    "end": "2027-01-13",
     "timeZone": "America/Chicago"
   },
   "area": {
@@ -13,14 +13,14 @@
   },
   "coverage": {
     "EstateSales.net": {
-      "status": "reached",
-      "detail": "Read the public sale sitemap. Checked 25/25 local candidate details.",
-      "candidates": 10,
+      "status": "partial",
+      "detail": "Read the public sale sitemap. Checked 25/26 local candidate details. https://www.estatesales.net/TX/Houston/77004/87064 — Sale detail is missing",
+      "candidates": 11,
       "included": 6
     },
     "EstateSales.org": {
       "status": "reached",
-      "detail": "Read 20 Houston directory cards over 1 pages. Checked 2/2 in-person local candidate details.",
+      "detail": "Read 19 Houston directory cards over 1 pages. Checked 2/2 in-person local candidate details.",
       "candidates": 2,
       "included": 1
     },
@@ -32,9 +32,9 @@
     },
     "Craigslist Houston": {
       "status": "reached",
-      "detail": "4 directory listings discovered; 0 in-window estate listings before radius filtering",
-      "candidates": 0,
-      "included": 0
+      "detail": "6 directory listings discovered; 1 in-window estate listings before radius filtering",
+      "candidates": 1,
+      "included": 1
     },
     "GSALR.com": {
       "status": "partial",
@@ -44,11 +44,11 @@
     }
   },
   "counts": {
-    "candidates": 12,
-    "listings": 7,
-    "sales": 7,
+    "candidates": 14,
+    "listings": 8,
+    "sales": 8,
     "duplicates": 0,
-    "outsideRadius": 4,
+    "outsideRadius": 5,
     "unlocatedListings": 0
   },
   "unlocated": [],
@@ -58,11 +58,11 @@
       "id": "6fa5a19532078124",
       "title": "New Years Great Estate by Family Tree Estates(Part1of2)",
       "company": "Family Tree Estate Sales",
-      "streetAddress": null,
+      "streetAddress": "2010 Wichata St.",
       "city": "Pasadena",
       "state": "TX",
       "zip": "77502",
-      "addressHidden": true,
+      "addressHidden": false,
       "sessions": [
         {
           "date": "2026-12-31",
@@ -115,9 +115,9 @@
         "furniture, collectibles and clothing in the listing",
         "runs 4 days"
       ],
-      "lat": 29.6808784,
-      "lng": -95.2042463,
-      "approximate": true,
+      "lat": 29.682732,
+      "lng": -95.177502,
+      "approximate": false,
       "photoKeywords": [
         "domed clock",
         "world globe",
@@ -128,6 +128,47 @@
       ],
       "contentsLine": "A clear dome covers a clock with a diamond-shaped face. A blue globe sits on a gold-colored stand.",
       "photoRead": true
+    },
+    {
+      "id": "2aaebef78e8fc5b8",
+      "title": "Estate sale",
+      "company": null,
+      "streetAddress": "9746 Ellen Street near El Chaco and Tejas",
+      "city": "Baytown",
+      "state": "TX",
+      "zip": null,
+      "addressHidden": false,
+      "sessions": [
+        {
+          "date": "2027-01-01",
+          "start": "09:00",
+          "end": "16:00"
+        },
+        {
+          "date": "2027-01-02",
+          "start": "09:00",
+          "end": "16:00"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Craigslist Houston",
+          "url": "https://www.craigslist.org/view/d/baytown-estate-sale/54N8ThbLQvomHUekQ9aJbT"
+        }
+      ],
+      "categories": [],
+      "digRating": "Slim Pickings",
+      "ratingReasons": [
+        "no photo count from the source",
+        "few details in the listing"
+      ],
+      "photoKeywords": [
+        "furniture"
+      ],
+      "contentsLine": "Furniture.",
+      "lat": 29.7355047,
+      "lng": -94.9774274,
+      "approximate": true
     },
     {
       "id": "480b75bbb639a800",
@@ -363,7 +404,7 @@
     },
     {
       "id": "697ed0a9dc3a90ce",
-      "title": "Pre Sale contact Gina 832-353-8600-River Oaks Luxury & Couture Estate Sale",
+      "title": "River Oaks Luxury & Couture Estate Sale",
       "company": "HTX Estate Sales",
       "streetAddress": null,
       "city": "Houston",
@@ -401,7 +442,7 @@
       "categories": [],
       "contactPhone": "(713) 836-0448",
       "contactUrl": "https://www.htxestatesales.com/",
-      "photoCount": 328,
+      "photoCount": 333,
       "photoUrls": [
         "https://picturescdn.estatesales.net/5147016/1-1/d199f27a-9ac2-41c5-a447-79324d272235.jpg",
         "https://picturescdn.estatesales.net/5147016/1-1/7519a499-e403-4ad1-97a6-249072bf3572.jpg",
@@ -418,7 +459,7 @@
       ],
       "digRating": "Deep Dig",
       "ratingReasons": [
-        "328 photos",
+        "333 photos",
         "furniture, jewelry and collectibles in the listing",
         "runs 4 days"
       ],

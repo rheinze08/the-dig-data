@@ -1,9 +1,9 @@
 {
-  "asOf": "2026-12-30",
-  "collectedAt": "2026-12-30T14:22:31.702Z",
+  "asOf": "2026-12-31",
+  "collectedAt": "2026-12-31T11:06:54.869Z",
   "window": {
-    "start": "2026-12-30",
-    "end": "2027-01-12",
+    "start": "2026-12-31",
+    "end": "2027-01-13",
     "timeZone": "America/Chicago"
   },
   "area": {
@@ -14,9 +14,9 @@
   "coverage": {
     "EstateSales.net": {
       "status": "reached",
-      "detail": "Read the public sale sitemap. Checked 29/29 local candidate details.",
-      "candidates": 10,
-      "included": 8
+      "detail": "Read the public sale sitemap. Checked 34/34 local candidate details.",
+      "candidates": 14,
+      "included": 10
     },
     "EstateSales.org": {
       "status": "reached",
@@ -26,7 +26,7 @@
     },
     "Craigslist San Antonio": {
       "status": "reached",
-      "detail": "5 directory listings discovered; 2 in-window estate listings before radius filtering",
+      "detail": "8 directory listings discovered; 2 in-window estate listings before radius filtering",
       "candidates": 2,
       "included": 1
     },
@@ -38,85 +38,16 @@
     }
   },
   "counts": {
-    "candidates": 13,
-    "listings": 9,
-    "sales": 9,
+    "candidates": 17,
+    "listings": 11,
+    "sales": 11,
     "duplicates": 0,
-    "outsideRadius": 3,
+    "outsideRadius": 5,
     "unlocatedListings": 0
   },
   "unlocated": [],
   "geocodingNotes": [],
   "sales": [
-    {
-      "id": "46e6b7eb01b92644",
-      "title": "50% off!!!! Churchill Estates",
-      "company": "Southern Charm Estate Sales",
-      "streetAddress": "14944 Forward Pass",
-      "city": "San Antonio",
-      "state": "TX",
-      "zip": "78248",
-      "addressHidden": false,
-      "sessions": [
-        {
-          "date": "2026-12-28",
-          "start": "09:00",
-          "end": "14:30"
-        },
-        {
-          "date": "2026-12-29",
-          "start": "09:00",
-          "end": "14:30"
-        },
-        {
-          "date": "2026-12-30",
-          "start": "09:00",
-          "end": "15:00"
-        }
-      ],
-      "sources": [
-        {
-          "name": "EstateSales.net",
-          "url": "https://www.estatesales.net/TX/San-Antonio/78248/5189007"
-        }
-      ],
-      "categories": [],
-      "contactPhone": "(210) 237-2278",
-      "contactUrl": "http://www.southerncharmestatesale.com",
-      "photoCount": 117,
-      "photoUrls": [
-        "https://picturescdn.estatesales.net/5189007/1-1/44768a51-d9c6-46ae-9ae1-971b1ca9693d.jpg",
-        "https://picturescdn.estatesales.net/5189007/1-1/7b86c3f6-7f0d-4d3d-a4f3-2d149fd7256b.jpg",
-        "https://picturescdn.estatesales.net/5189007/1-1/3569c561-1804-4a9f-be92-ec35b1a54e9a.jpg",
-        "https://picturescdn.estatesales.net/5189007/1-1/9b14459e-f34c-4a26-9d95-2194a8f78819.jpg",
-        "https://picturescdn.estatesales.net/5189007/1-1/ccb83d51-a8c4-4869-86c5-c4dc97670d87.jpg",
-        "https://picturescdn.estatesales.net/5189007/1-1/5b743543-cc61-409e-a4c7-e0c6060258d6.jpg",
-        "https://picturescdn.estatesales.net/5189007/1-1/8bfa4156-53fb-4663-8ea8-a3b555d17c03.jpg",
-        "https://picturescdn.estatesales.net/5189007/1-1/4fed17fa-3e08-43d1-870c-430bb7211750.jpg",
-        "https://picturescdn.estatesales.net/5189007/1-1/e8f522d0-44c1-48fa-a115-a50bd9e952af.jpg",
-        "https://picturescdn.estatesales.net/5189007/1-1/e24d10db-8e48-475d-b268-a44a9163cab6.jpg",
-        "https://picturescdn.estatesales.net/5189007/1-1/6e9247a7-5cf2-4269-920c-2fb21ae3e001.jpg",
-        "https://picturescdn.estatesales.net/5189007/1-1/59b757e6-9780-4458-8be7-48bc1a48c262.jpg"
-      ],
-      "digRating": "Worth a Look",
-      "ratingReasons": [
-        "117 photos",
-        "runs 3 days"
-      ],
-      "lat": 29.5846008,
-      "lng": -98.5316537,
-      "approximate": false,
-      "photoKeywords": [
-        "round dining table",
-        "dining chairs",
-        "china cabinet",
-        "area rug",
-        "speakers",
-        "framed wall art"
-      ],
-      "contentsLine": "A round dining table and cushioned chairs sit on a floral rug in front of a tall china cabinet.",
-      "photoRead": true
-    },
     {
       "id": "fe7eab6b91ea63fa",
       "title": "Feels Like The Most Beautiful Table Ever @ Babcock",
@@ -187,6 +118,79 @@
       ],
       "contentsLine": "Slat-back chairs surround a long dining table. Framed pictures and books sit on a four-drawer sideboard.",
       "photoRead": true
+    },
+    {
+      "id": "7fe4eaacc1f42c5c",
+      "title": "Happy New Year! Old Treasures- New Year",
+      "company": "San Antonio Estate Sales LLC",
+      "streetAddress": null,
+      "city": "San Antonio",
+      "state": "TX",
+      "zip": "78250",
+      "addressHidden": true,
+      "sessions": [
+        {
+          "date": "2027-01-02",
+          "start": "09:00",
+          "end": "17:00"
+        },
+        {
+          "date": "2027-01-03",
+          "start": "09:00",
+          "end": "17:00"
+        },
+        {
+          "date": "2027-01-04",
+          "start": "09:00",
+          "end": "17:00"
+        }
+      ],
+      "sources": [
+        {
+          "name": "EstateSales.net",
+          "url": "https://www.estatesales.net/TX/San-Antonio/78250/5201697"
+        }
+      ],
+      "categories": [],
+      "contactPhone": "(210) 664-5050",
+      "contactUrl": "https://saesllc.com",
+      "photoCount": 204,
+      "photoUrls": [
+        "https://picturescdn.estatesales.net/5201697/1-1/111ef5de-1db6-422d-8baf-132e7184f5a3.jpg",
+        "https://picturescdn.estatesales.net/5201697/1-1/f0a400ad-4876-421b-a076-09fff3e83b70.jpg",
+        "https://picturescdn.estatesales.net/5201697/1-1/031bce6b-a853-4c11-b77c-594c4e3e5516.jpg",
+        "https://picturescdn.estatesales.net/5201697/1-1/075c3816-a15f-4118-b2ff-477a8b35e615.jpg",
+        "https://picturescdn.estatesales.net/5201697/1-1/daeea9a8-4626-4b65-9727-eae94255bef2.jpg",
+        "https://picturescdn.estatesales.net/5201697/1-1/f0dcc3bc-2e11-4d76-b239-fb3fad101636.jpg",
+        "https://picturescdn.estatesales.net/5201697/1-1/28239cda-fd8a-4f74-8df3-6399625d22a9.jpg",
+        "https://picturescdn.estatesales.net/5201697/1-1/3430e8ae-0cbb-4e53-91b2-c0357e264fc6.jpg",
+        "https://picturescdn.estatesales.net/5201697/1-1/7ed039e3-37de-4565-a865-aca3aa063971.jpg",
+        "https://picturescdn.estatesales.net/5201697/1-1/260c4f9a-7742-4c1d-9b38-fddf77d382cc.jpg",
+        "https://picturescdn.estatesales.net/5201697/1-1/f74183d3-4baa-41d2-bc1f-699589786202.jpg",
+        "https://picturescdn.estatesales.net/5201697/1-1/fc0d773b-31ce-4ac1-9b12-29de5d8e2852.jpg"
+      ],
+      "digRating": "Deep Dig",
+      "ratingReasons": [
+        "204 photos",
+        "tools, furniture and collectibles in the listing",
+        "runs 3 days"
+      ],
+      "photoKeywords": [
+        "tools",
+        "furniture",
+        "collectibles",
+        "kitchen",
+        "clothing",
+        "art",
+        "electronics",
+        "toys & games",
+        "figurines",
+        "china"
+      ],
+      "contentsLine": "Tools, furniture, collectibles, kitchen and clothing.",
+      "lat": 29.4998694,
+      "lng": -98.6618012,
+      "approximate": true
     },
     {
       "id": "77808e3b3e5e5154",
@@ -298,6 +302,124 @@
       ],
       "contentsLine": "Upholstered chairs surround a long dining table, and a gray sectional faces a rectangular coffee table.",
       "photoRead": true
+    },
+    {
+      "id": "293be774aaa324cc",
+      "title": "Wortham Oaks Modern Contemporary Style Home off Evans with Beautiful Decor",
+      "company": "Professional Estate Sales LLC",
+      "streetAddress": null,
+      "city": "San Antonio",
+      "state": "TX",
+      "zip": "78261",
+      "addressHidden": true,
+      "sessions": [
+        {
+          "date": "2027-01-07",
+          "start": "09:00",
+          "end": "16:00"
+        },
+        {
+          "date": "2027-01-08",
+          "start": "09:00",
+          "end": "16:00"
+        },
+        {
+          "date": "2027-01-09",
+          "start": "09:00",
+          "end": "15:00"
+        }
+      ],
+      "sources": [
+        {
+          "name": "EstateSales.net",
+          "url": "https://www.estatesales.net/TX/San-Antonio/78261/5201334"
+        }
+      ],
+      "categories": [],
+      "contactPhone": "(210) 826-7653",
+      "contactUrl": "http://www.professionalestatesales.com",
+      "photoCount": 0,
+      "digRating": "Worth a Look",
+      "ratingReasons": [
+        "tools, furniture and jewelry in the listing",
+        "runs 3 days"
+      ],
+      "photoKeywords": [
+        "tools",
+        "furniture",
+        "jewelry",
+        "collectibles",
+        "kitchen",
+        "clothing",
+        "books",
+        "art",
+        "electronics",
+        "figurines"
+      ],
+      "contentsLine": "Tools, furniture, jewelry, collectibles and kitchen.",
+      "lat": 29.6551952,
+      "lng": -98.3811908,
+      "approximate": true
+    },
+    {
+      "id": "339690b79a313476",
+      "title": "Delish!",
+      "company": "Ta's Estate Sales",
+      "streetAddress": null,
+      "city": "Bulverde",
+      "state": "TX",
+      "zip": "78163",
+      "addressHidden": true,
+      "sessions": [
+        {
+          "date": "2027-01-07",
+          "start": "10:00",
+          "end": "16:00"
+        },
+        {
+          "date": "2027-01-08",
+          "start": "09:00",
+          "end": "17:00"
+        },
+        {
+          "date": "2027-01-09",
+          "start": "09:00",
+          "end": "16:00"
+        }
+      ],
+      "sources": [
+        {
+          "name": "EstateSales.net",
+          "url": "https://www.estatesales.net/TX/Bulverde/78163/5201280"
+        }
+      ],
+      "categories": [],
+      "contactPhone": "(830) 305-6831",
+      "contactUrl": "https://tas-estates-sales.com/",
+      "photoCount": 93,
+      "photoUrls": [
+        "https://picturescdn.estatesales.net/5201280/1-1/543c6ac6-19b6-4a46-83f4-549c3bb664cf.jpg",
+        "https://picturescdn.estatesales.net/5201280/1-1/bd713da0-fa75-444c-a4e8-d1fbc9c86455.jpg",
+        "https://picturescdn.estatesales.net/5201280/1-1/662838c8-8cec-42ec-b3ac-d5be6271796f.jpg",
+        "https://picturescdn.estatesales.net/5201280/1-1/90c29b5c-9a3d-42df-8683-2a86cb6c73ce.jpg",
+        "https://picturescdn.estatesales.net/5201280/1-1/b463fe05-8abc-482c-82bf-ea3f76778feb.jpg",
+        "https://picturescdn.estatesales.net/5201280/1-1/e7350e4d-4ba0-4783-92d6-b6d408a5ad09.jpg",
+        "https://picturescdn.estatesales.net/5201280/1-1/9595d5a3-4db3-4eb2-9b1d-560bc3d04cd2.jpg",
+        "https://picturescdn.estatesales.net/5201280/1-1/48169d02-af8d-4f43-b370-db03ea89d5e4.jpg",
+        "https://picturescdn.estatesales.net/5201280/1-1/77caf997-a0f0-4272-8ca3-6644845c0cba.jpg",
+        "https://picturescdn.estatesales.net/5201280/1-1/671470cb-70c5-4fa3-8f7a-1a551d923ab3.jpg",
+        "https://picturescdn.estatesales.net/5201280/1-1/e662f318-5e35-46fa-bbae-ecdd69f35b7b.jpg",
+        "https://picturescdn.estatesales.net/5201280/1-1/64ff7136-810a-46a5-b9dc-0fc5ceca7925.jpg"
+      ],
+      "digRating": "Worth a Look",
+      "ratingReasons": [
+        "93 photos",
+        "runs 3 days"
+      ],
+      "photoKeywords": [],
+      "lat": 29.7669402,
+      "lng": -98.4267298,
+      "approximate": true
     },
     {
       "id": "07564dd381efdf2e",
@@ -577,23 +699,24 @@
       "categories": [],
       "contactPhone": "(210) 313-2722",
       "contactUrl": "https://estatesalesbyemilee.com",
-      "photoCount": 11,
+      "photoCount": 21,
       "photoUrls": [
-        "https://picturescdn.estatesales.net/5139138/1-1/3f89ab27-2b62-4d52-bd37-c17cc2a06d41.jpg",
-        "https://picturescdn.estatesales.net/5139138/1-1/83dde555-f262-4d67-b996-ef8d636bb5d9.jpg",
-        "https://picturescdn.estatesales.net/5139138/1-1/709ef3ed-7035-4264-bfb2-881906e41ef7.jpg",
-        "https://picturescdn.estatesales.net/5139138/1-1/2f74deb1-daa0-49a1-801a-3098de9d41f7.jpg",
-        "https://picturescdn.estatesales.net/5139138/1-1/e3bfb01f-701b-442a-a4d6-c8e9805ea4e9.jpg",
-        "https://picturescdn.estatesales.net/5139138/1-1/16df5ff4-a1f3-44b7-9aeb-6728d7f82476.jpg",
-        "https://picturescdn.estatesales.net/5139138/1-1/2f3ad885-37d9-45ef-8350-7cb234aa468f.jpg",
-        "https://picturescdn.estatesales.net/5139138/1-1/a7ccbff8-5abd-43ae-a6d3-4ed369571d5a.jpg",
-        "https://picturescdn.estatesales.net/5139138/1-1/b6d9a1f9-a902-4c8e-b173-7759f5d89c6b.jpg",
         "https://picturescdn.estatesales.net/5139138/1-1/6eb42868-6106-4638-86f9-33e72ebd871e.jpg",
-        "https://picturescdn.estatesales.net/5139138/1-1/0639e6e0-3ba8-49e0-ba00-e86230998d55.jpg"
+        "https://picturescdn.estatesales.net/5139138/1-1/0639e6e0-3ba8-49e0-ba00-e86230998d55.jpg",
+        "https://picturescdn.estatesales.net/5139138/1-1/e3bfb01f-701b-442a-a4d6-c8e9805ea4e9.jpg",
+        "https://picturescdn.estatesales.net/5139138/1-1/c5d67d31-d801-4585-817b-1853cd57d78b.jpg",
+        "https://picturescdn.estatesales.net/5139138/1-1/ee76d826-c7c0-4faa-ab13-2f74b2c4f6ae.jpg",
+        "https://picturescdn.estatesales.net/5139138/1-1/df794180-25b2-45ac-86d1-127b2d6907fe.jpg",
+        "https://picturescdn.estatesales.net/5139138/1-1/f8691624-e5c1-42e2-8c63-74777f1516f5.jpg",
+        "https://picturescdn.estatesales.net/5139138/1-1/1dc84838-e95c-41de-8eb0-85ee10542194.jpg",
+        "https://picturescdn.estatesales.net/5139138/1-1/445761d0-5858-49fe-a078-52485d53822d.jpg",
+        "https://picturescdn.estatesales.net/5139138/1-1/709ef3ed-7035-4264-bfb2-881906e41ef7.jpg",
+        "https://picturescdn.estatesales.net/5139138/1-1/c759b21c-36dc-4966-932c-ab6f80fe6c41.jpg",
+        "https://picturescdn.estatesales.net/5139138/1-1/cf975d1f-34cb-49e4-91f2-b6756869b747.jpg"
       ],
       "digRating": "Worth a Look",
       "ratingReasons": [
-        "11 photos",
+        "21 photos",
         "tools and kitchen in the listing"
       ],
       "photoKeywords": [

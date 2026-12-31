@@ -1,9 +1,9 @@
 {
-  "asOf": "2026-12-30",
-  "collectedAt": "2026-12-30T14:21:58.235Z",
+  "asOf": "2026-12-31",
+  "collectedAt": "2026-12-31T11:06:14.829Z",
   "window": {
-    "start": "2026-12-30",
-    "end": "2027-01-12",
+    "start": "2026-12-31",
+    "end": "2027-01-13",
     "timeZone": "America/Chicago"
   },
   "area": {
@@ -14,9 +14,9 @@
   "coverage": {
     "EstateSales.net": {
       "status": "reached",
-      "detail": "Read the public sale sitemap. Checked 27/27 local candidate details.",
-      "candidates": 11,
-      "included": 10
+      "detail": "Read the public sale sitemap. Checked 29/29 local candidate details.",
+      "candidates": 13,
+      "included": 11
     },
     "EstateSales.org": {
       "status": "reached",
@@ -26,9 +26,9 @@
     },
     "Craigslist Austin": {
       "status": "reached",
-      "detail": "7 directory listings discovered; 3 in-window estate listings before radius filtering",
-      "candidates": 3,
-      "included": 3
+      "detail": "8 directory listings discovered; 4 in-window estate listings before radius filtering",
+      "candidates": 4,
+      "included": 4
     },
     "GSALR.com": {
       "status": "partial",
@@ -38,88 +38,16 @@
     }
   },
   "counts": {
-    "candidates": 15,
-    "listings": 14,
-    "sales": 13,
+    "candidates": 18,
+    "listings": 16,
+    "sales": 15,
     "duplicates": 1,
-    "outsideRadius": 1,
+    "outsideRadius": 2,
     "unlocatedListings": 0
   },
   "unlocated": [],
   "geocodingNotes": [],
   "sales": [
-    {
-      "id": "abaa0c362d96a814",
-      "title": "Christmas - Crafts - Collectables Galore",
-      "company": "Freedom Estate Services",
-      "streetAddress": null,
-      "city": "Austin",
-      "state": "TX",
-      "zip": "78759",
-      "addressHidden": true,
-      "sessions": [
-        {
-          "date": "2027-01-01",
-          "start": "10:00",
-          "end": "15:00"
-        },
-        {
-          "date": "2027-01-02",
-          "start": "10:00",
-          "end": "15:00"
-        },
-        {
-          "date": "2027-01-03",
-          "start": "10:00",
-          "end": "15:00"
-        }
-      ],
-      "sources": [
-        {
-          "name": "EstateSales.net",
-          "url": "https://www.estatesales.net/TX/Austin/78759/5198127"
-        }
-      ],
-      "categories": [
-        "collectibles"
-      ],
-      "contactPhone": "(512) 431-2890",
-      "contactUrl": "https://freedomestateservices.com",
-      "photoCount": 439,
-      "photoUrls": [
-        "https://picturescdn.estatesales.net/5198127/1-1/51a2fb24-4071-47b2-99c4-0ca143c3635a.jpg",
-        "https://picturescdn.estatesales.net/5198127/1-1/a1774021-5d85-4f88-9a40-9c46af8aa9d4.jpg",
-        "https://picturescdn.estatesales.net/5198127/1-1/fa17f1d3-67bd-4d7c-b152-3054f5189411.jpg",
-        "https://picturescdn.estatesales.net/5198127/1-1/20d7e592-071e-494e-b3ed-488b0484b5ce.jpg",
-        "https://picturescdn.estatesales.net/5198127/1-1/ffa087cb-0624-4a5a-a6c4-f2eab637b620.jpg",
-        "https://picturescdn.estatesales.net/5198127/1-1/60eb6181-5a38-4bd3-8cd4-dbfc558a930b.jpg",
-        "https://picturescdn.estatesales.net/5198127/1-1/71f87ea5-75a5-4060-afb9-0db6c63e5c91.jpg",
-        "https://picturescdn.estatesales.net/5198127/1-1/6484c5d8-9d3d-47c8-9e72-a1bf6ebb0b8c.jpg",
-        "https://picturescdn.estatesales.net/5198127/1-1/cccc4b0f-f6bd-4d00-bcf6-5a7f173e0800.jpg",
-        "https://picturescdn.estatesales.net/5198127/1-1/db783974-2299-48d4-b6f6-e1f985053745.jpg",
-        "https://picturescdn.estatesales.net/5198127/1-1/ef0a7093-c44f-4f13-b0dd-61a9582d7251.jpg",
-        "https://picturescdn.estatesales.net/5198127/1-1/6ededb06-f980-4d05-8204-2f48b39042b8.jpg"
-      ],
-      "digRating": "Deep Dig",
-      "ratingReasons": [
-        "439 photos",
-        "furniture, collectibles and vehicles in the listing",
-        "runs 3 days"
-      ],
-      "lat": 30.3950589,
-      "lng": -97.7519302,
-      "approximate": true,
-      "photoKeywords": [
-        "teddy bear cookie jar",
-        "green lidded jar",
-        "red armchair",
-        "divided serving dish",
-        "balance scale",
-        "Christmas ornaments"
-      ],
-      "contentsLine": "A teddy bear cookie jar, a green lidded jar, a balance scale and bins of colorful Christmas ornaments are pictured.",
-      "photoRead": true
-    },
     {
       "id": "49d8ae87832dd428",
       "title": "HUGE FIRST OF THE YEAR ESTATE SALE!",
@@ -187,6 +115,78 @@
         "display heads"
       ],
       "contentsLine": "A covered hot tub, a bench with horns above it and pink pig ornaments are outside. Several monitors sit on a desk.",
+      "photoRead": true
+    },
+    {
+      "id": "abaa0c362d96a814",
+      "title": "Massive Christmas - Crafts - Collectables Galore",
+      "company": "Freedom Estate Services",
+      "streetAddress": null,
+      "city": "Austin",
+      "state": "TX",
+      "zip": "78759",
+      "addressHidden": true,
+      "sessions": [
+        {
+          "date": "2027-01-01",
+          "start": "10:00",
+          "end": "15:00"
+        },
+        {
+          "date": "2027-01-02",
+          "start": "10:00",
+          "end": "15:00"
+        },
+        {
+          "date": "2027-01-03",
+          "start": "10:00",
+          "end": "15:00"
+        }
+      ],
+      "sources": [
+        {
+          "name": "EstateSales.net",
+          "url": "https://www.estatesales.net/TX/Austin/78759/5198127"
+        }
+      ],
+      "categories": [
+        "collectibles"
+      ],
+      "contactPhone": "(512) 431-2890",
+      "contactUrl": "https://freedomestateservices.com",
+      "photoCount": 739,
+      "photoUrls": [
+        "https://picturescdn.estatesales.net/5198127/1-1/cab7b555-fb10-4c60-8bf7-040aa45f22af.jpg",
+        "https://picturescdn.estatesales.net/5198127/1-1/06850c42-5c36-469e-8831-2392927bbf76.jpg",
+        "https://picturescdn.estatesales.net/5198127/1-1/fa17f1d3-67bd-4d7c-b152-3054f5189411.jpg",
+        "https://picturescdn.estatesales.net/5198127/1-1/71f87ea5-75a5-4060-afb9-0db6c63e5c91.jpg",
+        "https://picturescdn.estatesales.net/5198127/1-1/ef0a7093-c44f-4f13-b0dd-61a9582d7251.jpg",
+        "https://picturescdn.estatesales.net/5198127/1-1/6ededb06-f980-4d05-8204-2f48b39042b8.jpg",
+        "https://picturescdn.estatesales.net/5198127/1-1/c87a2f4f-3072-4d3f-9f77-6d8422b275d8.jpg",
+        "https://picturescdn.estatesales.net/5198127/1-1/798e8e5d-7225-4556-83ce-fcc00dd25a8a.jpg",
+        "https://picturescdn.estatesales.net/5198127/1-1/6128a175-67a2-45f1-bf49-b4fef4709ed7.jpg",
+        "https://picturescdn.estatesales.net/5198127/1-1/fa0bc275-0352-4eb7-ae08-d5c7e848f32f.jpg",
+        "https://picturescdn.estatesales.net/5198127/1-1/a6959cd8-f70b-432e-8403-c08b9c0f63fa.jpg",
+        "https://picturescdn.estatesales.net/5198127/1-1/825201d1-d9b6-4bdc-a9cd-bdcecaba6627.jpg"
+      ],
+      "digRating": "Deep Dig",
+      "ratingReasons": [
+        "739 photos",
+        "furniture, jewelry and collectibles in the listing",
+        "runs 3 days"
+      ],
+      "lat": 30.3950589,
+      "lng": -97.7519302,
+      "approximate": true,
+      "photoKeywords": [
+        "teddy bear cookie jar",
+        "green lidded jar",
+        "red armchair",
+        "divided serving dish",
+        "balance scale",
+        "Christmas ornaments"
+      ],
+      "contentsLine": "A teddy bear cookie jar, a green lidded jar, a balance scale and bins of colorful Christmas ornaments are pictured.",
       "photoRead": true
     },
     {
@@ -259,6 +259,55 @@
       ],
       "contentsLine": "Painted busts and winged face plaques, plus bar clamps, screwdrivers, paintbrushes and a long red level.",
       "photoRead": true
+    },
+    {
+      "id": "fe23b94044861808",
+      "title": "$20 Fill Up A Box Sale",
+      "company": "Dixie Chatham",
+      "streetAddress": null,
+      "city": "Elgin",
+      "state": "TX",
+      "zip": "78621",
+      "addressHidden": true,
+      "sessions": [
+        {
+          "date": "2027-01-02",
+          "start": "08:30",
+          "end": "14:30"
+        }
+      ],
+      "sources": [
+        {
+          "name": "EstateSales.net",
+          "url": "https://www.estatesales.net/TX/Elgin/78621/5201550"
+        }
+      ],
+      "categories": [],
+      "contactPhone": "(512) 988-2933",
+      "contactUrl": "https://www.estatesales.net/companies/TX/Smithville/78957/135488",
+      "photoCount": 56,
+      "photoUrls": [
+        "https://picturescdn.estatesales.net/5201550/1-1/16b50a95-d025-4431-8316-d48d27a2f9f2.jpg",
+        "https://picturescdn.estatesales.net/5201550/1-1/a73d086d-0b5e-42d1-abcd-bd295ecf6342.jpg",
+        "https://picturescdn.estatesales.net/5201550/1-1/56ef23d9-8fe0-4751-8222-4b41c11b3a89.jpg",
+        "https://picturescdn.estatesales.net/5201550/1-1/6843f78c-5a66-4120-aa57-c23287221fa7.jpg",
+        "https://picturescdn.estatesales.net/5201550/1-1/88e537e6-213e-4e0e-9101-a164814abdb3.jpg",
+        "https://picturescdn.estatesales.net/5201550/1-1/76b6259b-dbf8-4265-a983-fe215921fd34.jpg",
+        "https://picturescdn.estatesales.net/5201550/1-1/43a1d6e6-e46d-458b-8605-f3da6ffd2b50.jpg",
+        "https://picturescdn.estatesales.net/5201550/1-1/5367b0b4-9ba0-4c60-92cb-e0eac735c7c2.jpg",
+        "https://picturescdn.estatesales.net/5201550/1-1/ef13e74d-b8a7-4c2f-9671-4c400520ee22.jpg",
+        "https://picturescdn.estatesales.net/5201550/1-1/cc98e767-b8fd-4f96-95e8-ecc4e16694ae.jpg",
+        "https://picturescdn.estatesales.net/5201550/1-1/d1d4109e-9e37-4b45-af04-9c2bd9c1f869.jpg",
+        "https://picturescdn.estatesales.net/5201550/1-1/1a7a1f16-f642-43fc-bdc1-7302b96c5b10.jpg"
+      ],
+      "digRating": "Worth a Look",
+      "ratingReasons": [
+        "56 photos"
+      ],
+      "photoKeywords": [],
+      "lat": 30.3498579,
+      "lng": -97.4031534,
+      "approximate": true
     },
     {
       "id": "d49da3bef4bcdc66",
@@ -387,6 +436,53 @@
       ],
       "contentsLine": "A red and black mobility scooter, a Sony TV, a tiered plant stand and a hutch full of serving dishes.",
       "photoRead": true
+    },
+    {
+      "id": "87a160a4d136b8e5",
+      "title": "South Austin ESTATE SALE - Sat 1/2 & Sun 1/3",
+      "company": null,
+      "streetAddress": "5713 Little Theater Bend",
+      "city": "Austin",
+      "state": "TX",
+      "zip": null,
+      "addressHidden": false,
+      "sessions": [
+        {
+          "date": "2027-01-02",
+          "start": "09:00",
+          "end": null
+        },
+        {
+          "date": "2027-01-03",
+          "start": "09:00",
+          "end": null
+        }
+      ],
+      "sources": [
+        {
+          "name": "Craigslist Austin",
+          "url": "https://www.craigslist.org/view/d/austin-south-austin-estate-sale-sat-2/vB1cUg6drWJwEHCA37iG3n"
+        }
+      ],
+      "categories": [],
+      "photoCount": 2,
+      "photoUrls": [
+        "https://images.craigslist.org/00v0v_hCy8HiuQTpm_0pi0bh_600x450.jpg",
+        "https://images.craigslist.org/00t0t_jIcGXsQakUr_0pi0bh_600x450.jpg"
+      ],
+      "digRating": "Worth a Look",
+      "ratingReasons": [
+        "furniture, clothing and art in the listing"
+      ],
+      "photoKeywords": [
+        "furniture",
+        "clothing",
+        "art"
+      ],
+      "contentsLine": "Furniture, clothing and art.",
+      "lat": 30.1422343,
+      "lng": -97.7675196,
+      "approximate": false
     },
     {
       "id": "9fe791557f237891",
