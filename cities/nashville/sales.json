@@ -1,6 +1,6 @@
 {
   "asOf": "2026-12-31",
-  "collectedAt": "2026-12-31T11:10:33.056Z",
+  "collectedAt": "2026-12-31T16:25:38.856Z",
   "window": {
     "start": "2026-12-31",
     "end": "2027-01-13",
@@ -14,9 +14,9 @@
   "coverage": {
     "EstateSales.net": {
       "status": "reached",
-      "detail": "Read the public sale sitemap. Checked 37/37 local candidate details.",
-      "candidates": 18,
-      "included": 14
+      "detail": "Read the public sale sitemap. Checked 38/38 local candidate details.",
+      "candidates": 19,
+      "included": 15
     },
     "EstateSales.org": {
       "status": "reached",
@@ -38,10 +38,10 @@
     }
   },
   "counts": {
-    "candidates": 30,
-    "listings": 26,
-    "sales": 16,
-    "duplicates": 10,
+    "candidates": 31,
+    "listings": 27,
+    "sales": 15,
+    "duplicates": 12,
     "outsideRadius": 4,
     "unlocatedListings": 0
   },
@@ -49,8 +49,89 @@
   "geocodingNotes": [],
   "sales": [
     {
+      "id": "275f4b4cebf1c5c6",
+      "title": "Vintage Men's Style & Electronics Nashville Estate Sale",
+      "company": "New Life Estate Sales",
+      "streetAddress": "604 Steele Ct",
+      "city": "Nashville",
+      "state": "TN",
+      "zip": "37214",
+      "addressHidden": false,
+      "sessions": [
+        {
+          "date": "2027-01-01",
+          "start": "10:00",
+          "end": "16:00"
+        },
+        {
+          "date": "2027-01-02",
+          "start": "10:00",
+          "end": "16:00"
+        },
+        {
+          "date": "2027-01-03",
+          "start": "10:00",
+          "end": "16:00"
+        }
+      ],
+      "sources": [
+        {
+          "name": "EstateSales.org",
+          "url": "https://estatesales.org/estate-sales/tn/nashville/37214/vintage-mens-style-electronics-nashville-2479642"
+        },
+        {
+          "name": "EstateSales.net",
+          "url": "https://www.estatesales.net/TN/Nashville/37214/5200932"
+        }
+      ],
+      "categories": [
+        "electronics"
+      ],
+      "contactPhone": "(615) 739-4496",
+      "contactUrl": "https://newlifeestatesales.com/",
+      "photoCount": 275,
+      "photoUrls": [
+        "https://picturescdn.estatesales.net/5200932/1-1/642fa196-dffc-4547-a96b-152dd852c39b.jpg",
+        "https://picturescdn.estatesales.net/5200932/1-1/f47519c9-6eb7-47a0-95e8-9263fcef3dc8.jpg",
+        "https://picturescdn.estatesales.net/5200932/1-1/f455131e-325c-4363-9ca2-6430911ca896.jpg",
+        "https://picturescdn.estatesales.net/5200932/1-1/ec287ef2-ffb6-4453-a252-7a35807d32ba.jpg",
+        "https://picturescdn.estatesales.net/5200932/1-1/61a925d0-89f4-4d5f-8f71-97860e6672b4.jpg",
+        "https://picturescdn.estatesales.net/5200932/1-1/ddf0b44f-fd5a-480f-8ceb-9e4223c4bae5.jpg",
+        "https://picturescdn.estatesales.net/5200932/1-1/d9217f4a-40d4-4716-a796-fe3e5e80b45b.jpg",
+        "https://picturescdn.estatesales.net/5200932/1-1/40942e5b-51d6-4646-9ef5-e9eb289b5e36.jpg",
+        "https://picturescdn.estatesales.net/5200932/1-1/876122f4-9c38-414a-b937-3fcc94bf154f.jpg",
+        "https://picturescdn.estatesales.net/5200932/1-1/4850abff-13db-4eb0-b098-ab0e0323e6df.jpg",
+        "https://picturescdn.estatesales.net/5200932/1-1/40f320c5-17e6-4a9a-b126-b6b3ece69345.jpg",
+        "https://picturescdn.estatesales.net/5200932/1-1/a1fd8c5b-bdcb-46b2-8d41-b928789eecc2.jpg"
+      ],
+      "digRating": "Deep Dig",
+      "ratingReasons": [
+        "275 photos",
+        "tools, furniture and collectibles in the listing",
+        "runs 3 days"
+      ],
+      "lat": 36.1901764,
+      "lng": -86.6689576,
+      "approximate": false,
+      "aliases": [
+        "4c0d6b8e8092e43b"
+      ],
+      "photoKeywords": [
+        "reel-to-reel tape decks",
+        "filing cabinet",
+        "chest of drawers",
+        "wingback chair",
+        "desk",
+        "wheelchair",
+        "box fan",
+        "claw hammer"
+      ],
+      "contentsLine": "Reel-to-reel tape decks sit near a filing cabinet, a chest of drawers and a wingback chair.",
+      "photoRead": true
+    },
+    {
       "id": "b77248bd884e7c41",
-      "title": "Berry Hill, TN Estate Sale | Vintage Kitchenware, Antique Furniture, Collectibles, Art & Clothing",
+      "title": "60% OFF SATURDAY! Berry Hill, TN Estate Sale | Antique Furniture, Collectibles, Art & Clothing",
       "company": "Estate Greats",
       "streetAddress": null,
       "city": "Berry Hill",
@@ -82,7 +163,6 @@
       "categories": [
         "furniture",
         "collectibles",
-        "kitchen",
         "clothing",
         "art"
       ],
@@ -108,25 +188,24 @@
         "392 photos",
         "furniture, vinyl & records and jewelry in the listing"
       ],
-      "photoKeywords": [
-        "furniture",
-        "vinyl & records",
-        "jewelry",
-        "collectibles",
-        "vehicles",
-        "kitchen",
-        "clothing",
-        "books",
-        "art",
-        "toys & games"
-      ],
-      "contentsLine": "Furniture, vinyl & records, jewelry, collectibles and vehicles.",
       "lat": 36.1151393,
       "lng": -86.7771901,
       "approximate": true,
       "aliases": [
         "73740ee04319fc51"
-      ]
+      ],
+      "photoKeywords": [
+        "vinyl records",
+        "pitcher and basin",
+        "figurines",
+        "teapot",
+        "divided serving tray",
+        "framed portrait",
+        "mirrored hall tree",
+        "canoe paddles"
+      ],
+      "contentsLine": "Two paddles flank a mirrored hall tree. Other photos show records, figurines, a teapot and a divided serving tray.",
+      "photoRead": true
     },
     {
       "id": "7b30e783292dc921",
@@ -153,57 +232,7 @@
         {
           "name": "EstateSales.org",
           "url": "https://estatesales.org/estate-sales/tn/nashville/37214/tools-home-more-nashville-estate-2479641"
-        }
-      ],
-      "categories": [
-        "tools"
-      ],
-      "contactPhone": "(615) 739-4496",
-      "contactUrl": "https://estatesales.org/estate-sale-companies/new-life-estate-sales-24777",
-      "photoCount": 1,
-      "photoUrls": [
-        "https://eso-cdn.tlcdn.workers.dev/s-2479641-13dj7ygx5gmm9xzm.webp"
-      ],
-      "digRating": "Slim Pickings",
-      "ratingReasons": [
-        "only 1 photo",
-        "few details in the listing"
-      ],
-      "lat": 36.130938,
-      "lng": -86.6754191,
-      "approximate": true,
-      "photoKeywords": [
-        "dinner plates",
-        "serving bowls",
-        "teacups",
-        "saucers",
-        "mugs"
-      ],
-      "contentsLine": "Stacks of white plates, bowls and saucers share a kitchen island with rows of cups and patterned mugs.",
-      "photoRead": true
-    },
-    {
-      "id": "ec0b0f3fad800ef4",
-      "title": "Tools, Home & More Nashville Estate Sale",
-      "company": "New Life Estate Sales",
-      "streetAddress": null,
-      "city": "Nashville",
-      "state": "TN",
-      "zip": "37214",
-      "addressHidden": true,
-      "sessions": [
-        {
-          "date": "2027-01-02",
-          "start": "10:00",
-          "end": "16:00"
         },
-        {
-          "date": "2027-01-03",
-          "start": "10:00",
-          "end": "16:00"
-        }
-      ],
-      "sources": [
         {
           "name": "EstateSales.net",
           "url": "https://www.estatesales.net/TN/Nashville/37214/5200923"
@@ -237,138 +266,17 @@
       "lat": 36.130938,
       "lng": -86.6754191,
       "approximate": true,
+      "aliases": [
+        "ec0b0f3fad800ef4"
+      ],
       "photoKeywords": [
-        "sleigh bed",
-        "playpen",
-        "sectional sofa",
-        "framed art",
         "dinner plates",
-        "bowls",
+        "serving bowls",
         "teacups",
-        "office chair"
+        "saucers",
+        "mugs"
       ],
-      "contentsLine": "Framed pictures line a brown sectional sofa, and a mesh playpen stands beside a dark sleigh bed.",
-      "photoRead": true
-    },
-    {
-      "id": "275f4b4cebf1c5c6",
-      "title": "Vintage Men's Style & Electronics Nashville Estate Sale",
-      "company": "New Life Estate Sales",
-      "streetAddress": null,
-      "city": "Nashville",
-      "state": "TN",
-      "zip": "37214",
-      "addressHidden": true,
-      "sessions": [
-        {
-          "date": "2027-01-02",
-          "start": "10:00",
-          "end": "16:00"
-        },
-        {
-          "date": "2027-01-03",
-          "start": "10:00",
-          "end": "16:00"
-        }
-      ],
-      "sources": [
-        {
-          "name": "EstateSales.net",
-          "url": "https://www.estatesales.net/TN/Nashville/37214/5200932"
-        }
-      ],
-      "categories": [
-        "electronics"
-      ],
-      "contactPhone": "(615) 739-4496",
-      "contactUrl": "https://newlifeestatesales.com/",
-      "photoCount": 275,
-      "photoUrls": [
-        "https://picturescdn.estatesales.net/5200932/1-1/642fa196-dffc-4547-a96b-152dd852c39b.jpg",
-        "https://picturescdn.estatesales.net/5200932/1-1/f47519c9-6eb7-47a0-95e8-9263fcef3dc8.jpg",
-        "https://picturescdn.estatesales.net/5200932/1-1/f455131e-325c-4363-9ca2-6430911ca896.jpg",
-        "https://picturescdn.estatesales.net/5200932/1-1/ec287ef2-ffb6-4453-a252-7a35807d32ba.jpg",
-        "https://picturescdn.estatesales.net/5200932/1-1/61a925d0-89f4-4d5f-8f71-97860e6672b4.jpg",
-        "https://picturescdn.estatesales.net/5200932/1-1/ddf0b44f-fd5a-480f-8ceb-9e4223c4bae5.jpg",
-        "https://picturescdn.estatesales.net/5200932/1-1/d9217f4a-40d4-4716-a796-fe3e5e80b45b.jpg",
-        "https://picturescdn.estatesales.net/5200932/1-1/40942e5b-51d6-4646-9ef5-e9eb289b5e36.jpg",
-        "https://picturescdn.estatesales.net/5200932/1-1/876122f4-9c38-414a-b937-3fcc94bf154f.jpg",
-        "https://picturescdn.estatesales.net/5200932/1-1/4850abff-13db-4eb0-b098-ab0e0323e6df.jpg",
-        "https://picturescdn.estatesales.net/5200932/1-1/40f320c5-17e6-4a9a-b126-b6b3ece69345.jpg",
-        "https://picturescdn.estatesales.net/5200932/1-1/a1fd8c5b-bdcb-46b2-8d41-b928789eecc2.jpg"
-      ],
-      "digRating": "Worth a Look",
-      "ratingReasons": [
-        "275 photos",
-        "tools, furniture and collectibles in the listing"
-      ],
-      "lat": 36.130938,
-      "lng": -86.6754191,
-      "approximate": true,
-      "photoKeywords": [
-        "reel-to-reel tape decks",
-        "filing cabinet",
-        "chest of drawers",
-        "wingback chair",
-        "desk",
-        "wheelchair",
-        "box fan",
-        "claw hammer"
-      ],
-      "contentsLine": "Reel-to-reel tape decks sit near a filing cabinet, a chest of drawers and a wingback chair.",
-      "photoRead": true
-    },
-    {
-      "id": "4c0d6b8e8092e43b",
-      "title": "Vintage Men's Style & Electronics Nashville Estate Sale",
-      "company": "New Life Estate Sales",
-      "streetAddress": null,
-      "city": "Nashville",
-      "state": "TN",
-      "zip": "37214",
-      "addressHidden": true,
-      "sessions": [
-        {
-          "date": "2027-01-02",
-          "start": "10:00",
-          "end": "16:00"
-        },
-        {
-          "date": "2027-01-03",
-          "start": "10:00",
-          "end": "16:00"
-        }
-      ],
-      "sources": [
-        {
-          "name": "EstateSales.org",
-          "url": "https://estatesales.org/estate-sales/tn/nashville/37214/vintage-mens-style-electronics-nashville-2479642"
-        }
-      ],
-      "categories": [
-        "electronics"
-      ],
-      "contactPhone": "(615) 739-4496",
-      "contactUrl": "https://estatesales.org/estate-sale-companies/new-life-estate-sales-24777",
-      "photoCount": 1,
-      "photoUrls": [
-        "https://eso-cdn.tlcdn.workers.dev/s-2479642-hl7jykqmqzp6vkcl.webp"
-      ],
-      "digRating": "Slim Pickings",
-      "ratingReasons": [
-        "clothing and electronics in the listing",
-        "only 1 photo"
-      ],
-      "lat": 36.130938,
-      "lng": -86.6754191,
-      "approximate": true,
-      "photoKeywords": [
-        "reel-to-reel tape decks",
-        "four-drawer filing cabinet",
-        "chest of drawers",
-        "wingback chair"
-      ],
-      "contentsLine": "Reel-to-reel decks sit on a table beside a filing cabinet, a chest of drawers and a wingback chair.",
+      "contentsLine": "Stacks of white plates, bowls and saucers share a kitchen island with rows of cups and patterned mugs.",
       "photoRead": true
     },
     {
@@ -514,6 +422,62 @@
       ],
       "contentsLine": "Paisley chairs surround a long dining table, and a spiral-horned kudu mount hangs above a framed map.",
       "photoRead": true
+    },
+    {
+      "id": "adb1574de116bcdd",
+      "title": "FRANKLIN ESTATE SALE",
+      "company": "Heritage Estate Sales",
+      "streetAddress": null,
+      "city": "Franklin",
+      "state": "TN",
+      "zip": "37064",
+      "addressHidden": true,
+      "sessions": [
+        {
+          "date": "2027-01-07",
+          "start": "09:00",
+          "end": "16:00"
+        },
+        {
+          "date": "2027-01-08",
+          "start": "09:00",
+          "end": "16:00"
+        },
+        {
+          "date": "2027-01-09",
+          "start": "09:00",
+          "end": "16:00"
+        },
+        {
+          "date": "2027-01-10",
+          "start": "10:00",
+          "end": "15:00"
+        }
+      ],
+      "sources": [
+        {
+          "name": "EstateSales.net",
+          "url": "https://www.estatesales.net/TN/Franklin/37064/5201907"
+        }
+      ],
+      "categories": [],
+      "contactPhone": "6157526109",
+      "contactUrl": "http://www.heritageestatesales.net",
+      "photoCount": 0,
+      "digRating": "Worth a Look",
+      "ratingReasons": [
+        "furniture, collectibles and art in the listing",
+        "runs 4 days"
+      ],
+      "photoKeywords": [
+        "furniture",
+        "collectibles",
+        "art"
+      ],
+      "contentsLine": "Furniture, collectibles and art.",
+      "lat": 35.9062737,
+      "lng": -86.8682941,
+      "approximate": true
     },
     {
       "id": "61c736ab35331a8d",

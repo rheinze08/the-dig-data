@@ -1,6 +1,6 @@
 {
   "asOf": "2026-12-31",
-  "collectedAt": "2026-12-31T11:06:14.829Z",
+  "collectedAt": "2026-12-31T16:21:18.993Z",
   "window": {
     "start": "2026-12-31",
     "end": "2027-01-13",
@@ -14,13 +14,13 @@
   "coverage": {
     "EstateSales.net": {
       "status": "reached",
-      "detail": "Read the public sale sitemap. Checked 29/29 local candidate details.",
+      "detail": "Read the public sale sitemap. Checked 30/30 local candidate details.",
       "candidates": 13,
       "included": 11
     },
     "EstateSales.org": {
       "status": "reached",
-      "detail": "Read 4 Austin directory cards over 1 pages. Checked 1/1 in-person local candidate details.",
+      "detail": "Read 5 Austin directory cards over 1 pages. Checked 1/1 in-person local candidate details.",
       "candidates": 1,
       "included": 1
     },
@@ -40,8 +40,8 @@
   "counts": {
     "candidates": 18,
     "listings": 16,
-    "sales": 15,
-    "duplicates": 1,
+    "sales": 14,
+    "duplicates": 2,
     "outsideRadius": 2,
     "unlocatedListings": 0
   },
@@ -49,83 +49,14 @@
   "geocodingNotes": [],
   "sales": [
     {
-      "id": "49d8ae87832dd428",
-      "title": "HUGE FIRST OF THE YEAR ESTATE SALE!",
-      "company": null,
-      "streetAddress": "9101 Tara Lane",
-      "city": "Austin",
-      "state": "TX",
-      "zip": null,
-      "addressHidden": false,
-      "sessions": [
-        {
-          "date": "2027-01-01",
-          "start": "10:00",
-          "end": null
-        },
-        {
-          "date": "2027-01-02",
-          "start": "10:00",
-          "end": null
-        },
-        {
-          "date": "2027-01-03",
-          "start": "10:00",
-          "end": null
-        }
-      ],
-      "sources": [
-        {
-          "name": "Craigslist Austin",
-          "url": "https://www.craigslist.org/view/d/austin-huge-first-of-the-year-estate/dgbfhafjfGvkrXknDeuRYF"
-        }
-      ],
-      "categories": [],
-      "photoCount": 24,
-      "photoUrls": [
-        "https://images.craigslist.org/01212_675auSuljbI_0t20CI_600x450.jpg",
-        "https://images.craigslist.org/00303_gJGNBOjPTv3_0t20CI_600x450.jpg",
-        "https://images.craigslist.org/01717_kDB3lGYBtX_0t20CI_600x450.jpg",
-        "https://images.craigslist.org/00c0c_gPmUwrqdzPo_0t20CI_600x450.jpg",
-        "https://images.craigslist.org/00808_ckIMK2mkvvD_0t20CI_600x450.jpg",
-        "https://images.craigslist.org/00505_jaD5MTaXyxu_0t20CI_600x450.jpg",
-        "https://images.craigslist.org/00606_eKXjm7z4ZwP_0t20CI_600x450.jpg",
-        "https://images.craigslist.org/00V0V_ffBVfOfp88t_0t20CI_600x450.jpg",
-        "https://images.craigslist.org/00q0q_6R2BEftEz0l_0t20CI_600x450.jpg",
-        "https://images.craigslist.org/00e0e_kT1l7kakhhw_0t20CI_600x450.jpg",
-        "https://images.craigslist.org/00B0B_4fjMhjZkEdH_0t20CI_600x450.jpg",
-        "https://images.craigslist.org/00101_kLc7f3koG1T_0t20CI_600x450.jpg"
-      ],
-      "digRating": "Worth a Look",
-      "ratingReasons": [
-        "24 photos",
-        "tools, furniture and collectibles in the listing",
-        "runs 3 days"
-      ],
-      "lat": 30.2649261,
-      "lng": -97.7474086,
-      "approximate": true,
-      "photoKeywords": [
-        "hot tub",
-        "outdoor bench",
-        "decorative horns",
-        "pig yard ornaments",
-        "computer monitors",
-        "keyboard",
-        "display heads"
-      ],
-      "contentsLine": "A covered hot tub, a bench with horns above it and pink pig ornaments are outside. Several monitors sit on a desk.",
-      "photoRead": true
-    },
-    {
       "id": "abaa0c362d96a814",
       "title": "Massive Christmas - Crafts - Collectables Galore",
       "company": "Freedom Estate Services",
-      "streetAddress": null,
+      "streetAddress": "10705 Watering Rock Ln",
       "city": "Austin",
       "state": "TX",
       "zip": "78759",
-      "addressHidden": true,
+      "addressHidden": false,
       "sessions": [
         {
           "date": "2027-01-01",
@@ -175,9 +106,9 @@
         "furniture, jewelry and collectibles in the listing",
         "runs 3 days"
       ],
-      "lat": 30.3950589,
-      "lng": -97.7519302,
-      "approximate": true,
+      "lat": 30.406968,
+      "lng": -97.752379,
+      "approximate": false,
       "photoKeywords": [
         "teddy bear cookie jar",
         "green lidded jar",
@@ -193,11 +124,11 @@
       "id": "ff04479d41666ed5",
       "title": "The AVENGERS MOVIE SUCKED, BUT THIS ESTATE SALE WON’T! FIRST SALE OF THE YEAR!",
       "company": "My Estate To Liquidate",
-      "streetAddress": null,
+      "streetAddress": "9101 Tara Lane",
       "city": "Austin",
       "state": "TX",
       "zip": "78737",
-      "addressHidden": true,
+      "addressHidden": false,
       "sessions": [
         {
           "date": "2027-01-01",
@@ -216,6 +147,10 @@
         }
       ],
       "sources": [
+        {
+          "name": "Craigslist Austin",
+          "url": "https://www.craigslist.org/view/d/austin-huge-first-of-the-year-estate/dgbfhafjfGvkrXknDeuRYF"
+        },
         {
           "name": "EstateSales.net",
           "url": "https://www.estatesales.net/TX/Austin/78737/5198439"
@@ -245,9 +180,12 @@
         "furniture, collectibles and art in the listing",
         "runs 3 days"
       ],
-      "lat": 30.2096979,
-      "lng": -97.9331525,
-      "approximate": true,
+      "lat": 30.227993,
+      "lng": -97.916861,
+      "approximate": false,
+      "aliases": [
+        "49d8ae87832dd428"
+      ],
       "photoKeywords": [
         "portrait busts",
         "winged face plaques",
@@ -304,10 +242,19 @@
       "ratingReasons": [
         "56 photos"
       ],
-      "photoKeywords": [],
       "lat": 30.3498579,
       "lng": -97.4031534,
-      "approximate": true
+      "approximate": true,
+      "photoKeywords": [
+        "Underwood typewriter",
+        "blue-rimmed vase",
+        "serving bowl",
+        "Santa decoration",
+        "jars",
+        "plates"
+      ],
+      "contentsLine": "An Underwood typewriter, a blue-rimmed vase and bowl, jars, plates and a plaid Santa.",
+      "photoRead": true
     },
     {
       "id": "d49da3bef4bcdc66",
@@ -474,15 +421,21 @@
       "ratingReasons": [
         "furniture, clothing and art in the listing"
       ],
-      "photoKeywords": [
-        "furniture",
-        "clothing",
-        "art"
-      ],
-      "contentsLine": "Furniture, clothing and art.",
       "lat": 30.1422343,
       "lng": -97.7675196,
-      "approximate": false
+      "approximate": false,
+      "photoKeywords": [
+        "typewriter",
+        "table fan",
+        "gong",
+        "patio table",
+        "patio chairs",
+        "chest of drawers",
+        "table lamp",
+        "bedspreads"
+      ],
+      "contentsLine": "A black typewriter, a fan, a gong on a stand, patterned bedspreads and a round patio table with four chairs.",
+      "photoRead": true
     },
     {
       "id": "9fe791557f237891",
@@ -762,7 +715,7 @@
       "categories": [],
       "contactPhone": "(512) 576-8062",
       "contactUrl": "https://simplyfelicia.com/",
-      "photoCount": 148,
+      "photoCount": 179,
       "photoUrls": [
         "https://picturescdn.estatesales.net/5197029/1-1/8dfbb120-789f-47e8-8f6d-5b2fe854e4ac.jpg",
         "https://picturescdn.estatesales.net/5197029/1-1/b8c4cd41-bc45-44c2-9de6-93e2f59fc10f.jpg",
@@ -779,7 +732,7 @@
       ],
       "digRating": "Worth a Look",
       "ratingReasons": [
-        "148 photos",
+        "179 photos",
         "runs 3 days"
       ],
       "lat": 30.2991346,
