@@ -1,9 +1,9 @@
 {
-  "asOf": "2026-12-31",
-  "collectedAt": "2026-12-31T16:25:38.856Z",
+  "asOf": "2027-01-01",
+  "collectedAt": "2027-01-01T11:10:55.832Z",
   "window": {
-    "start": "2026-12-31",
-    "end": "2027-01-13",
+    "start": "2027-01-01",
+    "end": "2027-01-14",
     "timeZone": "America/Chicago"
   },
   "area": {
@@ -14,15 +14,15 @@
   "coverage": {
     "EstateSales.net": {
       "status": "reached",
-      "detail": "Read the public sale sitemap. Checked 38/38 local candidate details.",
-      "candidates": 19,
-      "included": 15
+      "detail": "Read the public sale sitemap. Checked 39/39 local candidate details.",
+      "candidates": 21,
+      "included": 16
     },
     "EstateSales.org": {
       "status": "reached",
       "detail": "Read 19 Nashville directory cards over 1 pages. Checked 18/18 in-person local candidate details.",
-      "candidates": 12,
-      "included": 12
+      "candidates": 13,
+      "included": 13
     },
     "Craigslist Nashville": {
       "status": "reached",
@@ -38,11 +38,11 @@
     }
   },
   "counts": {
-    "candidates": 31,
-    "listings": 27,
-    "sales": 15,
-    "duplicates": 12,
-    "outsideRadius": 4,
+    "candidates": 34,
+    "listings": 29,
+    "sales": 18,
+    "duplicates": 11,
+    "outsideRadius": 5,
     "unlocatedListings": 0
   },
   "unlocated": [],
@@ -50,7 +50,7 @@
   "sales": [
     {
       "id": "275f4b4cebf1c5c6",
-      "title": "Vintage Men's Style & Electronics Nashville Estate Sale",
+      "title": "Retro Media & Vintage Home Nashville Estate Sale",
       "company": "New Life Estate Sales",
       "streetAddress": "604 Steele Ct",
       "city": "Nashville",
@@ -76,17 +76,11 @@
       ],
       "sources": [
         {
-          "name": "EstateSales.org",
-          "url": "https://estatesales.org/estate-sales/tn/nashville/37214/vintage-mens-style-electronics-nashville-2479642"
-        },
-        {
           "name": "EstateSales.net",
           "url": "https://www.estatesales.net/TN/Nashville/37214/5200932"
         }
       ],
-      "categories": [
-        "electronics"
-      ],
+      "categories": [],
       "contactPhone": "(615) 739-4496",
       "contactUrl": "https://newlifeestatesales.com/",
       "photoCount": 275,
@@ -113,9 +107,6 @@
       "lat": 36.1901764,
       "lng": -86.6689576,
       "approximate": false,
-      "aliases": [
-        "4c0d6b8e8092e43b"
-      ],
       "photoKeywords": [
         "reel-to-reel tape decks",
         "filing cabinet",
@@ -128,6 +119,59 @@
       ],
       "contentsLine": "Reel-to-reel tape decks sit near a filing cabinet, a chest of drawers and a wingback chair.",
       "photoRead": true
+    },
+    {
+      "id": "4c0d6b8e8092e43b",
+      "title": "Retro Media & Vintage Home Nashville Estate Sale",
+      "company": "New Life Estate Sales",
+      "streetAddress": null,
+      "city": "Nashville",
+      "state": "TN",
+      "zip": "37214",
+      "addressHidden": true,
+      "sessions": [
+        {
+          "date": "2027-01-01",
+          "start": "10:00",
+          "end": "16:00"
+        },
+        {
+          "date": "2027-01-02",
+          "start": "10:00",
+          "end": "16:00"
+        },
+        {
+          "date": "2027-01-03",
+          "start": "10:00",
+          "end": "16:00"
+        }
+      ],
+      "sources": [
+        {
+          "name": "EstateSales.org",
+          "url": "https://estatesales.org/estate-sales/tn/nashville/37214/vintage-mens-style-electronics-nashville-2479642"
+        }
+      ],
+      "categories": [],
+      "contactPhone": "(615) 739-4496",
+      "contactUrl": "https://estatesales.org/estate-sale-companies/new-life-estate-sales-24777",
+      "photoCount": 1,
+      "photoUrls": [
+        "https://eso-cdn.tlcdn.workers.dev/s-2479642-hl7jykqmqzp6vkcl.webp"
+      ],
+      "digRating": "Worth a Look",
+      "ratingReasons": [
+        "clothing and electronics in the listing",
+        "runs 3 days"
+      ],
+      "photoKeywords": [
+        "clothing",
+        "electronics"
+      ],
+      "contentsLine": "Clothing and electronics.",
+      "lat": 36.130938,
+      "lng": -86.6754191,
+      "approximate": true
     },
     {
       "id": "b77248bd884e7c41",
@@ -232,7 +276,57 @@
         {
           "name": "EstateSales.org",
           "url": "https://estatesales.org/estate-sales/tn/nashville/37214/tools-home-more-nashville-estate-2479641"
+        }
+      ],
+      "categories": [
+        "tools"
+      ],
+      "contactPhone": "(615) 739-4496",
+      "contactUrl": "https://estatesales.org/estate-sale-companies/new-life-estate-sales-24777",
+      "photoCount": 1,
+      "photoUrls": [
+        "https://eso-cdn.tlcdn.workers.dev/s-2479641-13dj7ygx5gmm9xzm.webp"
+      ],
+      "digRating": "Slim Pickings",
+      "ratingReasons": [
+        "only 1 photo",
+        "few details in the listing"
+      ],
+      "lat": 36.130938,
+      "lng": -86.6754191,
+      "approximate": true,
+      "photoKeywords": [
+        "dinner plates",
+        "serving bowls",
+        "teacups",
+        "saucers",
+        "mugs"
+      ],
+      "contentsLine": "Stacks of white plates, bowls and saucers share a kitchen island with rows of cups and patterned mugs.",
+      "photoRead": true
+    },
+    {
+      "id": "ec0b0f3fad800ef4",
+      "title": "Tools, Home & More Nashville Estate Sale",
+      "company": "New Life Estate Sales",
+      "streetAddress": null,
+      "city": "Nashville",
+      "state": "TN",
+      "zip": "37214",
+      "addressHidden": true,
+      "sessions": [
+        {
+          "date": "2027-01-02",
+          "start": "10:00",
+          "end": "16:00"
         },
+        {
+          "date": "2027-01-03",
+          "start": "10:00",
+          "end": "16:00"
+        }
+      ],
+      "sources": [
         {
           "name": "EstateSales.net",
           "url": "https://www.estatesales.net/TN/Nashville/37214/5200923"
@@ -263,21 +357,17 @@
         "161 photos",
         "tools, vehicles and kitchen in the listing"
       ],
+      "photoKeywords": [
+        "tools",
+        "vehicles",
+        "kitchen",
+        "art",
+        "electronics"
+      ],
+      "contentsLine": "Tools, vehicles, kitchen, art and electronics.",
       "lat": 36.130938,
       "lng": -86.6754191,
-      "approximate": true,
-      "aliases": [
-        "ec0b0f3fad800ef4"
-      ],
-      "photoKeywords": [
-        "dinner plates",
-        "serving bowls",
-        "teacups",
-        "saucers",
-        "mugs"
-      ],
-      "contentsLine": "Stacks of white plates, bowls and saucers share a kitchen island with rows of cups and patterned mugs.",
-      "photoRead": true
+      "approximate": true
     },
     {
       "id": "f9d7a86a1adc1bc0",
@@ -349,7 +439,7 @@
     },
     {
       "id": "6cf8afdc25e9f086",
-      "title": "Brentwood Estate Sale",
+      "title": "“The Curated Cabin” Brentwood Estate Sale!!",
       "company": "Marigold Estate Sales - TN",
       "streetAddress": null,
       "city": "Brentwood",
@@ -386,24 +476,25 @@
       "categories": [],
       "contactPhone": "6152199371",
       "contactUrl": "http://www.marigoldestatesalestn.net",
-      "photoCount": 182,
+      "photoCount": 281,
       "photoUrls": [
+        "https://picturescdn.estatesales.net/5195196/1-1/3d67374d-a0c9-4333-b4cf-809203016978.jpg",
         "https://picturescdn.estatesales.net/5195196/1-1/3d6ec26e-7b26-48fc-b06d-2eaec3548fb7.jpg",
         "https://picturescdn.estatesales.net/5195196/1-1/455a24d0-87e1-46f3-b9a3-9d24f865f5ea.jpg",
         "https://picturescdn.estatesales.net/5195196/1-1/9ac2eb03-d3d0-4f4a-a38c-e8c57b3f859c.jpg",
-        "https://picturescdn.estatesales.net/5195196/1-1/3d67374d-a0c9-4333-b4cf-809203016978.jpg",
         "https://picturescdn.estatesales.net/5195196/1-1/d6187b21-6d9a-49f9-a687-8c7a98e0c27b.jpg",
         "https://picturescdn.estatesales.net/5195196/1-1/6726a3be-05fb-423a-9bf4-7068ecd99143.jpg",
         "https://picturescdn.estatesales.net/5195196/1-1/caef332b-89da-428d-b410-bb94b03f52e5.jpg",
         "https://picturescdn.estatesales.net/5195196/1-1/154b0142-c905-48fc-821a-34fb5f1b7718.jpg",
         "https://picturescdn.estatesales.net/5195196/1-1/fe361267-fc6f-4d83-9443-0aa525c7af38.jpg",
+        "https://picturescdn.estatesales.net/5195196/1-1/2033bece-b523-472b-b02c-33a0779b1de2.jpg",
         "https://picturescdn.estatesales.net/5195196/1-1/a17079f3-9dcf-439e-bd66-7d22e06eda29.jpg",
-        "https://picturescdn.estatesales.net/5195196/1-1/1a1db842-d47a-4bb4-8fe1-29937cfe10de.jpg",
-        "https://picturescdn.estatesales.net/5195196/1-1/2033bece-b523-472b-b02c-33a0779b1de2.jpg"
+        "https://picturescdn.estatesales.net/5195196/1-1/1a1db842-d47a-4bb4-8fe1-29937cfe10de.jpg"
       ],
-      "digRating": "Worth a Look",
+      "digRating": "Deep Dig",
       "ratingReasons": [
-        "182 photos",
+        "281 photos",
+        "furniture, jewelry and kitchen in the listing",
         "runs 3 days"
       ],
       "lat": 35.997952,
@@ -984,7 +1075,7 @@
       "categories": [],
       "contactPhone": "(615) 202-8401",
       "contactUrl": "https://estatesalesbysheila.com/",
-      "photoCount": 14,
+      "photoCount": 202,
       "photoUrls": [
         "https://picturescdn.estatesales.net/5077470/1-1/fdc37888-414d-40a2-a8e4-d977d7821784.jpg",
         "https://picturescdn.estatesales.net/5077470/1-1/867b613d-119a-4d73-8b00-c115bf2f9209.jpg",
@@ -1001,7 +1092,7 @@
       ],
       "digRating": "Worth a Look",
       "ratingReasons": [
-        "14 photos",
+        "202 photos",
         "tools, furniture and kitchen in the listing"
       ],
       "lat": 35.9062737,
@@ -1066,6 +1157,86 @@
       "lat": 36.0663164,
       "lng": -86.9456557,
       "approximate": true
+    },
+    {
+      "id": "43cb3f95007e1163",
+      "title": "Strings of a Lifetime: Bluegrass HOA Eddie &Martha Adcock Estate Sale",
+      "company": "Country Roads Estate Sales",
+      "streetAddress": "1932 Shenandoah Trail",
+      "city": "Lebanon",
+      "state": "TN",
+      "zip": "37087",
+      "addressHidden": false,
+      "sessions": [
+        {
+          "date": "2027-01-14",
+          "start": "12:00",
+          "end": "16:00"
+        },
+        {
+          "date": "2027-01-15",
+          "start": "10:00",
+          "end": "14:00"
+        },
+        {
+          "date": "2027-01-16",
+          "start": "10:00",
+          "end": "13:00"
+        }
+      ],
+      "sources": [
+        {
+          "name": "EstateSales.org",
+          "url": "https://estatesales.org/estate-sales/tn/lebanon-/37087/strings-of-a-lifetime-bluegrass-2479695"
+        },
+        {
+          "name": "EstateSales.net",
+          "url": "https://www.estatesales.net/TN/Lebanon/37087/5201256"
+        }
+      ],
+      "categories": [],
+      "contactPhone": "(615) 957-5092",
+      "contactUrl": "https://estatesales.org/estate-sale-companies/country-roads-estate-sales-20821",
+      "photoCount": 34,
+      "photoUrls": [
+        "https://eso-cdn.tlcdn.workers.dev/s-2479695-ggg1uei8b9w73mhp.jpg",
+        "https://eso-cdn.tlcdn.workers.dev/s-2479695-vebohcuu84p355ex.jpg",
+        "https://eso-cdn.tlcdn.workers.dev/s-2479695-2fwdfvcwp5d07lfg.jpg",
+        "https://eso-cdn.tlcdn.workers.dev/s-2479695-c7xwtzrtpsa5wj02.jpg",
+        "https://eso-cdn.tlcdn.workers.dev/s-2479695-h1vf5k3lsbst51ri.jpg",
+        "https://eso-cdn.tlcdn.workers.dev/s-2479695-xnhw2rw3svtx9t99.jpg",
+        "https://eso-cdn.tlcdn.workers.dev/s-2479695-nqgs552lbw6z3djm.jpg",
+        "https://eso-cdn.tlcdn.workers.dev/s-2479695-gpwaomt7pwkrwznw.jpg",
+        "https://eso-cdn.tlcdn.workers.dev/s-2479695-wwr6uv3wrpoa1car.jpg",
+        "https://eso-cdn.tlcdn.workers.dev/s-2479695-gmiw0f9j2tt8g0pv.jpg",
+        "https://eso-cdn.tlcdn.workers.dev/s-2479695-lc8jqc0qktclo99k.jpg",
+        "https://eso-cdn.tlcdn.workers.dev/s-2479695-1g91edfh42ahl33s.jpg"
+      ],
+      "digRating": "Worth a Look",
+      "ratingReasons": [
+        "34 photos",
+        "tools, furniture and vinyl & records in the listing",
+        "runs 3 days"
+      ],
+      "photoKeywords": [
+        "tools",
+        "furniture",
+        "vinyl & records",
+        "collectibles",
+        "kitchen",
+        "clothing",
+        "electronics",
+        "antiques",
+        "rugs",
+        "silver"
+      ],
+      "contentsLine": "Tools, furniture, vinyl & records, collectibles and kitchen.",
+      "lat": 36.2264922,
+      "lng": -86.363973,
+      "approximate": false,
+      "aliases": [
+        "d46d3ff3761cd0f2"
+      ]
     }
   ]
 }

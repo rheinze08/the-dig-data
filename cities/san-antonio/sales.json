@@ -1,9 +1,9 @@
 {
-  "asOf": "2026-12-31",
-  "collectedAt": "2026-12-31T16:21:59.805Z",
+  "asOf": "2027-01-01",
+  "collectedAt": "2027-01-01T11:07:07.069Z",
   "window": {
-    "start": "2026-12-31",
-    "end": "2027-01-13",
+    "start": "2027-01-01",
+    "end": "2027-01-14",
     "timeZone": "America/Chicago"
   },
   "area": {
@@ -14,21 +14,21 @@
   "coverage": {
     "EstateSales.net": {
       "status": "reached",
-      "detail": "Read the public sale sitemap. Checked 35/35 local candidate details.",
-      "candidates": 15,
-      "included": 11
+      "detail": "Read the public sale sitemap. Checked 40/40 local candidate details.",
+      "candidates": 19,
+      "included": 13
     },
     "EstateSales.org": {
       "status": "reached",
-      "detail": "Read 8 San Antonio directory cards over 1 pages. Checked 2/2 in-person local candidate details.",
-      "candidates": 1,
+      "detail": "Read 10 San Antonio directory cards over 1 pages. Checked 4/4 in-person local candidate details.",
+      "candidates": 3,
       "included": 0
     },
     "Craigslist San Antonio": {
       "status": "reached",
-      "detail": "9 directory listings discovered; 2 in-window estate listings before radius filtering",
-      "candidates": 2,
-      "included": 1
+      "detail": "12 directory listings discovered; 4 in-window estate listings before radius filtering",
+      "candidates": 4,
+      "included": 2
     },
     "GSALR.com": {
       "status": "partial",
@@ -38,19 +38,78 @@
     }
   },
   "counts": {
-    "candidates": 18,
-    "listings": 12,
-    "sales": 12,
+    "candidates": 26,
+    "listings": 15,
+    "sales": 15,
     "duplicates": 0,
-    "outsideRadius": 5,
+    "outsideRadius": 9,
     "unlocatedListings": 0
   },
   "unlocated": [],
   "geocodingNotes": [],
   "sales": [
     {
+      "id": "dbcd9b8d83fa06e4",
+      "title": "Estate Sale Fri-Sat Jan 1-2 - 9538 Lookover Bay, Converse",
+      "company": null,
+      "streetAddress": "9538 Lookover Bay",
+      "city": "Converse",
+      "state": "TX",
+      "zip": null,
+      "addressHidden": false,
+      "sessions": [
+        {
+          "date": "2027-01-01",
+          "start": "09:00",
+          "end": null
+        },
+        {
+          "date": "2027-01-02",
+          "start": "09:00",
+          "end": null
+        }
+      ],
+      "sources": [
+        {
+          "name": "Craigslist San Antonio",
+          "url": "https://www.craigslist.org/view/d/san-antonio-estate-sale-fri-sat-jan/99XeXJAtVHZwX9quVNkFcH"
+        }
+      ],
+      "categories": [],
+      "photoCount": 8,
+      "photoUrls": [
+        "https://images.craigslist.org/00a0a_jtctxatR5nM_0x20oM_600x450.jpg",
+        "https://images.craigslist.org/00M0M_ap7XR7zu714_0x20oM_600x450.jpg",
+        "https://images.craigslist.org/00u0u_hy9J7oflblx_0x20oM_600x450.jpg",
+        "https://images.craigslist.org/00q0q_5nVkLjigEPk_0x20oM_600x450.jpg",
+        "https://images.craigslist.org/00g0g_5g2ZHbuz3rD_0x20oM_600x450.jpg",
+        "https://images.craigslist.org/00d0d_h8lj3xjKPh8_0lM0t2_600x450.jpg",
+        "https://images.craigslist.org/00O0O_bpIz3HhOcY4_0lM0t2_600x450.jpg",
+        "https://images.craigslist.org/00M0M_hWnjYGP73Ss_0x20oM_600x450.jpg"
+      ],
+      "digRating": "Worth a Look",
+      "ratingReasons": [
+        "8 photos",
+        "tools, furniture and kitchen in the listing"
+      ],
+      "photoKeywords": [
+        "tools",
+        "furniture",
+        "kitchen",
+        "books",
+        "electronics",
+        "china",
+        "crystal",
+        "lamps"
+      ],
+      "contentsLine": "Tools, furniture, kitchen, books and electronics.",
+      "lat": 29.521979,
+      "lng": -98.299325,
+      "approximate": false
+    },
+    {
       "id": "fe7eab6b91ea63fa",
-      "title": "Feels Like The Most Beautiful Table Ever @ Babcock",
+      "title": "Feels Like The Most Beautiful Table - Gates Open @ 8am",
       "company": "Estates By Emilee LLC",
       "streetAddress": "10215 Pemcrest",
       "city": "San Antonio",
@@ -154,7 +213,7 @@
       "categories": [],
       "contactPhone": "(210) 664-5050",
       "contactUrl": "https://saesllc.com",
-      "photoCount": 204,
+      "photoCount": 200,
       "photoUrls": [
         "https://picturescdn.estatesales.net/5201697/1-1/111ef5de-1db6-422d-8baf-132e7184f5a3.jpg",
         "https://picturescdn.estatesales.net/5201697/1-1/f0a400ad-4876-421b-a076-09fff3e83b70.jpg",
@@ -163,15 +222,15 @@
         "https://picturescdn.estatesales.net/5201697/1-1/daeea9a8-4626-4b65-9727-eae94255bef2.jpg",
         "https://picturescdn.estatesales.net/5201697/1-1/f0dcc3bc-2e11-4d76-b239-fb3fad101636.jpg",
         "https://picturescdn.estatesales.net/5201697/1-1/28239cda-fd8a-4f74-8df3-6399625d22a9.jpg",
-        "https://picturescdn.estatesales.net/5201697/1-1/3430e8ae-0cbb-4e53-91b2-c0357e264fc6.jpg",
         "https://picturescdn.estatesales.net/5201697/1-1/7ed039e3-37de-4565-a865-aca3aa063971.jpg",
         "https://picturescdn.estatesales.net/5201697/1-1/260c4f9a-7742-4c1d-9b38-fddf77d382cc.jpg",
         "https://picturescdn.estatesales.net/5201697/1-1/f74183d3-4baa-41d2-bc1f-699589786202.jpg",
-        "https://picturescdn.estatesales.net/5201697/1-1/fc0d773b-31ce-4ac1-9b12-29de5d8e2852.jpg"
+        "https://picturescdn.estatesales.net/5201697/1-1/fc0d773b-31ce-4ac1-9b12-29de5d8e2852.jpg",
+        "https://picturescdn.estatesales.net/5201697/1-1/68baa79f-4fe5-448b-af95-80aea6d9b9aa.jpg"
       ],
       "digRating": "Deep Dig",
       "ratingReasons": [
-        "204 photos",
+        "200 photos",
         "tools, furniture and collectibles in the listing",
         "runs 3 days"
       ],
@@ -303,6 +362,84 @@
       "photoRead": true
     },
     {
+      "id": "7116582c3b2cf7b9",
+      "title": "Huge Warehouse Sale January Special Fishing Tactical Vintage Collectibles Tools Kitchen Clothes",
+      "company": "Alamo City Mercantale",
+      "streetAddress": "3903 Eisenhauer",
+      "city": "San Antonio",
+      "state": "TX",
+      "zip": "78218",
+      "addressHidden": false,
+      "sessions": [
+        {
+          "date": "2027-01-07",
+          "start": "09:00",
+          "end": "16:00"
+        },
+        {
+          "date": "2027-01-08",
+          "start": "09:00",
+          "end": "16:00"
+        },
+        {
+          "date": "2027-01-09",
+          "start": "09:00",
+          "end": "16:00"
+        },
+        {
+          "date": "2027-01-10",
+          "start": "09:00",
+          "end": "16:00"
+        }
+      ],
+      "sources": [
+        {
+          "name": "EstateSales.net",
+          "url": "https://www.estatesales.net/TX/San-Antonio/78218/5202303"
+        }
+      ],
+      "categories": [
+        "tools",
+        "collectibles",
+        "kitchen",
+        "clothing"
+      ],
+      "contactUrl": "https://www.estatesales.net/companies/TX/San-Antonio/78259/158639",
+      "photoCount": 147,
+      "photoUrls": [
+        "https://picturescdn.estatesales.net/5202303/1-1/e5fce17c-30b0-4e73-af52-2f2164dcfffd.jpg",
+        "https://picturescdn.estatesales.net/5202303/1-1/e4997b38-b56d-40f8-99b1-6f937aa56ee7.jpg",
+        "https://picturescdn.estatesales.net/5202303/1-1/ff89a5a0-a709-4427-b21f-ac9680f17eda.jpg",
+        "https://picturescdn.estatesales.net/5202303/1-1/93cce32b-ec09-4be9-82b0-94e7945c380e.jpg",
+        "https://picturescdn.estatesales.net/5202303/1-1/3bbe5967-dfdc-40b9-8cbb-54a01551493e.jpg",
+        "https://picturescdn.estatesales.net/5202303/1-1/159e454c-aff3-496e-9672-27d408f4b886.jpg",
+        "https://picturescdn.estatesales.net/5202303/1-1/84565ed5-9f85-4849-9f20-70fc5b0ce5fa.jpg",
+        "https://picturescdn.estatesales.net/5202303/1-1/517f8556-0202-4a32-9753-ffcf89e267ec.jpg",
+        "https://picturescdn.estatesales.net/5202303/1-1/c6900532-c023-4a08-b58d-73620b1d8ca2.jpg",
+        "https://picturescdn.estatesales.net/5202303/1-1/038893f4-e8a8-4009-9ca5-9b507ae66cc6.jpg",
+        "https://picturescdn.estatesales.net/5202303/1-1/f8209b66-aca7-48ac-a401-ff16b0ab5b26.jpg",
+        "https://picturescdn.estatesales.net/5202303/1-1/d7045554-ca4d-4a7f-8f69-0b3145065f88.jpg"
+      ],
+      "digRating": "Worth a Look",
+      "ratingReasons": [
+        "147 photos",
+        "tools, furniture and collectibles in the listing",
+        "runs 4 days"
+      ],
+      "photoKeywords": [
+        "tools",
+        "furniture",
+        "collectibles",
+        "kitchen",
+        "clothing",
+        "books"
+      ],
+      "contentsLine": "Tools, furniture, collectibles, kitchen and clothing.",
+      "lat": 29.497409,
+      "lng": -98.419527,
+      "approximate": false
+    },
+    {
       "id": "293be774aaa324cc",
       "title": "Wortham Oaks Modern Contemporary Style Home off Evans with Beautiful Decor",
       "company": "Professional Estate Sales LLC",
@@ -337,25 +474,40 @@
       "categories": [],
       "contactPhone": "(210) 826-7653",
       "contactUrl": "http://www.professionalestatesales.com",
-      "photoCount": 0,
-      "digRating": "Worth a Look",
+      "photoCount": 175,
+      "photoUrls": [
+        "https://picturescdn.estatesales.net/5201334/1-1/5c5ce993-01ef-4b69-9116-43b093bf512b.jpg",
+        "https://picturescdn.estatesales.net/5201334/1-1/5203151b-b439-4cf3-9e62-11860f3aa900.jpg",
+        "https://picturescdn.estatesales.net/5201334/1-1/931c5d7c-b84e-4ad0-8712-b56c0a46aa36.jpg",
+        "https://picturescdn.estatesales.net/5201334/1-1/3fe42753-0a6a-4081-b3f0-01b26cc56303.jpg",
+        "https://picturescdn.estatesales.net/5201334/1-1/a7b66f7e-00b9-4a12-b5d7-5d1e5f0ab0be.jpg",
+        "https://picturescdn.estatesales.net/5201334/1-1/5e60429b-6c10-4041-826e-9ebd46263185.jpg",
+        "https://picturescdn.estatesales.net/5201334/1-1/df602f48-6749-4b9d-9c40-708ad9ed83bd.jpg",
+        "https://picturescdn.estatesales.net/5201334/1-1/7a7fc5f8-8019-4851-aed3-998f2ae50f81.jpg",
+        "https://picturescdn.estatesales.net/5201334/1-1/982c0759-c391-4329-befc-54bec1e1d4a5.jpg",
+        "https://picturescdn.estatesales.net/5201334/1-1/032b2ca6-b26c-4c6a-acdc-d30201c2b5a3.jpg",
+        "https://picturescdn.estatesales.net/5201334/1-1/5fc77300-4ad3-45ec-abe5-bd8f3f161428.jpg",
+        "https://picturescdn.estatesales.net/5201334/1-1/44e5be1a-5a58-4433-a5fd-1f2bb00ff26a.jpg"
+      ],
+      "digRating": "Deep Dig",
       "ratingReasons": [
-        "tools, furniture and jewelry in the listing",
+        "175 photos",
+        "tools, furniture and vinyl & records in the listing",
         "runs 3 days"
       ],
       "photoKeywords": [
         "tools",
         "furniture",
+        "vinyl & records",
         "jewelry",
         "collectibles",
         "kitchen",
         "clothing",
         "books",
         "art",
-        "electronics",
-        "figurines"
+        "electronics"
       ],
-      "contentsLine": "Tools, furniture, jewelry, collectibles and kitchen.",
+      "contentsLine": "Tools, furniture, vinyl & records, jewelry and collectibles.",
       "lat": 29.6551952,
       "lng": -98.3811908,
       "approximate": true
@@ -811,6 +963,87 @@
       ],
       "contentsLine": "A beige sectional with a chaise and patterned pillows sits beside a coffee table and two matching end tables.",
       "photoRead": true
+    },
+    {
+      "id": "638532314af8504e",
+      "title": "The Vintage Vault Estate Sale: Joske’s, Stamps, Coins, MCM & Vintage Clothing",
+      "company": "The Elite Group Estate Sales, LLC",
+      "streetAddress": null,
+      "city": "San Antonio",
+      "state": "TX",
+      "zip": "78218",
+      "addressHidden": true,
+      "sessions": [
+        {
+          "date": "2027-01-14",
+          "start": "10:00",
+          "end": "15:00"
+        },
+        {
+          "date": "2027-01-15",
+          "start": "10:00",
+          "end": "15:00"
+        },
+        {
+          "date": "2027-01-16",
+          "start": "10:00",
+          "end": "16:00"
+        },
+        {
+          "date": "2027-01-17",
+          "start": "10:00",
+          "end": "16:00"
+        }
+      ],
+      "sources": [
+        {
+          "name": "EstateSales.net",
+          "url": "https://www.estatesales.net/TX/San-Antonio/78218/5157933"
+        }
+      ],
+      "categories": [
+        "collectibles",
+        "clothing"
+      ],
+      "contactPhone": "2107094401",
+      "contactUrl": "https://www.estatesales.net/companies/TX/San-Antonio/78245/148898",
+      "photoCount": 201,
+      "photoUrls": [
+        "https://picturescdn.estatesales.net/5157933/1-1/fed0689e-6081-4198-b5d1-a8427022563b.jpg",
+        "https://picturescdn.estatesales.net/5157933/1-1/42cb9ef2-ff29-4b14-b9dd-f50527faa436.jpg",
+        "https://picturescdn.estatesales.net/5157933/1-1/1731bfe6-a771-4a16-9da4-623236c93119.jpg",
+        "https://picturescdn.estatesales.net/5157933/1-1/ed99bb33-88e7-49ae-9803-6c1a1a50b6c5.jpg",
+        "https://picturescdn.estatesales.net/5157933/1-1/a0f44a31-430f-4edb-9f33-efaf4b13fb1e.jpg",
+        "https://picturescdn.estatesales.net/5157933/1-1/01c88a47-5938-4777-9639-e659c03b23fe.jpg",
+        "https://picturescdn.estatesales.net/5157933/1-1/d18b8b70-dc51-4d1f-a8fd-3bbb52837335.jpg",
+        "https://picturescdn.estatesales.net/5157933/1-1/bb38c32c-9fbf-4df3-8b2b-bd08a993003d.jpg",
+        "https://picturescdn.estatesales.net/5157933/1-1/0a277af1-f794-4f5c-a63b-da842114d246.jpg",
+        "https://picturescdn.estatesales.net/5157933/1-1/01123a55-cdb7-417d-9b2b-782cbd462646.jpg",
+        "https://picturescdn.estatesales.net/5157933/1-1/6ebd915c-51ff-4240-8482-bc7542c29fb4.jpg",
+        "https://picturescdn.estatesales.net/5157933/1-1/8103f9d8-d386-42a7-a3b2-762770969e99.jpg"
+      ],
+      "digRating": "Deep Dig",
+      "ratingReasons": [
+        "201 photos",
+        "tools, furniture and jewelry in the listing",
+        "runs 4 days"
+      ],
+      "photoKeywords": [
+        "tools",
+        "furniture",
+        "jewelry",
+        "collectibles",
+        "clothing",
+        "books",
+        "china",
+        "mid-century",
+        "pianos",
+        "coins"
+      ],
+      "contentsLine": "Tools, furniture, jewelry, collectibles and clothing.",
+      "lat": 29.4962087,
+      "lng": -98.403408,
+      "approximate": true
     }
   ]
 }

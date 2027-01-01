@@ -1,9 +1,9 @@
 {
-  "asOf": "2026-12-31",
-  "collectedAt": "2026-12-31T16:18:34.384Z",
+  "asOf": "2027-01-01",
+  "collectedAt": "2027-01-01T11:03:35.601Z",
   "window": {
-    "start": "2026-12-31",
-    "end": "2027-01-13",
+    "start": "2027-01-01",
+    "end": "2027-01-14",
     "timeZone": "America/Chicago"
   },
   "area": {
@@ -14,13 +14,13 @@
   "coverage": {
     "EstateSales.net": {
       "status": "partial",
-      "detail": "Read the public sale sitemap. Checked 26/27 local candidate details. https://www.estatesales.net/TX/Houston/77004/87064 — Sale detail is missing",
-      "candidates": 12,
-      "included": 6
+      "detail": "Read the public sale sitemap. Checked 25/26 local candidate details. https://www.estatesales.net/TX/Houston/77004/87064 — Sale detail is missing",
+      "candidates": 13,
+      "included": 7
     },
     "EstateSales.org": {
       "status": "reached",
-      "detail": "Read 20 Houston directory cards over 1 pages. Checked 2/2 in-person local candidate details.",
+      "detail": "Read 22 Houston directory cards over 2 pages. Checked 2/2 in-person local candidate details.",
       "candidates": 2,
       "included": 1
     },
@@ -32,7 +32,7 @@
     },
     "Craigslist Houston": {
       "status": "reached",
-      "detail": "6 directory listings discovered; 1 in-window estate listings before radius filtering",
+      "detail": "5 directory listings discovered; 1 in-window estate listings before radius filtering",
       "candidates": 1,
       "included": 1
     },
@@ -44,9 +44,9 @@
     }
   },
   "counts": {
-    "candidates": 15,
-    "listings": 8,
-    "sales": 8,
+    "candidates": 16,
+    "listings": 9,
+    "sales": 9,
     "duplicates": 0,
     "outsideRadius": 6,
     "unlocatedListings": 0
@@ -545,6 +545,66 @@
       ],
       "contentsLine": "A padded bench sits at a two-keyboard organ. A round papasan chair has a rust-colored cushion.",
       "photoRead": true
+    },
+    {
+      "id": "cf3544cf2030d954",
+      "title": "The Art of the Find | A Fondren Southwest Estate Sale",
+      "company": "River Oaks Estate Sales",
+      "streetAddress": null,
+      "city": "Houston",
+      "state": "TX",
+      "zip": "77071",
+      "addressHidden": true,
+      "sessions": [
+        {
+          "date": "2027-01-14",
+          "start": "09:30",
+          "end": "17:00"
+        },
+        {
+          "date": "2027-01-15",
+          "start": "09:30",
+          "end": "17:00"
+        },
+        {
+          "date": "2027-01-17",
+          "start": "09:30",
+          "end": "17:00"
+        }
+      ],
+      "sources": [
+        {
+          "name": "EstateSales.net",
+          "url": "https://www.estatesales.net/TX/Houston/77071/5197347"
+        }
+      ],
+      "categories": [],
+      "contactPhone": "(713) 248-0608",
+      "contactUrl": "https://www.riveroaksestatessales.com",
+      "photoCount": 146,
+      "photoUrls": [
+        "https://picturescdn.estatesales.net/5197347/1-1/a596cb0b-b26f-4953-8e25-6fec95314ae8.jpg",
+        "https://picturescdn.estatesales.net/5197347/1-1/f68b9462-823a-4599-8559-9590c810fb80.jpg",
+        "https://picturescdn.estatesales.net/5197347/1-1/9c638b46-f516-4156-b65f-7efbe4e4826f.jpg",
+        "https://picturescdn.estatesales.net/5197347/1-1/83271661-afbc-46e0-9f67-4ddf9cce6c90.jpg",
+        "https://picturescdn.estatesales.net/5197347/1-1/77ce07c0-001f-468a-ad62-90518108730a.jpg",
+        "https://picturescdn.estatesales.net/5197347/1-1/454a7a64-090f-4140-8a43-2529de77ad38.jpg",
+        "https://picturescdn.estatesales.net/5197347/1-1/2007d606-d33d-4afd-80b7-1dfc69075874.jpg",
+        "https://picturescdn.estatesales.net/5197347/1-1/ab2c3598-93ef-44ac-ae32-321129d7c197.jpg",
+        "https://picturescdn.estatesales.net/5197347/1-1/122103a2-8a72-4601-9900-240083596169.jpg",
+        "https://picturescdn.estatesales.net/5197347/1-1/a7b692b6-23f5-47e9-b3c0-1f38d8d644de.jpg",
+        "https://picturescdn.estatesales.net/5197347/1-1/37bc3263-c78f-45ef-bca3-aa2464de6504.jpg",
+        "https://picturescdn.estatesales.net/5197347/1-1/228f336d-1ae4-4338-89b8-bad6e809e9a6.jpg"
+      ],
+      "digRating": "Worth a Look",
+      "ratingReasons": [
+        "146 photos",
+        "runs 3 days"
+      ],
+      "photoKeywords": [],
+      "lat": 29.6515388,
+      "lng": -95.5206437,
+      "approximate": true
     }
   ]
 }
