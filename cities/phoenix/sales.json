@@ -1,6 +1,6 @@
 {
   "asOf": "2027-01-01",
-  "collectedAt": "2027-01-01T11:08:12.989Z",
+  "collectedAt": "2027-01-01T14:24:04.818Z",
   "window": {
     "start": "2027-01-01",
     "end": "2027-01-14",
@@ -14,8 +14,8 @@
   "coverage": {
     "EstateSales.net": {
       "status": "reached",
-      "detail": "Read the public sale sitemap. Checked 57/57 local candidate details.",
-      "candidates": 27,
+      "detail": "Read the public sale sitemap. Checked 56/56 local candidate details.",
+      "candidates": 26,
       "included": 25
     },
     "EstateSales.org": {
@@ -38,7 +38,7 @@
     }
   },
   "counts": {
-    "candidates": 40,
+    "candidates": 39,
     "listings": 35,
     "sales": 30,
     "duplicates": 5,
@@ -480,11 +480,11 @@
       "id": "3595725e3badd11e",
       "title": "***AGELESS ESTATE SALE IN AVONDALE***",
       "company": "Anderson Family Estate Sales & Services, LLC",
-      "streetAddress": null,
+      "streetAddress": "2402s 110th dr.",
       "city": "Avondale",
       "state": "AZ",
       "zip": "85323",
-      "addressHidden": true,
+      "addressHidden": false,
       "sessions": [
         {
           "date": "2027-01-01",
@@ -529,9 +529,9 @@
       "ratingReasons": [
         "443 photos"
       ],
-      "lat": 33.4327061,
-      "lng": -112.3194422,
-      "approximate": true,
+      "lat": 33.424279,
+      "lng": -112.297685,
+      "approximate": false,
       "aliases": [
         "5421313c103fc3fb"
       ],
@@ -2002,17 +2002,16 @@
         "tools, collectibles and vehicles in the listing",
         "runs 4 days"
       ],
-      "photoKeywords": [
-        "tools",
-        "collectibles",
-        "vehicles",
-        "books",
-        "electronics"
-      ],
-      "contentsLine": "Tools, collectibles, vehicles, books and electronics.",
       "lat": 33.6298781,
       "lng": -112.1317311,
-      "approximate": true
+      "approximate": true,
+      "photoKeywords": [
+        "two-door Chevrolet",
+        "Budweiser Clydesdale clock",
+        "Cubs stadium seat"
+      ],
+      "contentsLine": "Photos show a red and white Chevrolet, a Budweiser clock with a horse-drawn wagon and a green Cubs stadium seat.",
+      "photoRead": true
     },
     {
       "id": "93b7d4b268f5456b",
@@ -2073,18 +2072,20 @@
         "furniture, jewelry and collectibles in the listing",
         "runs 3 days"
       ],
-      "photoKeywords": [
-        "furniture",
-        "jewelry",
-        "collectibles",
-        "kitchen",
-        "clothing",
-        "antiques"
-      ],
-      "contentsLine": "Furniture, jewelry, collectibles, kitchen and clothing.",
       "lat": 33.3620099,
       "lng": -111.7369734,
-      "approximate": true
+      "approximate": true,
+      "photoKeywords": [
+        "red floral armchairs",
+        "scrollwork headboards",
+        "floral bedspreads",
+        "bedside lamp",
+        "portrait busts",
+        "framed street scenes",
+        "console table"
+      ],
+      "contentsLine": "Furnishings include two red floral armchairs, beds with matching floral covers and two portrait busts.",
+      "photoRead": true
     }
   ]
 }

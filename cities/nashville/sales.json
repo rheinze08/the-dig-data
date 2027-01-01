@@ -1,6 +1,6 @@
 {
   "asOf": "2027-01-01",
-  "collectedAt": "2027-01-01T11:10:55.832Z",
+  "collectedAt": "2027-01-01T14:26:56.790Z",
   "window": {
     "start": "2027-01-01",
     "end": "2027-01-14",
@@ -40,8 +40,8 @@
   "counts": {
     "candidates": 34,
     "listings": 29,
-    "sales": 18,
-    "duplicates": 11,
+    "sales": 16,
+    "duplicates": 13,
     "outsideRadius": 5,
     "unlocatedListings": 0
   },
@@ -76,6 +76,10 @@
       ],
       "sources": [
         {
+          "name": "EstateSales.org",
+          "url": "https://estatesales.org/estate-sales/tn/nashville/37214/vintage-mens-style-electronics-nashville-2479642"
+        },
+        {
           "name": "EstateSales.net",
           "url": "https://www.estatesales.net/TN/Nashville/37214/5200932"
         }
@@ -107,6 +111,9 @@
       "lat": 36.1901764,
       "lng": -86.6689576,
       "approximate": false,
+      "aliases": [
+        "4c0d6b8e8092e43b"
+      ],
       "photoKeywords": [
         "reel-to-reel tape decks",
         "filing cabinet",
@@ -119,59 +126,6 @@
       ],
       "contentsLine": "Reel-to-reel tape decks sit near a filing cabinet, a chest of drawers and a wingback chair.",
       "photoRead": true
-    },
-    {
-      "id": "4c0d6b8e8092e43b",
-      "title": "Retro Media & Vintage Home Nashville Estate Sale",
-      "company": "New Life Estate Sales",
-      "streetAddress": null,
-      "city": "Nashville",
-      "state": "TN",
-      "zip": "37214",
-      "addressHidden": true,
-      "sessions": [
-        {
-          "date": "2027-01-01",
-          "start": "10:00",
-          "end": "16:00"
-        },
-        {
-          "date": "2027-01-02",
-          "start": "10:00",
-          "end": "16:00"
-        },
-        {
-          "date": "2027-01-03",
-          "start": "10:00",
-          "end": "16:00"
-        }
-      ],
-      "sources": [
-        {
-          "name": "EstateSales.org",
-          "url": "https://estatesales.org/estate-sales/tn/nashville/37214/vintage-mens-style-electronics-nashville-2479642"
-        }
-      ],
-      "categories": [],
-      "contactPhone": "(615) 739-4496",
-      "contactUrl": "https://estatesales.org/estate-sale-companies/new-life-estate-sales-24777",
-      "photoCount": 1,
-      "photoUrls": [
-        "https://eso-cdn.tlcdn.workers.dev/s-2479642-hl7jykqmqzp6vkcl.webp"
-      ],
-      "digRating": "Worth a Look",
-      "ratingReasons": [
-        "clothing and electronics in the listing",
-        "runs 3 days"
-      ],
-      "photoKeywords": [
-        "clothing",
-        "electronics"
-      ],
-      "contentsLine": "Clothing and electronics.",
-      "lat": 36.130938,
-      "lng": -86.6754191,
-      "approximate": true
     },
     {
       "id": "b77248bd884e7c41",
@@ -255,11 +209,11 @@
       "id": "7b30e783292dc921",
       "title": "Tools, Home & More Nashville Estate Sale",
       "company": "New Life Estate Sales",
-      "streetAddress": null,
+      "streetAddress": "3465 White Pine Dr",
       "city": "Nashville",
       "state": "TN",
       "zip": "37214",
-      "addressHidden": true,
+      "addressHidden": false,
       "sessions": [
         {
           "date": "2027-01-02",
@@ -276,57 +230,7 @@
         {
           "name": "EstateSales.org",
           "url": "https://estatesales.org/estate-sales/tn/nashville/37214/tools-home-more-nashville-estate-2479641"
-        }
-      ],
-      "categories": [
-        "tools"
-      ],
-      "contactPhone": "(615) 739-4496",
-      "contactUrl": "https://estatesales.org/estate-sale-companies/new-life-estate-sales-24777",
-      "photoCount": 1,
-      "photoUrls": [
-        "https://eso-cdn.tlcdn.workers.dev/s-2479641-13dj7ygx5gmm9xzm.webp"
-      ],
-      "digRating": "Slim Pickings",
-      "ratingReasons": [
-        "only 1 photo",
-        "few details in the listing"
-      ],
-      "lat": 36.130938,
-      "lng": -86.6754191,
-      "approximate": true,
-      "photoKeywords": [
-        "dinner plates",
-        "serving bowls",
-        "teacups",
-        "saucers",
-        "mugs"
-      ],
-      "contentsLine": "Stacks of white plates, bowls and saucers share a kitchen island with rows of cups and patterned mugs.",
-      "photoRead": true
-    },
-    {
-      "id": "ec0b0f3fad800ef4",
-      "title": "Tools, Home & More Nashville Estate Sale",
-      "company": "New Life Estate Sales",
-      "streetAddress": null,
-      "city": "Nashville",
-      "state": "TN",
-      "zip": "37214",
-      "addressHidden": true,
-      "sessions": [
-        {
-          "date": "2027-01-02",
-          "start": "10:00",
-          "end": "16:00"
         },
-        {
-          "date": "2027-01-03",
-          "start": "10:00",
-          "end": "16:00"
-        }
-      ],
-      "sources": [
         {
           "name": "EstateSales.net",
           "url": "https://www.estatesales.net/TN/Nashville/37214/5200923"
@@ -336,9 +240,10 @@
         "tools"
       ],
       "contactPhone": "(615) 739-4496",
-      "contactUrl": "https://newlifeestatesales.com/",
+      "contactUrl": "https://estatesales.org/estate-sale-companies/new-life-estate-sales-24777",
       "photoCount": 161,
       "photoUrls": [
+        "https://eso-cdn.tlcdn.workers.dev/s-2479641-13dj7ygx5gmm9xzm.webp",
         "https://picturescdn.estatesales.net/5200923/1-1/52fd226f-6e6b-4790-acc2-e237ef35b047.jpg",
         "https://picturescdn.estatesales.net/5200923/1-1/14744089-0250-439f-99c2-7f1697b34fd4.jpg",
         "https://picturescdn.estatesales.net/5200923/1-1/2a8fc14f-706f-4a04-a90a-ccb4a95c9fd6.jpg",
@@ -349,25 +254,28 @@
         "https://picturescdn.estatesales.net/5200923/1-1/45129977-8c8a-43c4-bcc1-f1b93951e052.jpg",
         "https://picturescdn.estatesales.net/5200923/1-1/12906b19-7efb-4b32-ac38-c75d80e7ef88.jpg",
         "https://picturescdn.estatesales.net/5200923/1-1/cfb00c4e-2bd3-476c-bddf-00dca89e38c1.jpg",
-        "https://picturescdn.estatesales.net/5200923/1-1/53638d7d-0b90-44d6-9e15-55aca920f496.jpg",
-        "https://picturescdn.estatesales.net/5200923/1-1/5729a611-0f9b-4556-af06-ae189876bb00.jpg"
+        "https://picturescdn.estatesales.net/5200923/1-1/53638d7d-0b90-44d6-9e15-55aca920f496.jpg"
       ],
       "digRating": "Worth a Look",
       "ratingReasons": [
         "161 photos",
         "tools, vehicles and kitchen in the listing"
       ],
-      "photoKeywords": [
-        "tools",
-        "vehicles",
-        "kitchen",
-        "art",
-        "electronics"
+      "lat": 36.1444893,
+      "lng": -86.6352501,
+      "approximate": false,
+      "aliases": [
+        "ec0b0f3fad800ef4"
       ],
-      "contentsLine": "Tools, vehicles, kitchen, art and electronics.",
-      "lat": 36.130938,
-      "lng": -86.6754191,
-      "approximate": true
+      "photoKeywords": [
+        "dinner plates",
+        "serving bowls",
+        "teacups",
+        "saucers",
+        "mugs"
+      ],
+      "contentsLine": "Stacks of white plates, bowls and saucers share a kitchen island with rows of cups and patterned mugs.",
+      "photoRead": true
     },
     {
       "id": "f9d7a86a1adc1bc0",
@@ -1218,25 +1126,22 @@
         "tools, furniture and vinyl & records in the listing",
         "runs 3 days"
       ],
-      "photoKeywords": [
-        "tools",
-        "furniture",
-        "vinyl & records",
-        "collectibles",
-        "kitchen",
-        "clothing",
-        "electronics",
-        "antiques",
-        "rugs",
-        "silver"
-      ],
-      "contentsLine": "Tools, furniture, vinyl & records, collectibles and kitchen.",
       "lat": 36.2264922,
       "lng": -86.363973,
       "approximate": false,
       "aliases": [
         "d46d3ff3761cd0f2"
-      ]
+      ],
+      "photoKeywords": [
+        "Fender Twin Reverb amplifier",
+        "framed cat art",
+        "caricature",
+        "framed needlework",
+        "box fan",
+        "stacking bins"
+      ],
+      "contentsLine": "A black-and-white photo and a framed floral sampler sit on a Fender Twin Reverb amplifier.",
+      "photoRead": true
     }
   ]
 }
