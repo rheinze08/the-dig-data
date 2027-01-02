@@ -1,9 +1,9 @@
 {
-  "asOf": "2027-01-01",
-  "collectedAt": "2027-01-01T14:26:06.645Z",
+  "asOf": "2027-01-02",
+  "collectedAt": "2027-01-02T11:10:25.935Z",
   "window": {
-    "start": "2027-01-01",
-    "end": "2027-01-14",
+    "start": "2027-01-02",
+    "end": "2027-01-15",
     "timeZone": "America/Denver"
   },
   "area": {
@@ -14,7 +14,7 @@
   "coverage": {
     "EstateSales.net": {
       "status": "reached",
-      "detail": "Read the public sale sitemap. Checked 20/20 local candidate details.",
+      "detail": "Read the public sale sitemap. Checked 21/21 local candidate details.",
       "candidates": 8,
       "included": 7
     },
@@ -26,9 +26,9 @@
     },
     "Craigslist Denver": {
       "status": "reached",
-      "detail": "6 directory listings discovered; 1 in-window estate listings before radius filtering",
-      "candidates": 1,
-      "included": 1
+      "detail": "11 directory listings discovered; 2 in-window estate listings before radius filtering",
+      "candidates": 2,
+      "included": 2
     },
     "GSALR.com": {
       "status": "partial",
@@ -38,9 +38,9 @@
     }
   },
   "counts": {
-    "candidates": 13,
-    "listings": 12,
-    "sales": 9,
+    "candidates": 14,
+    "listings": 13,
+    "sales": 10,
     "duplicates": 3,
     "outsideRadius": 1,
     "unlocatedListings": 0
@@ -174,14 +174,71 @@
       "photoRead": true
     },
     {
+      "id": "4d64965bc715e0b6",
+      "title": "Vintage Art & Artifacts & Art Books Estate Sale",
+      "company": null,
+      "streetAddress": "3211 Walnut Street near 32nd Street",
+      "city": "Boulder",
+      "state": "CO",
+      "zip": null,
+      "addressHidden": false,
+      "sessions": [
+        {
+          "date": "2027-01-02",
+          "start": "1;00 PM",
+          "end": null
+        }
+      ],
+      "sources": [
+        {
+          "name": "Craigslist Denver",
+          "url": "https://www.craigslist.org/view/d/boulder-vintage-art-artifacts-art-books/tPqNPsFFDvmCHgdgUVfCW8"
+        }
+      ],
+      "categories": [
+        "books",
+        "art"
+      ],
+      "photoCount": 14,
+      "photoUrls": [
+        "https://images.craigslist.org/00G0G_gBHsMNsqmPa_0j10f4_600x450.jpg",
+        "https://images.craigslist.org/00o0o_faObGcfbjRD_0jI0d9_600x450.jpg",
+        "https://images.craigslist.org/00q0q_jyd1NJOHQQ7_0jI0fC_600x450.jpg",
+        "https://images.craigslist.org/00E0E_cMCBRQK9Zr2_0ak07K_600x450.jpg",
+        "https://images.craigslist.org/00b0b_2c9QV3d3tMp_0jm0jm_600x450.jpg",
+        "https://images.craigslist.org/00F0F_8aAqFo9BLxj_0jI0jG_600x450.jpg",
+        "https://images.craigslist.org/01616_119WvR28eZW_0jI0dn_600x450.jpg",
+        "https://images.craigslist.org/00808_alZXll3Dt7K_0mc0t2_600x450.jpg",
+        "https://images.craigslist.org/00K0K_4hp8MJ7Xjrv_0jI0d9_600x450.jpg",
+        "https://images.craigslist.org/01010_hTRtR8MBX2k_0vC0t2_600x450.jpg",
+        "https://images.craigslist.org/00l0l_ctwbvZFHkML_0lM0t2_600x450.jpg",
+        "https://images.craigslist.org/00E0E_2ACCCYMEV2F_0lM0t2_600x450.jpg"
+      ],
+      "digRating": "Worth a Look",
+      "ratingReasons": [
+        "14 photos",
+        "jewelry, collectibles and books in the listing"
+      ],
+      "photoKeywords": [
+        "jewelry",
+        "collectibles",
+        "books",
+        "art"
+      ],
+      "contentsLine": "Jewelry, collectibles, books and art.",
+      "lat": 40.0149856,
+      "lng": -105.270545,
+      "approximate": true
+    },
+    {
       "id": "e17bc967204a4f98",
       "title": "New Year New to You",
       "company": "Silversun Estate Sales",
-      "streetAddress": null,
+      "streetAddress": "5046 Stonecrop Ct.",
       "city": "Castle Rock",
       "state": "CO",
       "zip": "80109",
-      "addressHidden": true,
+      "addressHidden": false,
       "sessions": [
         {
           "date": "2027-01-02",
@@ -203,7 +260,7 @@
       "categories": [],
       "contactPhone": "(303) 910-9095",
       "contactUrl": "http://www.silversunsales.com",
-      "photoCount": 48,
+      "photoCount": 57,
       "photoUrls": [
         "https://picturescdn.estatesales.net/5200782/1-1/d8266349-3032-4ac8-868b-159a7c625637.jpg",
         "https://picturescdn.estatesales.net/5200782/1-1/6d4d4c4e-5256-4533-a9fc-51d5fe5f9dfb.jpg",
@@ -220,12 +277,12 @@
       ],
       "digRating": "Worth a Look",
       "ratingReasons": [
-        "48 photos",
+        "57 photos",
         "tools, furniture and books in the listing"
       ],
-      "lat": 39.3953228,
-      "lng": -104.8990983,
-      "approximate": true,
+      "lat": 39.41178,
+      "lng": -104.903506,
+      "approximate": false,
       "photoKeywords": [
         "decanters",
         "dining table",
@@ -273,7 +330,7 @@
       "sources": [
         {
           "name": "EstateSales.org",
-          "url": "https://estatesales.org/estate-sales/co/thornton/80602/arts-crafts-studio-pottery-danish-2479494"
+          "url": "https://estatesales.org/estate-sales/co/brighton/80602/arts-crafts-studio-pottery-danish-2479494"
         },
         {
           "name": "EstateSales.net",
@@ -283,24 +340,24 @@
       "categories": [],
       "contactPhone": "(303) 898-5119",
       "contactUrl": "https://www.ckdone.com/",
-      "photoCount": 179,
+      "photoCount": 259,
       "photoUrls": [
-        "https://picturescdn.estatesales.net/5199864/1-1/d0d2c0c7-2a28-45da-bf62-b1d95f7914f4.jpg",
-        "https://picturescdn.estatesales.net/5199864/1-1/71af1659-0232-4ae3-a529-e8cf4fdd3b67.jpg",
-        "https://picturescdn.estatesales.net/5199864/1-1/0eb19004-aba9-43fa-9fad-13ebfb52ff53.jpg",
-        "https://picturescdn.estatesales.net/5199864/1-1/1baaaa32-cdec-488d-87d7-354ad75c26d7.jpg",
-        "https://picturescdn.estatesales.net/5199864/1-1/19a4c7a1-985a-4db6-99f4-04eb228397c4.jpg",
-        "https://picturescdn.estatesales.net/5199864/1-1/1e1c6a1a-57a3-4534-bde9-187b6486fa89.jpg",
-        "https://picturescdn.estatesales.net/5199864/1-1/ad201021-2124-4274-af34-3df8dcc154f1.jpg",
-        "https://picturescdn.estatesales.net/5199864/1-1/99719d22-2a2a-4573-a336-780cfc98175c.jpg",
-        "https://picturescdn.estatesales.net/5199864/1-1/0c824750-8d90-4822-9866-b374669aefe0.jpg",
-        "https://picturescdn.estatesales.net/5199864/1-1/56938691-8ec4-409e-b6cb-0ca45a66e00f.jpg",
-        "https://picturescdn.estatesales.net/5199864/1-1/e510e1bf-b220-4737-84cb-32939af82c3e.jpg",
-        "https://picturescdn.estatesales.net/5199864/1-1/8dee4433-ae00-4a86-bcb3-e0213c5932f9.jpg"
+        "https://picturescdn.estatesales.net/5199864/1-1/d46aa985-24e2-4e00-a944-ef190b87f3d9.jpg",
+        "https://picturescdn.estatesales.net/5199864/1-1/ea1cb367-3a5c-4b17-8b2e-3129792066d3.jpg",
+        "https://picturescdn.estatesales.net/5199864/1-1/e4a43be8-d05f-4e57-94cb-b988c805bf59.jpg",
+        "https://picturescdn.estatesales.net/5199864/1-1/d7c9b6a6-7e56-459f-9d12-71a3bb6b0c75.jpg",
+        "https://picturescdn.estatesales.net/5199864/1-1/001f2791-ebec-4d06-ae70-47346a1e98df.jpg",
+        "https://picturescdn.estatesales.net/5199864/1-1/ea502f03-3fd9-4e87-a35c-ade700d88ced.jpg",
+        "https://picturescdn.estatesales.net/5199864/1-1/7b6071f9-3908-4f3e-9e39-d7b20fce46a6.jpg",
+        "https://picturescdn.estatesales.net/5199864/1-1/e5b4d9fa-6f07-42b0-8929-d385ef2ae102.jpg",
+        "https://picturescdn.estatesales.net/5199864/1-1/6effc7b5-2f2a-4192-b39a-921ffe07b601.jpg",
+        "https://picturescdn.estatesales.net/5199864/1-1/4c39cbef-8417-44dd-b16d-f111434138d8.jpg",
+        "https://picturescdn.estatesales.net/5199864/1-1/29a17763-4b1c-4880-94d2-34c69543fd9a.jpg",
+        "https://picturescdn.estatesales.net/5199864/1-1/c9d80472-8daa-43ea-84ea-ffa11188892a.jpg"
       ],
       "digRating": "Deep Dig",
       "ratingReasons": [
-        "179 photos",
+        "259 photos",
         "tools, furniture and jewelry in the listing",
         "runs 4 days"
       ],
@@ -308,6 +365,7 @@
       "lng": -104.9146127,
       "approximate": true,
       "aliases": [
+        "e14eed47bd182f99",
         "ed5e652a5d5a809a"
       ],
       "photoKeywords": [

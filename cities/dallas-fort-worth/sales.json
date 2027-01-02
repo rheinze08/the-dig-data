@@ -1,9 +1,9 @@
 {
-  "asOf": "2027-01-01",
-  "collectedAt": "2027-01-01T14:21:37.903Z",
+  "asOf": "2027-01-02",
+  "collectedAt": "2027-01-02T11:05:41.507Z",
   "window": {
-    "start": "2027-01-01",
-    "end": "2027-01-14",
+    "start": "2027-01-02",
+    "end": "2027-01-15",
     "timeZone": "America/Chicago"
   },
   "area": {
@@ -14,19 +14,19 @@
   "coverage": {
     "EstateSales.net": {
       "status": "reached",
-      "detail": "Read the public sale sitemap. Checked 106/106 local candidate details.",
-      "candidates": 62,
-      "included": 45
+      "detail": "Read the public sale sitemap. Checked 113/113 local candidate details.",
+      "candidates": 70,
+      "included": 51
     },
     "EstateSales.org": {
       "status": "partial",
-      "detail": "Read 29 Dallas–Fort Worth directory cards over 2 pages. Checked 13/14 in-person local candidate details. https://estatesales.org/estate-sales/tx/grand-prairie/75051/estate-sale-2479813 — Missing public event schema",
-      "candidates": 11,
+      "detail": "Read 34 Dallas–Fort Worth directory cards over 2 pages. Checked 15/16 in-person local candidate details. https://estatesales.org/estate-sales/tx/grand-prairie/75051/estate-sale-2479813 — Missing public event schema",
+      "candidates": 13,
       "included": 6
     },
     "Craigslist Dallas / Fort Worth": {
       "status": "reached",
-      "detail": "7 directory listings discovered; 0 in-window estate listings before radius filtering",
+      "detail": "11 directory listings discovered; 0 in-window estate listings before radius filtering",
       "candidates": 0,
       "included": 0
     },
@@ -38,89 +38,19 @@
     }
   },
   "counts": {
-    "candidates": 73,
-    "listings": 51,
-    "sales": 45,
+    "candidates": 83,
+    "listings": 57,
+    "sales": 51,
     "duplicates": 6,
-    "outsideRadius": 17,
+    "outsideRadius": 19,
     "unlocatedListings": 0
   },
   "unlocated": [],
   "geocodingNotes": [],
   "sales": [
     {
-      "id": "14939fc200698f07",
-      "title": "We can’t have a sale, so… it’s By-appointment @ the North Dallas Mansion!",
-      "company": "Robert Bilberry Estate Sales",
-      "streetAddress": null,
-      "city": "Dallas",
-      "state": "TX",
-      "zip": "75252",
-      "addressHidden": true,
-      "sessions": [
-        {
-          "date": "2026-12-30",
-          "start": "11:00",
-          "end": "16:00"
-        },
-        {
-          "date": "2026-12-31",
-          "start": "11:00",
-          "end": "16:00"
-        },
-        {
-          "date": "2027-01-01",
-          "start": "11:00",
-          "end": "15:00"
-        }
-      ],
-      "sources": [
-        {
-          "name": "EstateSales.net",
-          "url": "https://www.estatesales.net/TX/Dallas/75252/5196504"
-        }
-      ],
-      "categories": [],
-      "contactPhone": "(773) 844-4332",
-      "contactUrl": "https://www.estatesales.net/companies/TX/Fort-Worth/76109/130211",
-      "photoCount": 725,
-      "photoUrls": [
-        "https://picturescdn.estatesales.net/5196504/1-1/7d298314-7030-4495-8e60-94425fec37cf.jpg",
-        "https://picturescdn.estatesales.net/5196504/1-1/7f4831df-3ceb-46d3-9aa5-c093a1891e8e.jpg",
-        "https://picturescdn.estatesales.net/5196504/1-1/cae0e931-1ca5-4790-9e35-5faa46d00949.jpg",
-        "https://picturescdn.estatesales.net/5196504/1-1/2c86db99-6fde-466f-9430-6028d39a4813.jpg",
-        "https://picturescdn.estatesales.net/5196504/1-1/d907abd4-7e0f-419a-b459-e141ff3433e7.jpg",
-        "https://picturescdn.estatesales.net/5196504/1-1/d39b8e79-ff1b-49bb-a7b1-7b77096119c0.jpg",
-        "https://picturescdn.estatesales.net/5196504/1-1/77506a10-7554-480b-ae3b-09e51ba8245c.jpg",
-        "https://picturescdn.estatesales.net/5196504/1-1/27a24258-56d8-4ff1-9671-07431363928b.jpg",
-        "https://picturescdn.estatesales.net/5196504/1-1/4819f4a8-d4f6-46e6-a4fe-37634af112a6.jpg",
-        "https://picturescdn.estatesales.net/5196504/1-1/22a175f2-7d4f-43c3-9221-b2a563ddc062.jpg",
-        "https://picturescdn.estatesales.net/5196504/1-1/5606888f-5584-4eb5-96dd-1a2bd56d614b.jpg",
-        "https://picturescdn.estatesales.net/5196504/1-1/a3b71f7e-c261-4580-9c9a-e5c1d7b94f0d.jpg"
-      ],
-      "digRating": "Worth a Look",
-      "ratingReasons": [
-        "725 photos",
-        "runs 3 days"
-      ],
-      "lat": 32.9982422,
-      "lng": -96.7939619,
-      "approximate": true,
-      "photoKeywords": [
-        "chaise lounges",
-        "oval coffee table",
-        "secretary desk",
-        "oval floor mirror",
-        "books",
-        "library ladder",
-        "lion head plaque"
-      ],
-      "contentsLine": "An oval coffee table sits between two green chaise lounges. Other pieces include a secretary desk and a floor mirror.",
-      "photoRead": true
-    },
-    {
       "id": "eef073b9c2732653",
-      "title": "A Lifetime of Discovery – Aviation, Asian Treasures, Antiques & Extraordinary Collections",
+      "title": "50% off SATURDAY- A Lifetime of Discovery – Aviation, Asian Treasures, & Extraordinary Collections",
       "company": "Bits And Pieces Estate Sales",
       "streetAddress": "609 Forest Lane",
       "city": "Hurst",
@@ -343,79 +273,6 @@
         "Christmas stockings"
       ],
       "contentsLine": "Handbags, monogram wallets, a blue tote and a briefcase, plus Santa figurines, ornaments and pinecone garland.",
-      "photoRead": true
-    },
-    {
-      "id": "c9d51bee4390ff78",
-      "title": "YARD SALE/VINTAGE ESTATE, SAVE SUN-MON! BULK DEALS!",
-      "company": "Three Sisters",
-      "streetAddress": null,
-      "city": "Fort Worth",
-      "state": "TX",
-      "zip": "76148",
-      "addressHidden": true,
-      "sessions": [
-        {
-          "date": "2026-12-31",
-          "start": "09:00",
-          "end": "19:00"
-        },
-        {
-          "date": "2027-01-01",
-          "start": "09:00",
-          "end": "18:00"
-        },
-        {
-          "date": "2027-01-02",
-          "start": "09:00",
-          "end": "18:00"
-        },
-        {
-          "date": "2027-01-03",
-          "start": "09:00",
-          "end": "18:00"
-        }
-      ],
-      "sources": [
-        {
-          "name": "EstateSales.net",
-          "url": "https://www.estatesales.net/TX/Fort-Worth/76148/5198898"
-        }
-      ],
-      "categories": [],
-      "contactPhone": "6824081921",
-      "contactUrl": "https://www.estatesales.net/companies/TX/North-Richland-Hills/76180/169268",
-      "photoCount": 40,
-      "photoUrls": [
-        "https://picturescdn.estatesales.net/5198898/1-1/b268831b-2823-4117-a1f6-d776a5037608.jpg",
-        "https://picturescdn.estatesales.net/5198898/1-1/eac3618a-2690-4c2a-b288-af540d9cc149.jpg",
-        "https://picturescdn.estatesales.net/5198898/1-1/6b7c02ab-4fd8-4bfd-8f96-f9910bc279db.jpg",
-        "https://picturescdn.estatesales.net/5198898/1-1/d19e06d8-43a6-4688-8972-d895fd4ad772.jpg",
-        "https://picturescdn.estatesales.net/5198898/1-1/565816ed-a07d-42d2-85f5-5c34c5115f35.jpg",
-        "https://picturescdn.estatesales.net/5198898/1-1/ea8cb5b4-e1d1-461f-af03-3c22896f9020.jpg",
-        "https://picturescdn.estatesales.net/5198898/1-1/011243de-5b2b-49b0-8dcf-6cf402354ba7.jpg",
-        "https://picturescdn.estatesales.net/5198898/1-1/49719b78-f98a-438f-9910-2fc5b005c80e.jpg",
-        "https://picturescdn.estatesales.net/5198898/1-1/03d64628-d6e1-4128-9aad-f39e68a68da9.jpg",
-        "https://picturescdn.estatesales.net/5198898/1-1/baf59504-f2ba-46b9-be3a-98d072f6f013.jpg",
-        "https://picturescdn.estatesales.net/5198898/1-1/9abd47cd-c2e6-40ca-89a1-0277cf9fcde8.jpg",
-        "https://picturescdn.estatesales.net/5198898/1-1/5b75921a-c943-4ca6-87a9-b92a6a564352.jpg"
-      ],
-      "digRating": "Worth a Look",
-      "ratingReasons": [
-        "40 photos",
-        "runs 4 days"
-      ],
-      "lat": 32.8689226,
-      "lng": -97.2507183,
-      "approximate": true,
-      "photoKeywords": [
-        "building blocks",
-        "minifigures",
-        "toy motorcycles",
-        "toy car",
-        "winged figures"
-      ],
-      "contentsLine": "Toy motorcycles, a toy car and winged minifigures sit beside a bin of building blocks.",
       "photoRead": true
     },
     {
@@ -693,8 +550,76 @@
       "photoRead": true
     },
     {
+      "id": "c9d51bee4390ff78",
+      "title": "YARD SALE/VINTAGE ESTATE, SAVE SUN-MON! BULK DEALS!",
+      "company": "Three Sisters",
+      "streetAddress": null,
+      "city": "Fort Worth",
+      "state": "TX",
+      "zip": "76148",
+      "addressHidden": true,
+      "sessions": [
+        {
+          "date": "2027-01-01",
+          "start": "09:00",
+          "end": "18:00"
+        },
+        {
+          "date": "2027-01-02",
+          "start": "09:00",
+          "end": "18:00"
+        },
+        {
+          "date": "2027-01-03",
+          "start": "09:00",
+          "end": "18:00"
+        }
+      ],
+      "sources": [
+        {
+          "name": "EstateSales.net",
+          "url": "https://www.estatesales.net/TX/Fort-Worth/76148/5198898"
+        }
+      ],
+      "categories": [],
+      "contactPhone": "6824081921",
+      "contactUrl": "https://www.estatesales.net/companies/TX/North-Richland-Hills/76180/169268",
+      "photoCount": 40,
+      "photoUrls": [
+        "https://picturescdn.estatesales.net/5198898/1-1/b268831b-2823-4117-a1f6-d776a5037608.jpg",
+        "https://picturescdn.estatesales.net/5198898/1-1/eac3618a-2690-4c2a-b288-af540d9cc149.jpg",
+        "https://picturescdn.estatesales.net/5198898/1-1/6b7c02ab-4fd8-4bfd-8f96-f9910bc279db.jpg",
+        "https://picturescdn.estatesales.net/5198898/1-1/d19e06d8-43a6-4688-8972-d895fd4ad772.jpg",
+        "https://picturescdn.estatesales.net/5198898/1-1/565816ed-a07d-42d2-85f5-5c34c5115f35.jpg",
+        "https://picturescdn.estatesales.net/5198898/1-1/ea8cb5b4-e1d1-461f-af03-3c22896f9020.jpg",
+        "https://picturescdn.estatesales.net/5198898/1-1/011243de-5b2b-49b0-8dcf-6cf402354ba7.jpg",
+        "https://picturescdn.estatesales.net/5198898/1-1/49719b78-f98a-438f-9910-2fc5b005c80e.jpg",
+        "https://picturescdn.estatesales.net/5198898/1-1/03d64628-d6e1-4128-9aad-f39e68a68da9.jpg",
+        "https://picturescdn.estatesales.net/5198898/1-1/baf59504-f2ba-46b9-be3a-98d072f6f013.jpg",
+        "https://picturescdn.estatesales.net/5198898/1-1/9abd47cd-c2e6-40ca-89a1-0277cf9fcde8.jpg",
+        "https://picturescdn.estatesales.net/5198898/1-1/5b75921a-c943-4ca6-87a9-b92a6a564352.jpg"
+      ],
+      "digRating": "Worth a Look",
+      "ratingReasons": [
+        "40 photos",
+        "runs 3 days"
+      ],
+      "lat": 32.8689226,
+      "lng": -97.2507183,
+      "approximate": true,
+      "photoKeywords": [
+        "building blocks",
+        "minifigures",
+        "toy motorcycles",
+        "toy car",
+        "winged figures"
+      ],
+      "contentsLine": "Toy motorcycles, a toy car and winged minifigures sit beside a bin of building blocks.",
+      "photoRead": true
+    },
+    {
       "id": "e72b4f299d86c7cd",
-      "title": "Clocks, Vinyls, Plates, Spoon, Lighters, Bells, Ashtray!",
+      "title": "25% Off Clocks, Vinyls, Plates, Spoon, Lighters, Bells, Ashtray!",
       "company": "Christopher Carter Enterprise",
       "streetAddress": "1129 Hillwood Drive",
       "city": "Saginaw",
@@ -762,17 +687,177 @@
       "photoRead": true
     },
     {
-      "id": "95f8778979dec525",
-      "title": "FABULOUS FLOWERMOUND SALE",
-      "company": "Dusty Gold Estate Sales",
-      "streetAddress": null,
-      "city": "Flower Mound",
+      "id": "fa25891bf86a46b8",
+      "title": "25% Off Saturday!! TWU Area Packed Full House!!",
+      "company": "Decades Estate Liquidators",
+      "streetAddress": "3217 Broken Arrow Road",
+      "city": "Denton",
       "state": "TX",
-      "zip": "75028",
-      "addressHidden": true,
+      "zip": "76209",
+      "addressHidden": false,
       "sessions": [
         {
           "date": "2027-01-01",
+          "start": "10:00",
+          "end": "16:00"
+        },
+        {
+          "date": "2027-01-02",
+          "start": "09:00",
+          "end": "15:00"
+        },
+        {
+          "date": "2027-01-03",
+          "start": "09:00",
+          "end": "16:00"
+        }
+      ],
+      "sources": [
+        {
+          "name": "EstateSales.net",
+          "url": "https://www.estatesales.net/TX/Denton/76209/5198349"
+        }
+      ],
+      "categories": [],
+      "contactPhone": "(817) 291-1677",
+      "contactUrl": "https://decadesestateliquidators.com/",
+      "photoCount": 120,
+      "photoUrls": [
+        "https://picturescdn.estatesales.net/5198349/1-1/c6f1373b-f3ce-4728-b130-8177610034f5.jpg",
+        "https://picturescdn.estatesales.net/5198349/1-1/22c5f4f9-9700-46fd-9681-73f3c82b1d3d.jpg",
+        "https://picturescdn.estatesales.net/5198349/1-1/d8ea3f82-35c5-4533-83bd-03360da11036.jpg",
+        "https://picturescdn.estatesales.net/5198349/1-1/a5614b81-dc8a-4314-8e3f-b3db77df2aec.jpg",
+        "https://picturescdn.estatesales.net/5198349/1-1/020f3e09-4e78-494c-8e86-6b17358c0e8b.jpg",
+        "https://picturescdn.estatesales.net/5198349/1-1/b04f0c55-91fa-4c8d-bb73-b2f1d0db3877.jpg",
+        "https://picturescdn.estatesales.net/5198349/1-1/3cd7610c-7ecd-43be-aade-9476a851663d.jpg",
+        "https://picturescdn.estatesales.net/5198349/1-1/10be016a-a023-41ec-8ac8-d3047ed9c9be.jpg",
+        "https://picturescdn.estatesales.net/5198349/1-1/e045203a-1b60-426b-95a5-c511ead096bc.jpg",
+        "https://picturescdn.estatesales.net/5198349/1-1/f7504336-b90c-44e7-8cdb-5ec653e6ba1e.jpg",
+        "https://picturescdn.estatesales.net/5198349/1-1/64e0ecf2-ed81-413a-b911-29befdeb568b.jpg",
+        "https://picturescdn.estatesales.net/5198349/1-1/d630cb57-0b8b-488f-b0ca-31e382de36f1.jpg"
+      ],
+      "digRating": "Worth a Look",
+      "ratingReasons": [
+        "120 photos",
+        "runs 3 days"
+      ],
+      "lat": 33.2450761,
+      "lng": -97.1033983,
+      "approximate": false,
+      "photoKeywords": [
+        "stockpot",
+        "grill pan",
+        "Crock-Pot slow cooker",
+        "stand mixer",
+        "cookbooks",
+        "measuring cups",
+        "floral teapot",
+        "table fan"
+      ],
+      "contentsLine": "Lidded pots, a grill pan, a red stand mixer, a Crock-Pot, a floral teapot and a row of cookbooks.",
+      "photoRead": true
+    },
+    {
+      "id": "a4e9fd246a8efa2a",
+      "title": "25% OFF Western Elegance Estate Sale – Waterford, Sèvres Crystal, Pier 1, Power Tools Furniture etc",
+      "company": "Mansfield Estate Sales",
+      "streetAddress": "1804 Ladera Way",
+      "city": "Mansfield",
+      "state": "TX",
+      "zip": "76063",
+      "addressHidden": false,
+      "sessions": [
+        {
+          "date": "2027-01-01",
+          "start": "10:00",
+          "end": "16:00"
+        },
+        {
+          "date": "2027-01-02",
+          "start": "10:00",
+          "end": "15:00"
+        },
+        {
+          "date": "2027-01-03",
+          "start": "10:00",
+          "end": "14:00"
+        }
+      ],
+      "sources": [
+        {
+          "name": "EstateSales.org",
+          "url": "https://estatesales.org/estate-sales/tx/mansfield/76063/western-elegance-estate-sale-waterford-2479518"
+        },
+        {
+          "name": "EstateSales.net",
+          "url": "https://www.estatesales.net/TX/Mansfield/76063/5200158"
+        }
+      ],
+      "categories": [
+        "tools",
+        "furniture",
+        "collectibles"
+      ],
+      "contactPhone": "(817) 235-3741",
+      "contactUrl": "https://mansfieldestatesales.com/",
+      "photoCount": 127,
+      "photoUrls": [
+        "https://picturescdn.estatesales.net/5200158/1-1/d97870e0-5d79-4cab-af38-556bb42f6a3f.jpg",
+        "https://picturescdn.estatesales.net/5200158/1-1/1c6bc8c8-203a-4d06-89b6-7bb7cf92695c.jpg",
+        "https://picturescdn.estatesales.net/5200158/1-1/f7ead02c-63fe-4e1c-b2bb-a8f094051e8d.jpg",
+        "https://picturescdn.estatesales.net/5200158/1-1/6a751a82-07d5-4b92-8ecd-9ec13253534c.jpg",
+        "https://picturescdn.estatesales.net/5200158/1-1/0ec2e2bd-9d9a-4c10-88c7-b452597eb67b.jpg",
+        "https://picturescdn.estatesales.net/5200158/1-1/fd58afc4-1008-4126-8ce1-342ae734890a.jpg",
+        "https://picturescdn.estatesales.net/5200158/1-1/dfd466f1-5194-4893-959e-a3252371ec2d.jpg",
+        "https://picturescdn.estatesales.net/5200158/1-1/dbaa37cc-cac8-4327-a42d-0229f6ebbb45.jpg",
+        "https://picturescdn.estatesales.net/5200158/1-1/8e37f1c4-bbe8-4af6-9df3-1687192dabb9.jpg",
+        "https://picturescdn.estatesales.net/5200158/1-1/65cec960-0ad9-44da-9b37-f51101b9d380.jpg",
+        "https://picturescdn.estatesales.net/5200158/1-1/dca2ac86-b3d4-4715-9d90-16d1c811058f.jpg",
+        "https://picturescdn.estatesales.net/5200158/1-1/caf5a80b-7990-4e90-b062-896a89eca7c6.jpg"
+      ],
+      "digRating": "Worth a Look",
+      "ratingReasons": [
+        "127 photos",
+        "tools, furniture and collectibles in the listing",
+        "runs 3 days"
+      ],
+      "lat": 32.6077325,
+      "lng": -97.1079407,
+      "approximate": false,
+      "aliases": [
+        "45618b00ca293eed",
+        "b06bde29e091da01"
+      ],
+      "photoKeywords": [
+        "brown loveseat",
+        "recliner",
+        "patchwork ottoman",
+        "octagonal wall mirror",
+        "table lamps",
+        "console cabinet",
+        "dog figurines",
+        "area rug"
+      ],
+      "contentsLine": "Two round trays rest on a patchwork ottoman beside a brown loveseat with cup holders and fringed pillows.",
+      "photoRead": true
+    },
+    {
+      "id": "95f8778979dec525",
+      "title": "FABULOUS FLOWER MOUND SALE",
+      "company": "Dusty Gold Estate Sales",
+      "streetAddress": "4605 Morningstar Circle",
+      "city": "Flower Mound",
+      "state": "TX",
+      "zip": "75028",
+      "addressHidden": false,
+      "sessions": [
+        {
+          "date": "2027-01-01",
+          "start": "10:00",
+          "end": "15:00"
+        },
+        {
+          "date": "2027-01-02",
           "start": "10:00",
           "end": "15:00"
         }
@@ -806,9 +891,9 @@
         "128 photos",
         "furniture, vinyl & records and kitchen in the listing"
       ],
-      "lat": 33.0366317,
-      "lng": -97.0622847,
-      "approximate": true,
+      "lat": 33.0495568,
+      "lng": -97.0966658,
+      "approximate": false,
       "photoKeywords": [
         "curved sofa",
         "throw pillows",
@@ -894,168 +979,78 @@
       "photoRead": true
     },
     {
-      "id": "fa25891bf86a46b8",
-      "title": "TWU Area Packed Full House!!",
-      "company": "Decades Estate Liquidators",
-      "streetAddress": "3217 Broken Arrow Road",
-      "city": "Denton",
+      "id": "14939fc200698f07",
+      "title": "We can’t have a sale, so… it’s By-appointment @ the North Dallas Mansion!",
+      "company": "Robert Bilberry Estate Sales",
+      "streetAddress": null,
+      "city": "Dallas",
       "state": "TX",
-      "zip": "76209",
-      "addressHidden": false,
+      "zip": "75252",
+      "addressHidden": true,
       "sessions": [
         {
           "date": "2027-01-01",
-          "start": "10:00",
-          "end": "16:00"
-        },
-        {
-          "date": "2027-01-02",
-          "start": "09:00",
+          "start": "11:00",
           "end": "15:00"
         },
         {
-          "date": "2027-01-03",
-          "start": "09:00",
-          "end": "16:00"
-        }
-      ],
-      "sources": [
-        {
-          "name": "EstateSales.net",
-          "url": "https://www.estatesales.net/TX/Denton/76209/5198349"
-        }
-      ],
-      "categories": [],
-      "contactPhone": "(817) 291-1677",
-      "contactUrl": "https://decadesestateliquidators.com/",
-      "photoCount": 120,
-      "photoUrls": [
-        "https://picturescdn.estatesales.net/5198349/1-1/c6f1373b-f3ce-4728-b130-8177610034f5.jpg",
-        "https://picturescdn.estatesales.net/5198349/1-1/22c5f4f9-9700-46fd-9681-73f3c82b1d3d.jpg",
-        "https://picturescdn.estatesales.net/5198349/1-1/d8ea3f82-35c5-4533-83bd-03360da11036.jpg",
-        "https://picturescdn.estatesales.net/5198349/1-1/a5614b81-dc8a-4314-8e3f-b3db77df2aec.jpg",
-        "https://picturescdn.estatesales.net/5198349/1-1/020f3e09-4e78-494c-8e86-6b17358c0e8b.jpg",
-        "https://picturescdn.estatesales.net/5198349/1-1/b04f0c55-91fa-4c8d-bb73-b2f1d0db3877.jpg",
-        "https://picturescdn.estatesales.net/5198349/1-1/3cd7610c-7ecd-43be-aade-9476a851663d.jpg",
-        "https://picturescdn.estatesales.net/5198349/1-1/10be016a-a023-41ec-8ac8-d3047ed9c9be.jpg",
-        "https://picturescdn.estatesales.net/5198349/1-1/e045203a-1b60-426b-95a5-c511ead096bc.jpg",
-        "https://picturescdn.estatesales.net/5198349/1-1/f7504336-b90c-44e7-8cdb-5ec653e6ba1e.jpg",
-        "https://picturescdn.estatesales.net/5198349/1-1/64e0ecf2-ed81-413a-b911-29befdeb568b.jpg",
-        "https://picturescdn.estatesales.net/5198349/1-1/d630cb57-0b8b-488f-b0ca-31e382de36f1.jpg"
-      ],
-      "digRating": "Worth a Look",
-      "ratingReasons": [
-        "120 photos",
-        "runs 3 days"
-      ],
-      "lat": 33.2450761,
-      "lng": -97.1033983,
-      "approximate": false,
-      "photoKeywords": [
-        "stockpot",
-        "grill pan",
-        "Crock-Pot slow cooker",
-        "stand mixer",
-        "cookbooks",
-        "measuring cups",
-        "floral teapot",
-        "table fan"
-      ],
-      "contentsLine": "Lidded pots, a grill pan, a red stand mixer, a Crock-Pot, a floral teapot and a row of cookbooks.",
-      "photoRead": true
-    },
-    {
-      "id": "a4e9fd246a8efa2a",
-      "title": "Western Elegance Estate Sale – Waterford, Sèvres Crystal, Pier 1, Power Tools Furniture etc",
-      "company": "Mansfield Estate Sales",
-      "streetAddress": "1804 Ladera Way",
-      "city": "Mansfield",
-      "state": "TX",
-      "zip": "76063",
-      "addressHidden": false,
-      "sessions": [
-        {
-          "date": "2027-01-01",
-          "start": "10:00",
-          "end": "16:00"
-        },
-        {
           "date": "2027-01-02",
-          "start": "10:00",
-          "end": "15:00"
-        },
-        {
-          "date": "2027-01-03",
           "start": "10:00",
           "end": "14:00"
         }
       ],
       "sources": [
         {
-          "name": "EstateSales.org",
-          "url": "https://estatesales.org/estate-sales/tx/mansfield/76063/mansfield-gated-community-has-pyrex-2479518"
-        },
-        {
           "name": "EstateSales.net",
-          "url": "https://www.estatesales.net/TX/Mansfield/76063/5200158"
+          "url": "https://www.estatesales.net/TX/Dallas/75252/5196504"
         }
       ],
-      "categories": [
-        "tools",
-        "furniture",
-        "collectibles"
-      ],
-      "contactPhone": "(817) 235-3741",
-      "contactUrl": "https://mansfieldestatesales.com/",
-      "photoCount": 127,
+      "categories": [],
+      "contactPhone": "(773) 844-4332",
+      "contactUrl": "https://www.estatesales.net/companies/TX/Fort-Worth/76109/130211",
+      "photoCount": 725,
       "photoUrls": [
-        "https://picturescdn.estatesales.net/5200158/1-1/d97870e0-5d79-4cab-af38-556bb42f6a3f.jpg",
-        "https://picturescdn.estatesales.net/5200158/1-1/1c6bc8c8-203a-4d06-89b6-7bb7cf92695c.jpg",
-        "https://picturescdn.estatesales.net/5200158/1-1/f7ead02c-63fe-4e1c-b2bb-a8f094051e8d.jpg",
-        "https://picturescdn.estatesales.net/5200158/1-1/6a751a82-07d5-4b92-8ecd-9ec13253534c.jpg",
-        "https://picturescdn.estatesales.net/5200158/1-1/0ec2e2bd-9d9a-4c10-88c7-b452597eb67b.jpg",
-        "https://picturescdn.estatesales.net/5200158/1-1/fd58afc4-1008-4126-8ce1-342ae734890a.jpg",
-        "https://picturescdn.estatesales.net/5200158/1-1/dfd466f1-5194-4893-959e-a3252371ec2d.jpg",
-        "https://picturescdn.estatesales.net/5200158/1-1/dbaa37cc-cac8-4327-a42d-0229f6ebbb45.jpg",
-        "https://picturescdn.estatesales.net/5200158/1-1/8e37f1c4-bbe8-4af6-9df3-1687192dabb9.jpg",
-        "https://picturescdn.estatesales.net/5200158/1-1/65cec960-0ad9-44da-9b37-f51101b9d380.jpg",
-        "https://picturescdn.estatesales.net/5200158/1-1/dca2ac86-b3d4-4715-9d90-16d1c811058f.jpg",
-        "https://picturescdn.estatesales.net/5200158/1-1/caf5a80b-7990-4e90-b062-896a89eca7c6.jpg"
+        "https://picturescdn.estatesales.net/5196504/1-1/7d298314-7030-4495-8e60-94425fec37cf.jpg",
+        "https://picturescdn.estatesales.net/5196504/1-1/7f4831df-3ceb-46d3-9aa5-c093a1891e8e.jpg",
+        "https://picturescdn.estatesales.net/5196504/1-1/cae0e931-1ca5-4790-9e35-5faa46d00949.jpg",
+        "https://picturescdn.estatesales.net/5196504/1-1/2c86db99-6fde-466f-9430-6028d39a4813.jpg",
+        "https://picturescdn.estatesales.net/5196504/1-1/d907abd4-7e0f-419a-b459-e141ff3433e7.jpg",
+        "https://picturescdn.estatesales.net/5196504/1-1/d39b8e79-ff1b-49bb-a7b1-7b77096119c0.jpg",
+        "https://picturescdn.estatesales.net/5196504/1-1/77506a10-7554-480b-ae3b-09e51ba8245c.jpg",
+        "https://picturescdn.estatesales.net/5196504/1-1/27a24258-56d8-4ff1-9671-07431363928b.jpg",
+        "https://picturescdn.estatesales.net/5196504/1-1/4819f4a8-d4f6-46e6-a4fe-37634af112a6.jpg",
+        "https://picturescdn.estatesales.net/5196504/1-1/22a175f2-7d4f-43c3-9221-b2a563ddc062.jpg",
+        "https://picturescdn.estatesales.net/5196504/1-1/5606888f-5584-4eb5-96dd-1a2bd56d614b.jpg",
+        "https://picturescdn.estatesales.net/5196504/1-1/a3b71f7e-c261-4580-9c9a-e5c1d7b94f0d.jpg"
       ],
       "digRating": "Worth a Look",
       "ratingReasons": [
-        "127 photos",
-        "tools, furniture and collectibles in the listing",
-        "runs 3 days"
+        "725 photos"
       ],
-      "lat": 32.6077325,
-      "lng": -97.1079407,
-      "approximate": false,
-      "aliases": [
-        "b06bde29e091da01"
-      ],
+      "lat": 32.9982422,
+      "lng": -96.7939619,
+      "approximate": true,
       "photoKeywords": [
-        "brown loveseat",
-        "recliner",
-        "patchwork ottoman",
-        "octagonal wall mirror",
-        "table lamps",
-        "console cabinet",
-        "dog figurines",
-        "area rug"
+        "chaise lounges",
+        "oval coffee table",
+        "secretary desk",
+        "oval floor mirror",
+        "books",
+        "library ladder",
+        "lion head plaque"
       ],
-      "contentsLine": "Two round trays rest on a patchwork ottoman beside a brown loveseat with cup holders and fringed pillows.",
+      "contentsLine": "An oval coffee table sits between two green chaise lounges. Other pieces include a secretary desk and a floor mirror.",
       "photoRead": true
     },
     {
       "id": "a13e66b1ea0c5fba",
       "title": "FANTASTIC FORT WORTH ESTATE SALE",
       "company": "Serenade Estate Sales",
-      "streetAddress": null,
+      "streetAddress": "4609 Paloverde Dr",
       "city": "Fort Worth",
       "state": "TX",
       "zip": "76137",
-      "addressHidden": true,
+      "addressHidden": false,
       "sessions": [
         {
           "date": "2027-01-02",
@@ -1097,9 +1092,9 @@
         "115 photos",
         "furniture, jewelry and kitchen in the listing"
       ],
-      "lat": 32.8633006,
-      "lng": -97.2895955,
-      "approximate": true,
+      "lat": 32.8846547,
+      "lng": -97.2868766,
+      "approximate": false,
       "photoKeywords": [
         "curved chaise lounge",
         "cream sofa",
@@ -1117,11 +1112,11 @@
       "id": "93e063dbab36d126",
       "title": "Plano Vintage Estate Sale: ONE DAY ONLY!",
       "company": null,
-      "streetAddress": null,
+      "streetAddress": "1204 Jojoba Ct.",
       "city": "Plano",
       "state": "TX",
       "zip": "75023",
-      "addressHidden": true,
+      "addressHidden": false,
       "sessions": [
         {
           "date": "2027-01-02",
@@ -1151,9 +1146,9 @@
         "7 photos",
         "tools, art and electronics in the listing"
       ],
-      "lat": 33.0579749,
-      "lng": -96.7454322,
-      "approximate": true,
+      "lat": 33.0415633,
+      "lng": -96.7190059,
+      "approximate": false,
       "photoKeywords": [
         "Samsung TV",
         "clock radios",
@@ -1168,8 +1163,62 @@
       "photoRead": true
     },
     {
+      "id": "404a0d98947914c5",
+      "title": "THIRD & FINAL SALE – LET’S MAKE A DEAL",
+      "company": "3-g's Estate Sales",
+      "streetAddress": "601 Rhonda rd.",
+      "city": "Keller",
+      "state": "TX",
+      "zip": "76248",
+      "addressHidden": false,
+      "sessions": [
+        {
+          "date": "2027-01-02",
+          "start": "10:00",
+          "end": "14:00"
+        },
+        {
+          "date": "2027-01-03",
+          "start": "10:00",
+          "end": "15:00"
+        }
+      ],
+      "sources": [
+        {
+          "name": "EstateSales.net",
+          "url": "https://www.estatesales.net/TX/Keller/76248/5202531"
+        }
+      ],
+      "categories": [],
+      "contactPhone": "(940) 980-9423",
+      "contactUrl": "https://www.estatesales.net/companies/TX/Bridgeport/76426/154268",
+      "photoCount": 33,
+      "photoUrls": [
+        "https://picturescdn.estatesales.net/5202531/1-1/914bbb47-f089-43d7-8110-1b6f63cad67e.jpg",
+        "https://picturescdn.estatesales.net/5202531/1-1/1618a522-5dac-4bef-9118-fe7fc2a31ff2.jpg",
+        "https://picturescdn.estatesales.net/5202531/1-1/1a7292ad-9196-4122-bd09-58be60a4d8ae.jpg",
+        "https://picturescdn.estatesales.net/5202531/1-1/555743f1-30ca-4c82-ba2e-f69825e4c2d4.jpg",
+        "https://picturescdn.estatesales.net/5202531/1-1/32d9fcd6-47b2-4b43-be45-f3ad51197d3d.jpg",
+        "https://picturescdn.estatesales.net/5202531/1-1/eda15f54-25e2-4d38-a862-8924d273d41a.jpg",
+        "https://picturescdn.estatesales.net/5202531/1-1/a2d7c4e9-2b7f-46b6-8adc-6990b652685c.jpg",
+        "https://picturescdn.estatesales.net/5202531/1-1/c3ffdd29-ceb8-4f45-ad80-802d1eb2cebb.jpg",
+        "https://picturescdn.estatesales.net/5202531/1-1/817b2ed2-d887-4bda-86f6-9800334877b0.jpg",
+        "https://picturescdn.estatesales.net/5202531/1-1/99a95cc8-d6f2-4787-9007-54c208b7b232.jpg",
+        "https://picturescdn.estatesales.net/5202531/1-1/ebfe8f34-24ff-436c-b26e-30bb747c56df.jpg",
+        "https://picturescdn.estatesales.net/5202531/1-1/3c9c759c-def7-4291-b30f-4507177a2a64.jpg"
+      ],
+      "digRating": "Worth a Look",
+      "ratingReasons": [
+        "33 photos"
+      ],
+      "photoKeywords": [],
+      "lat": 32.942432,
+      "lng": -97.2149905,
+      "approximate": false
+    },
+    {
       "id": "f44509cc4e56c334",
-      "title": "FRENCH QUARTER POP-UP RITZY ESTATE RUGS ART DINING!",
+      "title": "FRENCH QUARTER POP-UP RITZY ESTATE WATERFORD HERMES RUGS ART DINING!",
       "company": "Cottage Classics Estate Sales",
       "streetAddress": null,
       "city": "Fort Worth",
@@ -1205,28 +1254,30 @@
         }
       ],
       "categories": [
+        "collectibles",
         "art"
       ],
       "contactPhone": "(817) 729-6849",
       "contactUrl": "http://www.cottageclassicsestatesales.com",
-      "photoCount": 186,
+      "photoCount": 248,
       "photoUrls": [
         "https://picturescdn.estatesales.net/5195874/1-1/4f58e6f9-1d88-4f4e-a1bb-ee0a624a7502.jpg",
-        "https://picturescdn.estatesales.net/5195874/1-1/3de0ba7a-96f4-4cd1-9167-a92b57d7797b.jpg",
-        "https://picturescdn.estatesales.net/5195874/1-1/be7a2d46-89de-4cc8-ae82-598df916ee65.jpg",
-        "https://picturescdn.estatesales.net/5195874/1-1/b07c3b15-d693-457b-945e-b412751a159c.jpg",
-        "https://picturescdn.estatesales.net/5195874/1-1/cce5165a-4b9a-4bf8-9f1d-e819761ec5e1.jpg",
-        "https://picturescdn.estatesales.net/5195874/1-1/b234b147-e222-4637-bc69-a590fa1295f4.jpg",
-        "https://picturescdn.estatesales.net/5195874/1-1/006b7e88-7ecf-4066-9202-e1bd68791f4b.jpg",
-        "https://picturescdn.estatesales.net/5195874/1-1/91444de2-eec3-470e-afcf-8836c5d45b8a.jpg",
-        "https://picturescdn.estatesales.net/5195874/1-1/a25b3c1f-69cb-4800-a998-b3ae755b0ede.jpg",
-        "https://picturescdn.estatesales.net/5195874/1-1/4d6aed96-68df-45ac-9950-6ddd0636f06f.jpg",
+        "https://picturescdn.estatesales.net/5195874/1-1/8bb2b815-29a3-452d-9dae-f00763193537.jpg",
+        "https://picturescdn.estatesales.net/5195874/1-1/a078257f-f888-4b08-828e-c3c7e81e9424.jpg",
+        "https://picturescdn.estatesales.net/5195874/1-1/6c033ca0-2bf1-4a7f-a1ee-b1fdb9df6cc0.jpg",
+        "https://picturescdn.estatesales.net/5195874/1-1/2293d268-c1f7-4556-ba5f-43d61829cbf9.jpg",
+        "https://picturescdn.estatesales.net/5195874/1-1/1ead9b97-a67d-4156-b186-d348d050cfb5.jpg",
+        "https://picturescdn.estatesales.net/5195874/1-1/fb55dbb1-5a86-4fbd-ac3a-4961da3e86db.jpg",
         "https://picturescdn.estatesales.net/5195874/1-1/3e63f70f-1c24-49b4-8ec5-c07f4dfc8622.jpg",
-        "https://picturescdn.estatesales.net/5195874/1-1/e2536419-c9fd-4aca-80a4-de74f597c00d.jpg"
+        "https://picturescdn.estatesales.net/5195874/1-1/b9c76313-48d3-4c11-9f01-014b589009c4.jpg",
+        "https://picturescdn.estatesales.net/5195874/1-1/9b5dfc3d-a53c-4c06-8e1f-4884835f9b69.jpg",
+        "https://picturescdn.estatesales.net/5195874/1-1/5ca5c82f-d205-4e2e-b47f-3d51b44b4959.jpg",
+        "https://picturescdn.estatesales.net/5195874/1-1/ffe78cae-ec93-4551-b44d-afa68e3dc6e4.jpg"
       ],
       "digRating": "Worth a Look",
       "ratingReasons": [
-        "186 photos",
+        "248 photos",
+        "collectibles and art in the listing",
         "runs 4 days"
       ],
       "lat": 32.7393726,
@@ -1514,7 +1565,7 @@
       "categories": [],
       "contactPhone": "8179816882",
       "contactUrl": "https://www.estatesales.net/companies/TX/Fort-Worth/76110/175307",
-      "photoCount": 157,
+      "photoCount": 191,
       "photoUrls": [
         "https://picturescdn.estatesales.net/5201151/1-1/d7dd1986-b941-456a-8227-68fe41890d74.jpg",
         "https://picturescdn.estatesales.net/5201151/1-1/e1b17d89-cac3-418f-ba22-714100da4a2c.jpg",
@@ -1531,7 +1582,7 @@
       ],
       "digRating": "Deep Dig",
       "ratingReasons": [
-        "157 photos",
+        "191 photos",
         "tools, furniture and vinyl & records in the listing",
         "runs 4 days"
       ],
@@ -2105,7 +2156,7 @@
       "categories": [],
       "contactPhone": "2147690799",
       "contactUrl": "http://www.janellestone.com",
-      "photoCount": 158,
+      "photoCount": 170,
       "photoUrls": [
         "https://picturescdn.estatesales.net/5199927/1-1/67fd955a-139f-4657-937b-f2a1fb1cf6c5.jpg",
         "https://picturescdn.estatesales.net/5199927/1-1/29a98fcf-0c57-4901-a12e-57ba33931f3c.jpg",
@@ -2122,7 +2173,7 @@
       ],
       "digRating": "Worth a Look",
       "ratingReasons": [
-        "158 photos"
+        "170 photos"
       ],
       "lat": 32.8684636,
       "lng": -96.8703706,
@@ -2139,6 +2190,77 @@
       ],
       "contentsLine": "A bird print sofa and loveseat face a round coffee table. Other photos show blue and white vases and rooster pitchers.",
       "photoRead": true
+    },
+    {
+      "id": "a5c42ef609c04cb9",
+      "title": "Fine Cloth, Furs, and Home Decor in Hurst by Godley Estate Sales",
+      "company": "Godley Estate Sales",
+      "streetAddress": null,
+      "city": "Hurst",
+      "state": "TX",
+      "zip": "76053",
+      "addressHidden": true,
+      "sessions": [
+        {
+          "date": "2027-01-08",
+          "start": "10:00",
+          "end": "15:00"
+        },
+        {
+          "date": "2027-01-09",
+          "start": "10:00",
+          "end": "15:00"
+        },
+        {
+          "date": "2027-01-10",
+          "start": "10:00",
+          "end": "15:00"
+        }
+      ],
+      "sources": [
+        {
+          "name": "EstateSales.net",
+          "url": "https://www.estatesales.net/TX/Hurst/76053/5202654"
+        }
+      ],
+      "categories": [
+        "clothing"
+      ],
+      "contactPhone": "(817) 823-4823",
+      "contactUrl": "http://www.godleyestatesales.com",
+      "photoCount": 80,
+      "photoUrls": [
+        "https://picturescdn.estatesales.net/5202654/1-1/5b6d69a3-b7a4-4c5e-8f46-bebecac09e1c.jpg",
+        "https://picturescdn.estatesales.net/5202654/1-1/c3536cab-8209-4cd6-adee-101303977005.jpg",
+        "https://picturescdn.estatesales.net/5202654/1-1/7c1c91df-e8c5-4919-9970-7aab6ce1038a.jpg",
+        "https://picturescdn.estatesales.net/5202654/1-1/36aa031d-e187-4b4c-b5cb-edd0c83f72b5.jpg",
+        "https://picturescdn.estatesales.net/5202654/1-1/ac3b7dc9-0f5b-4baa-a6e0-c8ea7d94e510.jpg",
+        "https://picturescdn.estatesales.net/5202654/1-1/efefdfe9-79c4-4a88-bda7-5f0683aaef1a.jpg",
+        "https://picturescdn.estatesales.net/5202654/1-1/f779ee50-6953-4b00-8819-f22294974b41.jpg",
+        "https://picturescdn.estatesales.net/5202654/1-1/fb5ab36e-ebba-4793-b039-aff56989d658.jpg",
+        "https://picturescdn.estatesales.net/5202654/1-1/28e80a26-17b4-49c6-96eb-0b8169392c16.jpg",
+        "https://picturescdn.estatesales.net/5202654/1-1/21d26437-f1d8-421e-a001-cb13888cbabd.jpg",
+        "https://picturescdn.estatesales.net/5202654/1-1/78a68ebb-f84b-4cca-97de-89727a347ce3.jpg",
+        "https://picturescdn.estatesales.net/5202654/1-1/70835610-36af-4992-81f8-0e5836c69073.jpg"
+      ],
+      "digRating": "Worth a Look",
+      "ratingReasons": [
+        "80 photos",
+        "furniture, jewelry and collectibles in the listing",
+        "runs 3 days"
+      ],
+      "photoKeywords": [
+        "furniture",
+        "jewelry",
+        "collectibles",
+        "kitchen",
+        "clothing",
+        "antiques"
+      ],
+      "contentsLine": "Furniture, jewelry, collectibles, kitchen and clothing.",
+      "lat": 32.8173792,
+      "lng": -97.1911636,
+      "approximate": true
     },
     {
       "id": "22ee2db774548951",
@@ -2249,7 +2371,7 @@
       ],
       "contactPhone": "(817) 308-5705",
       "contactUrl": "http://www.jdarlingestatesales.com/",
-      "photoCount": 11,
+      "photoCount": 33,
       "photoUrls": [
         "https://picturescdn.estatesales.net/5200179/1-1/a9196d17-50dc-4528-b676-71eb905fdbc1.jpg",
         "https://picturescdn.estatesales.net/5200179/1-1/7091af3f-64b8-4bf2-8090-9c6281c693a7.jpg",
@@ -2261,11 +2383,13 @@
         "https://picturescdn.estatesales.net/5200179/1-1/954b9602-d79a-4b1d-a5c3-52fedeeae978.jpg",
         "https://picturescdn.estatesales.net/5200179/1-1/0d779da6-046f-4031-add5-2471a3be94b5.jpg",
         "https://picturescdn.estatesales.net/5200179/1-1/9209a764-bcd9-4c38-8fd4-5e1a7f0afaac.jpg",
-        "https://picturescdn.estatesales.net/5200179/1-1/c6b74f58-d2f8-4f42-b622-4254bd659695.jpg"
+        "https://picturescdn.estatesales.net/5200179/1-1/c6b74f58-d2f8-4f42-b622-4254bd659695.jpg",
+        "https://picturescdn.estatesales.net/5200179/1-1/2342b147-794f-4615-9650-c194803629a6.jpg"
       ],
       "digRating": "Worth a Look",
       "ratingReasons": [
-        "11 photos",
+        "33 photos",
+        "furniture and art in the listing",
         "runs 3 days"
       ],
       "lat": 33.1404442,
@@ -2460,7 +2584,7 @@
       "categories": [],
       "contactPhone": "(940) 390-3774",
       "contactUrl": "http://www.jsestatesales.com",
-      "photoCount": 531,
+      "photoCount": 552,
       "photoUrls": [
         "https://picturescdn.estatesales.net/5189679/1-1/884c3dd1-937b-459b-966d-567e703e3152.jpg",
         "https://picturescdn.estatesales.net/5189679/1-1/021d2ba1-4db5-467f-a21c-9a9047f1b6ea.jpg",
@@ -2477,7 +2601,7 @@
       ],
       "digRating": "Worth a Look",
       "ratingReasons": [
-        "531 photos",
+        "552 photos",
         "runs 4 days"
       ],
       "lat": 33.1404442,
@@ -2668,7 +2792,7 @@
       "categories": [],
       "contactPhone": "(817) 683-6668",
       "contactUrl": "https://www.estatesales.net/companies/TX/Arlington/76013/20162",
-      "photoCount": 52,
+      "photoCount": 101,
       "photoUrls": [
         "https://picturescdn.estatesales.net/5196327/1-1/c8707242-a9a2-453a-a6ac-062199a5c095.jpg",
         "https://picturescdn.estatesales.net/5196327/1-1/73046a4a-cf41-48ef-94c8-f6d9bcab9498.jpg",
@@ -2685,7 +2809,7 @@
       ],
       "digRating": "Worth a Look",
       "ratingReasons": [
-        "52 photos",
+        "101 photos",
         "tools, furniture and collectibles in the listing",
         "runs 4 days"
       ],
@@ -3076,6 +3200,197 @@
       ],
       "contentsLine": "Shelves hold children's books, magazines and picture frames, and a floral apron hangs beside a framed tiger picture.",
       "photoRead": true
+    },
+    {
+      "id": "1687bbf8b79acca3",
+      "title": "~Incredible Dallas Estate Sale! More info coming soon!",
+      "company": "DFW Estate Liquidators",
+      "streetAddress": null,
+      "city": "Dallas",
+      "state": "TX",
+      "zip": "75248",
+      "addressHidden": true,
+      "sessions": [
+        {
+          "date": "2027-01-15",
+          "start": "09:00",
+          "end": "16:00"
+        },
+        {
+          "date": "2027-01-16",
+          "start": "09:00",
+          "end": "16:00"
+        }
+      ],
+      "sources": [
+        {
+          "name": "EstateSales.net",
+          "url": "https://www.estatesales.net/TX/Dallas/75248/5172057"
+        }
+      ],
+      "categories": [],
+      "contactPhone": "(682) 239-1746",
+      "contactUrl": "http://www.dfwestateliquidators.com",
+      "photoCount": 1,
+      "photoUrls": [
+        "https://picturescdn.estatesales.net/5172057/1-1/396bd593-0760-49a6-8230-d30137a709a6.jpg"
+      ],
+      "digRating": "Slim Pickings",
+      "ratingReasons": [
+        "only 1 photo",
+        "few details in the listing"
+      ],
+      "photoKeywords": [],
+      "lat": 32.9673908,
+      "lng": -96.7912724,
+      "approximate": true
+    },
+    {
+      "id": "dfc8b110e211d750",
+      "title": "~Incredible Plano Estate Sale! More info coming soon!",
+      "company": "DFW Estate Liquidators",
+      "streetAddress": null,
+      "city": "Plano",
+      "state": "TX",
+      "zip": "75075",
+      "addressHidden": true,
+      "sessions": [
+        {
+          "date": "2027-01-15",
+          "start": "09:00",
+          "end": "16:00"
+        },
+        {
+          "date": "2027-01-16",
+          "start": "09:00",
+          "end": "16:00"
+        }
+      ],
+      "sources": [
+        {
+          "name": "EstateSales.net",
+          "url": "https://www.estatesales.net/TX/Plano/75075/5172042"
+        }
+      ],
+      "categories": [],
+      "contactPhone": "(682) 239-1746",
+      "contactUrl": "http://www.dfwestateliquidators.com",
+      "photoCount": 1,
+      "photoUrls": [
+        "https://picturescdn.estatesales.net/5172042/1-1/e4e5d9de-55cb-4f4b-a574-16af99456026.jpg"
+      ],
+      "digRating": "Slim Pickings",
+      "ratingReasons": [
+        "only 1 photo",
+        "few details in the listing"
+      ],
+      "photoKeywords": [],
+      "lat": 33.0162157,
+      "lng": -96.7363333,
+      "approximate": true
+    },
+    {
+      "id": "e6f1337a90455d11",
+      "title": "MONUMENTAL EXQUISITE DENTON ESTATE! MANSION STYLE HOME ALSO FOR SALE! MANY MORE PHOTOS COMING SOON!",
+      "company": "Brent's Estate Sales",
+      "streetAddress": null,
+      "city": "Denton",
+      "state": "TX",
+      "zip": "76205",
+      "addressHidden": true,
+      "sessions": [
+        {
+          "date": "2027-01-15",
+          "start": "09:00",
+          "end": "17:00"
+        },
+        {
+          "date": "2027-01-16",
+          "start": "08:30",
+          "end": "15:00"
+        },
+        {
+          "date": "2027-01-17",
+          "start": "12:00",
+          "end": "15:00"
+        }
+      ],
+      "sources": [
+        {
+          "name": "EstateSales.net",
+          "url": "https://www.estatesales.net/TX/Denton/76205/5195823"
+        }
+      ],
+      "categories": [],
+      "contactUrl": "https://www.estatesales.net/companies/TX/Denton/76210/26282",
+      "photoCount": 136,
+      "photoUrls": [
+        "https://picturescdn.estatesales.net/5195823/1-1/d6687d67-c8a4-4129-b327-7fe5c59d5ee0.jpg",
+        "https://picturescdn.estatesales.net/5195823/1-1/98368f1d-2612-40e0-85e3-40dc5629ca56.jpg",
+        "https://picturescdn.estatesales.net/5195823/1-1/1ecbf920-22e2-4529-98d6-052e5cec0b2e.jpg",
+        "https://picturescdn.estatesales.net/5195823/1-1/3c70db35-3fb6-4990-a40d-bf39796561c6.jpg",
+        "https://picturescdn.estatesales.net/5195823/1-1/be258394-4aa1-476a-a477-98858aa48175.jpg",
+        "https://picturescdn.estatesales.net/5195823/1-1/0f5c14dd-0cff-4f8b-b8f6-0d5a5d56debf.jpg",
+        "https://picturescdn.estatesales.net/5195823/1-1/8fecec7b-b7de-43d3-ad6a-e1ffd657b30f.jpg",
+        "https://picturescdn.estatesales.net/5195823/1-1/845717c8-838e-48ed-adb1-8e54a06bfdeb.jpg",
+        "https://picturescdn.estatesales.net/5195823/1-1/6d9dd494-bdc7-4766-8298-9ec04a10e349.jpg",
+        "https://picturescdn.estatesales.net/5195823/1-1/099a8729-3127-4f12-82b2-7dcd962bb878.jpg",
+        "https://picturescdn.estatesales.net/5195823/1-1/4e618e62-5e61-4e84-9216-241276e1f73d.jpg",
+        "https://picturescdn.estatesales.net/5195823/1-1/b293b573-3def-4c86-a9bc-c83e39a802e3.jpg"
+      ],
+      "digRating": "Worth a Look",
+      "ratingReasons": [
+        "136 photos",
+        "runs 3 days"
+      ],
+      "photoKeywords": [],
+      "lat": 33.192641,
+      "lng": -97.1164318,
+      "approximate": true
+    },
+    {
+      "id": "fa4a8410676b4643",
+      "title": "Lake Dallas Sale!",
+      "company": "Cowtown Liquidation",
+      "streetAddress": null,
+      "city": "Lake Dallas",
+      "state": "TX",
+      "zip": "75065",
+      "addressHidden": true,
+      "sessions": [
+        {
+          "date": "2027-01-15",
+          "start": "10:00",
+          "end": "15:00"
+        },
+        {
+          "date": "2027-01-16",
+          "start": "09:00",
+          "end": "16:00"
+        }
+      ],
+      "sources": [
+        {
+          "name": "EstateSales.net",
+          "url": "https://www.estatesales.net/TX/Lake-Dallas/75065/5196732"
+        }
+      ],
+      "categories": [],
+      "contactPhone": "(682) 297-9565",
+      "contactUrl": "https://www.cowtownliquidation.com/",
+      "photoCount": 1,
+      "photoUrls": [
+        "https://picturescdn.estatesales.net/5196732/1-1/7dedbfb2-edfe-43c5-89fd-b97db86ba2a3.jpg"
+      ],
+      "digRating": "Slim Pickings",
+      "ratingReasons": [
+        "only 1 photo",
+        "few details in the listing"
+      ],
+      "photoKeywords": [],
+      "lat": 33.0880298,
+      "lng": -97.0339817,
+      "approximate": true
     }
   ]
 }

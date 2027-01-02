@@ -1,9 +1,9 @@
 {
-  "asOf": "2027-01-01",
-  "collectedAt": "2027-01-01T14:22:15.158Z",
+  "asOf": "2027-01-02",
+  "collectedAt": "2027-01-02T11:06:26.578Z",
   "window": {
-    "start": "2027-01-01",
-    "end": "2027-01-14",
+    "start": "2027-01-02",
+    "end": "2027-01-15",
     "timeZone": "America/Chicago"
   },
   "area": {
@@ -14,21 +14,21 @@
   "coverage": {
     "EstateSales.net": {
       "status": "reached",
-      "detail": "Read the public sale sitemap. Checked 32/32 local candidate details.",
-      "candidates": 14,
-      "included": 11
+      "detail": "Read the public sale sitemap. Checked 33/33 local candidate details.",
+      "candidates": 17,
+      "included": 14
     },
     "EstateSales.org": {
       "status": "reached",
-      "detail": "Read 7 Austin directory cards over 1 pages. Checked 1/1 in-person local candidate details.",
-      "candidates": 1,
-      "included": 1
+      "detail": "Read 8 Austin directory cards over 1 pages. Checked 2/2 in-person local candidate details.",
+      "candidates": 2,
+      "included": 2
     },
     "Craigslist Austin": {
       "status": "reached",
-      "detail": "7 directory listings discovered; 4 in-window estate listings before radius filtering",
-      "candidates": 4,
-      "included": 4
+      "detail": "13 directory listings discovered; 5 in-window estate listings before radius filtering",
+      "candidates": 5,
+      "included": 5
     },
     "GSALR.com": {
       "status": "partial",
@@ -38,10 +38,10 @@
     }
   },
   "counts": {
-    "candidates": 19,
-    "listings": 16,
-    "sales": 14,
-    "duplicates": 2,
+    "candidates": 24,
+    "listings": 21,
+    "sales": 17,
+    "duplicates": 4,
     "outsideRadius": 3,
     "unlocatedListings": 0
   },
@@ -202,11 +202,11 @@
       "id": "fe23b94044861808",
       "title": "$20 Fill Up A Box Sale",
       "company": "Dixie Chatham",
-      "streetAddress": null,
+      "streetAddress": "1268 FM 1704",
       "city": "Elgin",
       "state": "TX",
       "zip": "78621",
-      "addressHidden": true,
+      "addressHidden": false,
       "sessions": [
         {
           "date": "2027-01-02",
@@ -242,9 +242,9 @@
       "ratingReasons": [
         "56 photos"
       ],
-      "lat": 30.3498579,
-      "lng": -97.4031534,
-      "approximate": true,
+      "lat": 30.330011,
+      "lng": -97.372533,
+      "approximate": false,
       "photoKeywords": [
         "Underwood typewriter",
         "blue-rimmed vase",
@@ -260,11 +260,11 @@
       "id": "d49da3bef4bcdc66",
       "title": "A Crafter’s Dream & Treasure Hunter’s Paradise in Round Rock",
       "company": "Heirloom Harvesters",
-      "streetAddress": null,
+      "streetAddress": "3466 Flowstone Ln",
       "city": "Round Rock",
       "state": "TX",
       "zip": "78681",
-      "addressHidden": true,
+      "addressHidden": false,
       "sessions": [
         {
           "date": "2027-01-02",
@@ -283,6 +283,10 @@
         }
       ],
       "sources": [
+        {
+          "name": "Craigslist Austin",
+          "url": "https://www.craigslist.org/view/d/round-rock-round-rock-estate-sale/ezisphUFbjgecfGucgoxdD"
+        },
         {
           "name": "EstateSales.net",
           "url": "https://www.estatesales.net/TX/Round-Rock/78681/5197212"
@@ -312,9 +316,12 @@
         "furniture, jewelry and collectibles in the listing",
         "runs 3 days"
       ],
-      "lat": 30.5504457,
-      "lng": -97.7400302,
-      "approximate": true,
+      "lat": 30.561673,
+      "lng": -97.740846,
+      "approximate": false,
+      "aliases": [
+        "482d03237608a279"
+      ],
       "photoKeywords": [
         "signet rings",
         "hoop earrings",
@@ -332,11 +339,11 @@
       "id": "0cfc33e3b9ad54ae",
       "title": "Estate sale in north Austin",
       "company": "Country Estate Auction And Estate Liquidators",
-      "streetAddress": null,
+      "streetAddress": "12813 Woodmere Street",
       "city": "Austin",
       "state": "TX",
       "zip": "78729",
-      "addressHidden": true,
+      "addressHidden": false,
       "sessions": [
         {
           "date": "2027-01-02",
@@ -368,9 +375,9 @@
         "7 photos",
         "few details in the listing"
       ],
-      "lat": 30.4552356,
-      "lng": -97.7699028,
-      "approximate": true,
+      "lat": 30.455937,
+      "lng": -97.77768,
+      "approximate": false,
       "photoKeywords": [
         "mobility scooter",
         "Sony TV",
@@ -383,6 +390,39 @@
       ],
       "contentsLine": "A red and black mobility scooter, a Sony TV, a tiered plant stand and a hutch full of serving dishes.",
       "photoRead": true
+    },
+    {
+      "id": "340b6b06ddfbc4bd",
+      "title": "Estate Sale in North Austin",
+      "company": null,
+      "streetAddress": "12813 Woodmere Street near Anderson Mill Road",
+      "city": "Austin",
+      "state": "TX",
+      "zip": null,
+      "addressHidden": false,
+      "sessions": [
+        {
+          "date": "2027-01-02",
+          "start": "09:00",
+          "end": null
+        }
+      ],
+      "sources": [
+        {
+          "name": "Craigslist Austin",
+          "url": "https://www.craigslist.org/view/d/austin-estate-sale-in-north-austin/15qnzSks1K8Md7dxbz4Kz7"
+        }
+      ],
+      "categories": [],
+      "digRating": "Slim Pickings",
+      "ratingReasons": [
+        "no photo count from the source",
+        "few details in the listing"
+      ],
+      "photoKeywords": [],
+      "lat": 30.2649261,
+      "lng": -97.7474086,
+      "approximate": true
     },
     {
       "id": "87a160a4d136b8e5",
@@ -484,64 +524,6 @@
       "approximate": false
     },
     {
-      "id": "482d03237608a279",
-      "title": "Round Rock Estate Sale",
-      "company": null,
-      "streetAddress": "3466 Flowstone Ln",
-      "city": "Round Rock",
-      "state": "TX",
-      "zip": null,
-      "addressHidden": false,
-      "sessions": [
-        {
-          "date": "2027-01-02",
-          "start": "9:00 (AM/PM unspecified)",
-          "end": null
-        }
-      ],
-      "sources": [
-        {
-          "name": "Craigslist Austin",
-          "url": "https://www.craigslist.org/view/d/round-rock-round-rock-estate-sale/ezisphUFbjgecfGucgoxdD"
-        }
-      ],
-      "categories": [],
-      "photoCount": 24,
-      "photoUrls": [
-        "https://images.craigslist.org/00i0i_gNGwKjTJ1Tk_0uY0CI_600x450.jpg",
-        "https://images.craigslist.org/00f0f_5CGD0e4Kmmy_0CI0pO_600x450.jpg",
-        "https://images.craigslist.org/00h0h_cXrFivXRMmG_0CI0pw_600x450.jpg",
-        "https://images.craigslist.org/01515_7Q1HWWsjzRR_0uW0CI_600x450.jpg",
-        "https://images.craigslist.org/00202_gHWgH9vPVnc_0t20CI_600x450.jpg",
-        "https://images.craigslist.org/00101_g70ceIIVNwM_0CI0nA_600x450.jpg",
-        "https://images.craigslist.org/00I0I_5db99GuvTst_0CI0pO_600x450.jpg",
-        "https://images.craigslist.org/00i0i_1cfZt072e8u_0t20CI_600x450.jpg",
-        "https://images.craigslist.org/00u0u_lnmGV6ELme0_0t20CI_600x450.jpg",
-        "https://images.craigslist.org/00P0P_3kGx2m95Xds_0t20CI_600x450.jpg",
-        "https://images.craigslist.org/00000_cq2ksC0MJX_0t20CI_600x450.jpg",
-        "https://images.craigslist.org/00p0p_5ORPhBUGQep_0t20CI_600x450.jpg"
-      ],
-      "digRating": "Worth a Look",
-      "ratingReasons": [
-        "24 photos",
-        "furniture, jewelry and collectibles in the listing"
-      ],
-      "lat": 30.561673,
-      "lng": -97.740846,
-      "approximate": false,
-      "photoKeywords": [
-        "flower rings",
-        "cross pendants",
-        "heart pendants",
-        "religious medals",
-        "chain necklaces",
-        "bracelets",
-        "drop earrings"
-      ],
-      "contentsLine": "The jewelry includes a pink flower ring, cross and heart pendants, bracelets, drop earrings and religious medals.",
-      "photoRead": true
-    },
-    {
       "id": "6c913e7feb90b149",
       "title": "Payton Gin area Estate sale",
       "company": null,
@@ -610,6 +592,75 @@
       ],
       "contentsLine": "The wall unit has open shelves, drawers and a drop-front cabinet with stemware inside.",
       "photoRead": true
+    },
+    {
+      "id": "7ff2699b33916fa0",
+      "title": "Sweetness in Dripping Springs! Appointments Only",
+      "company": "Golden Soul Estate Sales",
+      "streetAddress": "Dripping Springs",
+      "city": "Dripping Springs",
+      "state": "TX",
+      "zip": "78620",
+      "addressHidden": false,
+      "sessions": [
+        {
+          "date": "2027-01-07",
+          "start": "10:00",
+          "end": "15:00"
+        },
+        {
+          "date": "2027-01-09",
+          "start": "12:00",
+          "end": "16:00"
+        }
+      ],
+      "sources": [
+        {
+          "name": "EstateSales.org",
+          "url": "https://estatesales.org/estate-sales/tx/dripping-springs/78620/sweetness-in-dripping-springs-appointments-2479891"
+        },
+        {
+          "name": "EstateSales.net",
+          "url": "https://www.estatesales.net/TX/Dripping-Springs/78620/5202900"
+        }
+      ],
+      "categories": [],
+      "contactPhone": "(512) 290-2196",
+      "contactUrl": "https://estatesales.org/estate-sale-companies/golden-soul-estate-sales-26337",
+      "photoCount": 184,
+      "photoUrls": [
+        "https://eso-cdn.tlcdn.workers.dev/s-2479891-sd9cfksgvbhfxyg4.jpg",
+        "https://eso-cdn.tlcdn.workers.dev/s-2479891-6ik74kcin00i044h.jpg",
+        "https://eso-cdn.tlcdn.workers.dev/s-2479891-ewby9tw1wmxo7oad.jpg",
+        "https://eso-cdn.tlcdn.workers.dev/s-2479891-qpttnncbv65r39fu.jpg",
+        "https://eso-cdn.tlcdn.workers.dev/s-2479891-gw8c7qtj7jltg3fu.jpg",
+        "https://eso-cdn.tlcdn.workers.dev/s-2479891-2ee8xz9e5mf3i739.jpg",
+        "https://eso-cdn.tlcdn.workers.dev/s-2479891-hul0o6r2h60205i4.jpg",
+        "https://eso-cdn.tlcdn.workers.dev/s-2479891-tifomkf65a27nglr.jpg",
+        "https://eso-cdn.tlcdn.workers.dev/s-2479891-cebfuussu1093g4y.jpg",
+        "https://eso-cdn.tlcdn.workers.dev/s-2479891-h4z483nfdz1c5tw0.jpg",
+        "https://eso-cdn.tlcdn.workers.dev/s-2479891-55ger829yc68tfkl.jpg",
+        "https://eso-cdn.tlcdn.workers.dev/s-2479891-uabuuxcl6yhlwizp.jpg"
+      ],
+      "digRating": "Worth a Look",
+      "ratingReasons": [
+        "184 photos",
+        "furniture, kitchen and art in the listing"
+      ],
+      "photoKeywords": [
+        "furniture",
+        "kitchen",
+        "art",
+        "electronics",
+        "china"
+      ],
+      "contentsLine": "Furniture, kitchen, art, electronics and china.",
+      "lat": 30.2632645,
+      "lng": -98.0625619,
+      "approximate": true,
+      "aliases": [
+        "f7271462aaa54e9c"
+      ]
     },
     {
       "id": "575d497f43d9275a",
@@ -715,11 +766,11 @@
       "categories": [],
       "contactPhone": "(512) 576-8062",
       "contactUrl": "https://simplyfelicia.com/",
-      "photoCount": 179,
+      "photoCount": 217,
       "photoUrls": [
         "https://picturescdn.estatesales.net/5197029/1-1/8dfbb120-789f-47e8-8f6d-5b2fe854e4ac.jpg",
-        "https://picturescdn.estatesales.net/5197029/1-1/b8c4cd41-bc45-44c2-9de6-93e2f59fc10f.jpg",
         "https://picturescdn.estatesales.net/5197029/1-1/059d1d44-d31c-44a1-aa07-fc785f9c470a.jpg",
+        "https://picturescdn.estatesales.net/5197029/1-1/b8c4cd41-bc45-44c2-9de6-93e2f59fc10f.jpg",
         "https://picturescdn.estatesales.net/5197029/1-1/1a236650-a804-4c52-9fab-1095e8824da0.jpg",
         "https://picturescdn.estatesales.net/5197029/1-1/411733fa-0071-4709-933f-ba29cc08fae2.jpg",
         "https://picturescdn.estatesales.net/5197029/1-1/5069b4d3-6080-4141-ad95-90da32a97478.jpg",
@@ -732,7 +783,8 @@
       ],
       "digRating": "Worth a Look",
       "ratingReasons": [
-        "179 photos",
+        "217 photos",
+        "furniture and clothing in the listing",
         "runs 3 days"
       ],
       "lat": 30.2991346,
@@ -896,6 +948,64 @@
       "photoRead": true
     },
     {
+      "id": "146e047b84c1f7a6",
+      "title": "PRESALE APPT ONLY - AIRBNB LIQUIDATION SALE",
+      "company": "Relic Revival Estate Sales & Services",
+      "streetAddress": null,
+      "city": "Austin",
+      "state": "TX",
+      "zip": "78722",
+      "addressHidden": true,
+      "sessions": [
+        {
+          "date": "2027-01-08",
+          "start": "10:00",
+          "end": "15:00"
+        }
+      ],
+      "sources": [
+        {
+          "name": "EstateSales.net",
+          "url": "https://www.estatesales.net/TX/Austin/78722/5202792"
+        }
+      ],
+      "categories": [],
+      "contactPhone": "(830) 734-8403",
+      "contactUrl": "https://www.relicrevivalestatesales.com/",
+      "photoCount": 74,
+      "photoUrls": [
+        "https://picturescdn.estatesales.net/5202792/1-1/6c34956f-8cc7-40c5-aaa5-d02c80e1ae40.jpg",
+        "https://picturescdn.estatesales.net/5202792/1-1/116b8a26-3b7a-4eee-96b2-5bc95be70492.jpg",
+        "https://picturescdn.estatesales.net/5202792/1-1/c809af40-fc90-43a9-a7f2-065e70a99be0.jpg",
+        "https://picturescdn.estatesales.net/5202792/1-1/809f81ae-717c-4035-b71b-8bb8608cc46f.jpg",
+        "https://picturescdn.estatesales.net/5202792/1-1/a772ff94-417a-4761-bc86-705a1f4c8ae8.jpg",
+        "https://picturescdn.estatesales.net/5202792/1-1/6e2c0af7-2b2b-44ca-96ca-154cd974f0b9.jpg",
+        "https://picturescdn.estatesales.net/5202792/1-1/954e54ee-6ef7-48ec-aebe-9295be805a23.jpg",
+        "https://picturescdn.estatesales.net/5202792/1-1/9fe23651-705e-43db-a723-78d0db4ec3aa.jpg",
+        "https://picturescdn.estatesales.net/5202792/1-1/641e7756-3305-434b-9c7b-479a5654c3e5.jpg",
+        "https://picturescdn.estatesales.net/5202792/1-1/24a9590e-8c8a-4db3-b817-18773baaf782.jpg",
+        "https://picturescdn.estatesales.net/5202792/1-1/87312fa1-026e-40c1-a1fa-8209f8754e64.jpg",
+        "https://picturescdn.estatesales.net/5202792/1-1/9356d1c5-1d45-44d7-af76-2172d2a002a6.jpg"
+      ],
+      "digRating": "Worth a Look",
+      "ratingReasons": [
+        "74 photos",
+        "furniture, vehicles and kitchen in the listing"
+      ],
+      "photoKeywords": [
+        "furniture",
+        "vehicles",
+        "kitchen",
+        "art",
+        "electronics",
+        "mirrors"
+      ],
+      "contentsLine": "Furniture, vehicles, kitchen, art and electronics.",
+      "lat": 30.2868459,
+      "lng": -97.717843,
+      "approximate": true
+    },
+    {
       "id": "3f21bddeb78ef76e",
       "title": "OAK HILL SOUTH AUSTIN SALE",
       "company": "Relic Revival Estate Sales & Services",
@@ -957,6 +1067,83 @@
       ],
       "contentsLine": "A gray sectional faces a round coffee table with three white vases. A media console has four slatted doors.",
       "photoRead": true
+    },
+    {
+      "id": "75ba40644a147262",
+      "title": "South Austin Estate Sale | Original Art, Vintage Fishing, Antique Tools & Vintage Jewelry",
+      "company": "Armstrong Estate Sales",
+      "streetAddress": null,
+      "city": "Austin",
+      "state": "TX",
+      "zip": "78739",
+      "addressHidden": true,
+      "sessions": [
+        {
+          "date": "2027-01-15",
+          "start": "10:00",
+          "end": null
+        },
+        {
+          "date": "2027-01-16",
+          "start": "09:00",
+          "end": null
+        },
+        {
+          "date": "2027-01-17",
+          "start": "10:00",
+          "end": "15:00"
+        }
+      ],
+      "sources": [
+        {
+          "name": "EstateSales.net",
+          "url": "https://www.estatesales.net/TX/Austin/78739/5202168"
+        }
+      ],
+      "categories": [
+        "tools",
+        "jewelry",
+        "art"
+      ],
+      "contactPhone": "(512) 925-0917",
+      "contactUrl": "http://www.armstrongestatesales.com",
+      "photoCount": 204,
+      "photoUrls": [
+        "https://picturescdn.estatesales.net/5202168/1-1/ebfb25d2-84b8-4764-b83f-0a81502a1c95.jpg",
+        "https://picturescdn.estatesales.net/5202168/1-1/d488e621-c5a9-4caa-9398-52cdf2bedaa4.jpg",
+        "https://picturescdn.estatesales.net/5202168/1-1/59c1c402-e07f-42b9-867c-16d7470918c1.jpg",
+        "https://picturescdn.estatesales.net/5202168/1-1/fad2740c-f232-4445-8ef6-b5da86d99d99.jpg",
+        "https://picturescdn.estatesales.net/5202168/1-1/8e513270-6aff-4780-94d9-07e153f88733.jpg",
+        "https://picturescdn.estatesales.net/5202168/1-1/181727ec-ea19-499e-8036-9f859b373b27.jpg",
+        "https://picturescdn.estatesales.net/5202168/1-1/f188842f-4546-4129-b857-ea1552f2f528.jpg",
+        "https://picturescdn.estatesales.net/5202168/1-1/7034b9a7-5d09-48ab-be8e-118839c1138a.jpg",
+        "https://picturescdn.estatesales.net/5202168/1-1/2f25ef53-7f4f-425b-a040-f29801a6c757.jpg",
+        "https://picturescdn.estatesales.net/5202168/1-1/a4242633-a246-4f37-9d9e-9a14ac4a01c2.jpg",
+        "https://picturescdn.estatesales.net/5202168/1-1/a79f5d93-ac93-4ca0-9880-000bca2f2395.jpg",
+        "https://picturescdn.estatesales.net/5202168/1-1/0f5a15d7-5e0e-46e0-80b0-813677f6adba.jpg"
+      ],
+      "digRating": "Deep Dig",
+      "ratingReasons": [
+        "204 photos",
+        "tools, furniture and jewelry in the listing",
+        "runs 3 days"
+      ],
+      "photoKeywords": [
+        "tools",
+        "furniture",
+        "jewelry",
+        "collectibles",
+        "books",
+        "art",
+        "toys & games",
+        "antiques",
+        "mid-century",
+        "coins"
+      ],
+      "contentsLine": "Tools, furniture, jewelry, collectibles and books.",
+      "lat": 30.1784351,
+      "lng": -97.8857962,
+      "approximate": true
     }
   ]
 }

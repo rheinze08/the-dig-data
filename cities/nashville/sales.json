@@ -1,9 +1,9 @@
 {
-  "asOf": "2027-01-01",
-  "collectedAt": "2027-01-01T14:26:56.790Z",
+  "asOf": "2027-01-02",
+  "collectedAt": "2027-01-02T11:11:10.516Z",
   "window": {
-    "start": "2027-01-01",
-    "end": "2027-01-14",
+    "start": "2027-01-02",
+    "end": "2027-01-15",
     "timeZone": "America/Chicago"
   },
   "area": {
@@ -14,14 +14,14 @@
   "coverage": {
     "EstateSales.net": {
       "status": "reached",
-      "detail": "Read the public sale sitemap. Checked 39/39 local candidate details.",
-      "candidates": 21,
-      "included": 16
+      "detail": "Read the public sale sitemap. Checked 38/38 local candidate details.",
+      "candidates": 24,
+      "included": 17
     },
     "EstateSales.org": {
       "status": "reached",
       "detail": "Read 19 Nashville directory cards over 1 pages. Checked 18/18 in-person local candidate details.",
-      "candidates": 13,
+      "candidates": 15,
       "included": 13
     },
     "Craigslist Nashville": {
@@ -38,11 +38,11 @@
     }
   },
   "counts": {
-    "candidates": 34,
-    "listings": 29,
-    "sales": 16,
+    "candidates": 39,
+    "listings": 30,
+    "sales": 17,
     "duplicates": 13,
-    "outsideRadius": 5,
+    "outsideRadius": 7,
     "unlocatedListings": 0
   },
   "unlocated": [],
@@ -131,11 +131,11 @@
       "id": "b77248bd884e7c41",
       "title": "60% OFF SATURDAY! Berry Hill, TN Estate Sale | Antique Furniture, Collectibles, Art & Clothing",
       "company": "Estate Greats",
-      "streetAddress": null,
+      "streetAddress": "644 W Iris Drive",
       "city": "Berry Hill",
       "state": "TN",
       "zip": "37204",
-      "addressHidden": true,
+      "addressHidden": false,
       "sessions": [
         {
           "date": "2027-01-02",
@@ -186,9 +186,9 @@
         "392 photos",
         "furniture, vinyl & records and jewelry in the listing"
       ],
-      "lat": 36.1151393,
-      "lng": -86.7771901,
-      "approximate": true,
+      "lat": 36.1151981,
+      "lng": -86.7691618,
+      "approximate": false,
       "aliases": [
         "73740ee04319fc51"
       ],
@@ -240,10 +240,9 @@
         "tools"
       ],
       "contactPhone": "(615) 739-4496",
-      "contactUrl": "https://estatesales.org/estate-sale-companies/new-life-estate-sales-24777",
+      "contactUrl": "https://newlifeestatesales.com/",
       "photoCount": 161,
       "photoUrls": [
-        "https://eso-cdn.tlcdn.workers.dev/s-2479641-13dj7ygx5gmm9xzm.webp",
         "https://picturescdn.estatesales.net/5200923/1-1/52fd226f-6e6b-4790-acc2-e237ef35b047.jpg",
         "https://picturescdn.estatesales.net/5200923/1-1/14744089-0250-439f-99c2-7f1697b34fd4.jpg",
         "https://picturescdn.estatesales.net/5200923/1-1/2a8fc14f-706f-4a04-a90a-ccb4a95c9fd6.jpg",
@@ -254,7 +253,8 @@
         "https://picturescdn.estatesales.net/5200923/1-1/45129977-8c8a-43c4-bcc1-f1b93951e052.jpg",
         "https://picturescdn.estatesales.net/5200923/1-1/12906b19-7efb-4b32-ac38-c75d80e7ef88.jpg",
         "https://picturescdn.estatesales.net/5200923/1-1/cfb00c4e-2bd3-476c-bddf-00dca89e38c1.jpg",
-        "https://picturescdn.estatesales.net/5200923/1-1/53638d7d-0b90-44d6-9e15-55aca920f496.jpg"
+        "https://picturescdn.estatesales.net/5200923/1-1/53638d7d-0b90-44d6-9e15-55aca920f496.jpg",
+        "https://picturescdn.estatesales.net/5200923/1-1/5729a611-0f9b-4556-af06-ae189876bb00.jpg"
       ],
       "digRating": "Worth a Look",
       "ratingReasons": [
@@ -1142,6 +1142,64 @@
       ],
       "contentsLine": "A black-and-white photo and a framed floral sampler sit on a Fender Twin Reverb amplifier.",
       "photoRead": true
+    },
+    {
+      "id": "255183eb5501e4d5",
+      "title": "Berry Hill, TN Estate Sale | Furniture, Home Décor, Art, Kitchen & More",
+      "company": "Estate Greats",
+      "streetAddress": null,
+      "city": "Berry Hill",
+      "state": "TN",
+      "zip": "37204",
+      "addressHidden": true,
+      "sessions": [
+        {
+          "date": "2027-01-15",
+          "start": "09:00",
+          "end": "15:00"
+        },
+        {
+          "date": "2027-01-16",
+          "start": "09:00",
+          "end": "15:00"
+        },
+        {
+          "date": "2027-01-17",
+          "start": "10:00",
+          "end": "14:00"
+        }
+      ],
+      "sources": [
+        {
+          "name": "EstateSales.net",
+          "url": "https://www.estatesales.net/TN/Nashville/37204/5199903"
+        }
+      ],
+      "categories": [
+        "furniture",
+        "kitchen",
+        "art"
+      ],
+      "contactPhone": "(615) 899-4222",
+      "contactUrl": "https://estategreats.net",
+      "photoCount": 1,
+      "photoUrls": [
+        "https://picturescdn.estatesales.net/5199903/1-1/b598e3f7-d04b-44a6-86f9-2157564dbb55.jpg"
+      ],
+      "digRating": "Worth a Look",
+      "ratingReasons": [
+        "furniture, kitchen and art in the listing",
+        "runs 3 days"
+      ],
+      "photoKeywords": [
+        "furniture",
+        "kitchen",
+        "art"
+      ],
+      "contentsLine": "Furniture, kitchen and art.",
+      "lat": 36.1151393,
+      "lng": -86.7771901,
+      "approximate": true
     }
   ]
 }
